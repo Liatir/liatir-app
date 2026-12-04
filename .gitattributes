@@ -7,6 +7,11 @@
 *.sh text eol=lf
 *.mjs text eol=lf
 
+# The npm packages must be the same bytes whichever system publishes them. On a CRLF checkout the
+# `lia` launcher gets a CRLF first line, which Linux and macOS cannot start (`env: node\r`).
+# `eol` without `text` leaves files that `text=auto` detects as binary untouched.
+packages/** eol=lf
+
 # Workflows must keep LF: the CI guard tests anchor on "\n  <job>:\n", which CRLF silently turns
 # into a no-match, leaving the assertions vacuously scanning the wrong slice.
 *.yml text eol=lf

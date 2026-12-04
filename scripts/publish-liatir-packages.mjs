@@ -12,9 +12,13 @@
  * last edited.
  *
  * `--dry-run` restores every file it touched afterwards, so it leaves no trace in the working tree.
+ *
+ * Only committed code is published, with LF line endings: both a real run and a dry run refuse
+ * uncommitted changes before building anything, and write CRLF package files again with LF.
+ * 2.0.0 was published from a working tree and shipped uncommitted work.
  */
 import { spawnSync } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { npmInvocation } from "./node-cli.mjs";
@@ -58,7 +62,85 @@ Options:
   --tag <tag>      npm dist-tag to publish with. Defaults to npm's "latest".
   --dry-run        Build and pack without publishing. Version files are restored afterwards.
   --help           Show this help.
+
+Both refuse to run with uncommitted changes, and rewrite package files that a Windows
+checkout left with CRLF line endings.
 `);
+}
+
+function git(args, input) {
+  const result = spawnSync("git", args, { encoding: "utf8", input });
+  if (result.status !== 0) throw new Error(`git ${args.join(" ")} failed:\n${result.stderr}`);
+  return result.stdout;
+}
+
+function listed(files) {
+  const shown = files.slice(0, 20).map((file) => `  ${file}`).join("\n");
+  return files.length > 20 ? `${shown}\n  ...and ${files.length - 20} more` : shown;
+}
+
+/**
+ * Lists every file that differs from the last commit, untracked ones included.
+ *
+ * The packages are built from the working tree, and `@liatir/api` bundles the liatir-core and
+ * liatir-output-parser source, so any uncommitted file can reach npm without ever being committed.
+ * A file whose only difference is its line endings, as a Windows build leaves behind, is not a
+ * change.
+ */
+function uncommittedChanges() {
+  const fields = git(["status", "--porcelain=v1", "-z", "--untracked-files=all"]).split("\0");
+  const changes = [];
+  for (let index = 0; index < fields.length; index += 1) {
+    const entry = fields[index];
+    if (!entry) continue;
+    const code = entry.slice(0, 2);
+    const file = entry.slice(3);
+    // A rename or copy is followed by its original path, which is not an entry of its own.
+    if (/[RC]/.test(code)) index += 1;
+    const modifiedOnly = /^[ M]{2}$/.test(code);
+    if (modifiedOnly && spawnSync("git", ["diff", "--quiet", "--ignore-cr-at-eol", "HEAD", "--", file]).status === 0) continue;
+    changes.push(file);
+  }
+  return changes;
+}
+
+function assertCommitted(when) {
+  const changes = uncommittedChanges();
+  if (changes.length > 0) {
+    throw new Error(`Refusing to publish: ${when}, these files differ from the last commit. ` +
+      `Commit or stash them, or publish from a clean clone:\n${listed(changes)}`);
+  }
+}
+
+function packageFilesWithCrlf() {
+  return git(["ls-files", "-z", "--", "packages"]).split("\0")
+    .filter((file) => file && existsSync(file) && readFileSync(file).includes("\r\n"));
+}
+
+/**
+ * The packages must be the same bytes whichever system publishes them, and a CRLF first line stops
+ * the `lia` launcher from starting on Linux and macOS. `.gitattributes` checks packages/ out with LF,
+ * but a checkout made before that rule keeps its CRLF files. The tree has just been found committed,
+ * so writing those files again from Git loses nothing.
+ */
+function rewriteCrlfPackageFiles() {
+  const stale = packageFilesWithCrlf();
+  if (stale.length === 0) return;
+  // Git skips files whose recorded state says they are unchanged, so they are deleted first.
+  for (const file of stale) rmSync(file);
+  git(["checkout", "--pathspec-from-file=-", "--pathspec-file-nul"], stale.join("\0"));
+  const left = packageFilesWithCrlf();
+  if (left.length > 0) {
+    throw new Error(`Refusing to publish: Git still writes these with Windows line endings:\n${listed(left)}`);
+  }
+  console.log(`Rewrote ${stale.length} package file${stale.length === 1 ? "" : "s"} with LF line endings.`);
+}
+
+/** Regenerates the browser bridge that `@liatir/api` ships. */
+function buildBrowserApi() {
+  const npm = npmInvocation(["run", "browser-api:build"]);
+  const result = spawnSync(npm.command, npm.args, { stdio: "inherit" });
+  if (result.status !== 0) throw new Error("browser-api:build failed.");
 }
 
 function readJson(filePath) {
@@ -346,6 +428,11 @@ if (options.dryRun) {
 }
 
 try {
+  assertCommitted("before building");
+  rewriteCrlfPackageFiles();
+  buildBrowserApi();
+  // A committed bridge that is stale would otherwise ship output no commit contains.
+  assertCommitted("after regenerating the browser bridge");
   prepareVersions(options, snapshots);
 
   // Sequential, and aborting on the first failure. Publishing is irreversible, so if `@liatir/api`
