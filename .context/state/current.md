@@ -225,8 +225,10 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   `liatir` in old projects' scripts. **`@liatir/api` and `@liatir/cli` 2.0.1 are
   on npm** as `latest`, published by `suffro` on 2026-12-04 from commit
   `4120f717` (SHA-1 `423c22fd…` and `6c9859be…`); the `lia` launcher in the
-  tarball has an LF first line. The public site, whose guides say `lia`, can
-  now be deployed.
+  tarball has an LF first line. The site guides that say `lia` went public
+  with the push of `main` on 2026-12-04; before it, they said `liatir init`,
+  which @liatir/cli 2.0 no longer has. Work now happens directly on `main`,
+  and pushing it publishes the site (see `AGENTS.md`).
 - **2.0.0 was published from the working tree** the same day and its API
   carries the then-uncommitted CellGemma tool definition and catalog entry,
   unused by Plugins. 2.0.1, the same code without it, replaced it as `latest`

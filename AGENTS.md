@@ -191,6 +191,8 @@ Learned the hard way. These are not style preferences.
 
 ## Working discipline
 
+- **Work directly on `main`; do not create branches.** The owner decided this on 2026-12-04. Pushing `main` publishes the public site, which Cloudflare Pages builds from GitHub, so never run `docs:deploy` by hand. Anything pushed to `main` is public, so unfinished work that must not be public yet, such as CellGemma, is not committed to `main` until it is ready.
+
 - For medium or complex tasks, keep a **living internal checklist**: prerequisites and current state, the exact file/command/target and its inputs, expected state change, success evidence, stop conditions, rollback or cleanup. Refresh it before each complex step. Keep it proportional — a working tool, not commentary.
 - **Mark an item done only from concrete evidence**: a test result, an artifact, a run ID, a diff, an observed state transition. Never infer completion from an adjacent step.
 - **Never poll.** For any long-running process — build, test, deploy, job, download, CI — prefer an event-driven signal or a silent background wait. If neither exists, do one status check after a meaningful interval, then stop. Report only real transitions: actionable progress, failure, completion, or a decision you need. Never repeatedly report that something is still running.

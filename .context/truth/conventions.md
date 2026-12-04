@@ -164,6 +164,11 @@ serving exposes source Markdown rather than the generated copies. The public sit
 browser-only surface, so headless browser checks cover its menus, clipboard, navigation
 and narrow viewports; native desktop UI suites cover the app instead.
 
+The Cloudflare Pages project `liatir-docs` is connected to GitHub and publishes the site on
+every push to `main`; there is no manual deploy step. `npm run docs:deploy` uploads the local
+folder, unsaved files included, and from any branch other than `main` it only makes a Preview
+behind Cloudflare Access, as it did on 2026-12-04.
+
 Cloudflare Pages installs only the independent `docs/package.json` and its lockfile.
 Every package the docs build needs belongs there, including `markdown-it-mathjax3` while
 `markdown.math` is enabled. A root build can silently find a root dependency and mask a
