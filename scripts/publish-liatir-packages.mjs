@@ -136,11 +136,11 @@ function rewriteCrlfPackageFiles() {
   console.log(`Rewrote ${stale.length} package file${stale.length === 1 ? "" : "s"} with LF line endings.`);
 }
 
-/** Regenerates the browser bridge that `@liatir/api` ships. */
-function buildBrowserApi() {
-  const npm = npmInvocation(["run", "browser-api:build"]);
-  const result = spawnSync(npm.command, npm.args, { stdio: "inherit" });
-  if (result.status !== 0) throw new Error("browser-api:build failed.");
+/** Runs npm with its output shown, throwing when it fails. */
+function runNpmScript(args, cwd = process.cwd()) {
+  const npm = npmInvocation(args);
+  const result = spawnSync(npm.command, npm.args, { cwd, stdio: "inherit" });
+  if (result.status !== 0) throw new Error(`npm ${args.join(" ")} failed in ${cwd}.`);
 }
 
 function readJson(filePath) {
@@ -400,6 +400,10 @@ function publishPackage(packageInfo, options) {
   if (options.tag) args.push("--tag", options.tag);
   if (options.otp) args.push("--otp", options.otp);
 
+  // npm reads the manifest before `prepublishOnly` builds. On a fresh clone it finds no bin file
+  // yet, warns, and may drop `bin` from the published metadata, which would leave no `lia` command.
+  if (readPackageJson(packageDir).bin) runNpmScript(["run", "build"], packageDir);
+
   console.log(`\nPublishing ${packageVersion} from ${packageInfo.dir}`);
   const npm = npmInvocation(args);
   const result = spawnSync(npm.command, npm.args, {
@@ -430,7 +434,8 @@ if (options.dryRun) {
 try {
   assertCommitted("before building");
   rewriteCrlfPackageFiles();
-  buildBrowserApi();
+  // The browser bridge that `@liatir/api` ships.
+  runNpmScript(["run", "browser-api:build"]);
   // A committed bridge that is stale would otherwise ship output no commit contains.
   assertCommitted("after regenerating the browser bridge");
   prepareVersions(options, snapshots);
