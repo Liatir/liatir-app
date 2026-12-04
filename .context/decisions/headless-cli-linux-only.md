@@ -1,7 +1,7 @@
 # Headless runs are Linux-only and reuse the app's own engine
 
-Decided on 2026-12-04. The `lia` rename below is done in the repository and not
-yet published; `liatir run` is not implemented yet.
+Decided on 2026-12-04. The `lia` rename below was published the same day as
+`@liatir/cli` 2.0.0; `liatir run` is not implemented yet.
 
 ## Context
 
@@ -38,6 +38,16 @@ no interface: `liatir models install <name>`, `liatir plugins import <file.lia>`
 (reusing `importFromPath`), `liatir pipelines import <file>` (the format the
 Pipelines page already exports) and `liatir list`. Building pipelines and
 viewing Results stay in the app.
+
+**The command ships with complete public documentation.** A "Command line"
+section of the public site (`docs/command-line/`, in the Resources menu next to
+Local MCP) documents every command and flag, how inputs are given, what the
+command prints, its exit codes, the Xvfb behavior and `--install-xvfb`, and
+worked examples for a server, cron and CI. It is written in the same change as
+the commands, not before: a guide describing a command users cannot install
+yet only misleads them. A test fails when a command the CLI accepts has no
+documentation, so the two cannot drift apart. The owner asked for this on
+2026-12-04.
 
 **Supported on Linux only.** Servers are Linux. Windows and macOS headless runs
 are not a goal; there the desktop app is the product.
@@ -88,8 +98,8 @@ The package keeps no `liatir` alias, because the alias is the collision. Node
 Plugin projects call the command from their `package.json` scripts, so
 `lia update` rewrites `liatir build`, `liatir dev` and the other Plugin
 commands there to `lia`, after its install succeeds. The npm README explains
-the upgrade. The public site must be deployed only after 2.0 is on npm, because
-its guides already say `lia`.
+the upgrade. The public site, whose guides say `lia`, waited for 2.0 to reach
+npm.
 
 ## What was rejected
 

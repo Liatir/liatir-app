@@ -499,8 +499,8 @@ function packageJson(config: InitConfig): string {
     update: "lia update",
   };
   const devDependencies: Record<string, string> = {
-    "@liatir/cli": "^1.10.0",
-    "@liatir/api": "^1.10.0",
+    "@liatir/cli": "^2.0.0",
+    "@liatir/api": "^2.0.0",
   };
 
   if (config.language === "typescript") {

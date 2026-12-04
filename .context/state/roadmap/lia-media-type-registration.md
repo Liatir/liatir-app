@@ -8,8 +8,8 @@ are in the [decision](../../decisions/lia-file-type.md).
 1. Make sure <https://liatir.com/plugins/format> is live and states the media
    type. `docs/plugins/format.md` gained that paragraph on 2026-12-04, and the
    registration cites this page as its specification. The site's guides also
-   name the Plugin command `lia`, so deploy it only after `@liatir/cli` 2.0 is
-   on npm; see [current status](../current.md).
+   name the Plugin command `lia`, which `@liatir/cli` 2.0.0 put on npm on
+   2026-12-04, so nothing else blocks deploying it.
 2. A maintainer submits the template below through IANA's form,
    <https://www.iana.org/form/media-types>. The form needs a real contact name and
    email, and these become public in the registry. That is why the agent did not
