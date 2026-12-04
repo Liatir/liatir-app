@@ -1,12 +1,12 @@
 // Liatir Rust plugin SDK — managed by @liatir/cli.
 //
-// `liatir init` writes this file into src/ so `mod liatir;` resolves, and
-// `liatir build` keeps it in sync with your CLI version. Do not edit it:
-// local changes are overwritten by the next `liatir build`.
+// `lia init` writes this file into src/ so `mod liatir;` resolves, and
+// `lia build` keeps it in sync with your CLI version. Do not edit it:
+// local changes are overwritten by the next `lia build`.
 //
 // This is the same Liatir plugin API as Node and Python: declare the I/O
 // contract once with define_plugin(); the manifest schema is generated from
-// it by `liatir build`, and every run is validated against it before and
+// it by `lia build`, and every run is validated against it before and
 // after your handler executes. stdout is reserved for the result JSON — use
 // eprintln! for logs.
 //
@@ -24,7 +24,7 @@ pub mod bridge;
 pub const SDK_VERSION: &str = "0.1.0";
 const CONTRACT_VERSION: u32 = 1;
 
-// Marker scanned by `liatir build` when it runs the compiled wasm with
+// Marker scanned by `lia build` when it runs the compiled wasm with
 // LIATIR_EMIT_CONTRACT=1 to extract the schema.
 const CONTRACT_MARKER: &str = "__LIATIR_CONTRACT__";
 
@@ -302,7 +302,7 @@ impl Plugin {
         self
     }
 
-    /// The JSON-safe contract emitted for `liatir build`.
+    /// The JSON-safe contract emitted for `lia build`.
     fn contract(&self) -> Value {
         let mut contract = Map::new();
         contract.insert("liatirContract".to_string(), Value::from(CONTRACT_VERSION));
@@ -448,7 +448,7 @@ impl Plugin {
     /// Run the plugin: validates input from stdin, calls the handler, then
     /// validates and prints the result JSON to stdout. With
     /// LIATIR_EMIT_CONTRACT set it prints the contract instead (used by
-    /// `liatir build` to generate the manifest schema).
+    /// `lia build` to generate the manifest schema).
     pub fn main<F>(self, handler: F)
     where
         F: FnOnce(&Context) -> Result<Value, Box<dyn std::error::Error>>,

@@ -3,7 +3,7 @@
   "version": "1.10.0",
   "description": "CLI for developing and building .lia plugins & WASM custom tools for Liatir",
   "bin": {
-    "liatir": "dist/cli.js"
+    "lia": "dist/cli.js"
   },
   "type": "module",
   "files": [

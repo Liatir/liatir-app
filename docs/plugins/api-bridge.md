@@ -95,7 +95,7 @@ auto paths = liatir::paths();
 ## Run ownership and development
 
 Use the handler's bridge so logs and progress carry the current Job identity.
-During `liatir dev`, the SDK adds the development-session identity automatically.
+During `lia dev`, the SDK adds the development-session identity automatically.
 The app scopes storage paths and child Jobs to that session and workspace,
 rejects access to another session's Jobs, and blocks global operations.
 
@@ -107,9 +107,9 @@ a Plugin cannot grant itself permission or prepare another runtime through
 
 ## C++ examples
 
-Create a C++ project with `liatir init my-plugin --native --cpp --yes`. The CLI
+Create a C++ project with `lia init my-plugin --native --cpp --yes`. The CLI
 supplies `src/liatir.hpp` for the shared contract and validation, plus
-`src/liatir_bridge.hpp` for Native app access. `liatir build` updates both managed
+`src/liatir_bridge.hpp` for Native app access. `lia build` updates both managed
 headers and builds the project. Include the supplied library:
 
 ```cpp

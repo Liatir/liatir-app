@@ -47,7 +47,7 @@ afterEach(() => {
   tmpRoots = [];
 });
 
-describe('liatir -v', () => {
+describe('lia -v', () => {
   it('prints only the CLI version when @liatir/api is not installed', async () => {
     const root = mkdtempSync(join(tmpdir(), 'liatir-version-bare-'));
     tmpRoots.push(root);

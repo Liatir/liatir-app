@@ -210,7 +210,7 @@ Use `liatir::fail(message)` to report a handler failure on either target.
 In **Python, R, Rust and C++**, the supplied SDK validates the input before the handler runs
 (defaults applied, required and typed fields checked) and the output after it
 returns (JSON, and no key outside the declared outputs). In **Node**, validation
-happens at build time — `liatir build` and `liatir dev` inspect the exported
+happens at build time — `lia build` and `lia dev` inspect the exported
 plugin shape after bundling — not on each run.
 
 

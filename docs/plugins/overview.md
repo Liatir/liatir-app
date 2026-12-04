@@ -41,7 +41,7 @@ Node plugins are the recommended starting point for most custom logic. A Node
 plugin is written in TypeScript or JavaScript and uses `@liatir/api`.
 
 The plugin contract is declared once in `definePlugin({ inputs, outputs })`.
-`liatir build` reads that contract from the compiled code and generates the
+`lia build` reads that contract from the compiled code and generates the
 `.lia` manifest automatically.
 
 ```ts
@@ -119,7 +119,7 @@ def main(ctx):
     return {"length": len(ctx.input["text"])}
 ```
 
-`liatir build` generates the manifest schema from this contract, and the SDK
+`lia build` generates the manifest schema from this contract, and the SDK
 validates inputs and outputs on every run. `.lia-manifest.json` keeps the plugin
 metadata plus the Python runtime spec (entry point, packages, requirements).
 
@@ -147,7 +147,7 @@ plugins that never touch the bridge run without requiring the app.
 ## R plugins
 
 R Plugins use the same forms, pipeline connections, Jobs and Results. Create one
-with `liatir init expression-check --r --yes`. Its entry point looks like this:
+with `lia init expression-check --r --yes`. Its entry point looks like this:
 
 ```r
 source("liatir.R")
@@ -178,7 +178,7 @@ See [R package preparation](./format#package-preparation).
 
 Native Plugins are executable programs bundled for specific operating systems
 and processors. Create the Rust starter with
-`liatir init text-summary --native --yes`. It uses the same contract builder as
+`lia init text-summary --native --yes`. It uses the same contract builder as
 the WASM Rust example below, plus `ctx.liatir` for full Plugin bridge access:
 
 ```rust
@@ -190,7 +190,7 @@ Ok(json!({ "length": length }))
 
 The CLI compiles the host executable and reads its contract; authors can add
 other exact targets to the bundle. C++ projects created with
-`liatir init text-summary --native --cpp --yes` use the managed Liatir library
+`lia init text-summary --native --cpp --yes` use the managed Liatir library
 and CMake build path, with the same contract validation. The user's machine does not need Rust to run an
 already compiled Rust Plugin, but may need any system libraries the executable
 requires.
@@ -207,8 +207,8 @@ checks integrity; it does not grant this permission. See
 WASM `.lia` plugins are WebAssembly tools compiled for WASI Preview 1. Liatir
 supplies Rust and C++ libraries, selected with `--wasm` or `--wasm --cpp`. They
 declare the same `define_plugin` contract as the other runtimes through the
-CLI-managed `src/liatir.rs` module that `liatir init --wasm` scaffolds and
-`liatir build` keeps in sync:
+CLI-managed `src/liatir.rs` module that `lia init --wasm` scaffolds and
+`lia build` keeps in sync:
 
 :::warning Keep in mind:
 WASM plugins runtime is intentionally **fully sandboxed and isolated** for safety and compliance reasons; therefore, **they cannot communicate with external resources**.
@@ -231,7 +231,7 @@ fn main() {
 }
 ```
 
-`liatir build` generates the manifest schema from this contract, and the SDK
+`lia build` generates the manifest schema from this contract, and the SDK
 validates inputs and outputs on every run. WASM plugins are more sandboxed than
 Node, Python, R or Native plugins:
 
@@ -243,7 +243,7 @@ Node, Python, R or Native plugins:
 
 ## Shared lifecycle
 
-All five runtimes use `liatir build` and the app-backed `liatir dev`. Inputs and
+All five runtimes use `lia build` and the app-backed `lia dev`. Inputs and
 outputs connect across runtimes in the same pipeline. Jobs display each run's
 logs and progress; file outputs are saved in Results with their run association.
 

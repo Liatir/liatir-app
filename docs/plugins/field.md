@@ -11,7 +11,7 @@ field types are shared across all five runtimes; builder syntax follows the lang
 The declared schema is used in three places:
 
 - static typing for `input` and returned output objects (Node);
-- generated `manifest.json` during `liatir build`;
+- generated `manifest.json` during `lia build`;
 - Liatir UI forms and pipeline ports after import.
 
 ## Import
@@ -69,8 +69,8 @@ using liatir::json;
 >
 > In Node, `field.*` is the normal builder set and `output.file(...)` types
 > returned file values correctly. Python, R and Rust use
-> [CLI-managed SDK files](/plugins/api-packages) supplied by `liatir init`
-> and refreshed by `liatir build` (no separate SDK install).
+> [CLI-managed SDK files](/plugins/api-packages) supplied by `lia init`
+> and refreshed by `lia build` (no separate SDK install).
 >
 > </small>
 

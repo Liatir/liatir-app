@@ -20,7 +20,7 @@ export function assetsDir(): string {
 }
 
 // Assets are immutable for the life of the process; read each at most once
-// (liatir dev rebuilds call this on every file change).
+// (lia dev rebuilds call this on every file change).
 const assetCache = new Map<string, Promise<string>>();
 
 export function readAsset(name: string): Promise<string> {

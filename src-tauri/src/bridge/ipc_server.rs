@@ -43,10 +43,10 @@ fn dev_context_from_payload(payload: &Value) -> Result<Option<IpcDevContext>, St
     };
     let ctx = raw
         .as_object()
-        .ok_or_else(|| "invalid liatir dev context".to_string())?;
+        .ok_or_else(|| "invalid lia dev context".to_string())?;
     let scope = ctx.get("scope").and_then(Value::as_str).unwrap_or_default();
     if scope != "plugin-dev" {
-        return Err(format!("unknown liatir dev context scope: {scope:?}"));
+        return Err(format!("unknown lia dev context scope: {scope:?}"));
     }
     let session_id = ctx
         .get("sessionId")
@@ -72,7 +72,7 @@ fn ensure_dev_job_access(
     if entry.workspace_id.as_deref() != Some(crate::bridge::jobs::SANDBOX_WORKSPACE_ID)
         || entry.metadata.as_ref().and_then(|m| m.get("pluginDevSessionId")).and_then(Value::as_str) != Some(ctx.session_id.as_str()) {
         return Err(anyhow::anyhow!(
-            "job {job_id} is outside the sandbox workspace and cannot be accessed from a liatir dev session"
+            "job {job_id} is outside the sandbox workspace and cannot be accessed from a lia dev session"
         ));
     }
     Ok(())
@@ -370,7 +370,7 @@ async fn dispatch(app: &AppHandle, cmd: &str, payload: Value) -> anyhow::Result<
     let dev_context = dev_context_from_payload(&payload).map_err(|e| anyhow::anyhow!(e))?;
     if dev_context.is_some() && DEV_BLOCKED_COMMANDS.contains(&cmd) {
         return Err(anyhow::anyhow!(
-            "{cmd} is not available in liatir dev sessions: it would change global Liatir state."
+            "{cmd} is not available in lia dev sessions: it would change global Liatir state."
         ));
     }
     let payload = scope_dev_fs_payload(cmd, payload, dev_context.as_ref());

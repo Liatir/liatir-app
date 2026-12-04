@@ -77,7 +77,7 @@ interface BuildOptions {
   outputName?: string;
   quiet?: boolean;
   /**
-   * Whether to Ed25519-sign the bundle. "auto" (default for `liatir build`)
+   * Whether to Ed25519-sign the bundle. "auto" (default for `lia build`)
    * signs when a signing key exists, otherwise builds unsigned. `false` (dev
    * builds) never signs — dev bundles are ephemeral and rebuilt constantly.
    */
@@ -235,7 +235,7 @@ function parseContractOutput(stdout: string): CodeContract | "legacy" | null {
 }
 
 // The interpreter on PATH does not change while the CLI runs; cache the probe
-// so `liatir dev` does not respawn `python --version` on every rebuild.
+// so `lia dev` does not respawn `python --version` on every rebuild.
 let cachedPythonBinary: Promise<string | null> | undefined;
 
 function findPythonBinary(): Promise<string | null> {
@@ -550,9 +550,9 @@ async function noPluginProjectError(cwd: string): Promise<Error> {
     if (nearby.length === 0) return "";
     const projects = nearby.slice(0, 8).map((project) => `- ${project.name} (${project.runtime})`).join("\n");
     if (nearby.length === 1) {
-      return `\n\nNearby plugin project:\n${projects}\n\nRun:\n  cd ${nearby[0].name}\n  liatir dev`;
+      return `\n\nNearby plugin project:\n${projects}\n\nRun:\n  cd ${nearby[0].name}\n  lia dev`;
     }
-    return `\n\nNearby plugin projects:\n${projects}\n\nRun from the plugin folder you want to test:\n  cd <plugin-folder>\n  liatir dev`;
+    return `\n\nNearby plugin projects:\n${projects}\n\nRun from the plugin folder you want to test:\n  cd <plugin-folder>\n  lia dev`;
   })();
   return new Error(
     `No Liatir plugin project found in ${path.basename(cwd) || cwd}.\n\n` +
@@ -690,7 +690,7 @@ async function buildNode(cwd: string, options: BuildOptions = {}): Promise<Build
   const metadata = packageMetadata(pkg);
 
   if (!options.quiet) console.log(`Building ${pkg.name}@${pkg.version} (node, ${entryPoint.language})...`);
-  await typecheckIfConfigured(cwd, "liatir build");
+  await typecheckIfConfigured(cwd, "lia build");
 
   const outputDir = options.outputDir ?? path.join(cwd, ".liatir");
   const distDir = path.join(outputDir, "build-artifacts");
@@ -710,7 +710,7 @@ async function buildNode(cwd: string, options: BuildOptions = {}): Promise<Build
 
   // Read the schema straight from the compiled plugin — the code is the source.
   // The bundle path is stable across rebuilds, and Node's ESM loader caches
-  // modules by URL for the whole process. `liatir dev` rebuilds in a single
+  // modules by URL for the whole process. `lia dev` rebuilds in a single
   // long-lived process, so a bare import would return the FIRST build's module
   // and miss later schema edits. A unique query per build forces a fresh load.
   const mod = await import(`${pathToFileURL(bundlePath).href}?v=${Date.now()}`);
@@ -788,7 +788,7 @@ async function buildWasm(cwd: string, rawManifest?: RawManifest, options: BuildO
     sdkHint: cppProject(m)
       ? 'Declare the contract with liatir::define_plugin() from the managed liatir.hpp header.'
       : "Declare the contract once in src/main.rs with the Liatir SDK " +
-        "(`mod liatir;` + define_plugin, scaffolded by `liatir init --wasm`).",
+        "(`mod liatir;` + define_plugin, scaffolded by `lia init --wasm`).",
     quiet: options.quiet ?? false,
   });
 
@@ -834,7 +834,7 @@ async function buildPython(cwd: string, rawManifest: RawManifest, options: Build
     sdkFilePresent: await exists(path.join(sourceRoot, "liatir.py")),
     sdkHint:
       "Declare the contract once in the entry module with the Liatir SDK " +
-      "(`from liatir import define_plugin, field` + @plugin.main, scaffolded by `liatir init --python`).",
+      "(`from liatir import define_plugin, field` + @plugin.main, scaffolded by `lia init --python`).",
     quiet: options.quiet ?? false,
   });
 
@@ -929,7 +929,7 @@ async function createBundle(
       entries.push(...signatureEntries);
       if (!options.quiet) console.log(`Signed with key ${fingerprint}`);
     } else if (!options.quiet) {
-      console.log("Building unsigned (run `liatir keygen` to sign your plugins).");
+      console.log("Building unsigned (run `lia keygen` to sign your plugins).");
     }
   }
 
@@ -1023,7 +1023,7 @@ async function buildSubprocess(cwd: string, raw: RawManifest, runtime: "r" | "na
       } else {
         const emitted: unknown = JSON.parse(await fs.readFile(executable + ".contract.json", "utf8"));
         if (!isRecord(emitted) || emitted.executableSha256 !== executableSha256) {
-          throw new Error(`Stale Native contract metadata for ${target}. Build this executable on its target with liatir build.`);
+          throw new Error(`Stale Native contract metadata for ${target}. Build this executable on its target with lia build.`);
         }
         stdout = CONTRACT_MARKER + JSON.stringify(emitted.contract);
       }
@@ -1032,7 +1032,7 @@ async function buildSubprocess(cwd: string, raw: RawManifest, runtime: "r" | "na
       if (target === host) {
         const emitted = JSON.stringify({ executableSha256, contract: { liatirContract: 1, inputs: parsed.inputs, outputs: parsed.outputs } }, null, 2) + "\n";
         const metadataPath = executable + ".contract.json";
-        // An unchanged generated file must not trigger another liatir dev rebuild.
+        // An unchanged generated file must not trigger another lia dev rebuild.
         if (await fs.readFile(metadataPath, "utf8").catch(() => null) !== emitted) await fs.writeFile(metadataPath, emitted);
       }
       contracts.push(parsed);

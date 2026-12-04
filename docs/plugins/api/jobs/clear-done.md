@@ -127,5 +127,5 @@ std::cout << "Removed " << removed << " completed Jobs\n";
 |---------------|------------------------------------------|
 | `number` / `int` | Number of jobs removed from the registry. |
 
-During `liatir dev`, this helper returns zero and leaves the global registry
+During `lia dev`, this helper returns zero and leaves the global registry
 unchanged. Session cleanup belongs to the Dev Runner lifecycle.

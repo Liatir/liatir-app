@@ -1,12 +1,12 @@
 # Liatir Python plugin SDK — managed by @liatir/cli.
 #
-# `liatir init` writes this file next to your entry point so editors resolve
-# `import liatir`, and `liatir build` keeps it in sync with your CLI version and
+# `lia init` writes this file next to your entry point so editors resolve
+# `import liatir`, and `lia build` keeps it in sync with your CLI version and
 # ships the same file inside the .lia bundle. Do not edit it: local changes are
-# overwritten by the next `liatir build`.
+# overwritten by the next `lia build`.
 #
 # Declare the plugin I/O contract once with define_plugin(...); the manifest
-# schema is generated from it by `liatir build`, and every run is validated
+# schema is generated from it by `lia build`, and every run is validated
 # against it before and after your handler executes.
 #
 # Plugin API surface (minimal — a plugin is a tool, not an orchestrator):
@@ -108,7 +108,7 @@ class field:
 # the Rust IPC server, so command strings and payload keys stay identical to
 # the Node builders (camelCase payload keys; snake_case Python method names).
 
-# Injected into every payload during `liatir dev` so the app scopes fs/jobs/
+# Injected into every payload during `lia dev` so the app scopes fs/jobs/
 # global-vars to the sandbox session — mirrors the Node SDK.
 DEV_CONTEXT_PAYLOAD_KEY = "__liatirDevContext"
 SANDBOX_WORKSPACE_ID = "__test__"
@@ -182,7 +182,7 @@ def _read_ipc_info():
 
 
 def _read_dev_context():
-    """Mirror of readDevContextFromEnv: active only during `liatir dev`."""
+    """Mirror of readDevContextFromEnv: active only during `lia dev`."""
     if os.environ.get("LIATIR_RUN_SCOPE") != "plugin-dev":
         return None
     session_id = (os.environ.get("LIATIR_DEV_SESSION_ID") or "").strip()
@@ -526,7 +526,7 @@ class Liatir:
         return _http_invoke(self._ipc, cmd, payload)
 
     def paths(self):
-        """App filesystem paths, rewritten to the sandbox root during `liatir dev`."""
+        """App filesystem paths, rewritten to the sandbox root during `lia dev`."""
         base = self.invoke("lia_fs_paths") or {}
         if not self._dev:
             return base
@@ -615,7 +615,7 @@ class LiatirMain:
     - validates the returned output against the declared schema.
     """
 
-    # Marker read by `liatir build` and by the extraction script.
+    # Marker read by `lia build` and by the extraction script.
     __liatir_plugin__ = True
 
     def __init__(self, plugin, handler):
@@ -628,7 +628,7 @@ class LiatirMain:
         self.__doc__ = getattr(handler, "__doc__", None)
 
     def contract(self):
-        """The JSON-safe contract emitted into the manifest by `liatir build`."""
+        """The JSON-safe contract emitted into the manifest by `lia build`."""
         return {
             "liatirContract": CONTRACT_VERSION,
             "sdkVersion": __version__,
@@ -746,7 +746,7 @@ def define_plugin(inputs=None, outputs=None):
     """Define a Liatir Python plugin contract.
 
     Declare inputs/outputs once with `field.*`: the manifest schema is
-    generated from them by `liatir build`, and runs are validated both ways.
+    generated from them by `lia build`, and runs are validated both ways.
 
         from liatir import define_plugin, field
 

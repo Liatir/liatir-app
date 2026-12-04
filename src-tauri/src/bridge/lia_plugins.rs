@@ -269,7 +269,7 @@ fn stable_hash_hex(bytes: &[u8]) -> String {
 
 /// Hash of the dependency-defining parts of the Python spec ONLY. Keying the
 /// venv on this (instead of the whole bundle bytes) lets code-only edits reuse
-/// the same environment — critical for `liatir dev`, where every save produces
+/// the same environment — critical for `lia dev`, where every save produces
 /// a new bundle. Only a change in packages/requirements/pythonRequirement
 /// yields a new env. serde_json objects serialize with sorted keys, so the
 /// fingerprint is deterministic.

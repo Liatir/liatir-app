@@ -1,6 +1,7 @@
 # Headless runs are Linux-only and reuse the app's own engine
 
-Decided on 2026-12-04. Not implemented yet.
+Decided on 2026-12-04. The `lia` rename below is done in the repository and not
+yet published; `liatir run` is not implemented yet.
 
 ## Context
 
@@ -75,10 +76,20 @@ installs a second `liatir`. Whichever comes first on `PATH` wins, usually the
 npm one. Whether this also breaks launching the app from the desktop menu is
 unverified; check it when implementing.
 
+The collision also broke `lia dev` on Linux: when the app is not running, it
+starts it by running `liatir`, which found the npm command itself.
+
 `liatir` stays with the app because that is what a user typing the product's
 name expects, and a server should not need Node.js only to run a pipeline.
 `lia` is short and names the `.lia` file it builds. Plugin authors are
 developers and few, so the rename costs them little.
+
+The package keeps no `liatir` alias, because the alias is the collision. Node
+Plugin projects call the command from their `package.json` scripts, so
+`lia update` rewrites `liatir build`, `liatir dev` and the other Plugin
+commands there to `lia`, after its install succeeds. The npm README explains
+the upgrade. The public site must be deployed only after 2.0 is on npm, because
+its guides already say `lia`.
 
 ## What was rejected
 

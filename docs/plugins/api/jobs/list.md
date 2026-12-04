@@ -146,5 +146,5 @@ come from the JSON response of the Liatir bridge.
 :::
 
 Spawn returns `{ jobId }`; list, status and run return Job entries with `id`.
-During `liatir dev`, listing is restricted to the current session and workspace.
+During `lia dev`, listing is restricted to the current session and workspace.
 R returns a list of named lists; Native Rust returns a JSON array.

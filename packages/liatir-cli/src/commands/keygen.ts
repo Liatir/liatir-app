@@ -8,12 +8,12 @@ import {
 import * as crypto from "crypto";
 
 function usage(): string {
-  return `liatir keygen — create an Ed25519 signing key for .lia plugins
+  return `lia keygen — create an Ed25519 signing key for .lia plugins
 
 Usage:
-  liatir keygen                 Create the default signing key if missing
-  liatir keygen --path <file>   Write the key to a specific path
-  liatir keygen --force         Replace an existing key (old signatures stop verifying)
+  lia keygen                 Create the default signing key if missing
+  lia keygen --path <file>   Write the key to a specific path
+  lia keygen --force         Replace an existing key (old signatures stop verifying)
 
 The private key is written with owner-only permissions and never leaves your
 machine. Signed plugins carry only the public key. Keep the private key safe:
@@ -71,6 +71,6 @@ export async function keygen(args: string[] = []): Promise<void> {
   console.log(
     `Created Ed25519 signing key at ${keyPath}\n` +
     `  fingerprint: ${keypair.fingerprint}\n\n` +
-    `\`liatir build\` now signs your plugin automatically. Share the plugin, not the key.`,
+    `\`lia build\` now signs your plugin automatically. Share the plugin, not the key.`,
   );
 }

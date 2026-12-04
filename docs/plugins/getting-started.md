@@ -1,12 +1,12 @@
 # Getting started
 
 The Liatir CLI is the command-line tool that creates Plugin projects and builds
-their `.lia` files. Install Node.js and npm to use it, even when the Plugin itself
-uses another language.
+their `.lia` files. Its command is `lia`. Install Node.js and npm to use it, even
+when the Plugin itself uses another language.
 
 ```sh
 npm install -g @liatir/cli
-liatir init my-liatir-plugin --yes
+lia init my-liatir-plugin --yes
 cd my-liatir-plugin
 ```
 
@@ -31,7 +31,7 @@ The bridge lets a Plugin use Liatir Jobs, storage, logs and progress. Node,
 Python, R and Native also have ordinary operating-system access. WASM has no
 bridge or arbitrary host filesystem/network access.
 
-Run `liatir init` without arguments for guided setup. It asks for the project
+Run `lia init` without arguments for guided setup. It asks for the project
 folder, runtime and metadata. Node additionally offers TypeScript or JavaScript
 and npm installation. Native/WASM offer Rust or C++; Rust WASM offers to
 install its compilation target. C++ WASM uses an existing WASI SDK installation.
@@ -41,27 +41,27 @@ Node metadata lives in `package.json`; the other runtimes use
 ## Initialization flags
 
 ```sh
-liatir init                            # guided initialization
-liatir init plugin-name --yes          # Node TypeScript defaults
-liatir init plugin-name --node --ts
-liatir init plugin-name --node --js
-liatir init plugin-name --python
-liatir init plugin-name --r
-liatir init plugin-name --native        # Rust executable
-liatir init plugin-name --native --cpp  # C++ executable
-liatir init plugin-name --wasm          # Rust/WASM
-liatir init plugin-name --wasm --cpp    # C++/WASM
-liatir init plugin-name --runtime r     # equivalent runtime selector
-liatir init plugin-name --template <TEMPLATE_NAME>
-liatir init plugin-name --category "Quality Control" --tags "FASTQ,QC"
-liatir init plugin-name --no-install    # skip Node npm installation
-liatir init plugin-name --no-wasm-target
+lia init                            # guided initialization
+lia init plugin-name --yes          # Node TypeScript defaults
+lia init plugin-name --node --ts
+lia init plugin-name --node --js
+lia init plugin-name --python
+lia init plugin-name --r
+lia init plugin-name --native        # Rust executable
+lia init plugin-name --native --cpp  # C++ executable
+lia init plugin-name --wasm          # Rust/WASM
+lia init plugin-name --wasm --cpp    # C++/WASM
+lia init plugin-name --runtime r     # equivalent runtime selector
+lia init plugin-name --template <TEMPLATE_NAME>
+lia init plugin-name --category "Quality Control" --tags "FASTQ,QC"
+lia init plugin-name --no-install    # skip Node npm installation
+lia init plugin-name --no-wasm-target
 ```
 
 ## Declare inputs and outputs
 
 Declare the fields once in code. They define the form users see and the ports
-that connect the Plugin to a pipeline. `liatir build` reads these declarations
+that connect the Plugin to a pipeline. `lia build` reads these declarations
 and generates the bundle's manifest; do not maintain a separate schema.
 
 | Runtime | Entry point | Contract declaration |
@@ -78,10 +78,10 @@ and [field declarations](/plugins/field).
 
 ## Test, build and import
 
-1. Open Liatir and run `liatir dev` from your project. Its temporary Dev Runner
+1. Open Liatir and run `lia dev` from your project. Its temporary Dev Runner
    rebuilds on save and tests the current bundle without adding it to your
    permanent Plugin library. All five runtimes use this workflow.
-2. Run `liatir build` to produce the distributable `.lia` file.
+2. Run `lia build` to produce the distributable `.lia` file.
 3. Import it on the **Plugins** page in Liatir, or double-click the `.lia` file.
 4. Complete any runtime preparation shown on the Plugin's page, then run it
    alone or add it to a pipeline.
@@ -125,11 +125,11 @@ see [file output values](/plugins/field#file-output-values).
 
 | Command | Purpose |
 | --- | --- |
-| `liatir init` | Create a project for any of the five runtimes. |
-| `liatir dev` | Test in the running app's temporary Dev Runner. |
-| `liatir build` | Extract the code contract and package a `.lia` file. |
-| `liatir update` | Update CLI/API dependencies in a Node project. |
-| `liatir -v` / `liatir version` | Show the CLI version and installed project API version, if present. |
+| `lia init` | Create a project for any of the five runtimes. |
+| `lia dev` | Test in the running app's temporary Dev Runner. |
+| `lia build` | Extract the code contract and package a `.lia` file. |
+| `lia update` | Update CLI/API dependencies in a Node project. |
+| `lia -v` / `lia version` | Show the CLI version and installed project API version, if present. |
 
 ## Related
 

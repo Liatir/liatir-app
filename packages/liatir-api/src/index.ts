@@ -555,7 +555,7 @@ export async function createLiatir(): Promise<LiatirNode> {
 
 // ── Plugin I/O schema — backed by @liatir/core ───────────────────────────────
 // You declare the schema once with `f.*`; the input/output TS types are inferred
-// from it, and `liatir build` generates the manifest from it. Nothing to keep in
+// from it, and `lia build` generates the manifest from it. Nothing to keep in
 // sync by hand.
 
 /** A typed field. `T` is the inferred TS type; it is erased at runtime. */
@@ -633,7 +633,7 @@ export interface LiatirPluginContract<I extends InputSchema, O extends OutputSch
 export type PluginContext<TContract> =
   TContract extends LiatirPluginContract<infer I, infer O> ? PluginMainContext<I, O> : never;
 
-/** Runtime shape `liatir build` reads (schema → manifest) and the app runner calls. */
+/** Runtime shape `lia build` reads (schema → manifest) and the app runner calls. */
 export interface LiatirPlugin<I extends InputSchema = InputSchema, O extends OutputSchema = OutputSchema> {
   readonly __liatirPlugin: true;
   inputs: I;

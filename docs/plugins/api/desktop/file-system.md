@@ -19,7 +19,7 @@ The API area is organized into several main scopes, each serving a specific purp
 - **data**: Persistent storage for application data and files.
 - **pluginFs** / **plugin_fs**: Persistent storage of a specified plugin.
 
-Use paths relative to the chosen scope. During `liatir dev`, storage is
+Use paths relative to the chosen scope. During `lia dev`, storage is
 redirected to the temporary session and workspace; it is removed at session end.
 
 ## Scopes

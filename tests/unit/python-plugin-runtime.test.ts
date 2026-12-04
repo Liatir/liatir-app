@@ -218,7 +218,7 @@ async function runDevWithFakeIpc(projectDir: string): Promise<string[]> {
       dev([]),
       new Promise<never>((_, reject) => {
         timeout = setTimeout(() => {
-          reject(new Error(`liatir dev did not stop after fake IPC session; commands: ${commands.join(', ')}`));
+          reject(new Error(`lia dev did not stop after fake IPC session; commands: ${commands.join(', ')}`));
         }, 10_000);
       }),
     ]).finally(() => {
@@ -644,7 +644,7 @@ export default {
     expect(liaPlugins).toContain('prepare_env(');
     expect(liaPlugins).toContain('spawn_in_env(');
     // Venv identity must come from the dependency spec, not the bundle bytes,
-    // so code-only edits in `liatir dev` reuse the same environment.
+    // so code-only edits in `lia dev` reuse the same environment.
     expect(liaPlugins).toContain('fn python_spec_hash');
     expect(liaPlugins).toContain('python_env_id_for_manifest');
     expect(liaPlugins).toContain('metadata_map.insert("runtime".to_string(), Value::String("python".to_string()))');
@@ -655,7 +655,7 @@ export default {
     expect(runtimeBoxes).not.toContain('plugin-runtimes');
   });
 
-  it('keeps liatir dev in a temporary app-backed session instead of importing real plugins', () => {
+  it('keeps lia dev in a temporary app-backed session instead of importing real plugins', () => {
     const devCommand = readFileSync(resolve(rootDir, 'packages/liatir-cli/src/commands/dev.ts'), 'utf8');
     const api = readFileSync(resolve(rootDir, 'packages/liatir-api/src/index.ts'), 'utf8');
     const pluginDev = readFileSync(resolve(rootDir, 'src-tauri/src/bridge/plugin_dev.rs'), 'utf8');
@@ -692,7 +692,7 @@ export default {
     expect(jobs).toContain('is_dev_job');
   });
 
-  it('keeps liatir dev sessions sandboxed and free of global residues', () => {
+  it('keeps lia dev sessions sandboxed and free of global residues', () => {
     const ipcServer = readFileSync(resolve(rootDir, 'src-tauri/src/bridge/ipc_server.rs'), 'utf8');
     const pluginDev = readFileSync(resolve(rootDir, 'src-tauri/src/bridge/plugin_dev.rs'), 'utf8');
     const startupCleanup = readFileSync(resolve(rootDir, 'src-tauri/src/bridge/startup_cleanup.rs'), 'utf8');

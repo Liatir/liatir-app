@@ -43,7 +43,7 @@ class _StubValue:
         return iter(())
 
     def __repr__(self):
-        return "<liatir build stub for {!r}>".format(self._origin)
+        return "<lia build stub for {!r}>".format(self._origin)
 
 
 class _StubLoader(importlib.abc.Loader):
@@ -135,7 +135,7 @@ def main():
 
     print(CONTRACT_MARKER + payload)
     if _stubbed_modules:
-        # Informative: lets `liatir build` show which imports were assumed to
+        # Informative: lets `lia build` show which imports were assumed to
         # exist at run time, so typo'd module names are visible at build time.
         print(STUBBED_MARKER + ",".join(sorted(_stubbed_modules)))
 

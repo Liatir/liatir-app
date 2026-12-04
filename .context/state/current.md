@@ -1,6 +1,6 @@
 # Current project status
 
-Last updated 2026-11-14. This page says where Liatir stands and what comes next. How each piece got
+Last updated 2026-12-04. This page says where Liatir stands and what comes next. How each piece got
 here is in the [status log, July to September 2026](../history/status-log-2026-07-to-2026-09.md)
 and in the plans under `history/`; the readiness of each product area, with its evidence, is in
 [Beta 1 readiness](./roadmap/beta-readiness.md).
@@ -128,7 +128,7 @@ with its dependency, executable and transport details moved into the existing
 setup, format and bridge guides. The shared contract remains unchanged.
 Compiled-language API examples now use `Native/WASM` with nested Rust/C++ tabs,
 a short compatibility notice and an explicit Native-only bridge distinction.
-C++ authoring now uses a CLI-managed SDK: `liatir init --native --cpp` and
+C++ authoring now uses a CLI-managed SDK: `lia init --native --cpp` and
 `--wasm --cpp` supply contract/validation headers and a CMake project. Builds
 refresh the library and reuse existing extraction, packaging, bridge and Results
 contracts. Documentation names only supplied languages (JavaScript/TypeScript,
@@ -210,6 +210,23 @@ publisher and tarball hashes. An initial account-permission failure was resolved
 when the owner requested retrying with `suffro` after updating access; npm's
 browser confirmation and subsequent asynchronous publication completed for both.
 See the [runtime plan](./r-and-native-plugin-runtime-support.md).
+
+## Plugin files and commands, 2026-12-04
+
+- **Double-clicking a `.lia` file opens Liatir and imports it**, in every
+  package except the AppImage. Its file type is
+  `application/vnd.liatir.plugin+zip`; see the
+  [decision](../decisions/lia-file-type.md). Not yet tried on packaged builds:
+  check it at the next `desktop-beta:package`.
+- **The IANA registration** of that type is drafted and waits for a maintainer
+  to submit it; see the [plan](./roadmap/lia-media-type-registration.md).
+- **The Plugin command is `lia` in the repository**, so `liatir` stays the
+  desktop app; see the [decision](../decisions/headless-cli-linux-only.md).
+  It is not on npm yet. Once the owner authorizes it, publish with
+  `npm run liatir:publish -- --major` (both packages move to 2.0.0), and deploy
+  the public site only after that: its guides already say `lia`, while 1.10 on
+  npm installs `liatir`. `lia update` renames `liatir` in old projects' scripts.
+- **`liatir run`**, the Linux headless command, is decided and not started.
 
 ## Website sharing
 

@@ -6,7 +6,7 @@ description: Declares the input/output contract and entry point of a .lia plugin
 # Define plugin entry point
 
 Every `.lia` plugin declares its inputs and outputs **once**, in code, and
-attaches the implementation to that contract. `liatir build` reads the contract
+attaches the implementation to that contract. `lia build` reads the contract
 back and generates `manifest.json` from it — there is no schema to write or keep
 in sync by hand.
 
@@ -23,7 +23,7 @@ All five runtimes share the same contract, with language-specific syntax:
   app bridge access.
 
 For Python, R, Native Rust and WASM, the SDK is **not a separate package you
-install**: `liatir init` supplies managed source files and `liatir build` refreshes
+install**: `lia init` supplies managed source files and `lia build` refreshes
 them from your installed CLI. See [API packages](/plugins/api-packages) for the
 file names. Put your logic in separate files so SDK updates do not overwrite it.
 
@@ -143,14 +143,14 @@ fn main() {
 }
 ```
 
-`liatir init --native` and `liatir init --wasm` supply `src/liatir.rs`.
+`lia init --native` and `lia init --wasm` supply `src/liatir.rs`.
 Native also includes the bridge module and exposes `ctx.liatir`; WASM does not.
 Use `eprintln!` for WASM logs because stdout carries the result JSON.
 
 </Tab>
 <Tab title="C++">
 
-`liatir init my-plugin --native --cpp` or `--wasm --cpp` supplies the managed
+`lia init my-plugin --native --cpp` or `--wasm --cpp` supplies the managed
 `src/liatir.hpp` library, a CMake project and this entry point:
 
 ```cpp
@@ -173,7 +173,7 @@ int main() {
 The library extracts the contract without running the handler. On every run it
 applies defaults, checks required fields and types, and validates the returned
 object against the declared outputs. It also rejects undeclared output keys.
-`liatir build` refreshes the managed headers and compiles the project with CMake.
+`lia build` refreshes the managed headers and compiles the project with CMake.
 Native includes the app bridge; WASM excludes it and uses WASI Preview 1.
 
 </Tab>
@@ -185,7 +185,7 @@ input/output types or the runtime's bridge availability.
 
 ## Contract enforcement
 
-`liatir build` rejects a plugin whose contract is malformed: a missing entry
+`lia build` rejects a plugin whose contract is malformed: a missing entry
 point, an input/output that is not an object, or a field with an unsupported
 type (see [field builders](/plugins/field) for the allowed types).
 

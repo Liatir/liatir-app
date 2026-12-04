@@ -1,5 +1,5 @@
 /**
- * `liatir update` — bring a plugin project's Liatir packages up to date.
+ * `lia update` — bring a plugin project's Liatir packages up to date.
  *
  * The two packages are always moved in lockstep: `@liatir/api` is the plugin's runtime contract
  * and `@liatir/cli` is what builds against it, so a project with mismatched versions of the two
@@ -64,13 +64,13 @@ async function exists(filePath: string): Promise<boolean> {
 }
 
 function usage(): string {
-  return `liatir update — update a Node .lia project's Liatir packages
+  return `lia update — update a Node .lia project's Liatir packages
 
 Usage:
-  liatir update
-  liatir update --version x.x.x
-  liatir update --no-install --version x.x.x
-  liatir update --dry-run
+  lia update
+  lia update --version x.x.x
+  lia update --no-install --version x.x.x
+  lia update --dry-run
 
 Options:
   --version <version>  Install a specific @liatir/cli and @liatir/api version
@@ -103,7 +103,7 @@ function parseUpdateArgs(args: string[]): ParsedUpdateArgs {
     // Split on the first `=` only, so a value containing `=` survives intact.
     const [flag, inlineValue] = arg.includes("=") ? arg.split(/=(.*)/s, 2) : [arg, undefined];
 
-    // A bare argument is taken as the version, so `liatir update 1.2.3` works as a shorthand.
+    // A bare argument is taken as the version, so `lia update 1.2.3` works as a shorthand.
     if (!arg.startsWith("-")) {
       if (parsed.version) throw new Error(`Unexpected extra argument "${arg}".`);
       parsed.version = arg;
@@ -158,18 +158,46 @@ function hasLiatirPackageDependency(pkg: PackageJson): boolean {
   );
 }
 
+/** `lia`, or `liatir` as projects scaffolded by @liatir/cli 1.x still call it. */
 function hasLiatirScript(pkg: PackageJson): boolean {
   return Object.values(pkg.scripts ?? {}).some((script) =>
-    typeof script === "string" && /\bliatir\s+(build|dev|update)\b/.test(script),
+    typeof script === "string" && /\blia(?:tir)?\s+(build|dev|update)\b/.test(script),
   );
+}
+
+/** A Plugin command under its 1.x name; `liatir` alone is the desktop app and is left alone. */
+const LEGACY_COMMAND = /\bliatir(?=\s+(?:init|dev|build|update|keygen|version)\b)/g;
+
+/**
+ * Renames `liatir build` and the other 1.x commands to `lia` in package.json scripts, and
+ * returns the names of the scripts it changed. Since 2.0 the package installs only `lia`, so an
+ * old script would no longer find its command, or would start the desktop app instead.
+ */
+function renameLegacyCommands(pkg: PackageJson): string[] {
+  const renamed: string[] = [];
+  for (const [name, script] of Object.entries(pkg.scripts ?? {})) {
+    if (typeof script !== "string") continue;
+    const migrated = script.replace(LEGACY_COMMAND, "lia");
+    if (migrated === script) continue;
+    pkg.scripts![name] = migrated;
+    renamed.push(name);
+  }
+  return renamed;
+}
+
+function printRenamedScripts(renamed: string[], verb: string): void {
+  if (renamed.length > 0) {
+    console.log(`${verb} \`liatir\` to \`lia\` in package.json scripts: ${renamed.join(", ")}.`);
+  }
 }
 
 /**
  * Three independent signals, any one of which is enough.
  *
  * Being generous here matters: refusing to update a project that *is* a plugin, merely because it
- * declares itself unusually, is worse than the alternative — and this command only ever touches
- * the two Liatir packages, so a false positive cannot damage an unrelated project.
+ * declares itself unusually, is worse than the alternative — and this command only touches the two
+ * Liatir packages and scripts that call a Plugin command, so a false positive cannot damage an
+ * unrelated project.
  */
 function isNodeLiatirProject(pkg: PackageJson): boolean {
   return hasLiatirPackageDependency(pkg) || isRecord(pkg.liatir) || hasLiatirScript(pkg);
@@ -372,7 +400,7 @@ export async function update(args: string[] = []): Promise<void> {
       return;
     }
 
-    throw new Error("No package.json found. Run `liatir update` from a Node .lia plugin project.");
+    throw new Error("No package.json found. Run `lia update` from a Node .lia plugin project.");
   }
 
   const pkg = await readPackageJson(projectRoot);
@@ -413,6 +441,7 @@ export async function update(args: string[] = []): Promise<void> {
     } else {
       console.log("Would resolve latest versions from npm and write package.json devDependencies.");
     }
+    printRenamedScripts(renameLegacyCommands(pkg), "Would rename");
     return;
   }
 
@@ -425,6 +454,11 @@ export async function update(args: string[] = []): Promise<void> {
     const updatedPkg = await readPackageJson(projectRoot);
     console.log("Updated Liatir package ranges:");
     printSavedRanges(readSavedLiatirRanges(updatedPkg));
+    // Only after a successful install: if npm fails, the old package and its `liatir` command
+    // are still there, and the old scripts must keep working.
+    const renamed = renameLegacyCommands(updatedPkg);
+    if (renamed.length > 0) await writePackageJson(projectRoot, updatedPkg);
+    printRenamedScripts(renamed, "Renamed");
     return;
   }
 
@@ -435,10 +469,12 @@ export async function update(args: string[] = []): Promise<void> {
     : await fetchLatestVersions(projectRoot);
 
   const savedRanges = applyPackageJsonUpdates(pkg, targetVersions, parsed.exact);
+  const renamed = renameLegacyCommands(pkg);
   await writePackageJson(projectRoot, pkg);
 
   console.log("Updated package.json Liatir package ranges:");
   printSavedRanges(savedRanges);
+  printRenamedScripts(renamed, "Renamed");
   // package.json and package-lock.json are now out of sync; say so rather than leaving the author
   // to discover it at the next install.
   console.log("\nRun `npm install` to refresh package-lock.json and node_modules.");

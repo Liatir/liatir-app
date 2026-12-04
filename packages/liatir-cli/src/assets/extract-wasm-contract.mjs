@@ -6,7 +6,7 @@
 // preview1, no filesystem, no network). An SDK-based plugin prints
 // __LIATIR_CONTRACT__{json} and exits without reading stdin; the parent
 // process scans stdout for the marker. Legacy binaries just produce no
-// marker, which makes `liatir build` fall back to the manifest schema.
+// marker, which makes `lia build` fall back to the manifest schema.
 
 import { readFile } from "node:fs/promises";
 

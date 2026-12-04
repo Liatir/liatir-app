@@ -20,7 +20,7 @@ This is the API you need to use in order to develop a `.lia` plugin that can run
 ## Authoring
 
 Every `.lia` plugin declares its inputs and outputs **once**, in code, and
-attaches the implementation to that contract. `liatir build` reads the contract
+attaches the implementation to that contract. `lia build` reads the contract
 back and generates `manifest.json` from it — **there is no schema to write or keep
 in sync by hand**.
 

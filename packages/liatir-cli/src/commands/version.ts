@@ -47,7 +47,7 @@ async function apiVersion(): Promise<string | undefined> {
 }
 
 /**
- * `liatir -v` / `liatir --version` / `liatir version` — prints the CLI
+ * `lia -v` / `liatir --version` / `lia version` — prints the CLI
  * version and, when installed in the current project, the @liatir/api version.
  */
 export async function version(): Promise<void> {

@@ -292,7 +292,7 @@ async function promptText(
   while (true) {
     const answer = (await rl.question(`${label}${optional}${example}${defaultHint}: `)).trim();
     if (answer || !options.required) return answer || defaultValue;
-    console.log(`${label} is required. \`liatir init\` creates a new project directory.`);
+    console.log(`${label} is required. \`lia init\` creates a new project directory.`);
   }
 }
 
@@ -384,7 +384,7 @@ async function resolveInitConfig(parsed: ParsedInitArgs): Promise<InitConfig> {
 
   try {
     if (!parsed.name && !interactive && !parsed.yes) {
-      throw new Error("Missing project folder. Use `liatir init <folder>` or `liatir init --yes`.");
+      throw new Error("Missing project folder. Use `lia init <folder>` or `lia init --yes`.");
     }
 
     const selectedName = parsed.name
@@ -471,7 +471,7 @@ async function installNodeDependencies(dir: string): Promise<void> {
     console.log("Installing dependencies with npm...");
     await execFileAsync("npm", ["install"], { cwd: dir });
   } catch {
-    console.warn("Dependency install failed. Run `npm install` inside the plugin folder before `liatir dev`.");
+    console.warn("Dependency install failed. Run `npm install` inside the plugin folder before `lia dev`.");
   }
 }
 
@@ -494,9 +494,9 @@ async function ensureWasmTarget(): Promise<void> {
 
 function packageJson(config: InitConfig): string {
   const scripts: Record<string, string> = {
-    dev: "liatir dev",
-    build: "liatir build",
-    update: "liatir update",
+    dev: "lia dev",
+    build: "lia build",
+    update: "lia update",
   };
   const devDependencies: Record<string, string> = {
     "@liatir/cli": "^1.10.0",
@@ -803,7 +803,7 @@ lto = true
 `;
 
 // The I/O schema is NOT in these manifests: Python/WASM plugins declare it in
-// code with define_plugin (same API as Node) and `liatir build` generates it.
+// code with define_plugin (same API as Node) and `lia build` generates it.
 function pythonManifest(config: InitConfig): string {
   return JSON.stringify(
     {
@@ -852,7 +852,7 @@ use liatir::{define_plugin, field};
 use serde_json::json;
 
 // This is just an example. Edit inputs and outputs definitions and the plugin
-// logic to implement your solutions. \`liatir build\` generates the manifest
+// logic to implement your solutions. \`lia build\` generates the manifest
 // schema from this contract and validates every run against it.
 //
 // The plugin runs in a sandbox: no network and no arbitrary filesystem — only
@@ -885,7 +885,7 @@ const MAIN_PY = `# Docs: https://liatir.com/docs/plugins
 from liatir import define_plugin, field
 
 # This is just an example. Edit inputs and outputs definitions and the plugin
-# logic to implement your solutions. \`liatir build\` generates the manifest
+# logic to implement your solutions. \`lia build\` generates the manifest
 # schema from this contract and validates every run against it.
 plugin = define_plugin(
     inputs={
@@ -921,7 +921,7 @@ async function scaffoldWasm(config: InitConfig): Promise<void> {
     fs.writeFile(path.join(config.dir, "Cargo.toml"), CARGO_TOML(config.rustCrateName)),
     fs.writeFile(path.join(config.dir, ".lia-manifest.json"), wasmManifest(config)),
     fs.writeFile(path.join(config.dir, "src", "main.rs"), MAIN_RS),
-    // CLI-managed Liatir plugin SDK module; `liatir build` keeps it in sync.
+    // CLI-managed Liatir plugin SDK module; `lia build` keeps it in sync.
     readAsset("liatir.rs").then((sdk) => fs.writeFile(path.join(config.dir, "src", "liatir.rs"), sdk)),
     fs.writeFile(path.join(config.dir, ".gitignore"), GITIGNORE),
   ]);
@@ -935,7 +935,7 @@ Created ${config.projectName}/ (WASM Rust .lia tool)
 
 Next steps:
   cd ${shellQuote(config.nextStepDir)}
-  liatir build      # compile Rust and package as ${config.rustCrateName}.lia
+  lia build      # compile Rust and package as ${config.rustCrateName}.lia
 `);
 }
 
@@ -964,8 +964,8 @@ Created ${config.projectName}/ (Node ${config.language} .lia plugin)
 
 Next steps:
   cd ${shellQuote(config.nextStepDir)}
-${installStep}  liatir dev       # open a temporary Liatir Dev Runner session
-  liatir build     # package as ${config.packageName}.lia
+${installStep}  lia dev        # open a temporary Liatir Dev Runner session
+  lia build      # package as ${config.packageName}.lia
 `);
 }
 
@@ -973,7 +973,7 @@ async function scaffoldPython(config: InitConfig): Promise<void> {
   await Promise.all([
     fs.writeFile(path.join(config.dir, ".lia-manifest.json"), pythonManifest(config)),
     fs.writeFile(path.join(config.dir, "src", "main.py"), MAIN_PY),
-    // CLI-managed Liatir plugin SDK module; `liatir build` keeps it in sync
+    // CLI-managed Liatir plugin SDK module; `lia build` keeps it in sync
     // and ships it inside the .lia bundle, so `import liatir` always resolves.
     readAsset("liatir.py").then((sdk) => fs.writeFile(path.join(config.dir, "src", "liatir.py"), sdk)),
     fs.writeFile(path.join(config.dir, "requirements.txt"), "# Add pip requirements here when the plugin needs external Python packages.\n"),
@@ -985,8 +985,8 @@ Created ${config.projectName}/ (Python .lia plugin)
 
 Next steps:
   cd ${shellQuote(config.nextStepDir)}
-  liatir dev --input '{"text":"hello from Liatir"}'
-  liatir build      # package into .liatir/
+  lia dev --input '{"text":"hello from Liatir"}'
+  lia build      # package into .liatir/
 `);
 }
 
@@ -1031,7 +1031,7 @@ async function scaffoldCpp(config: InitConfig): Promise<void> {
   await fs.writeFile(path.join(config.dir, ".gitignore"), GITIGNORE);
   console.log(`Created ${config.projectName}/ (${config.runtime === "wasm" ? "WASM" : "Native"} C++ .lia plugin)\n\n` +
     `Requirements: CMake >= 3.21 and ${config.runtime === "wasm" ? "WASI SDK (set WASI_SDK_PATH)" : "a C++17 compiler and libcurl development headers/libraries"}.\n\n` +
-    `Next steps:\n  cd ${shellQuote(config.nextStepDir)}\n  liatir build\n  liatir dev`);
+    `Next steps:\n  cd ${shellQuote(config.nextStepDir)}\n  lia build\n  lia dev`);
 }
 
 async function scaffoldSubprocess(config: InitConfig): Promise<void> {
@@ -1053,5 +1053,5 @@ async function scaffoldSubprocess(config: InitConfig): Promise<void> {
     await fs.writeFile(path.join(config.dir, "src", "liatir.rs"), await readAsset("liatir.rs"));
     await fs.writeFile(path.join(config.dir, "src", "liatir_bridge.rs"), await readAsset("liatir_bridge.rs"));
   }
-  console.log(`Created ${config.projectName}/ (${isR ? "R" : "Native Rust"} .lia plugin)\n\nNext steps:\n  cd ${shellQuote(config.nextStepDir)}\n  liatir build\n  liatir dev`);
+  console.log(`Created ${config.projectName}/ (${isR ? "R" : "Native Rust"} .lia plugin)\n\nNext steps:\n  cd ${shellQuote(config.nextStepDir)}\n  lia build\n  lia dev`);
 }

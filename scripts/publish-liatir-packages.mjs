@@ -248,7 +248,7 @@ function updatePackageVersionFiles(packageInfo, version, snapshots) {
 }
 
 /**
- * Repoints the dependency ranges baked into the `liatir init` scaffold at the version being
+ * Repoints the dependency ranges baked into the `lia init` scaffold at the version being
  * released, so a plugin created right after a release does not start life pinned to an older one.
  *
  * A targeted regex rather than a JSON edit, because the ranges live inside a TypeScript source

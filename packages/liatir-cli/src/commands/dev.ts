@@ -31,8 +31,8 @@ interface MacAppCandidate {
 
 function incompatibleLiatirAppMessage(): string {
   return (
-    `The running Liatir desktop app does not support \`liatir dev\` Dev Runner sessions.\n\n` +
-    `Update Liatir to a build that includes Plugin Dev Runner support, then retry \`liatir dev\`.\n\n` +
+    `The running Liatir desktop app does not support \`lia dev\` Dev Runner sessions.\n\n` +
+    `Update Liatir to a build that includes Plugin Dev Runner support, then retry \`lia dev\`.\n\n` +
     `Docs: ${PLUGIN_DOCS_URL}`
   );
 }
@@ -233,9 +233,9 @@ async function readIpcInfo(): Promise<IpcInfo> {
   }
 
   throw new Error(
-    `Liatir desktop app is required for \`liatir dev\`.\n\n` +
-    `\`liatir dev\` runs your temporary plugin inside Liatir's Dev Runner, so the desktop app must be installed and running.\n` +
-    `Install or open Liatir, then run \`liatir dev\` again.\n\n` +
+    `Liatir desktop app is required for \`lia dev\`.\n\n` +
+    `\`lia dev\` runs your temporary plugin inside Liatir's Dev Runner, so the desktop app must be installed and running.\n` +
+    `Install or open Liatir, then run \`lia dev\` again.\n\n` +
     `Docs: ${PLUGIN_DOCS_URL}\n\n` +
     `Could not find Liatir's local IPC file. Checked:\n${portFiles.map((file) => `- ${file}`).join("\n")}`
   );
@@ -340,7 +340,7 @@ async function invoke<T>(ipc: IpcInfo, cmd: string, payload?: Record<string, unk
   } catch (error) {
     throw new Error(
       `Liatir IPC is not reachable while running ${cmd}. ` +
-      `Make sure the Liatir desktop app is open and up to date, then retry \`liatir dev\`.\n` +
+      `Make sure the Liatir desktop app is open and up to date, then retry \`lia dev\`.\n` +
       `${error instanceof Error ? error.message : String(error)}`
     );
   }
@@ -392,11 +392,11 @@ export async function dev(args: string[] = []) {
   const hasInitialInputs = Object.keys(initialInputs).length > 0;
   const sessionId = randomUUID();
 
-  console.log("[liatir dev] building temporary dev bundle...");
+  console.log("[lia dev] building temporary dev bundle...");
   const initialBuildId = randomUUID();
   const initialResult = await buildDevBundle();
 
-  console.log("[liatir dev] connecting to Liatir...");
+  console.log("[lia dev] connecting to Liatir...");
   const ipc = await waitForIpc();
 
   let opened = false;
@@ -406,7 +406,7 @@ export async function dev(args: string[] = []) {
 
   async function publishError(error: unknown, buildId: string) {
     const message = compactError(error);
-    console.error(`[liatir dev] build failed:\n${message}`);
+    console.error(`[lia dev] build failed:\n${message}`);
     await invoke(ipc, "lia_plugin_dev_set_error", {
       sessionId,
       projectDir: cwd,
@@ -432,7 +432,7 @@ export async function dev(args: string[] = []) {
       await invoke(ipc, "lia_plugin_dev_open_session", { sessionId });
       opened = true;
     }
-    console.log(`[liatir dev] published ${result.runtime} bundle to Liatir Dev Runner.`);
+    console.log(`[lia dev] published ${result.runtime} bundle to Liatir Dev Runner.`);
   }
 
   async function buildAndPublish() {
@@ -463,7 +463,7 @@ export async function dev(args: string[] = []) {
   // fire-and-forget IIFE (the process exits once it settles).
   process.on("SIGINT", () => {
     void (async () => {
-      console.log("\n[liatir dev] stopping...");
+      console.log("\n[lia dev] stopping...");
       await cleanup();
       process.exit(0);
     })();
@@ -475,10 +475,10 @@ export async function dev(args: string[] = []) {
     })();
   });
 
-  console.log("[liatir dev] connected to Liatir. Publishing temporary dev bundle...");
+  console.log("[lia dev] connected to Liatir. Publishing temporary dev bundle...");
   await publishResult(initialResult, initialBuildId);
   lastFingerprint = await collectProjectFingerprint(cwd);
-  console.log("[liatir dev] watching project files. Use the Dev Runner window to run the plugin. Press Ctrl+C to stop.");
+  console.log("[lia dev] watching project files. Use the Dev Runner window to run the plugin. Press Ctrl+C to stop.");
 
   while (!stopped) {
     await wait(WATCH_INTERVAL_MS);
