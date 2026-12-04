@@ -222,16 +222,15 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   to submit it; see the [plan](./roadmap/lia-media-type-registration.md).
 - **The Plugin command is now `lia`**, so `liatir` stays the desktop app; see
   the [decision](../decisions/headless-cli-linux-only.md). `lia update` renames
-  `liatir` in old projects' scripts. **`@liatir/api` and `@liatir/cli` 2.0.0 are
-  on npm** as `latest`, published by `suffro` on 2026-12-04 (SHA-1 `c2197ad7…`
-  and `08ec6c28…`); `lia -v` installed from npm prints 2.0.0. The public site,
-  whose guides say `lia`, can now be deployed.
-- **2.0.0 is not exactly a commit.** The owner published from the main working
-  tree. The CLI matches `d623789d` apart from line endings. The API bundles
-  `packages/liatir-core` source, which then held the uncommitted CellGemma
-  work, so it also contains the CellGemma tool definition and catalog entry;
-  that code is unused by Plugins. The next release, built from a commit,
-  removes it.
+  `liatir` in old projects' scripts. **`@liatir/api` and `@liatir/cli` 2.0.1 are
+  on npm** as `latest`, published by `suffro` on 2026-12-04 from commit
+  `4120f717` (SHA-1 `423c22fd…` and `6c9859be…`); the `lia` launcher in the
+  tarball has an LF first line. The public site, whose guides say `lia`, can
+  now be deployed.
+- **2.0.0 was published from the working tree** the same day and its API
+  carries the then-uncommitted CellGemma tool definition and catalog entry,
+  unused by Plugins. 2.0.1, the same code without it, replaced it as `latest`
+  hours later; its API bundle has no CellGemma mention.
 - **Publishing uses only the last commit.** The owner's rule (2026-12-04):
   unfinished work, such as CellGemma, must neither block a release nor reach
   npm. `liatir:publish` builds and publishes from a temporary checkout of
