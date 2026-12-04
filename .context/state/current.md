@@ -232,15 +232,16 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   work, so it also contains the CellGemma tool definition and catalog entry;
   that code is unused by Plugins. The next release, built from a commit,
   removes it.
-- **Two publishing traps, now guarded.** The publish script packed the working
-  tree as it was, uncommitted changes included. A Windows checkout turned
-  `cli.js` into CRLF, and a CRLF first line stops `lia` from starting on Linux
-  and macOS; 2.0.0 escaped only because its edited files happened to be LF.
-  Since 2026-12-04 `.gitattributes` checks `packages/` out with LF, and
-  `liatir:publish`, dry runs included, refuses any uncommitted change before
-  building and writes CRLF package files again with LF
-  (`tests/unit/npm-publish-guards.test.ts`). Publishing therefore needs a
-  committed tree: commit or stash other work first, or use a clean clone.
+- **Publishing uses only the last commit.** The owner's rule (2026-12-04):
+  unfinished work, such as CellGemma, must neither block a release nor reach
+  npm. `liatir:publish` builds and publishes from a temporary checkout of
+  `HEAD` in `.liatir-publish/` (ignored, removed afterwards), so uncommitted
+  changes are left out and left in place. `.gitattributes` checks `packages/`
+  out with LF, because a CRLF first line stops `lia` from starting on Linux and
+  macOS. A real run writes the new version into the working tree's version
+  files, to be committed; a dry run changes nothing. A dry run from the main
+  folder with CellGemma uncommitted packed a 457.6 kB API, against 2.0.0's
+  462.6 kB (`tests/unit/npm-publish-guards.test.ts`).
 - **`liatir run`**, the Linux headless command, is decided and not started.
 
 ## Website sharing

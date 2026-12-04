@@ -136,6 +136,9 @@ dist
 .single-cell-index-toolchain/
 gha-creds-*.json
 
+# The temporary checkout `npm run liatir:publish` builds and publishes from
+.liatir-publish/
+
 # Gatsby files
 .cache/
 # Comment in the public line in if your project uses Gatsby and not Next.js
