@@ -61,6 +61,7 @@ fn main() {
   builder = builder.manage(bridge::managed_bins::DownloadRegistry::new());
   builder = builder.manage(bridge::plugin_dev::PluginDevRegistry::new());
   builder = builder.manage(bridge::mcp::McpRuntimeState::new());
+  builder = builder.manage(bridge::open_files::OpenedFiles::default());
 
   builder = builder.manage(CloseGuard {
     closing: AtomicBool::new(false),
@@ -76,8 +77,10 @@ fn main() {
   // Disabling single-instance in test mode prevents WebDriver runs from closing
   // immediately when a normal Liatir app is already open.
   if std::env::var("LIATIR_TEST_MODE").ok().as_deref() != Some("1") {
-    builder = builder.plugin(tauri_plugin_single_instance::init(|_app, argv, _cwd| {
-      println!("single-instance argv: {argv:?}");
+    // A `.lia` opened while Liatir runs starts a second process, which forwards its arguments here.
+    builder = builder.plugin(tauri_plugin_single_instance::init(|app, argv, cwd| {
+      let files = bridge::open_files::lia_files_in_args(argv, std::path::Path::new(&cwd));
+      bridge::open_files::queue_lia_files(app, files);
     }));
   }
 
@@ -130,6 +133,13 @@ fn main() {
 
     // Run autostart bootstrap first so this setup owns the timing.
     bridge::autostart::run_from_setup(app)?;
+
+    // Windows and Linux pass a double-clicked `.lia` as a launch argument. `args()` would panic on
+    // a file name that is not valid Unicode; a lossy name fails its import visibly instead.
+    let cwd = std::env::current_dir().unwrap_or_default();
+    let args = std::env::args_os().skip(1).map(|arg| arg.to_string_lossy().into_owned());
+    let opened = bridge::open_files::lia_files_in_args(args, &cwd);
+    bridge::open_files::queue_lia_files(app.handle(), opened);
 
     // Install built-in WASM plugins from bundled resources (fastqc, …)
     bridge::plugins::ensure_builtin_modules(&app.handle());
@@ -493,6 +503,9 @@ fn main() {
       // demo files
       lia_init_demo_files,
 
+      // .lia files opened through the operating system
+      lia_open_files_take,
+
       // .lia plugins
       lia_liatir_read_manifest,
       lia_liatir_runtime_status,
@@ -557,6 +570,13 @@ fn main() {
     .build(tauri::generate_context!())
     .expect("error while building tauri application")
     .run(|app, event| {
+      // macOS hands an opened `.lia` to the app as an event, at launch and while it runs.
+      #[cfg(target_os = "macos")]
+      if let RunEvent::Opened { urls } = &event {
+        let files = bridge::open_files::lia_files_in_args(urls.iter().map(|url| url.as_str()), std::path::Path::new("/"));
+        bridge::open_files::queue_lia_files(app, files);
+      }
+
       if let RunEvent::ExitRequested { api, .. } = event {
         let Some(window) = app.get_webview_window("main") else {
           return;

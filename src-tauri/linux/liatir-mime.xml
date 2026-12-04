@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Teaches the Linux desktop that `*.lia` is a Liatir Plugin, so the desktop entry's MimeType opens it
+  with Liatir. Without it a `.lia` is sniffed as a plain ZIP. Installed by the deb and rpm packages to
+  /usr/share/mime/packages/, where the distribution's shared-mime-info triggers rebuild the database.
+-->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/vnd.liatir.plugin+zip">
+    <comment>Liatir Plugin</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.lia"/>
+  </mime-type>
+</mime-info>

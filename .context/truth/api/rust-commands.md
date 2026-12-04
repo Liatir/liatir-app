@@ -206,6 +206,22 @@ const manifest = await api.invoke('lia_liatir_read_manifest', { path: liaPath })
 
 ---
 
+### lia_open_files_take
+
+```typescript
+api.invoke('lia_open_files_take') → string[]
+```
+
+Returns and empties the queue of `.lia` paths the operating system handed to
+Liatir: a double-click, "Open with", or a command-line path. Windows and Linux
+pass them as launch arguments (a second launch forwards them through
+single-instance), macOS as a `RunEvent::Opened`. Each arrival also emits
+`app:open-files` to the main window. Only the main window drains the queue
+(`frontend/src/lib/stores/opened-plugin-files.ts`), at startup and on each
+event, and imports every path through `liaPluginsStore.importFromPath`.
+
+---
+
 ### lia_liatir_run
 
 ```typescript

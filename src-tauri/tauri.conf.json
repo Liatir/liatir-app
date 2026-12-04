@@ -44,13 +44,16 @@
     },
     "fileAssociations": [
       {
-        "ext": [
-          "lia"
-        ],
-        "name": "Liatir Module",
-        "description": "Liatir .lia module",
-        "mimeType": "application/x-liatir",
-        "role": "Editor"
+        "ext": ["lia"],
+        "name": "Liatir Plugin",
+        "description": "Liatir Plugin",
+        "mimeType": "application/vnd.liatir.plugin+zip",
+        "role": "Viewer",
+        "rank": "Owner",
+        "exportedType": {
+          "identifier": "com.liatir.plugin",
+          "conformsTo": ["public.zip-archive"]
+        }
       }
     ]
   }

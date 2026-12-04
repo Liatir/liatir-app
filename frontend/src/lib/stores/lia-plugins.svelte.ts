@@ -250,7 +250,6 @@ function createLiaPluginsStore() {
     },
 
     async importFromPicker(): Promise<LiatirPlugin | null> {
-      await this.init();
       const api = liatir();
       if (!api) return null;
       const result = await api.desktop.files.open({
@@ -258,7 +257,14 @@ function createLiaPluginsStore() {
         allowed: ['lia'],
       });
       const path = result?.paths?.[0];
-      if (!path) return null;
+      return path ? this.importFromPath(path) : null;
+    },
+
+    /** Imports the `.lia` file at `path`, or refreshes the entry already imported from it. */
+    async importFromPath(path: string): Promise<LiatirPlugin> {
+      await this.init();
+      const api = liatir();
+      if (!api) throw new Error('Liatir API not available');
 
       const manifest = await api.invoke('lia_liatir_read_manifest', { path }) as Omit<LiatirPluginManifest, 'inputSchema'> & { inputSchema: Record<string, PluginInputFieldDef> };
       // Manifest declares the runtime; default to Node for backward compatibility.

@@ -259,7 +259,8 @@ file content inline or use a path in bridge-managed storage; see
 ## Availability across workspaces
 
 Import a `.lia` Plugin once to make it available in every workspace on this
-Liatir installation. Existing workspace imports are collected automatically,
+Liatir installation: choose it on the **Plugins** page, or double-click the file.
+Existing workspace imports are collected automatically,
 while saved pipeline references keep their identities. Executions, Jobs, logs
 and Results belong to the workspace where the run started. Removing a Plugin
 from the shared catalog removes it from the available choices in every workspace;

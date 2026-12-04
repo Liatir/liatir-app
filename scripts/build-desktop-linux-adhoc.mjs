@@ -116,6 +116,10 @@ try {
   if (!/\s\.?\/?usr\/bin\/liatir$/m.test(contents)) {
     throw new Error(`${deb} does not contain usr/bin/liatir`);
   }
+  // Without it the desktop sees a `.lia` as a plain ZIP and never offers Liatir to open it.
+  if (!/\s\.?\/?usr\/share\/mime\/packages\/liatir\.xml$/m.test(contents)) {
+    throw new Error(`${deb} does not contain usr/share/mime/packages/liatir.xml`);
+  }
   const metadata = capture('dpkg-deb', ['--field', deb]);
   if (!new RegExp(`^Version: ${APP_VERSION}$`, 'm').test(metadata)) {
     throw new Error(`${deb} does not declare version ${APP_VERSION}`);

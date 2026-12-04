@@ -37,6 +37,20 @@
     "icon": ["icons/icon.png", "icons/icon.icns", "icons/icon.ico"],
     "macOS": {
       "entitlements": "Entitlements.plist"
-    }
+    },
+    "fileAssociations": [
+      {
+        "ext": ["lia"],
+        "name": "Liatir Plugin",
+        "description": "Liatir Plugin",
+        "mimeType": "application/vnd.liatir.plugin+zip",
+        "role": "Viewer",
+        "rank": "Owner",
+        "exportedType": {
+          "identifier": "com.liatir.plugin",
+          "conformsTo": ["public.zip-archive"]
+        }
+      }
+    ]
   }
 }

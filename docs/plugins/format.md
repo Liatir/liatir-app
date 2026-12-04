@@ -5,6 +5,9 @@ A `.lia` file is a ZIP archive with a `_sig` entry containing `LIATIR/1`, a
 entries. Liatir verifies a supplied signature before executing the payload. R and Native keep this format and
 contract version 1; existing Node, Python and WASM bundles remain supported.
 
+Its media type is `application/vnd.liatir.plugin+zip`, and on macOS its type
+identifier is `com.liatir.plugin`. Opening a `.lia` file imports it into Liatir.
+
 ## Runtime variants
 
 There are five supported runtimes: **Node**, **Python**, **R**, **Native**, and **WASM**. All

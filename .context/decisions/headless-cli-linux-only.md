@@ -1,0 +1,109 @@
+# Headless runs are Linux-only and reuse the app's own engine
+
+Decided on 2026-12-04. Not implemented yet.
+
+## Context
+
+Liatir cannot run without its window today. The pipeline engine — ordering
+steps, running each tool, settling Jobs and Results — lives in the frontend
+(`frontend/src/lib/stores/pipeline.svelte.ts`, `runSavedPipeline`), not in Rust.
+Rust only spawns processes and stores files. The `liatir` CLI in
+`packages/liatir-cli` is for Plugin authors and does not run pipelines. Local MCP
+can start a saved pipeline, but it needs the open app and a user's approval.
+
+## Decision
+
+**`liatir run <name>` runs anything that produces a Result, by name, by
+starting the same app with its window hidden.** That covers a Native Tool, an
+AI Tool, a Plugin, a Script, an External Workflow or a saved pipeline:
+
+```text
+liatir run fastqc --input reads=sample.fastq
+liatir run "Align samples" --workspace "Project A" --input reads=sample.fastq
+```
+
+The user never builds anything. For a single step the command itself wraps it
+as a one-step execution and hands it to the pipeline engine, the same path
+`runSavedPipeline` and MCP use, with the same frozen input contract and
+validation. One entry point covers every family, so no per-family runner is
+duplicated, and the output is identical to the app's. Input files are imported
+into the workspace's Data, and Results land where the app shows them. The
+command prints progress to the terminal and exits with a status that reports
+success or failure.
+
+`liatir help <name>` lists the inputs a tool, Plugin or pipeline takes. Setup
+that is done by clicking in the app gets its own commands, because a server has
+no interface: `liatir models install <name>`, `liatir plugins import <file.lia>`
+(reusing `importFromPath`), `liatir pipelines import <file>` (the format the
+Pipelines page already exports) and `liatir list`. Building pipelines and
+viewing Results stay in the app.
+
+**Supported on Linux only.** Servers are Linux. Windows and macOS headless runs
+are not a goal; there the desktop app is the product.
+
+**When there is no display, the app provides one.** If neither `DISPLAY` nor
+`WAYLAND_DISPLAY` is set, the app starts Xvfb itself and runs inside it, with
+WebKitGTK forced onto software rendering. Without that, the web process dies
+under real load under Xvfb, which has no GPU device; see
+`headlessWebKitEnvironment` in `tests/e2e/support/tauri-process.mjs`.
+
+**When Xvfb is missing, the app offers to install it:** `Install Xvfb? [Y/n]`,
+Enter means yes. It installs through the system package manager, which asks
+for the administrator password itself.
+
+**Scripts accept the install with `--install-xvfb`.** The flag names exactly
+what it permits: installing system software with administrator rights.
+`--yes` and `--auto` were rejected as too generic.
+
+**When no terminal is attached (cron, CI), the command does not ask.** It
+stops at once with an error that names `--install-xvfb`. There is no timeout.
+The app knows immediately that no one can answer, so waiting only adds delay.
+Accepting by default when a timeout expires would install software without
+consent, and the package manager would then block anyway on an administrator
+password no one can type.
+
+## Command names
+
+**`liatir` is the app; the Plugin authoring command becomes `lia`.** Runs
+use `liatir run …`. The npm package keeps its name, `@liatir/cli`; only its
+`bin` changes, in a new major version (2.0) with a release note.
+
+The two already collide on Linux. The Debian package installs the app as
+`/usr/bin/liatir` (`scripts/build-desktop-linux-adhoc.mjs`), and
+`npm install -g @liatir/cli`, as `docs/plugins/getting-started.md` instructs,
+installs a second `liatir`. Whichever comes first on `PATH` wins, usually the
+npm one. Whether this also breaks launching the app from the desktop menu is
+unverified; check it when implementing.
+
+`liatir` stays with the app because that is what a user typing the product's
+name expects, and a server should not need Node.js only to run a pipeline.
+`lia` is short and names the `.lia` file it builds. Plugin authors are
+developers and few, so the rename costs them little.
+
+## What was rejected
+
+**Running only saved pipelines.** A server has no interface on which to build
+even a one-step pipeline, so every single-tool run would need a desktop first.
+
+**Moving the engine out of the window** (into Rust or a separate Node
+process). It would take months, touch the most correctness-sensitive code in
+the product, and risk the app and the command producing different scientific
+results.
+
+**Xvfb always on, even with a display.** It exists only on Linux, and it would
+force every Linux desktop user to install it for a feature most never use.
+Hiding the window costs nothing.
+
+**Bundling Xvfb inside the app.** It is a system graphics component whose
+pieces differ across distributions; every distribution already packages it.
+
+**Only printing the install command.** Asking and installing is easier for the
+user.
+
+**Keeping `liatir` for both commands, or renaming the app instead.** The first
+keeps the collision. The second breaks the installed command name every Linux
+user already has, to spare a small number of Plugin authors.
+
+**One `liatir` that also handles the Plugin commands.** The app and the Plugin
+tooling are different programs, Rust and Node.js; joining them would make a
+server install Node.js, or the app forward to it.

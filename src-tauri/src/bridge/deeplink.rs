@@ -85,7 +85,7 @@ impl FromStr for DeepLinkPayload {
   }
 }
 
-fn focus_main_window(handle: &tauri::AppHandle) {
+pub(crate) fn focus_main_window(handle: &tauri::AppHandle) {
   // Try to get the "main" window; adjust the label if yours is different
   if let Some(win) = handle.get_webview_window("main") {
       // Make sure it's visible and not minimized

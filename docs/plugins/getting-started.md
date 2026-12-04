@@ -82,7 +82,7 @@ and [field declarations](/plugins/field).
    rebuilds on save and tests the current bundle without adding it to your
    permanent Plugin library. All five runtimes use this workflow.
 2. Run `liatir build` to produce the distributable `.lia` file.
-3. Import it on the **Plugins** page in Liatir.
+3. Import it on the **Plugins** page in Liatir, or double-click the `.lia` file.
 4. Complete any runtime preparation shown on the Plugin's page, then run it
    alone or add it to a pipeline.
 

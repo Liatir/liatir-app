@@ -31,15 +31,25 @@ function escapeXml(value) {
   return String(value).replace(/[<>&'"]/g, (character) => `&#${character.charCodeAt(0)};`);
 }
 
-export function msixManifest({ identity, version, displayName, executable, schemes }) {
+export function msixManifest({ identity, version, displayName, executable, schemes, fileAssociations }) {
   const protocols = schemes.map((scheme) => `
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="${escapeXml(scheme)}" />
         </uap:Extension>`).join('');
-  // Deep links are registered by the manifest here: a packaged app's own registry writes are
-  // virtualized and would never reach the shell.
-  const extensions = protocols ? `
-      <Extensions>${protocols}
+  // The package's own name for an association must be lowercase; the first extension is.
+  const fileTypes = fileAssociations.map((association) => `
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="${escapeXml(association.ext[0].toLowerCase())}">
+            <uap:DisplayName>${escapeXml(association.name ?? association.ext[0])}</uap:DisplayName>
+            <uap:SupportedFileTypes>${association.ext.map((ext) => `
+              <uap:FileType${association.mimeType ? ` ContentType="${escapeXml(association.mimeType)}"` : ''}>.${escapeXml(ext)}</uap:FileType>`).join('')}
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>`).join('');
+  // Deep links and file types are registered by the manifest here: a packaged app's own registry
+  // writes are virtualized and would never reach the shell.
+  const extensions = protocols || fileTypes ? `
+      <Extensions>${protocols}${fileTypes}
       </Extensions>` : '';
   return `<?xml version="1.0" encoding="utf-8"?>
 <Package
@@ -126,6 +136,7 @@ export function assembleMsix({ root, appVersion, identity, executable }) {
     displayName: config.productName,
     executable: executableName,
     schemes: config.plugins?.['deep-link']?.desktop?.schemes ?? [],
+    fileAssociations: config.bundle.fileAssociations ?? [],
   }));
 
   const makepri = windowsSdkTool('makepri.exe');

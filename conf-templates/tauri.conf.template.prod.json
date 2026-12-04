@@ -28,9 +28,27 @@
     "macOS": {
       "entitlements": "Entitlements.plist"
     },
+    "fileAssociations": [
+      {
+        "ext": ["lia"],
+        "name": "Liatir Plugin",
+        "description": "Liatir Plugin",
+        "mimeType": "application/vnd.liatir.plugin+zip",
+        "role": "Viewer",
+        "rank": "Owner",
+        "exportedType": {
+          "identifier": "com.liatir.plugin",
+          "conformsTo": ["public.zip-archive"]
+        }
+      }
+    ],
     "linux": {
+      "deb": {
+        "files": { "/usr/share/mime/packages/liatir.xml": "linux/liatir-mime.xml" }
+      },
       "rpm": {
-        "compression": { "type": "zstd", "level": 3 }
+        "compression": { "type": "zstd", "level": 3 },
+        "files": { "/usr/share/mime/packages/liatir.xml": "linux/liatir-mime.xml" }
       }
     }
   },

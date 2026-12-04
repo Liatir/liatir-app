@@ -30,6 +30,7 @@
 	import { executionRuns } from '$lib/stores/executionRuns.svelte';
 	import { reconcileExecutionResults } from '$lib/execution/finalization';
 	import { mcpController } from '$lib/mcp/mcp-controller.svelte';
+	import { listenForOpenedPluginFiles } from '$lib/stores/opened-plugin-files';
 	import { onDestroy, onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
@@ -81,6 +82,9 @@
 		try {
 			closeGuardUnlisten ??= await initAppCloseGuard();
 			await workspaceStore.init();
+			// The standalone Quenta window must not take a double-clicked `.lia` from the main window.
+			// Not awaited: importing a large bundle must not hold the rest of startup.
+			if (!isStandaloneQuenta) void listenForOpenedPluginFiles();
 			if (!(workspaceStore.activeId && workspaceStore.active)) {
 				goto('/workspaces');
 				initialized = true;

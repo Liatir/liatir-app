@@ -102,19 +102,43 @@ describe('Gate 7 desktop release contract', () => {
     expect(backend).toContain('This copy of Liatir is updated by the Microsoft Store');
     expect(prodConf).toContain('del(.plugins.updater)');
 
+    const prod = JSON.parse(await readFile(resolve(root, 'conf-templates/tauri.conf.template.prod.json'), 'utf8'));
     const manifest = msixManifest({
       identity: { name: 'Liatir.Liatir', publisher: 'CN=Test', publisherDisplayName: 'R&D' },
       version: msixVersion('0.1.0'),
       displayName: 'Liatir',
       executable: 'liatir.exe',
       schemes: ['liatir'],
+      fileAssociations: prod.bundle.fileAssociations,
     });
     expect(manifest).toContain('Version="0.1.0.0"');
     expect(manifest).toContain('<uap:Protocol Name="liatir" />');
+    expect(manifest).toContain('<uap:FileTypeAssociation Name="lia">');
+    expect(manifest).toContain('<uap:FileType ContentType="application/vnd.liatir.plugin+zip">.lia</uap:FileType>');
     expect(manifest).toContain('R&#38;D');
     // MakeAppx rejects a large square tile without a wide one (error 80080204).
     expect(manifest).not.toContain('Square310x310Logo');
     expect(() => msixVersion('0.1.0-beta.1')).toThrow('numeric X.Y.Z');
+  });
+
+  // The production template once lacked the association while the local one had it, so a
+  // double-clicked `.lia` opened Liatir only on development builds.
+  it('associates .lia files with Liatir in every build and teaches Linux the type', async () => {
+    const templates = await Promise.all(['prod', 'dev', 'local.dev'].map(async (name) =>
+      JSON.parse(await readFile(resolve(root, `conf-templates/tauri.conf.template.${name}.json`), 'utf8'))));
+    const [prod] = templates;
+    const [association] = prod.bundle.fileAssociations;
+    expect(prod.bundle.fileAssociations).toHaveLength(1);
+    expect(association.ext).toEqual(['lia']);
+    expect(association.mimeType).toBe('application/vnd.liatir.plugin+zip');
+    for (const template of templates) expect(template.bundle.fileAssociations).toEqual(prod.bundle.fileAssociations);
+
+    const installed = '/usr/share/mime/packages/liatir.xml';
+    expect(prod.bundle.linux.deb.files[installed]).toBe('linux/liatir-mime.xml');
+    expect(prod.bundle.linux.rpm.files[installed]).toBe('linux/liatir-mime.xml');
+    const mimeInfo = await readFile(resolve(root, 'src-tauri/linux/liatir-mime.xml'), 'utf8');
+    expect(mimeInfo).toContain(`<mime-type type="${association.mimeType}">`);
+    expect(mimeInfo).toContain('<glob pattern="*.lia"/>');
   });
 
   it('requires code-signing and a countersigned timestamp on Windows', () => {

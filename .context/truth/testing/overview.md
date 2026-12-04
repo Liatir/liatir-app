@@ -463,6 +463,18 @@ Two rules came out of that work and are worth keeping:
   either, so they are now one small compiled executable copied under each tool
   name — the approach the Runtime Box security fixture already used.
 
+**On Windows, close VS Code's hold on the frontend before `test:ui`.**
+`test:tauri:prepare` runs `npm ci --prefix frontend`, which first deletes
+`frontend/node_modules`. On 2026-12-04 VS Code's language tooling had
+`lightningcss.win32-x64-msvc.node` loaded. Windows refused to unlink it
+(`EPERM`), and `npm ci` stopped after deleting most of the other packages,
+`vite` and `svelte` among them. To recover, run `npm install --prefix frontend`,
+which fills the gaps around the locked file. Then restore
+`frontend/package-lock.json` with `git checkout`: that npm version adds only
+`"peer": true` markers to it. While the editor keeps the file open, run the
+prepare steps after `npm ci` by hand. Find the holder by listing processes whose
+modules include `lightningcss`.
+
 Five Quenta cases are skipped behind `LIATIR_E2E_QUENTA_UNIMPLEMENTED`. They
 specify structured reports, the `report` deep-link intent, restoring the selected
 chat after a reload and re-attaching to an in-flight response — none of which the
