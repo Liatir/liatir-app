@@ -88,6 +88,38 @@ compatible Java inside an x86_64 WSL2 distribution.
 Liatir needs a WebKitGTK-based webview, which the `.deb` and `.rpm` packages
 declare as a dependency. Only the AppImage updates itself from inside Liatir.
 
+### With your package manager
+
+Liatir has its own signed package archive. Add it once, then install Liatir by
+name; new versions arrive with your ordinary system updates. This is also the
+way to install it on a server, for the [command line](/command-line/overview).
+
+Debian and Ubuntu:
+
+```sh
+sudo wget -O /etc/apt/sources.list.d/liatir.sources https://updates.liatir.com/apt/liatir.sources
+sudo apt update
+sudo apt install liatir
+```
+
+Fedora:
+
+```sh
+sudo curl -fsSLo /etc/yum.repos.d/liatir.repo https://updates.liatir.com/rpm/liatir.repo
+sudo dnf install liatir
+```
+
+openSUSE:
+
+```sh
+sudo zypper addrepo https://updates.liatir.com/rpm/liatir.repo
+sudo zypper install liatir
+```
+
+The archive is signed with the key
+`494373C1CD556CC3E75F7DECF623466111B5288A`. `dnf` and `zypper` show it and ask
+you to trust it the first time; the Debian file carries it inside.
+
 ## Uninstall on macOS
 
 Quit Liatir, then move **Liatir.app** from **Applications** to the Trash.

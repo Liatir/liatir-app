@@ -444,7 +444,7 @@ var Liatir = new Proxy({}, {
 // src-ts/bridge.constants.json
 var bridge_constants_default = {
   appUrl: "",
-  apiVersion: "1.0.0"
+  apiVersion: "1.1.0"
 };
 
 // src-ts/constants.ts

@@ -128,6 +128,28 @@ the version (`Cargo.toml`, `tauri.conf.json`, the bridge constants, the `liatir`
 API bundle) differs from it. The SDK version script and the SDK type generator now read
 `package.json` directly.
 
+## 1.1.0 release checkpoint (2026-12-05)
+
+1.1.0 ships the Linux [command line](../../decisions/headless-cli-linux-only.md), `.lia` files
+opened from the operating system, and the first [package archive](../../decisions/linux-package-archive.md).
+The owner authorized on 2026-12-05 the release of 1.1.0 for macOS and Linux exactly as 1.0.0, the
+update feed, and the archive's first publication; the owner uploads the MSIX to Partner Center
+personally. No Store action, Runtime Box or GPU workflow, or force-push is authorized. Work not
+yet committed stays out of the release.
+
+- [x] Signing, updater, archive and Store configuration names exist; no v1.1.0 exists; wrangler is
+  logged in; the live 1.0.0 feed (`da1afbc7…`) was saved to the ignored
+  `tests/.artifacts/release-1.1.0/` first.
+- [x] Version 1.1.0 in `package.json` and its tracked copies (`localdevconf`, `sdk:syncVersion`,
+  `gen:sdk-types`); release notes and install commands in `docs/`. The version, conf-drift, archive
+  and catalog contract tests pass (53 of 53).
+- [ ] `test:verify` at the release revision: every job of the release build runs it first, on
+  macOS, Linux and Windows, from a clean checkout.
+- [ ] `desktop-release-build.yml`, `targets=all`, at that revision.
+- [ ] Artifacts downloaded by ID; digests, updater signatures and the archive's signatures checked.
+- [ ] GitHub release `v1.1.0` published and its URLs read back; then the update feed; then the
+  archive, then an install from it.
+
 ## 1.0.0 release checkpoint (2026-11-13)
 
 1.0.0 ships the [Liatir 1.0 workbench](./liatir-1.0.md) and Quenta's Stage. The owner authorized

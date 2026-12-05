@@ -1,6 +1,36 @@
-# Liatir 1.0.0 release notes
+# Liatir 1 release notes
 
-## Plugins shared across workspaces
+## 1.1.0
+
+### Liatir from a Linux terminal
+
+`liatir run` runs a Native Tool, AI Tool, Plugin, Script, External Workflow or
+saved pipeline by name, with no window, through the same engine as the app. Its
+input files and its Result are saved in the workspace like any other run, so
+you can open them later in the app. `liatir list`, `liatir help`,
+`liatir models install`, `liatir plugins import` and
+`liatir pipelines import` cover the setup a server cannot click through. On a
+machine with no display, Liatir starts Xvfb, a virtual display that exists only
+in memory, and offers to install it when it is missing. Every command ends with
+a status a script can check. See [Command line](./command-line/overview).
+
+### Install on a server with apt, dnf or zypper
+
+Liatir has its own signed package archive. A Debian or Ubuntu server, a Fedora
+server or an openSUSE server adds it once, then installs Liatir with
+`apt install liatir`, `dnf install liatir` or `zypper install liatir`, and
+receives new versions with its ordinary system updates. Installations from the
+`.deb` or `.rpm` file receive updates the same way once the archive is added.
+See [Install Liatir](./getting-started/install#linux).
+
+### Open a Plugin with a double click
+
+Opening a `.lia` file from the file manager now imports it into Liatir, as
+**Import** on the Plugins page does. Before, it did nothing.
+
+## 1.0.0
+
+### Plugins shared across workspaces
 
 A `.lia` Plugin imported once is available in every workspace. Plugins imported
 in earlier versions are collected automatically, and saved pipelines keep
@@ -11,7 +41,7 @@ Leaving a workspace no longer stops tools, Plugins or Scripts that are running:
 they finish and save their Results where they started. Pipelines still stop when
 you leave their workspace, so Liatir now asks before switching.
 
-## Python Scripts
+### Python Scripts
 
 **Scripts** in the sidebar holds small Python programs for the current
 workspace. Each script declares its inputs and outputs; Liatir checks them on
@@ -21,7 +51,7 @@ and packages it used. **Copy to workspace** makes an independent copy for
 another project. Earlier JavaScript scripts stay readable and exportable under
 **Older JavaScript scripts**; they are not converted.
 
-## Seven new pipeline presets
+### Seven new pipeline presets
 
 Docking with a 3D view of the complex, screening with GNINA rescoring, docking
 to molecular dynamics and analysis, trajectory motion and interactions,
@@ -30,7 +60,7 @@ multicellular populations. Each card says what it produces, what you choose and
 what it requires (platform, components, NVIDIA GPU) before you start. Scientific
 settings are left to you; a preset is not a validated study.
 
-## Quenta
+### Quenta
 
 - **Two local model profiles.** Standard for 16 GB of memory (Qwen 3.5 9B, a
   6.6 GB download) and Extended for 32 GB (Qwen 3.8 27B, 17.7 GB). Nothing is
@@ -48,7 +78,7 @@ settings are left to you; a preset is not a validated study.
   external resources or access to your files and app commands, is saved as a new
   Result with its sources, and can be downloaded as one HTML file.
 
-### Why the Standard profile uses Qwen 3.5 9B
+#### Why the Standard profile uses Qwen 3.5 9B
 
 Gemma 4 12B was compared with Qwen 3.5 9B on a 16 GB Mac, with four
 Quenta-style questions (a docking result in Italian, a failed job, a question
@@ -71,7 +101,7 @@ installations have. Four questions are
 not a benchmark. The Extended profile was not measured: its model does not fit
 in 16 GB of memory.
 
-## Not yet done
+### Not yet done
 
 An extended run of long scientific workflows was not part of this release
 check. Publication is a separate step.

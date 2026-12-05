@@ -68,4 +68,5 @@ elsewhere, a new key is needed and every machine that added the archive must add
 
 - `wrangler r2 object put` uploads at most 300 MiB per file; the packages are about 270 MB. Past
   that, the publishing script must use R2's S3 API.
-- The install guide gains the commands above only when the first archive is live.
+- The install guide carries the commands from the 1.1.0 release commit on, so the in-app guide
+  of the version the archive first serves has them too.
