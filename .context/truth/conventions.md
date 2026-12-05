@@ -73,7 +73,11 @@ Comments, UI text, code, CLI output, and developer-facing docs are always in
 
 - `.context/` — internal: how Liatir is built and maintained. May go as deep as
   implementation details, state ownership and engineering constraints.
-- `docs/` — public: how to *use* Liatir, written for no-code users.
+- `docs/` — public: how to *use* Liatir, written for no-code users. **Every page opens with a
+  part a complete beginner understands** (the owner, 2026-12-05): what the thing is and when it
+  helps, in everyday words, every term explained where it first appears, and for anything typed
+  a first try step by step with each word of the command explained. The technical detail comes
+  after that part, never before it.
 - `quenta-knowledge/` — curated scientific content.
 
 Plugin documentation is organized by the common authoring and execution

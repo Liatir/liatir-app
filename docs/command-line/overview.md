@@ -1,29 +1,68 @@
 # Terminal and servers
 
-Liatir can also work without its window, from a **terminal**: the text window
-where you type commands instead of clicking. This way of using it is called the
-**command line**. It works on Linux only; on Windows and macOS, use the app.
+Usually you use Liatir by clicking in its window. You can also use it by
+**typing commands** in a **terminal**: a window that shows only text, where you
+write an instruction, press Enter, and the computer carries it out. Using a
+program this way is called the **command line**.
 
-It is for the times nobody sits in front of the app:
+Whatever you run this way is saved exactly as if you had clicked it in the app:
+open Liatir later and you find the files and the results there.
 
-- **On a server.** A powerful computer, such as your lab's or your institute's,
-  that has no screen and that you reach from your own computer over the network
-  (usually with `ssh`). You type a command there, and the analysis runs on the
-  server's processors and memory.
-- **On a schedule.** A command that starts by itself at set times, for example
-  every night at 2 to check the day's sequencing data.
-- **In automatic tests.** A check that a pipeline still runs, every time its
-  files change.
+It works on **Linux** only. On Windows and Mac, use the app.
 
-One command runs a tool or a saved pipeline. This one makes FastQC's quality
-report for a sequencing file:
+## When it is useful
 
-```sh
-liatir run fastqc --input input=sample.fastq
-```
+Whenever nobody sits in front of Liatir's window:
 
-Nothing is lost by not using the window: everything a command runs is saved in
-your workspace, and you can open it later in the app.
+- **On a server.** A server is a powerful computer, such as your lab's, that has
+  no screen of its own. You connect to it from your own computer over the
+  network, usually with the `ssh` command, and type commands there. The analysis
+  then runs on the server's processors and memory instead of your laptop's.
+- **On a schedule.** A command can start by itself at a set time, for example
+  every night at 2, to check the data sequenced that day.
+- **In automatic checks.** Developers can make sure a pipeline still works every
+  time they change it.
+
+## Try it in three steps
+
+1. **Install Liatir** on the Linux computer, as
+   [Install Liatir](../getting-started/install#with-your-package-manager)
+   describes. On Ubuntu, for example, it ends with `sudo apt install liatir`.
+2. **See what you can run:**
+
+   ```sh
+   liatir list --workspace "My project"
+   ```
+
+   A **workspace** is where Liatir keeps one project's files and results, the
+   same as in the app; `--workspace "My project"` uses the one called
+   "My project", and creates it the first time. The command prints every tool,
+   AI Tool, Plugin and pipeline you can run, each with the name to type.
+
+   On a server, the first time, Liatir may ask to install **Xvfb**, a screen
+   that exists only in the computer's memory and that Liatir needs even without a
+   window. Press Enter to say yes, and type your password if the computer asks
+   for it.
+3. **Run one.** This checks the quality of a file of sequencing reads called
+   `sample.fastq`, with the tool FastQC:
+
+   ```sh
+   liatir run fastqc --input input=sample.fastq
+   ```
+
+   Word by word:
+
+   - `liatir`: the program.
+   - `run`: what to do, here run something.
+   - `fastqc`: what to run, a name `liatir list` printed.
+   - `--input input=sample.fastq`: what to give it, the file `sample.fastq` as
+     FastQC's input called `input`. `liatir help fastqc` shows the inputs a tool
+     takes and their names.
+
+   It prints each step while it works, and at the end where to find the result.
+   It uses the workspace of the step before, "My project".
+
+The rest of this page explains how it all works, in more detail.
 
 ## What it does
 
