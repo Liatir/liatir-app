@@ -19,6 +19,7 @@ pub mod dragdrop;
 pub mod fs;
 pub mod deeplink;
 pub mod open_files;
+pub mod headless;
 pub mod menu;
 pub mod tray;
 pub mod diagnostics;
@@ -65,6 +66,8 @@ pub mod single_cell_indexes;
 //   - `execution_resources` a plain helper (thread-count resolution) used by bwa.rs / minimap2.rs
 //   - `ai_hardware`         shared native probes used by AI runtimes and Runtime Box selection
 //   - `python_env`          wrapped by ai_runtime, runtime_boxes, lia_plugins and plugin_dev
+//   - `headless`            the command line, read by main.rs; its names (`parse`, `exit`) are too
+//                           generic to flatten
 
 pub use notifications::*;
 pub use clipboard::*;

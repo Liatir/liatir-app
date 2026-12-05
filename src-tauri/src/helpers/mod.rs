@@ -13,4 +13,8 @@ pub mod states;
 // machine; off Windows nothing outside those tests calls into it.
 #[cfg_attr(not(target_os = "windows"), allow(dead_code))]
 pub mod wsl;
+// The virtual display a headless `liatir run` starts on a Linux machine without one. Compiled
+// everywhere for the same reason as `wsl`; only Linux calls it.
+#[cfg_attr(not(target_os = "linux"), allow(dead_code))]
+pub mod xvfb;
 

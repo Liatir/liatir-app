@@ -205,6 +205,9 @@ commands.allow = [
   "lia_cleanup_delete_part",
   "lia_init_demo_files",
   "lia_open_files_take",
+  "lia_headless_take",
+  "lia_headless_print",
+  "lia_headless_exit",
 
   "lia_plugin_save_output",
   "lia_plugin_delete_output",

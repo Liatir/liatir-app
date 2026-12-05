@@ -3,7 +3,7 @@
 
 import type { LiatirQuentaContextDocument } from '@liatir/core';
 
-export const QUENTA_DOCS_SEED_HASH = "cf2cde2fb33951e3b23690492139c92a42d143d6b0e443489bbd70ae7f018797";
+export const QUENTA_DOCS_SEED_HASH = "f67e37c552696128cbdc1b0cd77fb0576baa4c43cd20285df9232ec6c94d3063";
 
 export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
   {
@@ -741,6 +741,126 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "locator": "Docs / Ai / Tools / Structure Prediction / Reading the result",
     "excerpt": "Reading the result Look at confidence before shape. A low-confidence region is a guess, and alignment-free predictions carry an explicit warning saying so in every result. A useful habit is to predict the same complex with both models: they were built by diff…",
     "content": "Reading the result\nLook at confidence before shape. A low-confidence region is a guess, and\nalignment-free predictions carry an explicit warning saying so in every result.\n\nA useful habit is to predict the same complex with both models: they were built\nby different teams from different code, so when Boltz-2 and Protenix agree the\nstructure is more trustworthy. On the test case Liatir measured, Protenix was\nslightly less accurate and about four times slower, which is why its value is as\na second opinion.\n\nA predicted structure is a hypothesis to test, not a measurement."
+  },
+  {
+    "id": "docs:command-line/commands",
+    "sourceKind": "documentation",
+    "title": "Commands",
+    "locator": "Docs / Command Line / Commands",
+    "excerpt": "Every command the `liatir` command line understands. They run on Linux only; see [Command line](./overview) for how they work, the display they need, and their exit statuses. `liatir --help` prints this list in short. Names are matched without regard to case.…",
+    "content": "Every command the `liatir` command line understands. They run on Linux only; see\n[Command line](./overview) for how they work, the display they need, and their\nexit statuses.\n\n`liatir --help` prints this list in short.\n\nNames are matched without regard to case. A name with spaces goes in quotes:\n`liatir run \"Nightly QC\"`."
+  },
+  {
+    "id": "docs:command-line/commands#liatir-run",
+    "sourceKind": "documentation",
+    "title": "Commands — `liatir run`",
+    "locator": "Docs / Command Line / Commands / `liatir run`",
+    "excerpt": "`liatir run` ```text liatir run <name> [--workspace <name>] [--input <name>=<value>]... [--install-xvfb] ``` Runs one thing and waits until it ends. `<name>` is any name [`liatir list`](#liatir-list) shows: - a Native Tool or an AI Tool, by its id, such as `f…",
+    "content": "`liatir run`\n```text\nliatir run <name> [--workspace <name>] [--input <name>=<value>]... [--install-xvfb]\n```\n\nRuns one thing and waits until it ends. `<name>` is any name\n[`liatir list`](#liatir-list) shows:\n\n- a Native Tool or an AI Tool, by its id, such as `fastqc`;\n- a Plugin, a Python Script or an External Workflow, by its name as the app\n  shows it;\n- a pipeline saved in the workspace, by its name.\n\nA single tool runs on its own, as a one-step run: there is no pipeline to build.\nA pipeline runs exactly as **Run** in the app runs it.\n\n**Inputs.** Give each value the tool or pipeline needs with\n`--input <name>=<value>`, once per input. [`liatir help <name>`](#liatir-help)\nlists the inputs and their names. A value is read by the input's type:\n\n| Type | Value |\n| --- | --- |\n| file | A path, absolute or relative to the current directory. The file is added to the workspace's Data, as adding it in the app does. |\n| number | A number, such as `8` or `0.05`. |\n| true or false | `true` or `false`. |\n| text | Any text. If the input has a fixed list of choices, one of them. |\n\nAn input you leave out keeps the value saved in the pipeline, or the tool's\ndefault. A required input with neither is an error, reported before anything\nruns.\n\nAn input is named by its key, such as `input` for FastQC's file. In a pipeline\nwhere two steps have an input with the same key, the name includes the step:\n`FastQC.input`. A pipeline variable is named by its label.\n\n**Output.** The command prints the workspace, then each step as it starts and\nas it ends — a step that takes less than half a second only shows that it is\ndone — then the path of each file the run produced:\n\n```text\n$ liatir run fastqc --input input=sample.fastq\nRunning FastQC in the workspace \"Project A\".\n  FastQC: done after 78 ms\nDone. The Result is in Liatir's Results, run ac10df52-d0c1-4709-9818-1bcc06cc601c.\n```\n\nThe Result stays in the workspace: open the app later to see it as if you had\nrun it there.\n\n**Flags.**\n\n- `--workspace <name>`: the workspace to run in, created if it does not exist.\n  Without it, the workspace opened last.\n- `--input <name>=<value>`: one input, as described above. Repeat it for each.\n- `--install-xvfb`: on a machine with no display, install Xvfb without asking\n  if it is missing. See [A display, and Xvfb](./overview#a-display-and-xvfb).\n\nIt exits with status 0 when the run is done, 1 when it fails, and 2 when the\ncommand line is wrong."
+  },
+  {
+    "id": "docs:command-line/commands#liatir-help",
+    "sourceKind": "documentation",
+    "title": "Commands — `liatir help`",
+    "locator": "Docs / Command Line / Commands / `liatir help`",
+    "excerpt": "`liatir help` ```text liatir help <name> [--workspace <name>] [--install-xvfb] ``` Shows what `<name>` is and the inputs `liatir run <name>` takes: for each, its name, its type, whether it is required, the file types it accepts and the choices it allows. ```t…",
+    "content": "`liatir help`\n```text\nliatir help <name> [--workspace <name>] [--install-xvfb]\n```\n\nShows what `<name>` is and the inputs `liatir run <name>` takes: for each, its\nname, its type, whether it is required, the file types it accepts and the\nchoices it allows.\n\n```text\n$ liatir help fastqc\nFastQC (Tool)\nQuality-control report for FASTQ files (runs in-app via WASM).\n\nInputs:\n  input  FASTQ file (FastQC): file, required, fastq fastq.gz fq fq.gz.\n\nRun it with: liatir run fastqc --input <name>=<value>\n```\n\n**Flags.**\n\n- `--workspace <name>`: the workspace whose Plugins, Scripts and pipelines to\n  look in, created if it does not exist. Without it, the workspace opened last.\n- `--install-xvfb`: install Xvfb without asking if it is needed and missing.\n\n`liatir help` with no name, like `liatir --help`, lists the commands."
+  },
+  {
+    "id": "docs:command-line/commands#liatir-list",
+    "sourceKind": "documentation",
+    "title": "Commands — `liatir list`",
+    "locator": "Docs / Command Line / Commands / `liatir list`",
+    "excerpt": "`liatir list` ```text liatir list [--workspace <name>] [--install-xvfb] ``` Lists everything `liatir run` can run in the workspace, grouped as Tools, AI Tools, Plugins, Scripts, External Workflows and Pipelines, with the name to type first. It ends with the A…",
+    "content": "`liatir list`\n```text\nliatir list [--workspace <name>] [--install-xvfb]\n```\n\nLists everything `liatir run` can run in the workspace, grouped as Tools, AI\nTools, Plugins, Scripts, External Workflows and Pipelines, with the name to type\nfirst. It ends with the AI Models, marking those that are installed.\n\n**Flags.**\n\n- `--workspace <name>`: the workspace to list, created if it does not exist.\n  Without it, the workspace opened last.\n- `--install-xvfb`: install Xvfb without asking if it is needed and missing."
+  },
+  {
+    "id": "docs:command-line/commands#liatir-models-install",
+    "sourceKind": "documentation",
+    "title": "Commands — `liatir models install`",
+    "locator": "Docs / Command Line / Commands / `liatir models install`",
+    "excerpt": "`liatir models install` ```text liatir models install <name> [--install-xvfb] ``` Downloads and installs an AI Model, by the id or the name `liatir list` shows, such as `liatir models install bowang-scgpt-whole-human`. It prints the download's progress every…",
+    "content": "`liatir models install`\n```text\nliatir models install <name> [--install-xvfb]\n```\n\nDownloads and installs an AI Model, by the id or the name `liatir list` shows,\nsuch as `liatir models install bowang-scgpt-whole-human`. It prints the\ndownload's progress every 10%, then `Installed <model>.` This is the only\ncommand that needs the internet; once installed, a model runs offline. An AI\nModel is shared by every workspace.\n\n**Flags.**\n\n- `--install-xvfb`: install Xvfb without asking if it is needed and missing."
+  },
+  {
+    "id": "docs:command-line/commands#liatir-plugins-import",
+    "sourceKind": "documentation",
+    "title": "Commands — `liatir plugins import`",
+    "locator": "Docs / Command Line / Commands / `liatir plugins import`",
+    "excerpt": "`liatir plugins import` ```text liatir plugins import <file.lia> [--install-xvfb] ``` Imports a Plugin from its `.lia` file, as opening the file in the app does. Plugins are shared by every workspace. Afterwards `liatir list` shows it, and `liatir run` runs i…",
+    "content": "`liatir plugins import`\n```text\nliatir plugins import <file.lia> [--install-xvfb]\n```\n\nImports a Plugin from its `.lia` file, as opening the file in the app does.\nPlugins are shared by every workspace. Afterwards `liatir list` shows it, and\n`liatir run` runs it by its name.\n\n**Flags.**\n\n- `--install-xvfb`: install Xvfb without asking if it is needed and missing."
+  },
+  {
+    "id": "docs:command-line/commands#liatir-pipelines-import",
+    "sourceKind": "documentation",
+    "title": "Commands — `liatir pipelines import`",
+    "locator": "Docs / Command Line / Commands / `liatir pipelines import`",
+    "excerpt": "`liatir pipelines import` ```text liatir pipelines import <file> [--workspace <name>] [--install-xvfb] ``` Imports a pipeline from a file exported with **Export** on the Pipelines page of the app, so a pipeline built on one computer runs on another. Afterward…",
+    "content": "`liatir pipelines import`\n```text\nliatir pipelines import <file> [--workspace <name>] [--install-xvfb]\n```\n\nImports a pipeline from a file exported with **Export** on the Pipelines page of\nthe app, so a pipeline built on one computer runs on another. Afterwards\n`liatir run` runs it by its name.\n\n**Flags.**\n\n- `--workspace <name>`: the workspace to import into, created if it does not\n  exist. Without it, the workspace opened last.\n- `--install-xvfb`: install Xvfb without asking if it is needed and missing."
+  },
+  {
+    "id": "docs:command-line/overview",
+    "sourceKind": "documentation",
+    "title": "Command line",
+    "locator": "Docs / Command Line / Overview",
+    "excerpt": "On Linux, the `liatir` command runs Liatir's tools and pipelines from a terminal, with no window. It is for a server you reach over SSH, a scheduled job, or a test in continuous integration: anywhere nobody sits in front of the app. ```sh liatir run fastqc --…",
+    "content": "On Linux, the `liatir` command runs Liatir's tools and pipelines from a\nterminal, with no window. It is for a server you reach over SSH, a scheduled\njob, or a test in continuous integration: anywhere nobody sits in front of the\napp.\n\n```sh\nliatir run fastqc --input input=sample.fastq\n```\n\nThe command line works on Linux only. On Windows and macOS, use the app."
+  },
+  {
+    "id": "docs:command-line/overview#what-it-does",
+    "sourceKind": "documentation",
+    "title": "Command line — What it does",
+    "locator": "Docs / Command Line / Overview / What it does",
+    "excerpt": "What it does `liatir run` runs any tool by name — a Native Tool such as FastQC, an AI Tool, a Plugin, a Python Script, an External Workflow — or a pipeline you saved in the app. A single tool runs on its own: you do not build a pipeline for it. The run is the…",
+    "content": "What it does\n`liatir run` runs any tool by name — a Native Tool such as FastQC, an AI Tool,\na Plugin, a Python Script, an External Workflow — or a pipeline you saved in\nthe app. A single tool runs on its own: you do not build a pipeline for it.\n\nThe run is the same one the app makes. Liatir starts with its window hidden,\nhands the work to the same engine, and records it the same way: your input\nfiles are added to the workspace's **Data**, and the outcome becomes a\n**Result** you can open later in the app. While it runs, the command prints each\nstep as it starts and ends; when it finishes, it prints the output files and\nexits with a [status](#exit-status) a script can check.\n\nEvery command is described in [Commands](./commands)."
+  },
+  {
+    "id": "docs:command-line/overview#install",
+    "sourceKind": "documentation",
+    "title": "Command line — Install",
+    "locator": "Docs / Command Line / Overview / Install",
+    "excerpt": "Install The command comes with Liatir: install it as [Install Liatir Beta](../getting-started/install#linux) describes. - With the `.deb` or `.rpm` package, the command is `liatir`. - With the AppImage, run the AppImage file itself with the same words: ```sh…",
+    "content": "Install\nThe command comes with Liatir: install it as\n[Install Liatir Beta](../getting-started/install#linux) describes.\n\n- With the `.deb` or `.rpm` package, the command is `liatir`.\n- With the AppImage, run the AppImage file itself with the same words:\n\n  ```sh\n  ./Liatir_*.AppImage run fastqc --input input=sample.fastq\n  ```"
+  },
+  {
+    "id": "docs:command-line/overview#a-display-and-xvfb",
+    "sourceKind": "documentation",
+    "title": "Command line — A display, and Xvfb",
+    "locator": "Docs / Command Line / Overview / A display, and Xvfb",
+    "excerpt": "A display, and Xvfb Liatir runs its engine inside its own window, even when that window is hidden, and a window needs a display. On a Linux desktop the display is already there and Liatir uses it. A server usually has none. Then Liatir starts **Xvfb**, a virt…",
+    "content": "A display, and Xvfb\nLiatir runs its engine inside its own window, even when that window is hidden,\nand a window needs a display. On a Linux desktop the display is already there\nand Liatir uses it.\n\nA server usually has none. Then Liatir starts **Xvfb**, a virtual display that\nexists only in memory, uses it for the run, and stops it at the end. Nothing is\nshown anywhere.\n\nIf Xvfb is not installed, Liatir offers to install it:\n\n```text\nLiatir needs a display, and this machine has none. It can use Xvfb, a virtual display, but Xvfb is not installed.\nInstall Xvfb? [Y/n]\n```\n\nPress Enter to install it with the system's package manager (`apt-get`, `dnf`,\n`yum`, `zypper` or `pacman`), through `sudo` unless you are root. This happens\nonce.\n\nA script cannot answer that question, so when nobody is at the terminal Liatir\ndoes not ask: it stops with status 3 and says how to install Xvfb. Add\n`--install-xvfb` to any command to install it without asking. In a script,\n`sudo` must work without a password, or the command must run as root."
+  },
+  {
+    "id": "docs:command-line/overview#one-liatir-at-a-time",
+    "sourceKind": "documentation",
+    "title": "Command line — One Liatir at a time",
+    "locator": "Docs / Command Line / Overview / One Liatir at a time",
+    "excerpt": "One Liatir at a time A command and the open app would change the same workspace files, so they never run together for the same Linux user: - A command started while the app is open, or while another command runs, stops with status 3. - The app opened while a…",
+    "content": "One Liatir at a time\nA command and the open app would change the same workspace files, so they never\nrun together for the same Linux user:\n\n- A command started while the app is open, or while another command runs,\n  stops with status 3.\n- The app opened while a command runs says so, and closes.\n\nRun commands one after another, or in separate Linux user accounts."
+  },
+  {
+    "id": "docs:command-line/overview#workspaces",
+    "sourceKind": "documentation",
+    "title": "Command line — Workspaces",
+    "locator": "Docs / Command Line / Overview / Workspaces",
+    "excerpt": "Workspaces Commands use the same workspaces as the app, for the same Linux user. `--workspace <name>` picks one by name and creates it if it does not exist. Without it, a command uses the workspace opened last, in the app or by an earlier command.",
+    "content": "Workspaces\nCommands use the same workspaces as the app, for the same Linux user.\n`--workspace <name>` picks one by name and creates it if it does not exist.\nWithout it, a command uses the workspace opened last, in the app or by an\nearlier command."
+  },
+  {
+    "id": "docs:command-line/overview#exit-status",
+    "sourceKind": "documentation",
+    "title": "Command line — Exit status",
+    "locator": "Docs / Command Line / Overview / Exit status",
+    "excerpt": "Exit status Every command ends with one of these statuses: | Status | Meaning | | --- | --- | | `0` | Done. | | `1` | It ran and failed: a step ended in error, for example. The message says why. | | `2` | The command line is wrong: an unknown name or flag, a…",
+    "content": "Exit status\nEvery command ends with one of these statuses:\n\n| Status | Meaning |\n| --- | --- |\n| `0` | Done. |\n| `1` | It ran and failed: a step ended in error, for example. The message says why. |\n| `2` | The command line is wrong: an unknown name or flag, a missing or malformed input, a file that does not exist. Nothing ran. |\n| `3` | Liatir cannot run on this machine now: Liatir is already open, there is no display and Xvfb cannot be used, or this is not Linux. Nothing ran. |\n\nMessages go to standard error; progress and outputs go to standard output.\n\nIf you stop a command with Ctrl+C, the run stops with it. The next time Liatir\nstarts, as the app or as a command, it records that run as interrupted."
+  },
+  {
+    "id": "docs:command-line/overview#examples",
+    "sourceKind": "documentation",
+    "title": "Command line — Examples",
+    "locator": "Docs / Command Line / Overview / Examples",
+    "excerpt": "Examples ### On a server ```sh ssh lab-server liatir models install bowang-scgpt-whole-human --install-xvfb liatir list --workspace \"Project A\" liatir help ai-single-cell-embedding --workspace \"Project A\" liatir run ai-single-cell-embedding --workspace \"Proje…",
+    "content": "Examples\n### On a server\n\n```sh\nssh lab-server\nliatir models install bowang-scgpt-whole-human --install-xvfb\nliatir list --workspace \"Project A\"\nliatir help ai-single-cell-embedding --workspace \"Project A\"\nliatir run ai-single-cell-embedding --workspace \"Project A\" \\\n  --input modelId=bowang-scgpt-whole-human --input inputFile=data/pbmc.h5ad\n```\n\n### Every night, with cron\n\n```text\n0 2 * * * cd /srv/sequencing && liatir run \"Nightly QC\" --workspace QC --input reads=latest.fastq.gz >> /var/log/liatir-qc.log 2>&1\n```\n\n`Nightly QC` is a pipeline saved in the app, or imported with\n[`liatir pipelines import`](./commands#liatir-pipelines-import), and `reads` is\nthe name `liatir help \"Nightly QC\"` gives its input.\n\n### In continuous integration\n\n```yaml\n- name: Check the pipeline still runs\n  run: |\n    liatir pipelines import pipelines/qc.json --workspace ci --install-xvfb\n    liatir run QC --workspace ci --input reads=tests/data/small.fastq\n```\n\nThe step fails when `liatir run` exits with any status other than 0."
   },
   {
     "id": "docs:data/overview",

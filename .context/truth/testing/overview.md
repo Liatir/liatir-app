@@ -183,6 +183,25 @@ one.
 The dev smoke check uses the same isolation pattern under
 `tests/.artifacts/home-dev-smoke`.
 
+## Command line on Linux
+
+`liatir run` and its sibling commands (`docs/command-line/`) are tried against a
+Linux debug binary with `DISPLAY` and `WAYLAND_DISPLAY` unset and a fresh `HOME`,
+so the app must start its own Xvfb. Under WSL2 that fails for a reason no server
+has: WSLg mounts `/tmp/.X11-unix` read-only, and Xvfb cannot create its socket.
+Give the trial a private writable one, then drop back to the ordinary user:
+
+```bash
+unshare --map-root-user --mount bash -c \
+  'mount -t tmpfs -o mode=1777 tmpfs /tmp/.X11-unix &&
+   exec unshare --user --map-user=1000 --map-group=1000 env -i PATH=/usr/bin:/bin HOME=$HOME bash trial.sh'
+```
+
+`env -i` reproduces cron: no `DBUS_SESSION_BUS_ADDRESS` and no
+`XDG_RUNTIME_DIR`. Run it also without `env -i`, as an SSH session has them.
+After each command, check its exit status, that standard error holds only
+Liatir's own `liatir:` lines, and that no Xvfb or `dbus-daemon` is left running.
+
 ## Tooling Choice
 
 Tauri on macOS uses WKWebView, which Playwright cannot reliably drive as a

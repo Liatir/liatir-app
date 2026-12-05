@@ -1,7 +1,11 @@
 # Headless runs are Linux-only and reuse the app's own engine
 
 Decided on 2026-12-04. The `lia` rename below was published the same day as
-`@liatir/cli` 2.0.0; `liatir run` is not implemented yet.
+`@liatir/cli` 2.0.0. The commands were implemented on 2026-12-05:
+`src-tauri/src/bridge/headless.rs` reads the command line,
+`src-tauri/src/helpers/xvfb.rs` provides the display, and
+`frontend/src/lib/headless/` runs the command in the hidden window. The public
+guide is `docs/command-line/`.
 
 ## Context
 
@@ -19,7 +23,7 @@ starting the same app with its window hidden.** That covers a Native Tool, an
 AI Tool, a Plugin, a Script, an External Workflow or a saved pipeline:
 
 ```text
-liatir run fastqc --input reads=sample.fastq
+liatir run fastqc --input input=sample.fastq
 liatir run "Align samples" --workspace "Project A" --input reads=sample.fastq
 ```
 
@@ -49,6 +53,19 @@ yet only misleads them. A test fails when a command the CLI accepts has no
 documentation, so the two cannot drift apart. The owner asked for this on
 2026-12-04.
 
+**An input is named by its field key**, such as `input` for FastQC's file, and
+by `<step>.<key>` only when two steps of a pipeline share a key; a pipeline
+variable by its label (`frontend/src/lib/headless/inputs.ts`). Keys are stable,
+while labels are prose that changes with the interface.
+
+**One Liatir at a time per Linux user.** The app and a command would rewrite
+the same workspace files, so whichever starts second stops: a command exits
+with status 3, the app says a command is running and closes. The lock is a file
+lock on `liatir.lock` in the app data directory, which the operating system
+releases when the process ends, even on a crash. Letting both run was rejected:
+neither side reloads what the other writes, so the last writer would silently
+drop the other's Results.
+
 **Supported on Linux only.** Servers are Linux. Windows and macOS headless runs
 are not a goal; there the desktop app is the product.
 
@@ -56,7 +73,11 @@ are not a goal; there the desktop app is the product.
 `WAYLAND_DISPLAY` is set, the app starts Xvfb itself and runs inside it, with
 WebKitGTK forced onto software rendering. Without that, the web process dies
 under real load under Xvfb, which has no GPU device; see
-`headlessWebKitEnvironment` in `tests/e2e/support/tauri-process.mjs`.
+`headlessWebKitEnvironment` in `tests/e2e/support/tauri-process.mjs`. Xvfb runs
+with `-terminate`, so it ends when Liatir does. Where no D-Bus session bus
+exists, as under cron, the app gives GLib an unreachable bus address: otherwise
+GLib starts a bus tied to the display, which kept Xvfb and a `dbus-daemon`
+running after every run (measured in WSL2 on 2026-12-05).
 
 **When Xvfb is missing, the app offers to install it:** `Install Xvfb? [Y/n]`,
 Enter means yes. It installs through the system package manager, which asks

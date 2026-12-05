@@ -46,7 +46,38 @@ const OPEN_EXTERNAL_SCRIPT: &str = r#"(function() {
     }, true);
 })();"#;
 
+/// Reads the command line. Returns the command to run headless, if this launch is one; prints and
+/// exits when it is help or a mistake, or when this machine cannot run it.
+fn headless_command() -> Option<bridge::headless::HeadlessRequest> {
+  use bridge::headless::{parse, print, Launch, EXIT_ENVIRONMENT};
+  let args: Vec<String> = std::env::args_os().skip(1).map(|arg| arg.to_string_lossy().into_owned()).collect();
+  let (request, install_xvfb) = match parse(&args) {
+    Launch::Window => return None,
+    Launch::Print { text, status } => {
+      print(&text, status != 0);
+      std::process::exit(status);
+    }
+    Launch::Headless { request, install_xvfb } => (request, install_xvfb),
+  };
+  if cfg!(not(target_os = "linux")) {
+    print("liatir: the command line runs on Linux only. Here, use the Liatir app.\n", true);
+    std::process::exit(EXIT_ENVIRONMENT);
+  }
+  #[cfg(target_os = "linux")]
+  if let Err(message) = helpers::xvfb::ensure_display(install_xvfb) {
+    print(&format!("liatir: {message}\n"), true);
+    std::process::exit(EXIT_ENVIRONMENT);
+  }
+  #[cfg(not(target_os = "linux"))]
+  let _ = install_xvfb;
+  Some(request)
+}
+
 fn main() {
+  // First, while this is the only thread: providing a display sets environment variables.
+  let headless_request = headless_command();
+  let headless = headless_request.is_some();
+
   // let prevent = PD::new()
   //   .with_flags(Flags::CONTEXT_MENU | Flags::DEV_TOOLS)
   //   .shortcut(KeyboardShortcut::new("F12"))
@@ -62,6 +93,10 @@ fn main() {
   builder = builder.manage(bridge::plugin_dev::PluginDevRegistry::new());
   builder = builder.manage(bridge::mcp::McpRuntimeState::new());
   builder = builder.manage(bridge::open_files::OpenedFiles::default());
+  builder = builder.manage(match headless_request {
+    Some(request) => bridge::headless::HeadlessState::new(request),
+    None => bridge::headless::HeadlessState::default(),
+  });
 
   builder = builder.manage(CloseGuard {
     closing: AtomicBool::new(false),
@@ -76,7 +111,9 @@ fn main() {
   // Test binaries run with isolated HOME paths but the same bundle identifier.
   // Disabling single-instance in test mode prevents WebDriver runs from closing
   // immediately when a normal Liatir app is already open.
-  if std::env::var("LIATIR_TEST_MODE").ok().as_deref() != Some("1") {
+  // A headless command must not hand itself to an open app and quit: it runs in its own process,
+  // which the instance lock in setup keeps from running beside the app.
+  if !headless && std::env::var("LIATIR_TEST_MODE").ok().as_deref() != Some("1") {
     // A `.lia` opened while Liatir runs starts a second process, which forwards its arguments here.
     builder = builder.plugin(tauri_plugin_single_instance::init(|app, argv, cwd| {
       let files = bridge::open_files::lia_files_in_args(argv, std::path::Path::new(&cwd));
@@ -111,7 +148,37 @@ fn main() {
   builder = builder.plugin(tauri_plugin_deep_link::init());
 
   // --- 3) Setup: autostart, env state, logs, shortcuts and deeplinks ---
-  builder = builder.setup(|app| {
+  builder = builder.setup(move |app| {
+    // One Liatir at a time uses its data: a command and the open app would rewrite the same
+    // workspace files. Taken before anything starts, so the loser touches nothing.
+    {
+      use bridge::headless::{lock_instance, print, LockError, EXIT_ENVIRONMENT};
+      match lock_instance(&app.path().app_data_dir()?) {
+        Ok(lock) => {
+          app.manage(lock);
+        }
+        Err(LockError::Busy) if headless => {
+          print(
+            "liatir: Liatir is already open on this computer, as the app or another liatir command. \
+             Close it or let it finish, then run the command again.\n",
+            true,
+          );
+          std::process::exit(EXIT_ENVIRONMENT);
+        }
+        Err(LockError::Busy) => {
+          use tauri_plugin_dialog::DialogExt;
+          let handle = app.handle().clone();
+          app.dialog()
+            .message("A liatir command is using Liatir's data on this computer. Open Liatir again when it finishes.")
+            .title("Liatir")
+            .show(move |_| handle.exit(0));
+          return Ok(());
+        }
+        // A lock that cannot be created must not stop the app from opening.
+        Err(LockError::Unavailable(error)) => eprintln!("[instance-lock] {error}"),
+      }
+    }
+
     // Create main window programmatically to support initialization_script.
     {
       let url = if env!("MAIN_WINDOW_URL").is_empty() {
@@ -121,7 +188,7 @@ fn main() {
       };
       WebviewWindowBuilder::new(app, "main", url)
         .title(env!("MAIN_WINDOW_TITLE"))
-        .visible(env!("MAIN_WINDOW_VISIBLE").parse::<bool>().unwrap_or(false))
+        .visible(!headless && env!("MAIN_WINDOW_VISIBLE").parse::<bool>().unwrap_or(false))
         .inner_size(
           env!("MAIN_WINDOW_WIDTH").parse::<f64>().unwrap_or(1200.0),
           env!("MAIN_WINDOW_HEIGHT").parse::<f64>().unwrap_or(800.0),
@@ -131,15 +198,18 @@ fn main() {
         .build()?;
     }
 
-    // Run autostart bootstrap first so this setup owns the timing.
-    bridge::autostart::run_from_setup(app)?;
+    // A headless command keeps its window hidden, and its arguments are not files to open.
+    if !headless {
+      // Run autostart bootstrap first so this setup owns the timing. It shows the window.
+      bridge::autostart::run_from_setup(app)?;
 
-    // Windows and Linux pass a double-clicked `.lia` as a launch argument. `args()` would panic on
-    // a file name that is not valid Unicode; a lossy name fails its import visibly instead.
-    let cwd = std::env::current_dir().unwrap_or_default();
-    let args = std::env::args_os().skip(1).map(|arg| arg.to_string_lossy().into_owned());
-    let opened = bridge::open_files::lia_files_in_args(args, &cwd);
-    bridge::open_files::queue_lia_files(app.handle(), opened);
+      // Windows and Linux pass a double-clicked `.lia` as a launch argument. `args()` would panic on
+      // a file name that is not valid Unicode; a lossy name fails its import visibly instead.
+      let cwd = std::env::current_dir().unwrap_or_default();
+      let args = std::env::args_os().skip(1).map(|arg| arg.to_string_lossy().into_owned());
+      let opened = bridge::open_files::lia_files_in_args(args, &cwd);
+      bridge::open_files::queue_lia_files(app.handle(), opened);
+    }
 
     // Install built-in WASM plugins from bundled resources (fastqc, …)
     bridge::plugins::ensure_builtin_modules(&app.handle());
@@ -158,13 +228,15 @@ fn main() {
     });
 
     // MCP has its own narrow token and endpoint; it never enters the broad
-    // plugin IPC dispatcher above.
-    let mcp_handle = app.handle().clone();
-    tauri::async_runtime::spawn(async move {
-        if let Err(e) = bridge::mcp::start(mcp_handle).await {
-            eprintln!("[mcp] failed to start: {e}");
-        }
-    });
+    // plugin IPC dispatcher above. A headless command has no window to approve MCP runs in.
+    if !headless {
+      let mcp_handle = app.handle().clone();
+      tauri::async_runtime::spawn(async move {
+          if let Err(e) = bridge::mcp::start(mcp_handle).await {
+              eprintln!("[mcp] failed to start: {e}");
+          }
+      });
+    }
 
     // Native menu
     // crate::bridge::menu::init_menu(app)?;
@@ -188,6 +260,11 @@ fn main() {
     app.handle().plugin(
       gsc::Builder::new().build(),
     )?;
+
+    // Links open the window, which a headless command does not have.
+    if headless {
+      return Ok(());
+    }
 
     // Runtime registration only in dev on Win/Linux.
     #[cfg(any(target_os = "linux", all(debug_assertions, target_os = "windows")))]
@@ -506,6 +583,11 @@ fn main() {
       // .lia files opened through the operating system
       lia_open_files_take,
 
+      // the command line (`liatir run`)
+      bridge::headless::lia_headless_take,
+      bridge::headless::lia_headless_print,
+      bridge::headless::lia_headless_exit,
+
       // .lia plugins
       lia_liatir_read_manifest,
       lia_liatir_runtime_status,
@@ -569,7 +651,7 @@ fn main() {
     ])
     .build(tauri::generate_context!())
     .expect("error while building tauri application")
-    .run(|app, event| {
+    .run(move |app, event| {
       // macOS hands an opened `.lia` to the app as an event, at launch and while it runs.
       #[cfg(target_os = "macos")]
       if let RunEvent::Opened { urls } = &event {
@@ -578,10 +660,17 @@ fn main() {
       }
 
       if let RunEvent::ExitRequested { api, .. } = event {
+        // A headless command ends only through `lia_headless_exit`, which exits directly. Any other
+        // end, such as its web process dying and taking the window with it, would otherwise exit
+        // with status 0 and tell a script the run succeeded.
+        if headless {
+          bridge::headless::print("liatir: Liatir stopped before the command finished.\n", true);
+          std::process::exit(1);
+        }
+        let guard = app.state::<CloseGuard>();
         let Some(window) = app.get_webview_window("main") else {
           return;
         };
-        let guard = app.state::<CloseGuard>();
         if guard.closing.load(Ordering::SeqCst) {
           return;
         }

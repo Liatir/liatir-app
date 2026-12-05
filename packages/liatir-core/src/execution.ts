@@ -42,6 +42,8 @@ export type LiatirExecutionResultPolicy = "own" | "parent" | "none";
 /** The actor that requested a root run. Child runs inherit it unchanged. */
 export type LiatirExecutionInitiator =
   | { kind: "user" }
+  /** `liatir run` on the command line; see `headless.ts`. */
+  | { kind: "cli" }
   | {
       kind: "mcp";
       requestId: string;

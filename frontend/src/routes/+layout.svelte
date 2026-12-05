@@ -31,6 +31,7 @@
 	import { reconcileExecutionResults } from '$lib/execution/finalization';
 	import { mcpController } from '$lib/mcp/mcp-controller.svelte';
 	import { listenForOpenedPluginFiles } from '$lib/stores/opened-plugin-files';
+	import { runHeadlessCommand, takeHeadlessCommand } from '$lib/headless/runner';
 	import { onDestroy, onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
@@ -129,6 +130,13 @@
 		void settingsStore.init();
 		if (isPluginDevRoute) {
 			initialized = true;
+			return;
+		}
+		// Started as `liatir run` or another command: run it in this hidden window, then exit. The
+		// app's own startup (MCP, update checks, opened files) is for someone at the window.
+		const headless = await takeHeadlessCommand();
+		if (headless) {
+			await runHeadlessCommand(headless);
 			return;
 		}
 		await initializeApplication();
