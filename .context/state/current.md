@@ -264,8 +264,8 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   fault, fixed in `1fa4e1e8`: from the AppImage, relative paths resolved inside
   its mount, so the guide's own example failed. Tool runtimes such as OpenMM still
   install only from the app. The [package archive](../decisions/linux-package-archive.md)
-  for `apt`/`dnf`/`zypper install liatir` is implemented; it waits for its
-  signing key and the next release.
+  for `apt`/`dnf`/`zypper install liatir` is implemented and its signing key is
+  in GitHub; it goes live with the next release.
 
 ## Website sharing
 

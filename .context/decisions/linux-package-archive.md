@@ -26,7 +26,8 @@ Decided 2026-12-05 by the owner, for servers that use the [command line](./headl
 - **Built by the release workflow, published by hand.** The Linux job of
   `desktop-release-build.yml` signs the `.rpm` in place and builds the archive as the
   `liatir-<version>-linux-archive` artifact, with the secret `LINUX_ARCHIVE_SIGNING_KEY` (armored,
-  RSA 4096, no passphrase; GitHub's secret store protects it, as it does the updater key).
+  no passphrase; GitHub's secret store protects it, as it does the updater key; see
+  [the signing key](#the-signing-key)).
   `scripts/publish-linux-package-archive.mjs --publish` uploads it with `wrangler` after the
   release is public, packages before the indexes that name them, and reads every file back. It
   refuses an archive built for a test, whose files point at localhost.
@@ -51,10 +52,18 @@ and keeps "Liatir" only in the file names.
 - **A hosted service (packagecloud, Cloudsmith)**: another account and vendor for what four static
   folders on the existing bucket already do.
 
+## The signing key
+
+Created 2026-12-05: RSA 4096, signing only, no expiry, user ID `Liatir Linux packages`,
+fingerprint `494373C1CD556CC3E75F7DECF623466111B5288A`. A key made for the purpose signed a test
+message that its public half alone verified; the secret half went straight from gpg to the
+repository secret `LINUX_ARCHIVE_SIGNING_KEY` of `Liatir/liatir-app` (set 12:56:30Z) and was never
+written to a file. **By the owner's choice, that secret is its only copy.** GitHub never shows it
+again, but every workflow of the repository can use it. If it is deleted, or the release builds move
+elsewhere, a new key is needed and every machine that added the archive must add its file again.
+
 ## Open
 
-- The signing key is created once and its private half kept by the owner as well as in GitHub; if
-  it is lost, every machine must add a new key.
 - `wrangler r2 object put` uploads at most 300 MiB per file; the packages are about 270 MB. Past
   that, the publishing script must use R2's S3 API.
 - The install guide gains the commands above only when the first archive is live.
