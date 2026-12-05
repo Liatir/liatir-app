@@ -98,6 +98,10 @@ jobs:
         run: npm run desktop-beta:package:linux
       - name: Build the package archive, signed with a key made for this run
         run: |
+          # As in a release build, where Tauri leaves an updater signature beside each package.
+          for package in src-tauri/target/release/bundle/deb/*.deb src-tauri/target/release/bundle/rpm/*.rpm; do
+            echo stand-in > "$package.sig"
+          done
           export GNUPGHOME=$(mktemp -d)
           gpg --batch --passphrase '' --quick-gen-key 'Liatir test archive' rsa4096 sign never
           LINUX_ARCHIVE_SIGNING_KEY="$(gpg --batch --armor --export-secret-keys)" \

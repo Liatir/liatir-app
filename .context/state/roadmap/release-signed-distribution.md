@@ -145,7 +145,19 @@ yet committed stays out of the release.
   and catalog contract tests pass (53 of 53).
 - [ ] `test:verify` at the release revision: every job of the release build runs it first, on
   macOS, Linux and Windows, from a clean checkout.
-- [ ] `desktop-release-build.yml`, `targets=all`, at that revision.
+- [x] `desktop-release-build.yml`, `targets=all`, at `9316c1d6` as
+  [run 47529191608](https://github.com/Liatir/liatir-app/actions/runs/47529191608): macOS, Store
+  and Native Tools succeeded (`test:verify` passed in each job); Linux failed. Nothing from it is
+  used.
+- **Defect: the archive step could not sign the `.rpm`** (`gpg: signing failed: File exists`). gpg
+  writes the package's signature to `<package>.sig`, and a release build already holds Tauri's
+  updater signature under that name; the test workflow builds without the updater key, so it had
+  none. The script now signs a copy in the archive folder and copies it back. Regression coverage:
+  `command-line.yml` puts a stand-in `.sig` beside each package first; in WSL, dummy `liatir`
+  packages with a `.sig` beside them failed the old script with the same error and passed the new
+  one, the download and archive `.rpm` identical. Retry limit: one `targets=all` build at the fixed
+  revision, so all three platforms come from one revision.
+- [ ] `desktop-release-build.yml`, `targets=all`, at the fixed revision.
 - [ ] Artifacts downloaded by ID; digests, updater signatures and the archive's signatures checked.
 - [ ] GitHub release `v1.1.0` published and its URLs read back; then the update feed; then the
   archive, then an install from it.

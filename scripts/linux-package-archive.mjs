@@ -154,6 +154,11 @@ function main() {
     // detached one, which `repo_gpgcheck` checks.
     const rpm = path.join(out, 'rpm');
     fs.mkdirSync(path.join(rpm, 'packages'), { recursive: true });
+    // Signed in a folder of its own: gpg writes its signature to `<package>.sig`, and a release
+    // build already holds Tauri's updater signature under that name, which gpg will not replace.
+    // Then copied back over the original, so the download and the archive serve the same file.
+    const rpmFile = path.join(rpm, 'packages', path.basename(options.rpm));
+    fs.copyFileSync(options.rpm, rpmFile);
     // rpmsign starts gpg by absolute path, and with no terminal it must not ask for anything.
     run('rpmsign', [
       '--addsign',
@@ -161,10 +166,9 @@ function main() {
       '--define', `_gpg_name ${signer}`,
       '--define', `_gpg_path ${gnupgHome}`,
       '--define', '_gpg_sign_cmd_extra_args --batch --pinentry-mode loopback',
-      options.rpm,
+      rpmFile,
     ], { env });
-    const rpmFile = path.join(rpm, 'packages', path.basename(options.rpm));
-    fs.copyFileSync(options.rpm, rpmFile);
+    fs.copyFileSync(rpmFile, options.rpm);
     run('createrepo_c', ['--general-compress-type=gz', rpm]);
     gpg(['--armor', '--detach-sign', '--output', 'repomd.xml.asc', 'repomd.xml'], path.join(rpm, 'repodata'));
     fs.writeFileSync(path.join(rpm, 'liatir.repo'), rpmRepo(options.baseUrl));
