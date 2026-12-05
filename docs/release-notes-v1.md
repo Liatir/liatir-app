@@ -12,7 +12,7 @@ you can open them later in the app. `liatir list`, `liatir help`,
 `liatir pipelines import` cover the setup a server cannot click through. On a
 machine with no display, Liatir starts Xvfb, a virtual display that exists only
 in memory, and offers to install it when it is missing. Every command ends with
-a status a script can check. See [Command line](./command-line/overview).
+a status a script can check. See [Terminal and servers](./command-line/overview).
 
 ### Install on a server with apt, dnf or zypper
 

@@ -1,7 +1,7 @@
 # Commands
 
 Every command the `liatir` command line understands. They run on Linux only; see
-[Command line](./overview) for how they work, the display they need, and their
+[Terminal and servers](./overview) for how they work, the display they need, and their
 exit statuses.
 
 `liatir --help` prints this list in short.

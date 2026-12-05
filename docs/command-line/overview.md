@@ -1,6 +1,6 @@
-# Command line
+# Terminal and servers
 
-On Linux, the `liatir` command runs Liatir's tools and pipelines from a
+On Linux, the `liatir` command line runs Liatir's tools and pipelines from a
 terminal, with no window. It is for a server you reach over SSH, a scheduled
 job, or a test in continuous integration: anywhere nobody sits in front of the
 app.

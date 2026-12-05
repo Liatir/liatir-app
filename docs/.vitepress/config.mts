@@ -80,7 +80,7 @@ export default defineConfig({
         { text: 'Pipelines', link: '/pipeline/overview' },
         { text: 'Python Scripts', link: '/pipeline/scripts' },
         { text: 'Local MCP', link: '/mcp/overview' },
-        { text: 'Command line', link: '/command-line/overview' },
+        { text: 'Terminal and servers', link: '/command-line/overview' },
         { text: 'Showcases', link: '/showcases/overview' },
         { text: 'Donate', link: '/donate' },
         { text: 'Brand assets', link: '/branding' },
@@ -208,7 +208,7 @@ export default defineConfig({
         ],
       },
       {
-        text: 'Command line',
+        text: 'Terminal and servers',
         collapsed: true,
         items: [
           { text: 'Overview', link: '/command-line/overview' },
