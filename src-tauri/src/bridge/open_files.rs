@@ -15,6 +15,19 @@ const OPEN_FILES_EVENT: &str = "app:open-files";
 #[derive(Default)]
 pub struct OpenedFiles(Mutex<Vec<String>>);
 
+/// The directory Liatir was started from, which relative paths on its command line belong to.
+///
+/// An AppImage runs the app from inside its own mount, in `$APPDIR/usr`, and its runtime keeps the
+/// directory the person started it from in `OWD`. The process stays where it is: Tauri's AppImage
+/// rewrites WebKit's `/usr` paths to `././`, so WebKit finds its helper processes only from there.
+pub fn launch_dir() -> PathBuf {
+    std::env::var_os("APPIMAGE")
+        .and(std::env::var_os("OWD"))
+        .map(PathBuf::from)
+        .or_else(|| std::env::current_dir().ok())
+        .unwrap_or_default()
+}
+
 /// The `.lia` files among launch arguments.
 ///
 /// Linux launchers may pass `file://` URLs: the desktop entry uses `%U` because Liatir also handles

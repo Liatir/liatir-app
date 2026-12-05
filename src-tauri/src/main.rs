@@ -205,9 +205,8 @@ fn main() {
 
       // Windows and Linux pass a double-clicked `.lia` as a launch argument. `args()` would panic on
       // a file name that is not valid Unicode; a lossy name fails its import visibly instead.
-      let cwd = std::env::current_dir().unwrap_or_default();
       let args = std::env::args_os().skip(1).map(|arg| arg.to_string_lossy().into_owned());
-      let opened = bridge::open_files::lia_files_in_args(args, &cwd);
+      let opened = bridge::open_files::lia_files_in_args(args, &bridge::open_files::launch_dir());
       bridge::open_files::queue_lia_files(app.handle(), opened);
     }
 

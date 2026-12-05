@@ -259,7 +259,7 @@ pub struct HeadlessState {
 
 impl HeadlessState {
     pub fn new(request: HeadlessRequest) -> Self {
-        let cwd = std::env::current_dir().unwrap_or_default().to_string_lossy().into_owned();
+        let cwd = super::open_files::launch_dir().to_string_lossy().into_owned();
         Self { active: true, command: Mutex::new(Some(HeadlessCommand { request, cwd })) }
     }
 
