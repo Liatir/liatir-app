@@ -141,7 +141,9 @@ These are the current commands. If one no longer exists, read the `scripts` sect
 - `npm run test:cli` — the `liatir` command line (`docs/command-line/`) end to end, on Linux, against the
   binary `test:tauri:prepare` builds. Run it after any change to `liatir run` or the commands beside it.
   `npm run test:cli -- --models` also downloads and installs a real AI Model (0.8 GB); run it only
-  after a change to `liatir models install` or to how AI Models install.
+  after a change to `liatir models install` or to how AI Models install. The `Command line (Linux)`
+  workflow runs the suite against the real .deb and AppImage on a clean Ubuntu runner, Xvfb's
+  installation included; it starts on pushes that touch the command line, or by hand.
 - `npm run lint:ts`, plus `cargo clippy` / `cargo test` inside `src-tauri/` for Rust work.
 - `npm run desktop-release:build` — the signed release build for this host (macOS: signed and
   notarized; Linux: updater-signed packages). Add `-- --msix` on Windows for the Microsoft Store

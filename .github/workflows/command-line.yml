@@ -1,0 +1,147 @@
+name: Command line (Linux)
+
+# The `liatir` command line as a server runs it. One machine builds the Linux packages; a second,
+# clean one installs the .deb with apt, as a person would, and runs `scripts/run-command-line-e2e.mjs`
+# (`npm run test:cli` locally) against it, with no display:
+#   1. removes Xvfb and lets Liatir install it again, at its question and with --install-xvfb;
+#   2. every command and error case, against /usr/bin/liatir;
+#   3. the same against the AppImage, run as the guide says;
+#   4. on request only (the `models` input), `liatir models install`, a 0.8 GB download.
+# The packages are unsigned test builds: they pass between the two machines as an artifact that is
+# deleted when the tests end, and are never published.
+
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: Also install an AI Model and run it (0.8 GB download)
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'src-tauri/src/main.rs'
+      - 'src-tauri/src/bridge/headless.rs'
+      - 'src-tauri/src/helpers/xvfb.rs'
+      - 'frontend/src/lib/headless/**'
+      - 'packages/liatir-core/src/headless.ts'
+      - 'scripts/run-command-line-e2e.mjs'
+      - 'scripts/build-desktop-linux-adhoc.mjs'
+      - '.github/workflows/command-line.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: command-line-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  package:
+    name: Build the Linux packages
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    outputs:
+      artifact-id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      # The Native Tools box takes long to build and changes rarely: it is reused while the files
+      # it is built from are unchanged.
+      - name: Reuse the Native Tools box
+        id: native-tools
+        uses: actions/cache@v4
+        with:
+          path: src-tauri/resources/native-tools/
+          key: native-tools-linux-x86_64-cpu-${{ hashFiles('runtime-boxes/native-tools/**', 'runtime-boxes/scrolls/native-tools/linux-x86_64-cpu/**', 'runtime-boxes/legal/audits/native-tools-*-conda.json', 'tools/native-tools-box-consumer/**', 'scripts/build-native-tools-box.mjs', 'scripts/build-native-tools-wsl-consumer.mjs', '.github/actions/native-tools-box/**', 'package-lock.json') }}
+      - if: steps.native-tools.outputs.cache-hit != 'true'
+        uses: ./.github/actions/native-tools-box
+        with:
+          target-id: linux-x86_64-cpu
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - name: Install the Tauri system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
+            librsvg2-dev libssl-dev libxdo-dev build-essential file libfuse2
+      - run: npm ci --prefix packages/liatir-cli
+      - run: npm ci --prefix packages/liatir-api
+      - name: Build the unsigned packages
+        env:
+          CARGO_BUILD_JOBS: '4'
+        run: npm run desktop-beta:package:linux
+      - name: Hand the packages to the test machine
+        id: upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-linux-packages-for-tests
+          path: |
+            src-tauri/target/release/bundle/deb/*.deb
+            src-tauri/target/release/bundle/appimage/*.AppImage
+          if-no-files-found: error
+          retention-days: 1
+
+  test:
+    name: Test the command line on a clean machine
+    needs: package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      actions: write # to delete the unsigned packages at the end
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      # The suite builds a test Plugin with the `lia` command line.
+      - run: npm ci
+      - run: npm ci --prefix packages/liatir-cli
+      - run: npm run build --prefix packages/liatir-cli
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: unsigned-linux-packages-for-tests
+          path: ${{ runner.temp }}/packages
+      - name: Install the .deb as a person would
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ${{ runner.temp }}/packages/deb/*.deb
+          chmod +x ${{ runner.temp }}/packages/appimage/*.AppImage
+
+      # First, so that the Xvfb the other runs use is the one Liatir installed.
+      - name: Liatir installs Xvfb when it is missing
+        run: npm run test:cli -- --xvfb-install
+        env:
+          LIATIR_CLI_BINARY: /usr/bin/liatir
+      - name: Every command, from the .deb
+        if: ${{ !cancelled() }}
+        run: npm run test:cli
+        env:
+          LIATIR_CLI_BINARY: /usr/bin/liatir
+      - name: Every command, from the AppImage
+        if: ${{ !cancelled() }}
+        run: |
+          appimage=$(ls ${{ runner.temp }}/packages/appimage/*.AppImage)
+          LIATIR_CLI_BINARY="$appimage" npm run test:cli
+      - name: Install an AI Model and run it
+        if: ${{ !cancelled() && inputs.models }}
+        run: npm run test:cli -- --models
+        env:
+          LIATIR_CLI_BINARY: /usr/bin/liatir
+
+      - name: Delete the unsigned packages
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/${{ needs.package.outputs.artifact-id }}"

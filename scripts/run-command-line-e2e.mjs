@@ -14,8 +14,12 @@
  * Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its socket, which no
  * server does. The suite then reruns itself in a private mount namespace with a writable one.
  *
- * `--models` runs `liatir models install` instead, which the default run never does because it downloads:
- * it installs the smallest Linux AI Model, about 0.8 GB, and runs an AI Tool with it.
+ * Two runs do what the default one never does:
+ * - `--models` runs `liatir models install`, which downloads: it installs the smallest Linux AI
+ *   Model, about 0.8 GB, and runs an AI Tool with it.
+ * - `--xvfb-install` removes the system's Xvfb package and lets Liatir install it again, at its
+ *   question and with `--install-xvfb`. It is for a disposable machine where sudo needs no password,
+ *   such as a GitHub runner (`.github/workflows/command-line.yml`), and refuses to start elsewhere.
  *
  *   node scripts/run-command-line-e2e.mjs            (after `npm run test:tauri:prepare`)
  *   node scripts/run-command-line-e2e.mjs --models
@@ -28,14 +32,18 @@ import os from 'node:os';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const BINARY = process.env.LIATIR_CLI_BINARY ?? path.join(ROOT, 'src-tauri', 'target', 'debug', 'liatir');
-const MODELS = process.argv.includes('--models');
+// Resolved now: the commands run from the fixtures folder.
+const BINARY = path.resolve(process.env.LIATIR_CLI_BINARY ?? path.join(ROOT, 'src-tauri', 'target', 'debug', 'liatir'));
+const MODE = ['--models', '--xvfb-install'].find((flag) => process.argv.includes(flag)) ?? 'commands';
 
 if (process.platform !== 'linux') {
   throw new Error('The command line runs on Linux only; this suite needs Linux.');
 }
 if (!fs.existsSync(BINARY)) {
   throw new Error(`No binary at ${BINARY}. Build it with \`npm run test:tauri:prepare\`.`);
+}
+if (MODE === '--xvfb-install' && spawnSync('sudo', ['-n', 'apt-get', '--version'], { stdio: 'ignore' }).status !== 0) {
+  throw new Error('--xvfb-install removes and installs Xvfb with apt-get, and needs sudo without a password.');
 }
 
 if (!x11DirectoryWritable() && !process.env.LIATIR_CLI_E2E_PRIVATE_X11) {
@@ -190,21 +198,28 @@ async function check(name, run) {
   for (const problem of problems) console.log(`      ${problem.split('\n').join('\n      ')}`);
 }
 
-/** The documented status and output, and nothing stray on standard error. */
-function expectOutput(problems, result, { status, stdout = [], stderr = [] }) {
+/**
+ * The documented status and output, and nothing stray on standard error unless another program the
+ * command runs, such as the package manager, may write there.
+ */
+function expectOutput(problems, result, { status, stdout = [], stderr = [], allowStray = false }) {
   if (result.status !== status) problems.push(`status ${result.status ?? result.signal}, expected ${status}\n${result.stderr.trim()}`);
   for (const pattern of stdout) if (!pattern.test(result.stdout)) problems.push(`stdout does not match ${pattern}:\n${result.stdout.trim()}`);
   for (const pattern of stderr) if (!pattern.test(result.stderr)) problems.push(`stderr does not match ${pattern}:\n${result.stderr.trim()}`);
-  const stray = strayErrors(result.stderr);
+  const stray = allowStray ? [] : strayErrors(result.stderr);
   if (stray.length) problems.push(`stray lines on standard error:\n${stray.slice(0, 5).join('\n')}`);
 }
 
 console.log(`Command line, against ${BINARY}`);
 
-for (const testCase of MODELS ? modelCases : cases) {
-  await check(testCase.name, (problems) => expectOutput(problems, liatir(testCase.args, testCase), testCase));
+if (MODE === '--xvfb-install') {
+  await xvfbInstallChecks();
+} else {
+  for (const testCase of MODE === '--models' ? modelCases : cases) {
+    await check(testCase.name, (problems) => expectOutput(problems, liatir(testCase.args, testCase), testCase));
+  }
+  if (MODE === 'commands') await processChecks();
 }
-if (!MODELS) await processChecks();
 
 /** What only a process can show: the lock, a missing Xvfb, a killed Liatir, and many runs in a row. */
 async function processChecks() {
@@ -263,6 +278,50 @@ async function processChecks() {
         break;
       }
     }
+  });
+}
+
+/** Removes the system's Xvfb, then lets Liatir install it: refused at its question, accepted, and with the flag. */
+async function xvfbInstallChecks() {
+  const xvfbInstalled = () => fs.existsSync('/usr/bin/Xvfb');
+  const removeXvfb = () => {
+    const result = spawnSync('sudo', ['-n', 'apt-get', 'remove', '-y', 'xvfb'], { encoding: 'utf8' });
+    if (result.status !== 0 || xvfbInstalled()) throw new Error(`Could not remove Xvfb:\n${result.stderr}`);
+  };
+  /** As a person runs it: on a terminal, which `script` provides, typing `answer` at the question. */
+  const atTerminal = (args, answer) => {
+    const quote = (word) => `'${word.replaceAll("'", "'\\''")}'`;
+    const result = spawnSync('script', ['--quiet', '--return', '--command', [BINARY, ...args].map(quote).join(' '), '/dev/null'], {
+      cwd: data, env: cronEnvironment, input: `${answer}\n`, encoding: 'utf8', timeout: 600_000,
+    });
+    return { status: result.status, signal: result.signal, stdout: result.stdout, stderr: result.stderr };
+  };
+
+  await check('answering "n" at the question installs nothing and says how to', (problems) => {
+    removeXvfb();
+    expectOutput(problems, atTerminal(['list', '--workspace', 'Demo'], 'n'), {
+      status: 3,
+      stdout: [/Install Xvfb\? \[Y\/n\]/, /Xvfb is needed to run Liatir without a display\. Install it with `sudo apt-get install -y xvfb`\./],
+    });
+    if (xvfbInstalled()) problems.push('Xvfb was installed after the answer "n"');
+  });
+
+  await check('pressing Enter at the question installs Xvfb, and the command goes on', (problems) => {
+    expectOutput(problems, atTerminal(['list', '--workspace', 'Demo'], ''), {
+      status: 0,
+      stdout: [/Install Xvfb\? \[Y\/n\]/, /Created the workspace "Demo"\./],
+    });
+    if (!xvfbInstalled()) problems.push('Xvfb is not installed');
+  });
+
+  await check('--install-xvfb installs it without asking, as cron runs it', (problems) => {
+    removeXvfb();
+    expectOutput(problems, liatir(['list', '--install-xvfb'], { timeoutMs: 600_000 }), {
+      status: 0,
+      stdout: [/Workspace: Demo/],
+      allowStray: true,
+    });
+    if (!xvfbInstalled()) problems.push('Xvfb is not installed');
   });
 }
 
