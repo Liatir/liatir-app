@@ -249,15 +249,16 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   machine has no display. See the [decision](../decisions/headless-cli-linux-only.md)
   and the public guide in `docs/command-line/`. `npm run test:cli` checks every
   command and error case on Linux as cron runs it (see `truth/testing/overview.md`);
-  it passed 26 of 26 in WSL2 on 2026-12-05, Plugin import and run included. Trying
+  it passed 27 of 27 in WSL2 on 2026-12-05, Plugin import and run included. Its
+  opt-in `--models` run installs MHCflurry (0.8 GB, 45 s) with `models install`
+  and runs MHC-I Epitope Prediction with it from the terminal. Trying
   the commands by hand found five faults, all fixed: Tauri's `exit` always ends
   with status 0; Xvfb's `-terminate` let WSL2 end the display before the first
   command after boot connected, and let cron's session bus keep every Xvfb alive
   (the kernel now stops Xvfb with Liatir); Mesa's warnings filled the terminal; a
   missing `.lia` file was not a usage error. Not yet tried: a server outside WSL2,
-  `models install` (gigabytes of download), and the `Install Xvfb? [Y/n]`
-  question with a person at the terminal. Tool runtimes such as OpenMM still
-  install only from the app.
+  and the `Install Xvfb? [Y/n]` question with a person at the terminal. Tool
+  runtimes such as OpenMM still install only from the app.
 
 ## Website sharing
 

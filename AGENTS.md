@@ -104,7 +104,7 @@ For every run or process, verify:
 
 ## Layout
 
-- `src-tauri/` — the Rust/Tauri app. `src/bridge/*.rs` is one file per native capability (`jobs`, `files`, `deps`, `ai_runtime`, `lia_plugins`, …) and is the main IPC surface; `src/helpers/` holds shared Rust logic. `tauri.conf.json`, `capabilities/` and `permissions/` are generated from `conf-templates/` by the `*conf` scripts.
+- `src-tauri/` — the Rust/Tauri app. `src/bridge/*.rs` is one file per native capability (`jobs`, `files`, `deps`, `ai_runtime`, `lia_plugins`, …) and is the main IPC surface; `src/helpers/` holds shared Rust logic. `tauri.conf.json`, `Cargo.toml`, `capabilities/` and `permissions/` are generated from `conf-templates/` by the `*conf` scripts: a new Rust dependency goes in `conf-templates/Cargo.template.toml`, and `tests/unit/conf-template-drift.test.ts` fails if the two differ.
 - `packages/` — `liatir-core` (shared contracts: `runtime-box.ts`, `ai-catalog.ts`, `native-tools.ts`, `quenta.ts`), plus `liatir-api`, `liatir-cli`, `liatir-output-parser`. These are published npm packages.
 - `frontend/` — SvelteKit UI. `src/lib/` holds components, `stores/`, `pipeline/`, `ai/`, `tools/`, `quenta/`, `viewers/`.
 - `src-ts/` — the TypeScript side of the bridge and the plugin-facing runtime (`core/`, `liatir/`, `modules/`).
@@ -140,6 +140,8 @@ These are the current commands. If one no longer exists, read the `scripts` sect
 - `npm run test:ui` — end-to-end against a real compiled binary. `npm run test:ui:visual` for visual snapshots.
 - `npm run test:cli` — the `liatir` command line (`docs/command-line/`) end to end, on Linux, against the
   binary `test:tauri:prepare` builds. Run it after any change to `liatir run` or the commands beside it.
+  `npm run test:cli -- --models` also downloads and installs a real AI Model (0.8 GB); run it only
+  after a change to `liatir models install` or to how AI Models install.
 - `npm run lint:ts`, plus `cargo clippy` / `cargo test` inside `src-tauri/` for Rust work.
 - `npm run desktop-release:build` — the signed release build for this host (macOS: signed and
   notarized; Linux: updater-signed packages). Add `-- --msix` on Windows for the Microsoft Store

@@ -33,7 +33,7 @@ export const testProfiles = {
     'command-line-e2e',
   ],
   visual: ['tauri-prepare', 'visual-e2e'],
-  'heavy-ai': ['tauri-prepare', 'heavy-ai-e2e'],
+  'heavy-ai': ['tauri-prepare', 'heavy-ai-e2e', 'command-line-models-e2e'],
   all: [
     'unit',
     'signer-policy',
@@ -54,6 +54,7 @@ export const testProfiles = {
     'command-line-e2e',
     'visual-e2e',
     'heavy-ai-e2e',
+    'command-line-models-e2e',
   ],
 };
 
@@ -252,5 +253,17 @@ export const testSuites = [
     requiredEnv: ['LIATIR_RUN_HEAVY_AI'],
     e2eReport: true,
     description: 'Opt-in AI Model catalog/install checks that may download large runtimes or model files.',
+  },
+  {
+    id: 'command-line-models-e2e',
+    label: 'Command line AI Model install (Linux)',
+    layer: 'heavy-ai',
+    command: 'node',
+    args: ['scripts/run-command-line-e2e.mjs', '--models'],
+    timeoutMs: 3_600_000,
+    heavy: true,
+    requiredEnv: ['LIATIR_RUN_HEAVY_AI', 'LIATIR_HEAVY_AI_INSTALL'],
+    platforms: ['linux'],
+    description: 'Installs the smallest Linux AI Model with liatir models install, about 0.8 GB, and runs its AI Tool.',
   },
 ];

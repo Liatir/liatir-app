@@ -195,6 +195,13 @@ status and output the guide documents, that standard error holds only Liatir's
 own lines, and that no Xvfb or D-Bus daemon outlives it; it also kills a running
 command and expects its Xvfb gone, and runs FastQC twenty times in a row.
 
+`liatir models install` downloads, so the default run never calls it. Suite
+`command-line-models-e2e` (`npm run test:cli -- --models`, in the `heavy-ai`
+profile, gated by `LIATIR_RUN_HEAVY_AI=1` and `LIATIR_HEAVY_AI_INSTALL=1`)
+installs MHCflurry Class I Presentation, the smallest AI Model with a Linux box
+(about 0.8 GB, under a minute on a fast line), checks `list` and a second
+install, and runs MHC-I Epitope Prediction with it on a short protein.
+
 Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its
 socket, which no server does; the suite then reruns itself in a private mount
 namespace with a writable one. One case it cannot reach: the first command right

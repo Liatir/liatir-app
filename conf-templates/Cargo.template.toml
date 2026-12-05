@@ -21,6 +21,7 @@ windows = { version = "0.58.0", features = [
 
 [target.'cfg(target_os = "linux")'.dependencies]
 image = "0.25.9"
+libc = "0.2"
 
 [dependencies]
 tauri = { version = "2.11.1", features = ["rustls-tls", "tray-icon"] }

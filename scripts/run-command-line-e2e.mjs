@@ -14,7 +14,11 @@
  * Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its socket, which no
  * server does. The suite then reruns itself in a private mount namespace with a writable one.
  *
+ * `--models` runs `liatir models install` instead, which the default run never does because it downloads:
+ * it installs the smallest Linux AI Model, about 0.8 GB, and runs an AI Tool with it.
+ *
  *   node scripts/run-command-line-e2e.mjs            (after `npm run test:tauri:prepare`)
+ *   node scripts/run-command-line-e2e.mjs --models
  *   LIATIR_CLI_BINARY=/usr/bin/liatir node scripts/run-command-line-e2e.mjs
  */
 
@@ -25,6 +29,7 @@ import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const BINARY = process.env.LIATIR_CLI_BINARY ?? path.join(ROOT, 'src-tauri', 'target', 'debug', 'liatir');
+const MODELS = process.argv.includes('--models');
 
 if (process.platform !== 'linux') {
   throw new Error('The command line runs on Linux only; this suite needs Linux.');
@@ -70,6 +75,7 @@ fs.writeFileSync(path.join(data, 'qc.json'), JSON.stringify({
   nodes: [{ id: 'n1', type: 'tool', position: { x: 0, y: 0 }, data: { stepId: 'fastqc', inputs: {} } }],
   edges: [],
 }));
+fs.writeFileSync(path.join(data, 'protein.fasta'), '>kras-fragment\nMTEYKLVVVGAGGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEY\n');
 const plugin = buildPlugin();
 
 /** The Node Plugin the pipeline settlement tests use, built the way `lia build` builds any. */
@@ -85,8 +91,8 @@ function buildPlugin() {
 /** As cron runs it: no display, no session bus, nothing but a PATH and a HOME. */
 const cronEnvironment = { PATH: process.env.PATH, HOME: home };
 
-function liatir(args, { cwd = data, env = cronEnvironment } = {}) {
-  const result = spawnSync(BINARY, args, { cwd, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], timeout: 300_000 });
+function liatir(args, { cwd = data, env = cronEnvironment, timeoutMs = 300_000 } = {}) {
+  const result = spawnSync(BINARY, args, { cwd, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], timeout: timeoutMs });
   return { status: result.status, signal: result.signal, stdout: result.stdout, stderr: result.stderr };
 }
 
@@ -150,6 +156,22 @@ const cases = [
   { name: 'a missing required input is a usage error', args: ['run', 'Pipeline Settlement Plugin'], status: 2, stderr: [/Missing required pipeline input/] },
   { name: 'a missing Plugin file is a usage error', args: ['plugins', 'import', 'missing.lia'], status: 2, stderr: [/File not found: .*\/missing\.lia/] },
   { name: 'a file that is not a Plugin fails', args: ['plugins', 'import', 'fake.lia'], status: 1, stderr: [/Not a valid \.lia plugin/] },
+  { name: 'an unknown AI Model is a usage error', args: ['models', 'install', 'no-such-model'], status: 2, stderr: [/Nothing is named "no-such-model"\./] },
+];
+
+/** The smallest AI Model with a Linux box: installed, then used, as a server would. */
+const MODEL = 'openvax-mhcflurry-class1-presentation';
+const modelCases = [
+  { name: 'list shows the AI Model, not installed', args: ['list', '--workspace', 'Demo'], status: 0, stdout: [/ MHCflurry Class I Presentation$/m] },
+  { name: 'models install downloads and installs it', args: ['models', 'install', MODEL], timeoutMs: 1_800_000, status: 0, stdout: [/Installing MHCflurry Class I Presentation\./, /\d+% of [\d.]+ GB/, /Installed MHCflurry Class I Presentation\./] },
+  { name: 'list marks it installed', args: ['list'], status: 0, stdout: [/MHCflurry Class I Presentation \(installed\)/] },
+  { name: 'installing it again does nothing', args: ['models', 'install', MODEL], status: 0, stdout: [/MHCflurry Class I Presentation is already installed\./] },
+  {
+    name: 'run uses it through its AI Tool',
+    args: ['run', 'ai-mhc-class-i-epitope-prediction', '--input', `modelId=${MODEL}`, '--input', 'inputFile=protein.fasta', '--input', 'alleles=HLA-A*02:01', '--input', 'topCount=5'],
+    status: 0,
+    stdout: [/MHC-I Epitope Prediction: done/, /Top peptide candidates: \/.*\.fasta/, runId],
+  },
 ];
 
 const results = [];
@@ -179,66 +201,70 @@ function expectOutput(problems, result, { status, stdout = [], stderr = [] }) {
 
 console.log(`Command line, against ${BINARY}`);
 
-for (const testCase of cases) {
+for (const testCase of MODELS ? modelCases : cases) {
   await check(testCase.name, (problems) => expectOutput(problems, liatir(testCase.args, testCase), testCase));
 }
+if (!MODELS) await processChecks();
 
-await check('another Liatir using the data stops the command with status 3', async (problems) => {
-  const lock = path.join(home, '.local', 'share', 'app.liatir.app', 'liatir.lock');
-  // `flock` holds the lock exactly as the app does, for as long as its `sleep` runs.
-  const holder = spawn('flock', ['--nonblock', lock, 'sleep', '4'], { stdio: 'ignore' });
-  await new Promise((resolve) => setTimeout(resolve, 500));
-  expectOutput(problems, liatir(['list']), { status: 3, stderr: [/Liatir is already open on this computer/] });
-  await new Promise((resolve) => holder.on('exit', resolve));
-});
-
-await check('without Xvfb and without a terminal, it says how to install it', async (problems) => {
-  // A PATH with every system program but Xvfb.
-  const bin = path.join(work, 'bin-without-xvfb');
-  fs.mkdirSync(bin);
-  for (const dir of ['/usr/local/bin', '/usr/bin', '/bin', '/usr/sbin', '/sbin'].filter((d) => fs.existsSync(d))) {
-    for (const name of fs.readdirSync(dir)) {
-      if (name !== 'Xvfb' && !fs.existsSync(path.join(bin, name))) fs.symlinkSync(path.join(dir, name), path.join(bin, name));
-    }
-  }
-  expectOutput(problems, liatir(['list'], { env: { ...cronEnvironment, PATH: bin } }), {
-    status: 3,
-    stderr: [/Xvfb is not installed/, /Run the command again with --install-xvfb/],
+/** What only a process can show: the lock, a missing Xvfb, a killed Liatir, and many runs in a row. */
+async function processChecks() {
+  await check('another Liatir using the data stops the command with status 3', async (problems) => {
+    const lock = path.join(home, '.local', 'share', 'app.liatir.app', 'liatir.lock');
+    // `flock` holds the lock exactly as the app does, for as long as its `sleep` runs.
+    const holder = spawn('flock', ['--nonblock', lock, 'sleep', '4'], { stdio: 'ignore' });
+    await new Promise((resolve) => setTimeout(resolve, 500));
+    expectOutput(problems, liatir(['list']), { status: 3, stderr: [/Liatir is already open on this computer/] });
+    await new Promise((resolve) => holder.on('exit', resolve));
   });
-});
 
-await check('Xvfb ends with Liatir, even when Liatir is killed', async (problems) => {
-  const child = spawn(BINARY, ['run', 'Pipeline Settlement Plugin', '--input', 'value=x', '--input', 'delayMs=30000'], {
-    cwd: data, env: cronEnvironment, stdio: 'ignore',
-  });
-  let xvfb = null;
-  for (let attempt = 0; attempt < 100 && !xvfb; attempt += 1) {
-    await new Promise((resolve) => setTimeout(resolve, 100));
-    xvfb = helperProcesses().find((helper) => {
-      try {
-        return /Xvfb/.test(helper) && fs.readFileSync(`/proc/${helper.split(' ')[0]}/stat`, 'utf8').split(') ')[1].split(' ')[1] === String(child.pid);
-      } catch {
-        return false;
+  await check('without Xvfb and without a terminal, it says how to install it', async (problems) => {
+    // A PATH with every system program but Xvfb.
+    const bin = path.join(work, 'bin-without-xvfb');
+    fs.mkdirSync(bin);
+    for (const dir of ['/usr/local/bin', '/usr/bin', '/bin', '/usr/sbin', '/sbin'].filter((d) => fs.existsSync(d))) {
+      for (const name of fs.readdirSync(dir)) {
+        if (name !== 'Xvfb' && !fs.existsSync(path.join(bin, name))) fs.symlinkSync(path.join(dir, name), path.join(bin, name));
       }
-    });
-  }
-  if (!xvfb) problems.push('Liatir never started Xvfb');
-  child.kill('SIGKILL');
-  await new Promise((resolve) => child.on('exit', resolve));
-});
-
-await check('twenty runs in a row: none fails, none is noisy', async (problems) => {
-  for (let run = 1; run <= 20; run += 1) {
-    const env = run % 2 ? cronEnvironment : { ...withoutDisplay(process.env), HOME: home };
-    const result = liatir(['run', 'fastqc', '--input', 'input=sample.fastq'], { env });
-    const before = problems.length;
-    expectOutput(problems, result, { status: 0, stdout: [runId] });
-    if (problems.length > before) {
-      problems.splice(before, 0, `run ${run}${run % 2 ? '' : ' (with the caller\'s environment)'}:`);
-      break;
     }
-  }
-});
+    expectOutput(problems, liatir(['list'], { env: { ...cronEnvironment, PATH: bin } }), {
+      status: 3,
+      stderr: [/Xvfb is not installed/, /Run the command again with --install-xvfb/],
+    });
+  });
+
+  await check('Xvfb ends with Liatir, even when Liatir is killed', async (problems) => {
+    const child = spawn(BINARY, ['run', 'Pipeline Settlement Plugin', '--input', 'value=x', '--input', 'delayMs=30000'], {
+      cwd: data, env: cronEnvironment, stdio: 'ignore',
+    });
+    let xvfb = null;
+    for (let attempt = 0; attempt < 100 && !xvfb; attempt += 1) {
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      xvfb = helperProcesses().find((helper) => {
+        try {
+          return /Xvfb/.test(helper) && fs.readFileSync(`/proc/${helper.split(' ')[0]}/stat`, 'utf8').split(') ')[1].split(' ')[1] === String(child.pid);
+        } catch {
+          return false;
+        }
+      });
+    }
+    if (!xvfb) problems.push('Liatir never started Xvfb');
+    child.kill('SIGKILL');
+    await new Promise((resolve) => child.on('exit', resolve));
+  });
+
+  await check('twenty runs in a row: none fails, none is noisy', async (problems) => {
+    for (let run = 1; run <= 20; run += 1) {
+      const env = run % 2 ? cronEnvironment : { ...withoutDisplay(process.env), HOME: home };
+      const result = liatir(['run', 'fastqc', '--input', 'input=sample.fastq'], { env });
+      const before = problems.length;
+      expectOutput(problems, result, { status: 0, stdout: [runId] });
+      if (problems.length > before) {
+        problems.splice(before, 0, `run ${run}${run % 2 ? '' : ' (with the caller\'s environment)'}:`);
+        break;
+      }
+    }
+  });
+}
 
 function withoutDisplay(env) {
   const { DISPLAY: _display, WAYLAND_DISPLAY: _wayland, ...rest } = env;
