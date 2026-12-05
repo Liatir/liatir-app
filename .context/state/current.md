@@ -256,9 +256,16 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   with status 0; Xvfb's `-terminate` let WSL2 end the display before the first
   command after boot connected, and let cron's session bus keep every Xvfb alive
   (the kernel now stops Xvfb with Liatir); Mesa's warnings filled the terminal; a
-  missing `.lia` file was not a usage error. Not yet tried: a server outside WSL2,
-  and the `Install Xvfb? [Y/n]` question with a person at the terminal. Tool
-  runtimes such as OpenMM still install only from the app.
+  missing `.lia` file was not a usage error. The `Command line (Linux)` workflow
+  runs the suite on a clean Ubuntu runner against the packages:
+  [run 47518514797](https://github.com/Liatir/liatir-app/actions/runs/47518514797)
+  passed Xvfb's installation by Liatir (refused, Enter, `--install-xvfb`; 3 of 3),
+  the `.deb` (27 of 27) and the AppImage (27 of 27). Its first run found a sixth
+  fault, fixed in `1fa4e1e8`: from the AppImage, relative paths resolved inside
+  its mount, so the guide's own example failed. Tool runtimes such as OpenMM still
+  install only from the app. The [package archive](../decisions/linux-package-archive.md)
+  for `apt`/`dnf`/`zypper install liatir` is implemented; it waits for its
+  signing key and the next release.
 
 ## Website sharing
 

@@ -1,14 +1,17 @@
 name: Command line (Linux)
 
-# The `liatir` command line as a server runs it. One machine builds the Linux packages; a second,
-# clean one installs the .deb with apt, as a person would, and runs `scripts/run-command-line-e2e.mjs`
-# (`npm run test:cli` locally) against it, with no display:
-#   1. removes Xvfb and lets Liatir install it again, at its question and with --install-xvfb;
-#   2. every command and error case, against /usr/bin/liatir;
-#   3. the same against the AppImage, run as the guide says;
-#   4. on request only (the `models` input), `liatir models install`, a 0.8 GB download.
-# The packages are unsigned test builds: they pass between the two machines as an artifact that is
-# deleted when the tests end, and are never published.
+# The `liatir` command line as a server gets and runs it. One machine builds the Linux packages and,
+# from them, the package archive (`scripts/linux-package-archive.mjs`), signed with a key made for
+# this run. Other, clean machines install Liatir from that archive exactly as the install guide says,
+# with the archive served on localhost in place of updates.liatir.com:
+# - Ubuntu: `apt install liatir`, then `scripts/run-command-line-e2e.mjs` (`npm run test:cli`
+#   locally) with no display: Xvfb removed and installed again by Liatir, every command and error
+#   case against /usr/bin/liatir and against the AppImage, and, when the `models` input is set, an
+#   AI Model install (0.8 GB);
+# - Fedora and openSUSE, in containers: `dnf install liatir` and `zypper install liatir`, then a
+#   command that makes Liatir install Xvfb with that package manager and start.
+# The packages are unsigned test builds: they pass between machines as an artifact that is deleted
+# when the tests end, and are never published.
 
 on:
   workflow_dispatch:
@@ -22,11 +25,14 @@ on:
     paths:
       - 'src-tauri/src/main.rs'
       - 'src-tauri/src/bridge/headless.rs'
+      - 'src-tauri/src/bridge/open_files.rs'
       - 'src-tauri/src/helpers/xvfb.rs'
       - 'frontend/src/lib/headless/**'
       - 'packages/liatir-core/src/headless.ts'
+      - 'conf-templates/tauri.conf.template.prod.json'
       - 'scripts/run-command-line-e2e.mjs'
       - 'scripts/build-desktop-linux-adhoc.mjs'
+      - 'scripts/linux-package-archive.mjs'
       - '.github/workflows/command-line.yml'
 
 permissions:
@@ -36,9 +42,12 @@ concurrency:
   group: command-line-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  ARCHIVE_URL: http://localhost:8000
+
 jobs:
   package:
-    name: Build the Linux packages
+    name: Build the packages and their archive
     runs-on: ubuntu-22.04
     timeout-minutes: 90
     outputs:
@@ -68,36 +77,41 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: src-tauri
-      - name: Install the Tauri system libraries
+      - name: Install the Tauri system libraries and the archive tools
         run: |
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
-            librsvg2-dev libssl-dev libxdo-dev build-essential file libfuse2
+            librsvg2-dev libssl-dev libxdo-dev build-essential file libfuse2 apt-utils createrepo-c rpm
       - run: npm ci --prefix packages/liatir-cli
       - run: npm ci --prefix packages/liatir-api
       - name: Build the unsigned packages
         env:
           CARGO_BUILD_JOBS: '4'
         run: npm run desktop-beta:package:linux
-      - name: Hand the packages to the test machine
+      - name: Build the package archive, signed with a key made for this run
+        run: |
+          export GNUPGHOME=$(mktemp -d)
+          gpg --batch --passphrase '' --quick-gen-key 'Liatir test archive' rsa4096 sign never
+          LINUX_ARCHIVE_SIGNING_KEY="$(gpg --batch --armor --export-secret-keys)" \
+            node scripts/linux-package-archive.mjs --base-url "$ARCHIVE_URL" --out "$RUNNER_TEMP/handoff/archive" \
+              --deb src-tauri/target/release/bundle/deb/*.deb --rpm src-tauri/target/release/bundle/rpm/*.rpm
+          rm -rf "$GNUPGHOME"
+          mkdir "$RUNNER_TEMP/handoff/appimage"
+          cp src-tauri/target/release/bundle/appimage/*.AppImage "$RUNNER_TEMP/handoff/appimage/"
+      - name: Hand the archive and the AppImage to the test machines
         id: upload
         uses: actions/upload-artifact@v4
         with:
           name: unsigned-linux-packages-for-tests
-          path: |
-            src-tauri/target/release/bundle/deb/*.deb
-            src-tauri/target/release/bundle/appimage/*.AppImage
+          path: ${{ runner.temp }}/handoff/
           if-no-files-found: error
           retention-days: 1
 
-  test:
-    name: Test the command line on a clean machine
+  ubuntu:
+    name: Ubuntu, from apt
     needs: package
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    permissions:
-      contents: read
-      actions: write # to delete the unsigned packages at the end
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -112,19 +126,23 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: unsigned-linux-packages-for-tests
-          path: ${{ runner.temp }}/packages
-      - name: Install the .deb as a person would
+          path: ${{ runner.temp }}/handoff
+      - name: Serve the archive
         run: |
+          nohup python3 -m http.server 8000 --directory "$RUNNER_TEMP/handoff/archive" > /dev/null 2>&1 &
+          chmod +x "$RUNNER_TEMP"/handoff/appimage/*.AppImage
+      - name: Install Liatir as the guide says
+        run: |
+          sudo wget -O /etc/apt/sources.list.d/liatir.sources "$ARCHIVE_URL/apt/liatir.sources"
           sudo apt-get update
-          sudo apt-get install -y ${{ runner.temp }}/packages/deb/*.deb
-          chmod +x ${{ runner.temp }}/packages/appimage/*.AppImage
+          sudo apt-get install -y liatir
 
       # First, so that the Xvfb the other runs use is the one Liatir installed.
       - name: Liatir installs Xvfb when it is missing
         run: npm run test:cli -- --xvfb-install
         env:
           LIATIR_CLI_BINARY: /usr/bin/liatir
-      - name: Every command, from the .deb
+      - name: Every command, from apt
         if: ${{ !cancelled() }}
         run: npm run test:cli
         env:
@@ -132,7 +150,7 @@ jobs:
       - name: Every command, from the AppImage
         if: ${{ !cancelled() }}
         run: |
-          appimage=$(ls ${{ runner.temp }}/packages/appimage/*.AppImage)
+          appimage=$(ls "$RUNNER_TEMP"/handoff/appimage/*.AppImage)
           LIATIR_CLI_BINARY="$appimage" npm run test:cli
       - name: Install an AI Model and run it
         if: ${{ !cancelled() && inputs.models }}
@@ -140,8 +158,49 @@ jobs:
         env:
           LIATIR_CLI_BINARY: /usr/bin/liatir
 
-      - name: Delete the unsigned packages
-        if: always()
-        env:
+  other-distributions:
+    name: ${{ matrix.name }}
+    needs: package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Fedora, from dnf
+            image: fedora:latest
+            install: |
+              curl -fsSLo /etc/yum.repos.d/liatir.repo "$ARCHIVE_URL/rpm/liatir.repo"
+              dnf install -y liatir
+          - name: openSUSE, from zypper
+            image: opensuse/tumbleweed:latest
+            install: |
+              zypper --non-interactive --gpg-auto-import-keys addrepo "$ARCHIVE_URL/rpm/liatir.repo"
+              zypper --non-interactive --gpg-auto-import-keys install liatir
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: unsigned-linux-packages-for-tests
+          path: ${{ runner.temp }}/handoff
+      - name: Serve the archive
+        run: nohup python3 -m http.server 8000 --directory "$RUNNER_TEMP/handoff/archive" > /dev/null 2>&1 &
+      # As root, as in a container: Liatir installs Xvfb with the distribution's own package manager.
+      - name: Install Liatir as the guide says, then run a command
+        run: |
+          docker run --rm --network host -e ARCHIVE_URL "${{ matrix.image }}" bash -euxc '
+            ${{ matrix.install }}
+            liatir --help
+            liatir list --workspace Demo --install-xvfb
+          '
+
+  cleanup:
+    name: Delete the unsigned packages
+    needs: [package, ubuntu, other-distributions]
+    if: ${{ always() && needs.package.result == 'success' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write
+    steps:
+      - env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/${{ needs.package.outputs.artifact-id }}"

@@ -12,6 +12,9 @@ name: Desktop release build
 #   secrets   APPLE_CERTIFICATE (the .p12, base64), APPLE_CERTIFICATE_PASSWORD,
 #             APPLE_ID, APPLE_PASSWORD (an app-specific password)
 #   variables APPLE_SIGNING_IDENTITY (the certificate's SHA-1), APPLE_TEAM_ID
+# Linux also needs the key that signs the apt and rpm package archive
+# (.context/decisions/linux-package-archive.md):
+#   secret    LINUX_ARCHIVE_SIGNING_KEY (an armored OpenPGP secret key without a passphrase)
 # The Store package needs the identity reserved in Partner Center (not secret):
 #   variables MSIX_IDENTITY_NAME, MSIX_IDENTITY_PUBLISHER, MSIX_PUBLISHER_DISPLAY_NAME
 # The script refuses to start when its inputs are incomplete.
@@ -85,11 +88,11 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: src-tauri
-      - name: Install the Tauri system libraries
+      - name: Install the Tauri system libraries and the archive tools
         run: |
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
-            librsvg2-dev libssl-dev libxdo-dev build-essential file libfuse2
+            librsvg2-dev libssl-dev libxdo-dev build-essential file libfuse2 apt-utils createrepo-c rpm
       - run: npm ci
       - run: npm ci --prefix packages/liatir-cli
       - run: npm ci --prefix packages/liatir-api
@@ -106,6 +109,20 @@ jobs:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         run: node scripts/build-desktop-release.mjs
+      # Before the packages are uploaded: it signs the .rpm in place, so the download and the
+      # archive serve the same file.
+      - name: Sign the .rpm and build the package archive
+        env:
+          LINUX_ARCHIVE_SIGNING_KEY: ${{ secrets.LINUX_ARCHIVE_SIGNING_KEY }}
+        run: |
+          node scripts/linux-package-archive.mjs --out "$RUNNER_TEMP/linux-archive" \
+            --deb src-tauri/target/release/bundle/deb/*.deb --rpm src-tauri/target/release/bundle/rpm/*.rpm
+      - uses: actions/upload-artifact@v4
+        with:
+          name: liatir-${{ needs.version.outputs.app_version }}-linux-archive
+          path: ${{ runner.temp }}/linux-archive/
+          if-no-files-found: error
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: liatir-${{ needs.version.outputs.app_version }}-linux

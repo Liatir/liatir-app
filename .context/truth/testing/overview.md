@@ -202,17 +202,22 @@ installs MHCflurry Class I Presentation, the smallest AI Model with a Linux box
 (about 0.8 GB, under a minute on a fast line), checks `list` and a second
 install, and runs MHC-I Epitope Prediction with it on a short protein.
 
-`.github/workflows/command-line.yml` runs the suite where no local machine can:
-on a clean Ubuntu runner, a real server with no display, against the .deb
-installed with apt and against the AppImage, both built unsigned on a second
-runner. It first runs `--xvfb-install`, which removes the Xvfb package and lets
-Liatir install it at its question (answered through `script`, which gives the
-command a terminal) and with `--install-xvfb`; that mode refuses to start unless
-sudo needs no password. The `models` input adds `--models`. It runs by hand and
-on pushes to `main` that touch the command line: an exception to the weekly CI
-batch, which exists to spare macOS runners, while this workflow uses only Linux
-runners, free for this public repository. The packages pass between the two
-runners as an artifact deleted when the tests end.
+`.github/workflows/command-line.yml` runs the suite where no local machine can.
+One runner builds the unsigned packages and, from them, the
+[package archive](../../decisions/linux-package-archive.md) signed with a key
+made for the run. A clean Ubuntu runner, a real server with no display, serves it
+on localhost and installs Liatir as the install guide says (`apt install liatir`),
+then runs `--xvfb-install`, which removes the Xvfb package and lets Liatir install
+it at its question (answered through `script`, which gives the command a terminal)
+and with `--install-xvfb` (that mode refuses to start unless sudo needs no
+password), then the whole suite against `/usr/bin/liatir` and against the
+AppImage. Fedora and openSUSE containers install with `dnf install liatir` and
+`zypper install liatir` and make Liatir install Xvfb with their package manager.
+The `models` input adds `--models`. It runs by hand and on pushes to `main` that
+touch the command line or the packaging: an exception to the weekly CI batch,
+which exists to spare macOS runners, while this workflow uses only Linux runners,
+free for this public repository. The packages pass between runners as an
+artifact deleted when the tests end.
 
 Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its
 socket, which no server does; the suite then reruns itself in a private mount
