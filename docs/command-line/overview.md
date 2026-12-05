@@ -1,15 +1,29 @@
 # Terminal and servers
 
-On Linux, the `liatir` command line runs Liatir's tools and pipelines from a
-terminal, with no window. It is for a server you reach over SSH, a scheduled
-job, or a test in continuous integration: anywhere nobody sits in front of the
-app.
+Liatir can also work without its window, from a **terminal**: the text window
+where you type commands instead of clicking. This way of using it is called the
+**command line**. It works on Linux only; on Windows and macOS, use the app.
+
+It is for the times nobody sits in front of the app:
+
+- **On a server.** A powerful computer, such as your lab's or your institute's,
+  that has no screen and that you reach from your own computer over the network
+  (usually with `ssh`). You type a command there, and the analysis runs on the
+  server's processors and memory.
+- **On a schedule.** A command that starts by itself at set times, for example
+  every night at 2 to check the day's sequencing data.
+- **In automatic tests.** A check that a pipeline still runs, every time its
+  files change.
+
+One command runs a tool or a saved pipeline. This one makes FastQC's quality
+report for a sequencing file:
 
 ```sh
 liatir run fastqc --input input=sample.fastq
 ```
 
-The command line works on Linux only. On Windows and macOS, use the app.
+Nothing is lost by not using the window: everything a command runs is saved in
+your workspace, and you can open it later in the app.
 
 ## What it does
 
