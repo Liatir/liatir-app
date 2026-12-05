@@ -73,11 +73,14 @@ are not a goal; there the desktop app is the product.
 `WAYLAND_DISPLAY` is set, the app starts Xvfb itself and runs inside it, with
 WebKitGTK forced onto software rendering. Without that, the web process dies
 under real load under Xvfb, which has no GPU device; see
-`headlessWebKitEnvironment` in `tests/e2e/support/tauri-process.mjs`. Xvfb runs
-with `-terminate`, so it ends when Liatir does. Where no D-Bus session bus
-exists, as under cron, the app gives GLib an unreachable bus address: otherwise
-GLib starts a bus tied to the display, which kept Xvfb and a `dbus-daemon`
-running after every run (measured in WSL2 on 2026-12-05).
+`headlessWebKitEnvironment` in `tests/e2e/support/tauri-process.mjs`. The
+kernel stops Xvfb when Liatir's main thread ends (`PR_SET_PDEATHSIG`), however
+Liatir ends. Xvfb's own `-terminate` was rejected after it failed in WSL2 on
+2026-12-05: it ends Xvfb when its last client disconnects, so a program that
+connected for a moment first — WSL2 does at boot, on display 0 — ended it before
+Liatir connected, and a client that lingered (GLib's session bus under cron)
+kept it open forever. Where no D-Bus session bus exists, the app also gives GLib
+an unreachable bus address, so no bus is started for nothing.
 
 **When Xvfb is missing, the app offers to install it:** `Install Xvfb? [Y/n]`,
 Enter means yes. It installs through the system package manager, which asks

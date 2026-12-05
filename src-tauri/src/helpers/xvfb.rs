@@ -53,9 +53,9 @@ pub fn ensure_display(install_xvfb: bool) -> Result<(), String> {
             std::env::set_var(name, value);
         }
     }
-    // With no session bus, as under cron, GLib starts one for this display, and the helper that
-    // watches the display keeps Xvfb open after Liatir exits: every run would leave Xvfb and a
-    // dbus-daemon behind. An address that cannot be reached makes GLib start none.
+    // With no session bus, as under cron, GLib starts one for this display on every run, which
+    // outlived the run while Xvfb ran with `-terminate` (see `start`). Nothing a command does talks
+    // to other programs over D-Bus; an address that cannot be reached makes GLib start none.
     if !session_bus_reachable() {
         std::env::set_var("DBUS_SESSION_BUS_ADDRESS", "disabled:");
     }
@@ -150,18 +150,31 @@ fn capitalize(text: &str) -> String {
     chars.next().map(|first| first.to_uppercase().chain(chars).collect()).unwrap_or_default()
 }
 
-/// Starts Xvfb on the first free display and returns its number. `-terminate` ends Xvfb when its
-/// last client, Liatir, disconnects, which the system does for Liatir however it ends; so no Xvfb is
-/// left behind and none needs stopping.
+/// Starts Xvfb on the first free display and returns its number. Xvfb lives exactly as long as
+/// Liatir: the kernel stops it when the thread that started it ends, the main thread, however the
+/// process ends, Ctrl+C and crashes included.
+///
+/// Not `-terminate`, which ends Xvfb when its last client disconnects. Any program that connects
+/// for a moment before Liatir does ends it first: at boot, WSL2 does, on display 0, so the first
+/// command failed to open its display every time. And a client that lingers keeps it open forever.
 fn start(xvfb: &Path) -> Result<u32, String> {
-    let mut child = Command::new(xvfb)
-        .args(["-displayfd", "1", "-screen", "0", "1280x1024x24", "-nolisten", "tcp", "-terminate"])
+    let mut command = Command::new(xvfb);
+    command
+        .args(["-displayfd", "1", "-screen", "0", "1280x1024x24", "-nolisten", "tcp"])
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
         // Xvfb is talkative about fonts and extensions, none of which concerns the command.
-        .stderr(Stdio::null())
-        .spawn()
-        .map_err(|e| format!("Could not start Xvfb: {e}"))?;
+        .stderr(Stdio::null());
+    // SAFETY: `prctl` is async-signal-safe, which is all that may run between fork and exec.
+    #[cfg(target_os = "linux")]
+    unsafe {
+        use std::os::unix::process::CommandExt;
+        command.pre_exec(|| match libc::prctl(libc::PR_SET_PDEATHSIG, libc::SIGTERM) {
+            -1 => Err(std::io::Error::last_os_error()),
+            _ => Ok(()),
+        });
+    }
+    let mut child = command.spawn().map_err(|e| format!("Could not start Xvfb: {e}"))?;
     let stdout = child.stdout.take().ok_or("Xvfb has no output.")?;
     let mut line = String::new();
     let read = BufReader::new(stdout).read_line(&mut line);

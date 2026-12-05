@@ -247,18 +247,17 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   `models install`, `plugins import` and `pipelines import`: Liatir runs a tool
   or a saved pipeline from a terminal, its window hidden, starting Xvfb when the
   machine has no display. See the [decision](../decisions/headless-cli-linux-only.md)
-  and the public guide in `docs/command-line/`. Tried in WSL2 with no display, both
-  as cron runs it (no session bus) and as an SSH session does: every command and
-  error case gave its documented message and exit status, a FastQC run and an
-  imported pipeline each made a Result, and 40 FastQC runs in a row failed none,
-  printed nothing stray and left no Xvfb or `dbus-daemon` behind. The trial found
-  and fixed three faults before the commit: Tauri's `exit` always ends with status
-  0, cron's missing session bus kept every Xvfb alive, and Mesa's warnings filled
-  the terminal. WSLg mounts `/tmp/.X11-unix` read-only, so Xvfb cannot start in
-  WSL2 itself; the trial gave it a private writable one, as a server has. Not yet
-  tried: a server outside WSL2, `models install` (gigabytes of download),
-  `plugins import`, and the `Install Xvfb? [Y/n]` question with a person at the
-  terminal. Tool runtimes such as OpenMM still install only from the app.
+  and the public guide in `docs/command-line/`. `npm run test:cli` checks every
+  command and error case on Linux as cron runs it (see `truth/testing/overview.md`);
+  it passed 26 of 26 in WSL2 on 2026-12-05, Plugin import and run included. Trying
+  the commands by hand found five faults, all fixed: Tauri's `exit` always ends
+  with status 0; Xvfb's `-terminate` let WSL2 end the display before the first
+  command after boot connected, and let cron's session bus keep every Xvfb alive
+  (the kernel now stops Xvfb with Liatir); Mesa's warnings filled the terminal; a
+  missing `.lia` file was not a usage error. Not yet tried: a server outside WSL2,
+  `models install` (gigabytes of download), and the `Install Xvfb? [Y/n]`
+  question with a person at the terminal. Tool runtimes such as OpenMM still
+  install only from the app.
 
 ## Website sharing
 

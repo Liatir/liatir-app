@@ -199,11 +199,7 @@ async function run(command: Extract<LiatirHeadlessCommand, { command: 'run' }>):
   // File inputs become Data of the workspace, as a file the user adds in the app does.
   const supplied: LiatirMcpPipelineInputs = { ...parsed.values };
   for (const [id, path] of parsed.files) {
-    try {
-      await liatir()!.invoke('lia_file_size', { path });
-    } catch {
-      throw new UsageError(`File not found: ${path}`);
-    }
+    await requireFile(path);
     await dataFiles.add(path);
     supplied[id] = { artifactId: dataFiles.files.find((file) => file.path === path)!.id };
   }
@@ -355,7 +351,17 @@ async function installModel(name: string): Promise<LiatirHeadlessExitStatus> {
   return LIATIR_HEADLESS_EXIT.success;
 }
 
+/** A path given on the command line that is not a file is a usage error, found before anything starts. */
+async function requireFile(path: string): Promise<void> {
+  try {
+    await liatir()!.invoke('lia_file_size', { path });
+  } catch {
+    throw new UsageError(`File not found: ${path}`);
+  }
+}
+
 async function importPlugin(path: string): Promise<LiatirHeadlessExitStatus> {
+  await requireFile(path);
   await liaPluginsStore.init();
   const plugin = await liaPluginsStore.importFromPath(path);
   await print(`Imported the Plugin ${plugin.name}.`);
@@ -366,13 +372,9 @@ async function importPipeline(
   command: Extract<LiatirHeadlessCommand, { command: 'pipelines-import' }>,
   path: string,
 ): Promise<LiatirHeadlessExitStatus> {
+  await requireFile(path);
   await openWorkspace(command.workspace);
-  let json: string;
-  try {
-    json = await liatir()!.invoke('lia_read_file_text', { path }) as string;
-  } catch {
-    throw new UsageError(`File not found: ${path}`);
-  }
+  const json = await liatir()!.invoke('lia_read_file_text', { path }) as string;
   const pipeline = pipelineStore.importFromJson(json);
   if (!pipeline) throw new UsageError(`${path} is not a pipeline exported from Liatir.`);
   await pipelineStore.addImported(pipeline);

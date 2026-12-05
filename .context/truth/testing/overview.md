@@ -185,22 +185,22 @@ The dev smoke check uses the same isolation pattern under
 
 ## Command line on Linux
 
-`liatir run` and its sibling commands (`docs/command-line/`) are tried against a
-Linux debug binary with `DISPLAY` and `WAYLAND_DISPLAY` unset and a fresh `HOME`,
-so the app must start its own Xvfb. Under WSL2 that fails for a reason no server
-has: WSLg mounts `/tmp/.X11-unix` read-only, and Xvfb cannot create its socket.
-Give the trial a private writable one, then drop back to the ordinary user:
+`npm run test:cli` (`scripts/run-command-line-e2e.mjs`, suite
+`command-line-e2e` of the `ui` profile, Linux only) runs every command and
+error case of `docs/command-line/` against the debug binary that
+`npm run test:tauri:prepare` builds, or the one `LIATIR_CLI_BINARY` names. Each
+command runs with no display and only `PATH` and an isolated `HOME`, as cron runs
+it, so the app must start its own Xvfb. After each, the suite checks the exit
+status and output the guide documents, that standard error holds only Liatir's
+own lines, and that no Xvfb or D-Bus daemon outlives it; it also kills a running
+command and expects its Xvfb gone, and runs FastQC twenty times in a row.
 
-```bash
-unshare --map-root-user --mount bash -c \
-  'mount -t tmpfs -o mode=1777 tmpfs /tmp/.X11-unix &&
-   exec unshare --user --map-user=1000 --map-group=1000 env -i PATH=/usr/bin:/bin HOME=$HOME bash trial.sh'
-```
-
-`env -i` reproduces cron: no `DBUS_SESSION_BUS_ADDRESS` and no
-`XDG_RUNTIME_DIR`. Run it also without `env -i`, as an SSH session has them.
-After each command, check its exit status, that standard error holds only
-Liatir's own `liatir:` lines, and that no Xvfb or `dbus-daemon` is left running.
+Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its
+socket, which no server does; the suite then reruns itself in a private mount
+namespace with a writable one. One case it cannot reach: the first command right
+after the distribution starts, when WSL2 connects to display 0 for a moment. With
+Xvfb's `-terminate` that ended the display before Liatir connected, every time;
+`wsl --terminate Ubuntu` before a single run reproduces it.
 
 ## Tooling Choice
 

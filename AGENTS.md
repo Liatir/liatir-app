@@ -138,6 +138,8 @@ These are the current commands. If one no longer exists, read the `scripts` sect
 - `npm run test:fast` — unit and contract tests. Use this while working.
 - `npm run test:verify` — **the gate before declaring work done**: unit + SDK type generation + core build + frontend check/build + `src-ts` compile.
 - `npm run test:ui` — end-to-end against a real compiled binary. `npm run test:ui:visual` for visual snapshots.
+- `npm run test:cli` — the `liatir` command line (`docs/command-line/`) end to end, on Linux, against the
+  binary `test:tauri:prepare` builds. Run it after any change to `liatir run` or the commands beside it.
 - `npm run lint:ts`, plus `cargo clippy` / `cargo test` inside `src-tauri/` for Rust work.
 - `npm run desktop-release:build` — the signed release build for this host (macOS: signed and
   notarized; Linux: updater-signed packages). Add `-- --msix` on Windows for the Microsoft Store

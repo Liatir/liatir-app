@@ -3337,6 +3337,7 @@ dependencies = [
  "fs2",
  "getrandom 0.3.4",
  "image",
+ "libc",
  "objc",
  "once_cell",
  "rand 0.8.6",
