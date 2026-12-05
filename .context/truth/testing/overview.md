@@ -217,7 +217,9 @@ The `models` input adds `--models`. It runs by hand and on pushes to `main` that
 touch the command line or the packaging: an exception to the weekly CI batch,
 which exists to spare macOS runners, while this workflow uses only Linux runners,
 free for this public repository. The packages pass between runners as an
-artifact deleted when the tests end.
+artifact deleted when the tests end. Dispatched with `published` after a release,
+it builds nothing and installs the released Liatir from the real archive at
+`updates.liatir.com` in clean Ubuntu, Fedora and openSUSE containers instead.
 
 Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its
 socket, which no server does; the suite then reruns itself in a private mount

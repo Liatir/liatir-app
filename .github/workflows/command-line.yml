@@ -12,12 +12,19 @@ name: Command line (Linux)
 #   command that makes Liatir install Xvfb with that package manager and start.
 # The packages are unsigned test builds: they pass between machines as an artifact that is deleted
 # when the tests end, and are never published.
+#
+# Dispatched with `published`, it builds nothing and instead installs the released Liatir from the
+# real archive at updates.liatir.com on clean Ubuntu, Fedora and openSUSE: the check after a release.
 
 on:
   workflow_dispatch:
     inputs:
       models:
         description: Also install an AI Model and run it (0.8 GB download)
+        type: boolean
+        default: false
+      published:
+        description: Only install the released Liatir from updates.liatir.com
         type: boolean
         default: false
   push:
@@ -48,6 +55,7 @@ env:
 jobs:
   package:
     name: Build the packages and their archive
+    if: ${{ !inputs.published }}
     runs-on: ubuntu-22.04
     timeout-minutes: 90
     outputs:
@@ -191,6 +199,45 @@ jobs:
       - name: Install Liatir as the guide says, then run a command
         run: |
           docker run --rm --network host -e ARCHIVE_URL "${{ matrix.image }}" bash -euxc '
+            ${{ matrix.install }}
+            liatir --help
+            liatir list --workspace Demo --install-xvfb
+          '
+
+  published:
+    name: ${{ matrix.name }}, from updates.liatir.com
+    if: ${{ inputs.published }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Ubuntu
+            image: ubuntu:24.04
+            install: |
+              apt-get update
+              apt-get install -y wget ca-certificates
+              wget -O /etc/apt/sources.list.d/liatir.sources https://updates.liatir.com/apt/liatir.sources
+              apt-get update
+              apt-get install -y liatir
+              dpkg-query -W liatir
+          - name: Fedora
+            image: fedora:latest
+            install: |
+              curl -fsSLo /etc/yum.repos.d/liatir.repo https://updates.liatir.com/rpm/liatir.repo
+              dnf install -y liatir
+              rpm -q liatir
+          - name: openSUSE
+            image: opensuse/tumbleweed:latest
+            install: |
+              zypper --non-interactive --gpg-auto-import-keys addrepo https://updates.liatir.com/rpm/liatir.repo
+              zypper --non-interactive --gpg-auto-import-keys install liatir
+              rpm -q liatir
+    steps:
+      - name: Install Liatir as the guide says, then run a command
+        run: |
+          docker run --rm -e DEBIAN_FRONTEND=noninteractive "${{ matrix.image }}" bash -euxc '
             ${{ matrix.install }}
             liatir --help
             liatir list --workspace Demo --install-xvfb

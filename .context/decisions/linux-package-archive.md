@@ -30,7 +30,8 @@ Decided 2026-12-05 by the owner, for servers that use the [command line](./headl
   [the signing key](#the-signing-key)).
   `scripts/publish-linux-package-archive.mjs --publish` uploads it with `wrangler` after the
   release is public, packages before the indexes that name them, and reads every file back. It
-  refuses an archive built for a test, whose files point at localhost.
+  refuses an archive built for a test, whose files point at localhost. Then `command-line.yml`,
+  dispatched with `published`, installs the release from it on clean Ubuntu, Fedora and openSUSE.
 - **Tested before it exists.** `.github/workflows/command-line.yml` builds the archive from test
   packages with a key made for the run, serves it on localhost, and installs from it exactly as
   above: apt on Ubuntu, then the command-line suite; dnf on Fedora and zypper on openSUSE in
