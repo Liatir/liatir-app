@@ -266,6 +266,11 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   install only from the app. The [package archive](../decisions/linux-package-archive.md)
   for `apt`/`dnf`/`zypper install liatir` is implemented and its signing key is
   in GitHub; it goes live with the next release.
+  [Run 47523260985](https://github.com/Liatir/liatir-app/actions/runs/47523260985)
+  installed from a test copy of it with `apt` on Ubuntu (then the suite, deb and
+  AppImage), `dnf` on Fedora and `zypper` on openSUSE, all passing. On a bare
+  server the AppImage cannot load `libEGL.so.1`; the guide sends servers to the
+  packages.
 
 ## Website sharing
 

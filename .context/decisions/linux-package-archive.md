@@ -34,7 +34,9 @@ Decided 2026-12-05 by the owner, for servers that use the [command line](./headl
 - **Tested before it exists.** `.github/workflows/command-line.yml` builds the archive from test
   packages with a key made for the run, serves it on localhost, and installs from it exactly as
   above: apt on Ubuntu, then the command-line suite; dnf on Fedora and zypper on openSUSE in
-  containers, each then making Liatir install Xvfb with that package manager and start.
+  containers, each then making Liatir install Xvfb with that package manager and start. All three
+  passed on 2026-12-05
+  ([run 47523260985](https://github.com/Liatir/liatir-app/actions/runs/47523260985)).
 
 The package is named `liatir` in both formats: Tauri kebab-cases the product name for the package,
 and keeps "Liatir" only in the file names.
