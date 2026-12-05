@@ -130,6 +130,7 @@ jobs:
       - name: Serve the archive
         run: |
           nohup python3 -m http.server 8000 --directory "$RUNNER_TEMP/handoff/archive" > /dev/null 2>&1 &
+          timeout 30 bash -c 'until curl -fsS -o /dev/null "$ARCHIVE_URL/liatir.asc"; do sleep 0.2; done'
           chmod +x "$RUNNER_TEMP"/handoff/appimage/*.AppImage
       - name: Install Liatir as the guide says
         run: |
@@ -183,7 +184,9 @@ jobs:
           name: unsigned-linux-packages-for-tests
           path: ${{ runner.temp }}/handoff
       - name: Serve the archive
-        run: nohup python3 -m http.server 8000 --directory "$RUNNER_TEMP/handoff/archive" > /dev/null 2>&1 &
+        run: |
+          nohup python3 -m http.server 8000 --directory "$RUNNER_TEMP/handoff/archive" > /dev/null 2>&1 &
+          timeout 30 bash -c 'until curl -fsS -o /dev/null "$ARCHIVE_URL/liatir.asc"; do sleep 0.2; done'
       # As root, as in a container: Liatir installs Xvfb with the distribution's own package manager.
       - name: Install Liatir as the guide says, then run a command
         run: |

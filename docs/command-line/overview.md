@@ -38,6 +38,11 @@ The command comes with Liatir: install it as
   ./Liatir_*.AppImage run fastqc --input input=sample.fastq
   ```
 
+On a server, install the `.deb` or `.rpm` package. It brings the libraries
+Liatir needs with it, while the AppImage takes some of them from the computer:
+on a minimal server it stops with
+`libEGL.so.1: cannot open shared object file`.
+
 ## A display, and Xvfb
 
 Liatir runs its engine inside its own window, even when that window is hidden,

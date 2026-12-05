@@ -27,6 +27,7 @@
  */
 
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
+import { once } from 'node:events';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -227,9 +228,10 @@ async function processChecks() {
     const lock = path.join(home, '.local', 'share', 'app.liatir.app', 'liatir.lock');
     // `flock` holds the lock exactly as the app does, for as long as its `sleep` runs.
     const holder = spawn('flock', ['--nonblock', lock, 'sleep', '4'], { stdio: 'ignore' });
+    const released = once(holder, 'exit');
     await new Promise((resolve) => setTimeout(resolve, 500));
     expectOutput(problems, liatir(['list']), { status: 3, stderr: [/Liatir is already open on this computer/] });
-    await new Promise((resolve) => holder.on('exit', resolve));
+    await released;
   });
 
   await check('without Xvfb and without a terminal, it says how to install it', async (problems) => {
@@ -251,6 +253,8 @@ async function processChecks() {
     const child = spawn(BINARY, ['run', 'Pipeline Settlement Plugin', '--input', 'value=x', '--input', 'delayMs=30000'], {
       cwd: data, env: cronEnvironment, stdio: 'ignore',
     });
+    // Listened for from the start: a Liatir that cannot start exits before anything else is awaited.
+    const exited = once(child, 'exit');
     let xvfb = null;
     for (let attempt = 0; attempt < 100 && !xvfb; attempt += 1) {
       await new Promise((resolve) => setTimeout(resolve, 100));
@@ -264,7 +268,7 @@ async function processChecks() {
     }
     if (!xvfb) problems.push('Liatir never started Xvfb');
     child.kill('SIGKILL');
-    await new Promise((resolve) => child.on('exit', resolve));
+    await exited;
   });
 
   await check('twenty runs in a row: none fails, none is noisy', async (problems) => {
