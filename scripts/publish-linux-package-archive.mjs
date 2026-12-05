@@ -19,10 +19,13 @@
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
 import { DEFAULT_BASE_URL } from './linux-package-archive.mjs';
 
 const BUCKET = 'liatir-updates';
+const WRANGLER_PACKAGE = createRequire(import.meta.url).resolve('wrangler/package.json');
+const WRANGLER = path.join(path.dirname(WRANGLER_PACKAGE), JSON.parse(fs.readFileSync(WRANGLER_PACKAGE, 'utf8')).bin.wrangler);
 // What `wrangler r2 object put` accepts; anything larger needs R2's S3 API.
 const WRANGLER_LIMIT_BYTES = 300 * 1024 * 1024;
 const FOREVER = 'public, max-age=31536000, immutable';
@@ -82,8 +85,10 @@ for (const [file, contentType, cacheControl] of uploads) {
   const local = path.join(archive, file);
   console.log(`${publish ? 'upload' : 'would upload'} ${BUCKET}/${file} (${fs.statSync(local).size} bytes, ${contentType}, ${cacheControl})`);
   if (!publish) continue;
-  const result = spawnSync('npx', ['wrangler', 'r2', 'object', 'put', `${BUCKET}/${file}`, '--remote',
-    '--file', local, '--content-type', contentType, '--cache-control', cacheControl], { stdio: 'inherit', shell: process.platform === 'win32' });
+  // Wrangler's own script under this Node, with no shell between: Windows starts `npx` only through
+  // cmd.exe, which splits `public, max-age=…` and `text/plain; charset=utf-8` into separate words.
+  const result = spawnSync(process.execPath, [WRANGLER, 'r2', 'object', 'put', `${BUCKET}/${file}`, '--remote',
+    '--file', local, '--content-type', contentType, '--cache-control', cacheControl], { stdio: 'inherit' });
   if (result.status !== 0) throw new Error(`Uploading ${file} failed; the archive is now partly updated. Fix the cause and run this again.`);
 }
 

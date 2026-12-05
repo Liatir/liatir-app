@@ -7,6 +7,12 @@ and in the plans under `history/`; the readiness of each product area, with its 
 
 ## Active implementation
 
+**Liatir 1.1.0** — authorized and **published for macOS and Linux on 2026-12-05** (GitHub release
+v1.1.0, the update feed, and the first [Linux package archive](../decisions/linux-package-archive.md)
+for `apt`/`dnf`/`zypper install liatir`); the MSIX is handed to the owner for Partner Center. It
+ships the Linux command line and `.lia` files opened from the operating system. Evidence: the
+[1.1.0 release checkpoint](./roadmap/release-signed-distribution.md#110-release-checkpoint-2026-12-05).
+
 **Liatir 1.0.0 workbench** — authorized 2026-11-11, on `main` since 2026-11-13 and
 **published for macOS and Linux on 2026-11-14** (GitHub release v1.0.0 and the update feed);
 the MSIX is handed to the owner for Partner Center. Evidence: the
@@ -265,7 +271,7 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   its mount, so the guide's own example failed. Tool runtimes such as OpenMM still
   install only from the app. The [package archive](../decisions/linux-package-archive.md)
   for `apt`/`dnf`/`zypper install liatir` is implemented and its signing key is
-  in GitHub; it goes live with the next release.
+  in GitHub; it was first published with 1.1.0 on 2026-12-05.
   [Run 47523260985](https://github.com/Liatir/liatir-app/actions/runs/47523260985)
   installed from a test copy of it with `apt` on Ubuntu (then the suite, deb and
   AppImage), `dnf` on Fedora and `zypper` on openSUSE, all passing. On a bare

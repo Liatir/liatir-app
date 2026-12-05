@@ -38,6 +38,10 @@ Decided 2026-12-05 by the owner, for servers that use the [command line](./headl
   containers, each then making Liatir install Xvfb with that package manager and start. All three
   passed on 2026-12-05
   ([run 47523260985](https://github.com/Liatir/liatir-app/actions/runs/47523260985)).
+- **First published with 1.1.0 on 2026-12-05**, and installed from `updates.liatir.com` on clean
+  Ubuntu, Fedora and openSUSE
+  ([run 47534894136](https://github.com/Liatir/liatir-app/actions/runs/47534894136)); see the
+  [1.1.0 release checkpoint](../state/roadmap/release-signed-distribution.md#110-release-checkpoint-2026-12-05).
 
 The package is named `liatir` in both formats: Tauri kebab-cases the product name for the package,
 and keeps "Liatir" only in the file names.
