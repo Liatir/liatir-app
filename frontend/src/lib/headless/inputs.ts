@@ -8,6 +8,7 @@
  */
 import type {
   LiatirHeadlessInput,
+  LiatirHeadlessInputReport,
   LiatirMcpPipelineInputDescriptor,
   LiatirMcpPipelineInputValue,
 } from '@liatir/core';
@@ -121,20 +122,35 @@ export function findByName<T>(candidates: Named<T>[], name: string, listCommand:
   );
 }
 
-/** The inputs section of `liatir help`, one line per input. */
-export function describeInputs(descriptors: LiatirMcpPipelineInputDescriptor[]): string[] {
-  if (descriptors.length === 0) return ['  None.'];
+/** The inputs `liatir help` lists, as its JSON gives them. */
+export function inputReports(descriptors: LiatirMcpPipelineInputDescriptor[]): LiatirHeadlessInputReport[] {
   const names = inputNames(descriptors);
-  const width = Math.max(...[...names.values()].map((name) => name.length));
-  return descriptors.map((d) => {
+  return descriptors.map((d) => ({
+    name: names.get(d.id)!,
+    label: d.label,
+    type: d.type,
+    required: d.required,
+    ...(d.source !== 'variable' && d.nodeLabel ? { step: d.nodeLabel } : {}),
+    ...(d.description ? { description: d.description } : {}),
+    ...(d.accept?.length ? { accept: d.accept } : {}),
+    ...(d.options?.length ? { choices: d.options.map((o) => o.value) } : {}),
+  }));
+}
+
+/** The inputs section of `liatir help`, one line per input. */
+export function describeInputs(inputs: LiatirHeadlessInputReport[]): string[] {
+  if (inputs.length === 0) return ['  None.'];
+  const width = Math.max(...inputs.map((input) => input.name.length));
+  return inputs.map((input) => {
     const facts = [
-      d.type === 'string' ? 'text' : d.type,
-      d.required ? 'required' : 'optional',
-      ...(d.accept?.length ? [d.accept.join(' ')] : []),
+      input.type === 'string' ? 'text' : input.type,
+      input.required ? 'required' : 'optional',
+      ...(input.accept ? [input.accept.join(' ')] : []),
     ];
-    const choices = d.options?.length ? ` One of: ${d.options.map((o) => o.value).join(', ')}.` : '';
-    const about = d.description ? ` ${d.description}` : '';
-    const step = d.nodeLabel && names.get(d.id) !== `${d.nodeLabel}.${d.fieldKey}` ? ` (${d.nodeLabel})` : '';
-    return `  ${names.get(d.id)!.padEnd(width)}  ${d.label}${step}: ${facts.join(', ')}.${about}${choices}`;
+    const choices = input.choices ? ` One of: ${input.choices.join(', ')}.` : '';
+    const about = input.description ? ` ${input.description}` : '';
+    // A name such as `FastQC.reads` already says its step.
+    const step = input.step && !input.name.startsWith(`${input.step}.`) ? ` (${input.step})` : '';
+    return `  ${input.name.padEnd(width)}  ${input.label}${step}: ${facts.join(', ')}.${about}${choices}`;
   });
 }

@@ -46,37 +46,51 @@ const OPEN_EXTERNAL_SCRIPT: &str = r#"(function() {
     }, true);
 })();"#;
 
-/// Reads the command line. Returns the command to run headless, if this launch is one; prints and
-/// exits when it is help or a mistake, or when this machine cannot run it.
-fn headless_command() -> Option<bridge::headless::HeadlessRequest> {
-  use bridge::headless::{parse, print, Launch, EXIT_ENVIRONMENT};
+/// Reads the command line. Returns the command to run headless and whether it asked for `--json`,
+/// if this launch is one; prints and exits when it is help or a mistake, or when this machine
+/// cannot run it.
+fn headless_command() -> Option<(bridge::headless::HeadlessRequest, bool)> {
+  use bridge::headless::{parse, print, print_failure, usage, Launch, EXIT_ENVIRONMENT, EXIT_USAGE};
   let args: Vec<String> = std::env::args_os().skip(1).map(|arg| arg.to_string_lossy().into_owned()).collect();
-  let (request, install_xvfb) = match parse(&args) {
+  let (request, install_xvfb, json) = match parse(&args) {
     Launch::Window => return None,
-    Launch::Print { text, status } => {
-      print(&text, status != 0);
-      std::process::exit(status);
+    Launch::Usage => {
+      print(&usage(), false);
+      std::process::exit(0);
     }
-    Launch::Headless { request, install_xvfb } => (request, install_xvfb),
+    Launch::Refused { message, json } => {
+      print_failure(&message, EXIT_USAGE, json);
+      print("Run `liatir --help` for the commands.\n", true);
+      std::process::exit(EXIT_USAGE);
+    }
+    Launch::Headless { request, install_xvfb, json } => (request, install_xvfb, json),
   };
   if cfg!(not(target_os = "linux")) {
-    print("liatir: the command line runs on Linux only. Here, use the Liatir app.\n", true);
+    print_failure("the command line runs on Linux only. Here, use the Liatir app.", EXIT_ENVIRONMENT, json);
     std::process::exit(EXIT_ENVIRONMENT);
   }
   #[cfg(target_os = "linux")]
-  if let Err(message) = helpers::xvfb::ensure_display(install_xvfb) {
-    print(&format!("liatir: {message}\n"), true);
-    std::process::exit(EXIT_ENVIRONMENT);
+  {
+    // Before Xvfb's installation, whose package manager writes to standard output too.
+    if let Err(error) = bridge::headless::reserve_stdout() {
+      print_failure(&format!("cannot set up standard output: {error}"), EXIT_ENVIRONMENT, json);
+      std::process::exit(EXIT_ENVIRONMENT);
+    }
+    if let Err(message) = helpers::xvfb::ensure_display(install_xvfb) {
+      print_failure(&message, EXIT_ENVIRONMENT, json);
+      std::process::exit(EXIT_ENVIRONMENT);
+    }
   }
   #[cfg(not(target_os = "linux"))]
   let _ = install_xvfb;
-  Some(request)
+  Some((request, json))
 }
 
 fn main() {
   // First, while this is the only thread: providing a display sets environment variables.
-  let headless_request = headless_command();
-  let headless = headless_request.is_some();
+  let headless_launch = headless_command();
+  let headless = headless_launch.is_some();
+  let json = headless_launch.as_ref().is_some_and(|(_, json)| *json);
 
   // let prevent = PD::new()
   //   .with_flags(Flags::CONTEXT_MENU | Flags::DEV_TOOLS)
@@ -93,8 +107,8 @@ fn main() {
   builder = builder.manage(bridge::plugin_dev::PluginDevRegistry::new());
   builder = builder.manage(bridge::mcp::McpRuntimeState::new());
   builder = builder.manage(bridge::open_files::OpenedFiles::default());
-  builder = builder.manage(match headless_request {
-    Some(request) => bridge::headless::HeadlessState::new(request),
+  builder = builder.manage(match headless_launch {
+    Some((request, json)) => bridge::headless::HeadlessState::new(request, json),
     None => bridge::headless::HeadlessState::default(),
   });
 
@@ -152,16 +166,17 @@ fn main() {
     // One Liatir at a time uses its data: a command and the open app would rewrite the same
     // workspace files. Taken before anything starts, so the loser touches nothing.
     {
-      use bridge::headless::{lock_instance, print, LockError, EXIT_ENVIRONMENT};
+      use bridge::headless::{lock_instance, print_failure, LockError, EXIT_ENVIRONMENT};
       match lock_instance(&app.path().app_data_dir()?) {
         Ok(lock) => {
           app.manage(lock);
         }
         Err(LockError::Busy) if headless => {
-          print(
-            "liatir: Liatir is already open on this computer, as the app or another liatir command. \
-             Close it or let it finish, then run the command again.\n",
-            true,
+          print_failure(
+            "Liatir is already open on this computer, as the app or another liatir command. \
+             Close it or let it finish, then run the command again.",
+            EXIT_ENVIRONMENT,
+            json,
           );
           std::process::exit(EXIT_ENVIRONMENT);
         }
@@ -663,7 +678,7 @@ fn main() {
         // end, such as its web process dying and taking the window with it, would otherwise exit
         // with status 0 and tell a script the run succeeded.
         if headless {
-          bridge::headless::print("liatir: Liatir stopped before the command finished.\n", true);
+          bridge::headless::print_failure("Liatir stopped before the command finished.", 1, json);
           std::process::exit(1);
         }
         let guard = app.state::<CloseGuard>();

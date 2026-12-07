@@ -7,6 +7,9 @@
  * line and the app cannot produce different results. A single tool becomes a one-step graph that
  * nobody saves. Rust parsed the command line and provides the terminal; see
  * `src-tauri/src/bridge/headless.rs`.
+ *
+ * Each command prints text for a person and returns the same outcome as data, which `--json`
+ * prints instead (`LiatirHeadlessJson` in `@liatir/core`).
  */
 import type { Node } from '@xyflow/svelte';
 import {
@@ -15,7 +18,16 @@ import {
   LIATIR_SCRIPT_STEP_PREFIX,
   type LiatirExecutionRecord,
   type LiatirHeadlessCommand,
-  type LiatirHeadlessExitStatus,
+  type LiatirHeadlessHelpJson,
+  type LiatirHeadlessJson,
+  type LiatirHeadlessListJson,
+  type LiatirHeadlessModelInstallJson,
+  type LiatirHeadlessPipelineImportJson,
+  type LiatirHeadlessPluginImportJson,
+  type LiatirHeadlessRunJson,
+  type LiatirHeadlessRunnable,
+  type LiatirHeadlessRunnableKind,
+  type LiatirHeadlessRunReport,
   type LiatirMcpPipelineInputDescriptor,
   type LiatirMcpPipelineInputs,
   type LiatirStepDefinition,
@@ -38,7 +50,15 @@ import { liaPluginsStore } from '$lib/stores/lia-plugins.svelte';
 import { pipelineStore } from '$lib/stores/pipeline.svelte';
 import { pythonScripts } from '$lib/stores/python-scripts.svelte';
 import { workspaceStore } from '$lib/stores/workspace.svelte';
-import { describeInputs, findByName, parseInputs, resolvePath, UsageError, type Named } from './inputs';
+import {
+  describeInputs,
+  findByName,
+  inputReports,
+  parseInputs,
+  resolvePath,
+  UsageError,
+  type Named,
+} from './inputs';
 
 /** The command this process was started with, or `null` when it is the app. */
 export async function takeHeadlessCommand(): Promise<LiatirHeadlessCommand | null> {
@@ -51,19 +71,37 @@ function print(text: string, error = false): Promise<void> {
   return liatir()!.invoke('lia_headless_print', { text: `${text}\n`, error }).then(() => {});
 }
 
-/** Runs `command` and exits with its status. Never returns. */
-export async function runHeadlessCommand(command: LiatirHeadlessCommand): Promise<void> {
-  let status: LiatirHeadlessExitStatus;
-  try {
-    status = await execute(command);
-  } catch (error) {
-    await print(`liatir: ${error instanceof Error ? error.message : String(error)}`, true);
-    status = error instanceof UsageError ? LIATIR_HEADLESS_EXIT.usage : LIATIR_HEADLESS_EXIT.failed;
-  }
-  await liatir()!.invoke('lia_headless_exit', { status });
+/** Whether `--json` asked for the outcome as JSON. One process runs one command, so it is set once. */
+let jsonOutput = false;
+
+/**
+ * Prints text for the person at the terminal: progress, and the outcome in words. With `--json`,
+ * standard output holds the JSON document alone, so this prints nothing. Errors go to standard
+ * error with `print` either way.
+ */
+function say(text: string): Promise<void> {
+  return jsonOutput ? Promise.resolve() : print(text);
 }
 
-async function execute(command: LiatirHeadlessCommand): Promise<LiatirHeadlessExitStatus> {
+/** Runs `command` and exits with its status. Never returns. */
+export async function runHeadlessCommand(command: LiatirHeadlessCommand): Promise<void> {
+  jsonOutput = command.json;
+  let outcome: LiatirHeadlessJson;
+  try {
+    outcome = await execute(command);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    await print(`liatir: ${message}`, true);
+    outcome = {
+      status: error instanceof UsageError ? LIATIR_HEADLESS_EXIT.usage : LIATIR_HEADLESS_EXIT.failed,
+      error: message,
+    };
+  }
+  if (jsonOutput) await print(JSON.stringify(outcome, null, 2));
+  await liatir()!.invoke('lia_headless_exit', { status: outcome.status });
+}
+
+async function execute(command: LiatirHeadlessCommand): Promise<LiatirHeadlessJson> {
   switch (command.command) {
     case 'run': return run(command);
     case 'help': return help(command);
@@ -74,15 +112,15 @@ async function execute(command: LiatirHeadlessCommand): Promise<LiatirHeadlessEx
   }
 }
 
-/** Opens the workspace a command names, creating it, or else the one opened last. */
-async function openWorkspace(name: string | undefined): Promise<void> {
+/** Opens the workspace a command names, creating it, or else the one opened last. Returns its name. */
+async function openWorkspace(name: string | undefined): Promise<string> {
   await workspaceStore.init();
   let target = name === undefined
     ? workspaceStore.active
     : workspaceStore.workspaces.find((w) => w.name.toLowerCase() === name.trim().toLowerCase()) ?? null;
   if (!target && name !== undefined) {
     target = await workspaceStore.create(name);
-    await print(`Created the workspace "${target.name}".`);
+    await say(`Created the workspace "${target.name}".`);
   }
   if (!target) {
     throw new UsageError('No workspace has been opened in Liatir yet. Choose one with --workspace <name>.');
@@ -102,33 +140,52 @@ async function openWorkspace(name: string | undefined): Promise<void> {
     pythonScripts.init(),
     externalWorkflowsStore.init(),
   ]);
+  return target.name;
 }
+
+type StepKind = Exclude<LiatirHeadlessRunnableKind, 'pipeline'>;
 
 type Runnable =
-  | { kind: 'step'; definition: LiatirStepDefinition; group: string }
+  | { kind: StepKind; definition: LiatirStepDefinition }
   | { kind: 'pipeline'; id: string; name: string };
 
-function stepGroup(definition: LiatirStepDefinition): string {
-  if (definition.id.startsWith(LIA_PLUGIN_STEP_PREFIX)) return 'Plugins';
-  if (definition.id.startsWith(LIATIR_SCRIPT_STEP_PREFIX)) return 'Scripts';
-  if (definition.id.startsWith(LIATIR_EXTERNAL_WORKFLOW_STEP_PREFIX)) return 'External Workflows';
-  if (definition.type === 'ai-tool') return 'AI Tools';
-  return 'Tools';
+/** How `liatir list` heads each kind, in the order it lists them. */
+const GROUPS: Record<LiatirHeadlessRunnableKind, string> = {
+  tool: 'Tools',
+  'ai-tool': 'AI Tools',
+  plugin: 'Plugins',
+  script: 'Scripts',
+  'external-workflow': 'External Workflows',
+  pipeline: 'Pipelines',
+};
+
+/** A kind in the singular, as `liatir help` names it: `Tool`, `AI Tool`, `Pipeline`. */
+function kindLabel(kind: LiatirHeadlessRunnableKind): string {
+  return GROUPS[kind].replace(/s$/, '');
 }
 
-/** Built-in tools are named by their id, such as `fastqc`; what a user made, by its own name. */
-function commandName(definition: LiatirStepDefinition, group: string): string {
-  return group === 'Tools' || group === 'AI Tools' ? definition.id : definition.label;
+function stepKind(definition: LiatirStepDefinition): StepKind {
+  if (definition.id.startsWith(LIA_PLUGIN_STEP_PREFIX)) return 'plugin';
+  if (definition.id.startsWith(LIATIR_SCRIPT_STEP_PREFIX)) return 'script';
+  if (definition.id.startsWith(LIATIR_EXTERNAL_WORKFLOW_STEP_PREFIX)) return 'external-workflow';
+  if (definition.type === 'ai-tool') return 'ai-tool';
+  return 'tool';
+}
+
+/** The name to type: built-in tools by their id, such as `fastqc`; what a user made, by its own name. */
+function runnableName(target: Runnable): string {
+  if (target.kind === 'pipeline') return target.name;
+  return target.kind === 'tool' || target.kind === 'ai-tool' ? target.definition.id : target.definition.label;
 }
 
 function runnables(): Named<Runnable>[] {
   const steps = allStepDefinitions().map((definition): Named<Runnable> => {
-    const group = stepGroup(definition);
+    const kind = stepKind(definition);
     const bareId = definition.id.slice(definition.id.indexOf(':') + 1);
     return {
       names: [definition.id, bareId, definition.label],
-      description: `${group.replace(/s$/, '').toLowerCase()} ${definition.label}`,
-      value: { kind: 'step', definition, group },
+      description: `${kindLabel(kind).toLowerCase()} ${definition.label}`,
+      value: { kind, definition },
     };
   });
   const pipelines = pipelineStore.savedPipelines.map((saved): Named<Runnable> => ({
@@ -188,11 +245,11 @@ function pipelinePlan(id: string): RunPlan {
 }
 
 function plan(target: Runnable): RunPlan {
-  return target.kind === 'step' ? stepPlan(target.definition) : pipelinePlan(target.id);
+  return target.kind === 'pipeline' ? pipelinePlan(target.id) : stepPlan(target.definition);
 }
 
-async function run(command: Extract<LiatirHeadlessCommand, { command: 'run' }>): Promise<LiatirHeadlessExitStatus> {
-  await openWorkspace(command.workspace);
+async function run(command: Extract<LiatirHeadlessCommand, { command: 'run' }>): Promise<LiatirHeadlessRunJson> {
+  const workspace = await openWorkspace(command.workspace);
   const target = plan(findByName(runnables(), command.name, 'liatir list'));
   const parsed = parseInputs(target.schema, command.inputs, command.cwd);
 
@@ -214,7 +271,7 @@ async function run(command: Extract<LiatirHeadlessCommand, { command: 'run' }>):
     throw new UsageError(error instanceof Error ? error.message : String(error));
   }
 
-  await print(`Running ${target.label} in the workspace "${workspaceStore.active?.name}".`);
+  await say(`Running ${target.label} in the workspace "${workspace}".`);
   const runId = crypto.randomUUID();
   const progress = watchProgress(runId);
   let execution: LiatirExecutionRecord | null;
@@ -224,22 +281,25 @@ async function run(command: Extract<LiatirHeadlessCommand, { command: 'run' }>):
     await progress.stop();
   }
   if (!execution) throw new Error(`${target.label} could not start.`);
-  return report(execution);
+  return report(execution, workspace);
+}
+
+/** Every step of a run, sub-pipeline steps included: the engine records each as a child run. */
+function steps(runId: string): LiatirExecutionRecord[] {
+  return executionRuns.childrenOf(runId).flatMap((child) => [child, ...steps(child.identity.runId)]);
 }
 
 const TERMINAL = new Set(['done', 'error', 'cancelled', 'interrupted']);
 
 /**
- * Prints each step as it starts and as it ends. The engine records every step as a child run, so
- * reading those records shows progress without the engine knowing it is watched.
+ * Prints each step as it starts and as it ends. Reading the engine's records of the steps shows
+ * progress without the engine knowing it is watched.
  */
 function watchProgress(rootRunId: string) {
   const printed = new Map<string, string>();
   let printing = Promise.resolve();
-  const descendants = (runId: string): LiatirExecutionRecord[] =>
-    executionRuns.childrenOf(runId).flatMap((child) => [child, ...descendants(child.identity.runId)]);
   const check = () => {
-    for (const record of descendants(rootRunId)) {
+    for (const record of steps(rootRunId)) {
       const key = record.identity.runId;
       if (record.status !== 'running' && !TERMINAL.has(record.status)) continue;
       if (printed.get(key) === record.status) continue;
@@ -249,7 +309,7 @@ function watchProgress(rootRunId: string) {
         : `  ${record.label}: ${record.status}`
           + (record.endedAt ? ` after ${seconds(record.endedAt - record.startedAt)}` : '')
           + (record.error ? `: ${record.error}` : '');
-      printing = printing.then(() => print(line));
+      printing = printing.then(() => say(line));
     }
   };
   const timer = setInterval(check, 500);
@@ -266,89 +326,116 @@ function seconds(ms: number): string {
   return ms < 1000 ? `${ms} ms` : `${(ms / 1000).toFixed(1)} s`;
 }
 
-async function report(execution: LiatirExecutionRecord): Promise<LiatirHeadlessExitStatus> {
+async function report(execution: LiatirExecutionRecord, workspace: string): Promise<LiatirHeadlessRunJson> {
   const runId = execution.identity.runId;
   await analysisRuns.init();
   const result = analysisRuns.runs.find((candidate) => candidate.id === runId);
-  for (const file of result?.outputFiles ?? []) await print(`  ${file.label}: ${file.path}`);
+  const run: LiatirHeadlessRunReport = {
+    id: runId,
+    name: execution.label,
+    status: execution.status,
+    ...(execution.error ? { error: execution.error } : {}),
+    steps: steps(runId).map((step) => ({
+      name: step.label,
+      status: step.status,
+      ...(step.endedAt ? { durationMs: step.endedAt - step.startedAt } : {}),
+      ...(step.error ? { error: step.error } : {}),
+    })),
+    outputs: (result?.outputFiles ?? []).map(({ label, path }) => ({ label, path })),
+  };
+  for (const file of run.outputs) await say(`  ${file.label}: ${file.path}`);
   if (execution.status === 'done') {
-    await print(`Done. The Result is in Liatir's Results, run ${runId}.`);
-    return LIATIR_HEADLESS_EXIT.success;
+    await say(`Done. The Result is in Liatir's Results, run ${runId}.`);
+    return { status: LIATIR_HEADLESS_EXIT.success, workspace, run };
   }
-  await print(`liatir: the run ended ${execution.status}${execution.error ? `: ${execution.error}` : '.'}`, true);
-  return LIATIR_HEADLESS_EXIT.failed;
+  const error = `the run ended ${execution.status}${execution.error ? `: ${execution.error}` : '.'}`;
+  await print(`liatir: ${error}`, true);
+  return { status: LIATIR_HEADLESS_EXIT.failed, error, workspace, run };
 }
 
-async function help(command: Extract<LiatirHeadlessCommand, { command: 'help' }>): Promise<LiatirHeadlessExitStatus> {
-  await openWorkspace(command.workspace);
+async function help(command: Extract<LiatirHeadlessCommand, { command: 'help' }>): Promise<LiatirHeadlessHelpJson> {
+  const workspace = await openWorkspace(command.workspace);
   const target = findByName(runnables(), command.name, 'liatir list');
   const { label, schema } = plan(target);
-  const kind = target.kind === 'step' ? target.group.replace(/s$/, '') : 'Pipeline';
-  const name = target.kind === 'step' ? commandName(target.definition, target.group) : target.name;
-  const description = target.kind === 'step' ? target.definition.description : '';
-  await print([
-    `${label} (${kind})`,
+  const name = runnableName(target);
+  const description = target.kind === 'pipeline' ? undefined : target.definition.description;
+  const inputs = inputReports(schema);
+  await say([
+    `${label} (${kindLabel(target.kind)})`,
     ...(description ? [description] : []),
     '',
     'Inputs:',
-    ...describeInputs(schema),
+    ...describeInputs(inputs),
     '',
-    `Run it with: liatir run ${quote(name)}${schema.length > 0 ? ' --input <name>=<value>' : ''}`,
+    `Run it with: liatir run ${quote(name)}${inputs.length > 0 ? ' --input <name>=<value>' : ''}`,
   ].join('\n'));
-  return LIATIR_HEADLESS_EXIT.success;
+  return {
+    status: LIATIR_HEADLESS_EXIT.success,
+    workspace,
+    name,
+    label,
+    kind: target.kind,
+    ...(description ? { description } : {}),
+    inputs,
+  };
 }
 
 function quote(name: string): string {
   return /^[\w.:-]+$/.test(name) ? name : `"${name.replaceAll('"', '\\"')}"`;
 }
 
-async function list(command: Extract<LiatirHeadlessCommand, { command: 'list' }>): Promise<LiatirHeadlessExitStatus> {
-  await openWorkspace(command.workspace);
-  const groups = new Map<string, string[][]>();
-  for (const { value } of runnables()) {
-    const group = value.kind === 'pipeline' ? 'Pipelines' : value.group;
-    const row = value.kind === 'pipeline'
-      ? [quote(value.name), '']
-      : [quote(commandName(value.definition, value.group)), value.definition.label];
-    groups.set(group, [...(groups.get(group) ?? []), row]);
-  }
-  groups.set('AI Models', aiModelsStore.models.map((model) => [
-    quote(model.id),
-    `${model.name}${model.status === 'installed' ? ' (installed)' : ''}`,
-  ]));
-  const lines = [`Workspace: ${workspaceStore.active?.name}`];
-  for (const group of ['Tools', 'AI Tools', 'Plugins', 'Scripts', 'External Workflows', 'Pipelines', 'AI Models']) {
-    const rows = groups.get(group) ?? [];
+async function list(command: Extract<LiatirHeadlessCommand, { command: 'list' }>): Promise<LiatirHeadlessListJson> {
+  const workspace = await openWorkspace(command.workspace);
+  const items = runnables().map(({ value }): LiatirHeadlessRunnable => ({
+    name: runnableName(value),
+    label: value.kind === 'pipeline' ? value.name : value.definition.label,
+    kind: value.kind,
+  }));
+  const models = aiModelsStore.models.map((model) => ({
+    name: model.id,
+    label: model.name,
+    installed: model.status === 'installed',
+  }));
+  const sections: [string, string[][]][] = [
+    ...Object.entries(GROUPS).map(([kind, group]): [string, string[][]] => [
+      group,
+      items.filter((item) => item.kind === kind).map((item) => [quote(item.name), item.kind === 'pipeline' ? '' : item.label]),
+    ]),
+    ['AI Models', models.map((model) => [quote(model.name), `${model.label}${model.installed ? ' (installed)' : ''}`])],
+  ];
+  const lines = [`Workspace: ${workspace}`];
+  for (const [group, rows] of sections) {
     if (rows.length === 0) continue;
     const width = Math.max(...rows.map(([name]) => name.length));
     lines.push('', `${group}:`, ...rows.map(([name, about]) => `  ${name.padEnd(width)}  ${about}`.trimEnd()));
   }
-  await print(lines.join('\n'));
-  return LIATIR_HEADLESS_EXIT.success;
+  await say(lines.join('\n'));
+  return { status: LIATIR_HEADLESS_EXIT.success, workspace, runnables: items, models };
 }
 
-async function installModel(name: string): Promise<LiatirHeadlessExitStatus> {
+async function installModel(name: string): Promise<LiatirHeadlessModelInstallJson> {
   await aiModelsStore.init();
   const model = findByName(aiModelsStore.models.map((candidate) => ({
     names: [candidate.id, candidate.name],
     description: `AI Model ${candidate.name}`,
     value: candidate,
   })), name, 'liatir list');
+  const installed = { name: model.id, label: model.name, installed: true };
   if (model.status === 'installed') {
-    await print(`${model.name} is already installed.`);
-    return LIATIR_HEADLESS_EXIT.success;
+    await say(`${model.name} is already installed.`);
+    return { status: LIATIR_HEADLESS_EXIT.success, model: installed, alreadyInstalled: true };
   }
-  await print(`Installing ${model.name}.`);
+  await say(`Installing ${model.name}.`);
   let lastTenth = -1;
   await aiModelsStore.installRuntimeBoxModel(model.id, (progress) => {
     if (!progress.bytesTotal) return;
     const tenth = Math.floor((10 * progress.bytesDownloaded) / progress.bytesTotal);
     if (tenth === lastTenth) return;
     lastTenth = tenth;
-    void print(`  ${tenth * 10}% of ${(progress.bytesTotal / 1e9).toFixed(1)} GB`);
+    void say(`  ${tenth * 10}% of ${(progress.bytesTotal / 1e9).toFixed(1)} GB`);
   });
-  await print(`Installed ${model.name}.`);
-  return LIATIR_HEADLESS_EXIT.success;
+  await say(`Installed ${model.name}.`);
+  return { status: LIATIR_HEADLESS_EXIT.success, model: installed, alreadyInstalled: false };
 }
 
 /** A path given on the command line that is not a file is a usage error, found before anything starts. */
@@ -360,24 +447,24 @@ async function requireFile(path: string): Promise<void> {
   }
 }
 
-async function importPlugin(path: string): Promise<LiatirHeadlessExitStatus> {
+async function importPlugin(path: string): Promise<LiatirHeadlessPluginImportJson> {
   await requireFile(path);
   await liaPluginsStore.init();
   const plugin = await liaPluginsStore.importFromPath(path);
-  await print(`Imported the Plugin ${plugin.name}.`);
-  return LIATIR_HEADLESS_EXIT.success;
+  await say(`Imported the Plugin ${plugin.name}.`);
+  return { status: LIATIR_HEADLESS_EXIT.success, plugin: { name: plugin.name } };
 }
 
 async function importPipeline(
   command: Extract<LiatirHeadlessCommand, { command: 'pipelines-import' }>,
   path: string,
-): Promise<LiatirHeadlessExitStatus> {
+): Promise<LiatirHeadlessPipelineImportJson> {
   await requireFile(path);
-  await openWorkspace(command.workspace);
+  const workspace = await openWorkspace(command.workspace);
   const json = await liatir()!.invoke('lia_read_file_text', { path }) as string;
   const pipeline = pipelineStore.importFromJson(json);
   if (!pipeline) throw new UsageError(`${path} is not a pipeline exported from Liatir.`);
   await pipelineStore.addImported(pipeline);
-  await print(`Imported the pipeline "${pipeline.name}" into the workspace "${workspaceStore.active?.name}".`);
-  return LIATIR_HEADLESS_EXIT.success;
+  await say(`Imported the pipeline "${pipeline.name}" into the workspace "${workspace}".`);
+  return { status: LIATIR_HEADLESS_EXIT.success, workspace, pipeline: { name: pipeline.name } };
 }

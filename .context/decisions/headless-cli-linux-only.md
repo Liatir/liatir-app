@@ -97,6 +97,43 @@ Accepting by default when a timeout expires would install software without
 consent, and the package manager would then block anyway on an administrator
 password no one can type.
 
+## JSON output
+
+Added on 2026-12-07, the first of the owner's three command-line upgrades (see
+[what comes next](../state/roadmap/command-line-next.md)).
+
+**`--json`, on every command, prints one JSON document on standard output,
+whatever happens.** Its shape is `LiatirHeadlessJson` in
+`packages/liatir-core/src/headless.ts`; the public reference is
+`docs/command-line/commands.md`.
+
+- Standard output holds the document alone, and progress is not printed. Error
+  messages still go to standard error, so a person sees why, and the document's
+  `error` carries the same text.
+- `status` is always the exit status, and every failure carries `error`. A run
+  that started and failed (status 1) still reports its run, because its Result
+  exists.
+- Each command builds its text and its document from the same values, in the
+  same function (`frontend/src/lib/headless/runner.ts`), so the two cannot
+  disagree.
+- What Rust refuses before the frontend starts — a wrong command line, not
+  Linux, no display, Liatir already open — and a Liatir that stops early print
+  the failure document too (`print_failure` in `headless.rs`). A command line
+  that does not parse honors any `--json` in it.
+- **Standard output is reserved for the command.** When a headless process
+  starts, it keeps a copy of standard output for what the command prints and
+  points its own standard output at standard error (`reserve_stdout`).
+  Anything else that writes there — a tool's process, a library, the package
+  manager installing Xvfb — lands with the messages instead of inside the
+  document, where one stray byte breaks it. Auditing each of the app's process
+  launches instead was rejected: the next one added would break JSON silently.
+
+Rejected: **progress on standard error under `--json`**, which would mix it with
+the messages that explain a failure (a person who wants progress runs the
+command without `--json`); and **one JSON line per event**, more than a script
+needs to read an outcome. Live progress for remote runs from the app belongs to
+that feature's own protocol, not to this flag.
+
 ## Command names
 
 **`liatir` is the app; the Plugin authoring command becomes `lia`.** Runs

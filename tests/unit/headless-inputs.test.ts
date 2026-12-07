@@ -4,6 +4,7 @@ import {
   describeInputs,
   findByName,
   inputNames,
+  inputReports,
   parseInputs,
   resolvePath,
   UsageError,
@@ -95,14 +96,30 @@ describe('headless command-line inputs', () => {
     expect(() => findByName(candidates, 'QC', 'liatir list')).toThrow('"QC" names more than one thing: pipeline QC, script qc.');
   });
 
+  const mode = descriptor('n1', 'FastQC', 'mode', 'string', {
+    description: 'How thorough.',
+    options: [{ value: 'fast', label: 'Fast' }, { value: 'full', label: 'Full' }],
+  });
+
+  it('reports each input for `liatir help --json`, by the name `--input` takes', () => {
+    expect(inputReports([reads, mode, threshold])).toEqual([
+      { name: 'reads', label: 'reads', type: 'file', required: true, step: 'FastQC', accept: ['.fastq'] },
+      { name: 'mode', label: 'mode', type: 'string', required: false, step: 'FastQC', description: 'How thorough.', choices: ['fast', 'full'] },
+      // A pipeline variable belongs to no step.
+      { name: 'Threshold', label: 'value', type: 'number', required: false },
+    ]);
+  });
+
   it('describes each input for `liatir help`', () => {
     expect(describeInputs([])).toEqual(['  None.']);
-    expect(describeInputs([
-      reads,
-      descriptor('n1', 'FastQC', 'mode', 'string', { description: 'How thorough.', options: [{ value: 'fast', label: 'Fast' }, { value: 'full', label: 'Full' }] }),
-    ])).toEqual([
+    expect(describeInputs(inputReports([reads, mode]))).toEqual([
       '  reads  reads (FastQC): file, required, .fastq.',
       '  mode   mode (FastQC): text, optional. How thorough. One of: fast, full.',
+    ]);
+    // The step is not repeated where the name already says it.
+    expect(describeInputs(inputReports([reads, alignReads]))).toEqual([
+      '  FastQC.reads  reads: file, required, .fastq.',
+      '  Align.reads   reads: file, optional.',
     ]);
   });
 });

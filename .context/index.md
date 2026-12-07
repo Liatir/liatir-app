@@ -29,6 +29,8 @@ Markdown and stays complete and meaningful without the tool.
 
 - [Liatir 1.0.0 implementation](./state/roadmap/liatir-1.0.md) — active workbench changes and verification evidence.
 
+- [Command line and servers: what comes next](./state/roadmap/command-line-next.md) — the owner's order: JSON output, several runs at once, remote runs from the app; the engine out of the window after.
+
 - [`.lia` media type registration](./state/roadmap/lia-media-type-registration.md) — the IANA template, ready for a maintainer to submit.
 
 - [shadcn/ui across Liatir](./state/roadmap/shadcn-ui.md) — planned after the Quenta presentation mode: shadcn-svelte for the app, shadcn/ui React in presentations.

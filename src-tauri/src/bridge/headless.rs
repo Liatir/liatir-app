@@ -11,9 +11,8 @@ use serde::Serialize;
 use std::fs::{File, OpenOptions};
 use std::io::Write;
 use std::path::Path;
-use std::sync::Mutex;
+use std::sync::{Mutex, OnceLock};
 use tauri::{AppHandle, State};
-
 
 /// Exit statuses; their meanings are `LIATIR_HEADLESS_EXIT` in `@liatir/core`.
 pub const EXIT_USAGE: i32 = 2;
@@ -22,6 +21,7 @@ pub const EXIT_ENVIRONMENT: i32 = 3;
 const WORKSPACE: &str = "--workspace <name>";
 const INPUT: &str = "--input <name>=<value>";
 const INSTALL_XVFB: &str = "--install-xvfb";
+const JSON: &str = "--json";
 
 /// One command of the grammar. The usage text and the documentation test both read this list, so a
 /// command cannot be added without appearing in both.
@@ -37,37 +37,37 @@ pub const COMMANDS: &[CommandSpec] = &[
     CommandSpec {
         words: &["run"],
         argument: Some("<name>"),
-        flags: &[WORKSPACE, INPUT, INSTALL_XVFB],
+        flags: &[WORKSPACE, INPUT, INSTALL_XVFB, JSON],
         summary: "Run a tool, AI Tool, Plugin, Script, External Workflow or saved pipeline.",
     },
     CommandSpec {
         words: &["help"],
         argument: Some("<name>"),
-        flags: &[WORKSPACE, INSTALL_XVFB],
+        flags: &[WORKSPACE, INSTALL_XVFB, JSON],
         summary: "List the inputs `liatir run <name>` takes.",
     },
     CommandSpec {
         words: &["list"],
         argument: None,
-        flags: &[WORKSPACE, INSTALL_XVFB],
+        flags: &[WORKSPACE, INSTALL_XVFB, JSON],
         summary: "List what `liatir run` can run, and the AI Models.",
     },
     CommandSpec {
         words: &["models", "install"],
         argument: Some("<name>"),
-        flags: &[INSTALL_XVFB],
+        flags: &[INSTALL_XVFB, JSON],
         summary: "Install an AI Model.",
     },
     CommandSpec {
         words: &["plugins", "import"],
         argument: Some("<file.lia>"),
-        flags: &[INSTALL_XVFB],
+        flags: &[INSTALL_XVFB, JSON],
         summary: "Import a Plugin.",
     },
     CommandSpec {
         words: &["pipelines", "import"],
         argument: Some("<file>"),
-        flags: &[WORKSPACE, INSTALL_XVFB],
+        flags: &[WORKSPACE, INSTALL_XVFB, JSON],
         summary: "Import a pipeline exported from the Pipelines page.",
     },
 ];
@@ -112,6 +112,7 @@ pub struct HeadlessCommand {
     #[serde(flatten)]
     pub request: HeadlessRequest,
     pub cwd: String,
+    pub json: bool,
 }
 
 /// What this launch is.
@@ -119,24 +120,25 @@ pub struct HeadlessCommand {
 pub enum Launch {
     /// The app as usual: no arguments, a `.lia` file, `--autostart` or a link.
     Window,
-    /// Print this and exit with this status without starting anything: help, or a wrong command line.
-    Print { text: String, status: i32 },
-    Headless { request: HeadlessRequest, install_xvfb: bool },
+    /// `liatir --help`: print the usage and exit, starting nothing.
+    Usage,
+    /// A wrong command line: report it and exit with [`EXIT_USAGE`], starting nothing.
+    Refused { message: String, json: bool },
+    Headless { request: HeadlessRequest, install_xvfb: bool, json: bool },
 }
 
 /// Reads the launch arguments, without the program name.
 pub fn parse(args: &[String]) -> Launch {
     let Some(first) = args.first() else { return Launch::Window };
     if matches!(first.as_str(), "--help" | "-h") || (first == "help" && args.len() == 1) {
-        return Launch::Print { text: usage(), status: 0 };
+        return Launch::Usage;
     }
     if !COMMANDS.iter().any(|spec| spec.words[0] == first.as_str()) {
         return Launch::Window;
     }
-    parse_command(args).unwrap_or_else(|message| Launch::Print {
-        text: format!("liatir: {message}\nRun `liatir --help` for the commands.\n"),
-        status: EXIT_USAGE,
-    })
+    // A command line that does not parse cannot say reliably where `--json` stands, so any
+    // `--json` in it asks for the refusal as JSON.
+    parse_command(args).unwrap_or_else(|message| Launch::Refused { message, json: args.iter().any(|arg| arg == JSON) })
 }
 
 fn parse_command(args: &[String]) -> Result<Launch, String> {
@@ -158,6 +160,7 @@ fn parse_command(args: &[String]) -> Result<Launch, String> {
     let mut workspace: Option<String> = None;
     let mut inputs = Vec::new();
     let mut install_xvfb = false;
+    let mut json = false;
     let mut rest = args[spec.words.len()..].iter();
     while let Some(arg) = rest.next() {
         if !arg.starts_with("--") {
@@ -174,11 +177,15 @@ fn parse_command(args: &[String]) -> Result<Launch, String> {
         if !accepts(flag) {
             return Err(format!("`{command}` does not accept `{flag}`."));
         }
-        if flag == "--install-xvfb" {
+        if flag == INSTALL_XVFB || flag == JSON {
             if inline.is_some() {
-                return Err("`--install-xvfb` takes no value.".into());
+                return Err(format!("`{flag}` takes no value."));
             }
-            install_xvfb = true;
+            if flag == JSON {
+                json = true;
+            } else {
+                install_xvfb = true;
+            }
             continue;
         }
         let value = match inline {
@@ -215,7 +222,7 @@ fn parse_command(args: &[String]) -> Result<Launch, String> {
         ["pipelines", "import"] => HeadlessRequest::PipelinesImport { file: argument, workspace },
         _ => unreachable!("every command in COMMANDS has a request"),
     };
-    Ok(Launch::Headless { request, install_xvfb })
+    Ok(Launch::Headless { request, install_xvfb, json })
 }
 
 pub fn usage() -> String {
@@ -243,6 +250,7 @@ pub fn usage() -> String {
         "  --input <name>=<value>  One input, named as `liatir help <name>` lists it.\n",
         "                          A file input takes a path.\n",
         "  --install-xvfb          With no display, install Xvfb without asking if it is missing.\n",
+        "  --json                  Print the outcome as one JSON document, for scripts.\n",
         "\n",
         "Exit status: 0 done, 1 failed, 2 wrong command line, 3 cannot run on this machine now.\n",
         "Documentation: https://liatir.com/command-line/overview\n",
@@ -258,9 +266,9 @@ pub struct HeadlessState {
 }
 
 impl HeadlessState {
-    pub fn new(request: HeadlessRequest) -> Self {
+    pub fn new(request: HeadlessRequest, json: bool) -> Self {
         let cwd = super::open_files::launch_dir().to_string_lossy().into_owned();
-        Self { active: true, command: Mutex::new(Some(HeadlessCommand { request, cwd })) }
+        Self { active: true, command: Mutex::new(Some(HeadlessCommand { request, cwd, json })) }
     }
 
     pub fn is_active(&self) -> bool {
@@ -296,15 +304,53 @@ pub fn lock_instance(app_data_dir: &Path) -> Result<InstanceLock, LockError> {
     }
 }
 
+/// Standard output as the command found it, kept for what the command prints; see
+/// [`reserve_stdout`].
+static OUTPUT: OnceLock<Mutex<File>> = OnceLock::new();
+
+/// Keeps standard output for the command's own output, and points the process's standard output
+/// at standard error. Whatever else writes there, such as a tool Liatir runs or a library, then
+/// lands with the messages instead of between the lines a script reads, where one stray byte would
+/// break a `--json` document. Called once, before the command starts anything.
+#[cfg(target_os = "linux")]
+pub fn reserve_stdout() -> std::io::Result<()> {
+    use std::os::fd::AsFd;
+    let output = std::io::stdout().as_fd().try_clone_to_owned()?;
+    // SAFETY: both are the process's own standard descriptors, open for as long as it runs.
+    if unsafe { libc::dup2(libc::STDERR_FILENO, libc::STDOUT_FILENO) } < 0 {
+        return Err(std::io::Error::last_os_error());
+    }
+    let _ = OUTPUT.set(Mutex::new(File::from(output)));
+    Ok(())
+}
+
 /// Prints a message from the headless run to the terminal.
 pub fn print(text: &str, error: bool) {
     // A closed terminal must not stop the run; the Result is saved either way.
     if error {
         let mut stderr = std::io::stderr().lock();
         let _ = stderr.write_all(text.as_bytes()).and_then(|_| stderr.flush());
+    } else if let Some(output) = OUTPUT.get() {
+        let _ = output.lock().unwrap_or_else(std::sync::PoisonError::into_inner).write_all(text.as_bytes());
     } else {
         let mut stdout = std::io::stdout().lock();
         let _ = stdout.write_all(text.as_bytes()).and_then(|_| stdout.flush());
+    }
+}
+
+/// Reports a command that ends without the frontend reporting it: the message on standard error
+/// and, with `--json`, the document scripts read on standard output (`LiatirHeadlessFailureJson`
+/// in `@liatir/core`).
+pub fn print_failure(message: &str, status: i32, json: bool) {
+    print(&format!("liatir: {message}\n"), true);
+    if json {
+        #[derive(Serialize)]
+        struct Failure<'a> {
+            status: i32,
+            error: &'a str,
+        }
+        let document = serde_json::to_string_pretty(&Failure { status, error: message }).expect("a failure serializes");
+        print(&format!("{document}\n"), false);
     }
 }
 
@@ -345,16 +391,16 @@ mod tests {
         line.iter().map(|arg| arg.to_string()).collect()
     }
 
-    fn headless(line: &[&str]) -> (HeadlessRequest, bool) {
+    fn headless(line: &[&str]) -> (HeadlessRequest, bool, bool) {
         match parse(&args(line)) {
-            Launch::Headless { request, install_xvfb } => (request, install_xvfb),
+            Launch::Headless { request, install_xvfb, json } => (request, install_xvfb, json),
             other => panic!("{line:?} parsed as {other:?}"),
         }
     }
 
     fn error(line: &[&str]) -> String {
         match parse(&args(line)) {
-            Launch::Print { text, status: EXIT_USAGE } => text,
+            Launch::Refused { message, .. } => message,
             other => panic!("{line:?} parsed as {other:?}"),
         }
     }
@@ -370,20 +416,19 @@ mod tests {
     #[test]
     fn prints_help_without_starting() {
         for line in [&["--help"][..], &["-h"], &["help"]] {
-            match parse(&args(line)) {
-                Launch::Print { text, status: 0 } => assert!(text.contains("liatir run <name>")),
-                other => panic!("{line:?} parsed as {other:?}"),
-            }
+            assert_eq!(parse(&args(line)), Launch::Usage, "{line:?}");
         }
+        assert!(usage().contains("liatir run <name>"));
     }
 
     #[test]
     fn reads_a_run_with_inputs_in_both_flag_forms() {
-        let (request, install_xvfb) = headless(&[
+        let (request, install_xvfb, json) = headless(&[
             "run", "Align samples", "--workspace", "Project A", "--input", "reads=a.fastq",
             "--input=Threshold=0.5=x", "--install-xvfb",
         ]);
         assert!(install_xvfb);
+        assert!(!json);
         assert_eq!(request, HeadlessRequest::Run {
             name: "Align samples".into(),
             workspace: Some("Project A".into()),
@@ -417,6 +462,24 @@ mod tests {
         assert!(error(&["models", "list"]).contains("Did you mean liatir models install?"));
         assert!(error(&["list", "--workspace", "A", "--workspace", "B"]).contains("given twice"));
         assert!(error(&["run", "a", "--install-xvfb=yes"]).contains("takes no value"));
+        assert!(error(&["list", "--json=true"]).contains("`--json` takes no value"));
+    }
+
+    #[test]
+    fn every_command_takes_json_and_refuses_as_json_when_asked() {
+        for spec in COMMANDS {
+            let mut line: Vec<&str> = spec.words.to_vec();
+            if spec.argument.is_some() {
+                line.push("x");
+            }
+            line.push("--json");
+            assert!(headless(&line).2, "{line:?}");
+        }
+        assert_eq!(
+            parse(&args(&["run", "x", "--bogus", "--json"])),
+            Launch::Refused { message: "`liatir run` does not accept `--bogus`.".into(), json: true },
+        );
+        assert!(matches!(parse(&args(&["run", "x", "--bogus"])), Launch::Refused { json: false, .. }));
     }
 
     #[test]
@@ -424,10 +487,11 @@ mod tests {
         let command = HeadlessCommand {
             request: HeadlessRequest::ModelsInstall { name: "uce".into() },
             cwd: "/srv".into(),
+            json: true,
         };
         assert_eq!(
             serde_json::to_value(command).unwrap(),
-            serde_json::json!({ "command": "models-install", "name": "uce", "cwd": "/srv" }),
+            serde_json::json!({ "command": "models-install", "name": "uce", "cwd": "/srv", "json": true }),
         );
     }
 

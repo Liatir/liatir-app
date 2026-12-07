@@ -4,7 +4,11 @@ Every command the `liatir` command line understands. They run on Linux only; see
 [Terminal and servers](./overview) for how they work, the display they need, and their
 exit statuses.
 
-`liatir --help` prints this list in short.
+`liatir --help` prints this list in short. Every command takes `--json`, which
+prints its outcome as one JSON document for a script to read; see
+[JSON output](./overview#json-output). Each command below says what its
+document contains. `--json` arrives with the next release; Liatir 1.1.0 does not
+accept it yet.
 
 Names are matched without regard to case. A name with spaces goes in quotes:
 `liatir run "Nightly QC"`.
@@ -12,7 +16,7 @@ Names are matched without regard to case. A name with spaces goes in quotes:
 ## `liatir run`
 
 ```text
-liatir run <name> [--workspace <name>] [--input <name>=<value>]... [--install-xvfb]
+liatir run <name> [--workspace <name>] [--input <name>=<value>]... [--install-xvfb] [--json]
 ```
 
 Runs one thing and waits until it ends. `<name>` is any name
@@ -66,14 +70,29 @@ run it there.
 - `--input <name>=<value>`: one input, as described above. Repeat it for each.
 - `--install-xvfb`: on a machine with no display, install Xvfb without asking
   if it is missing. See [A display, and Xvfb](./overview#a-display-and-xvfb).
+- `--json`: print the outcome as JSON instead.
 
 It exits with status 0 when the run is done, 1 when it fails, and 2 when the
 command line is wrong.
 
+**With `--json`**, the document holds `status`, `workspace` and `run`:
+
+| Field | Value |
+| --- | --- |
+| `run.id` | The run's id, the one its Result carries in the app. |
+| `run.name` | What ran. |
+| `run.status` | `done`, or how it ended otherwise, such as `error`. |
+| `run.error` | Why it failed, when it did. |
+| `run.steps` | Each step, sub-pipeline steps included: its `name`, `status`, `durationMs` when it ended, and `error` when it failed. |
+| `run.outputs` | Each file the run produced: its `label` and absolute `path`. |
+
+A run that started and failed prints the same document, with status 1 and an
+`error`, because its Result exists.
+
 ## `liatir help`
 
 ```text
-liatir help <name> [--workspace <name>] [--install-xvfb]
+liatir help <name> [--workspace <name>] [--install-xvfb] [--json]
 ```
 
 Shows what `<name>` is and the inputs `liatir run <name>` takes: for each, its
@@ -96,13 +115,30 @@ Run it with: liatir run fastqc --input <name>=<value>
 - `--workspace <name>`: the workspace whose Plugins, Scripts and pipelines to
   look in, created if it does not exist. Without it, the workspace opened last.
 - `--install-xvfb`: install Xvfb without asking if it is needed and missing.
+- `--json`: print the description as JSON instead.
 
 `liatir help` with no name, like `liatir --help`, lists the commands.
+
+**With `--json`**, the document holds `status`, `workspace`, `name` (the name
+to type), `label`, `kind` (`tool`, `ai-tool`, `plugin`, `script`,
+`external-workflow` or `pipeline`), `description` when there is one, and
+`inputs`. Each input has:
+
+| Field | Value |
+| --- | --- |
+| `name` | The name `--input` takes. |
+| `label` | The input as the app labels it. |
+| `type` | `file`, `string`, `number` or `boolean`. |
+| `required` | `true` or `false`. |
+| `step` | The step it belongs to; absent for a pipeline variable. |
+| `description` | What it is, when the tool says. |
+| `accept` | The file types a file input accepts. |
+| `choices` | The only values it allows, when there is a fixed list. |
 
 ## `liatir list`
 
 ```text
-liatir list [--workspace <name>] [--install-xvfb]
+liatir list [--workspace <name>] [--install-xvfb] [--json]
 ```
 
 Lists everything `liatir run` can run in the workspace, grouped as Tools, AI
@@ -114,11 +150,18 @@ first. It ends with the AI Models, marking those that are installed.
 - `--workspace <name>`: the workspace to list, created if it does not exist.
   Without it, the workspace opened last.
 - `--install-xvfb`: install Xvfb without asking if it is needed and missing.
+- `--json`: print the list as JSON instead.
+
+**With `--json`**, the document holds `status`, `workspace`, `runnables` and
+`models`. Each of the `runnables` has the `name` to type, a `label` and a `kind`,
+as [`liatir help`](#liatir-help) gives them. Each of the `models` has the `name`
+to give `liatir models install` and a model input, a `label`, and `installed`,
+`true` or `false`.
 
 ## `liatir models install`
 
 ```text
-liatir models install <name> [--install-xvfb]
+liatir models install <name> [--install-xvfb] [--json]
 ```
 
 Downloads and installs an AI Model, by the id or the name `liatir list` shows,
@@ -130,11 +173,16 @@ Model is shared by every workspace.
 **Flags.**
 
 - `--install-xvfb`: install Xvfb without asking if it is needed and missing.
+- `--json`: print the outcome as JSON instead, without the progress.
+
+**With `--json`**, the document holds `status`, `model`, with the model's
+`name`, `label` and `installed`, and `alreadyInstalled`: `true` when the model
+was installed before and nothing was downloaded.
 
 ## `liatir plugins import`
 
 ```text
-liatir plugins import <file.lia> [--install-xvfb]
+liatir plugins import <file.lia> [--install-xvfb] [--json]
 ```
 
 Imports a Plugin from its `.lia` file, as opening the file in the app does.
@@ -144,11 +192,15 @@ Plugins are shared by every workspace. Afterwards `liatir list` shows it, and
 **Flags.**
 
 - `--install-xvfb`: install Xvfb without asking if it is needed and missing.
+- `--json`: print the outcome as JSON instead.
+
+**With `--json`**, the document holds `status` and `plugin`, with the Plugin's
+`name`.
 
 ## `liatir pipelines import`
 
 ```text
-liatir pipelines import <file> [--workspace <name>] [--install-xvfb]
+liatir pipelines import <file> [--workspace <name>] [--install-xvfb] [--json]
 ```
 
 Imports a pipeline from a file exported with **Export** on the Pipelines page of
@@ -160,3 +212,7 @@ the app, so a pipeline built on one computer runs on another. Afterwards
 - `--workspace <name>`: the workspace to import into, created if it does not
   exist. Without it, the workspace opened last.
 - `--install-xvfb`: install Xvfb without asking if it is needed and missing.
+- `--json`: print the outcome as JSON instead.
+
+**With `--json`**, the document holds `status`, `workspace` and `pipeline`, with
+the pipeline's `name`.

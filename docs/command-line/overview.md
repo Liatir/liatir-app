@@ -158,6 +158,65 @@ Messages go to standard error; progress and outputs go to standard output.
 If you stop a command with Ctrl+C, the run stops with it. The next time Liatir
 starts, as the app or as a command, it records that run as interrupted.
 
+## JSON output
+
+The commands print sentences meant for a person. A **script**, a program that
+runs commands for you, reads sentences badly: if a word changes, it breaks. Add
+`--json` to any command and it prints its outcome as **JSON** instead: a
+standard way of writing data as text, which every programming language reads.
+
+::: info Coming in the next version
+`--json` arrives with the next release of Liatir. Liatir 1.1.0 does not accept
+it yet.
+:::
+
+```sh
+liatir run fastqc --input input=sample.fastq --json
+```
+
+```json
+{
+  "status": 0,
+  "workspace": "My project",
+  "run": {
+    "id": "ac10df52-d0c1-4709-9818-1bcc06cc601c",
+    "name": "FastQC",
+    "status": "done",
+    "steps": [
+      {
+        "name": "FastQC",
+        "status": "done",
+        "durationMs": 78
+      }
+    ],
+    "outputs": []
+  }
+}
+```
+
+The rules are the same for every command:
+
+- Standard output holds that document and nothing else. Progress is not
+  printed, so the document can go straight to another program.
+- It is printed whatever happens, also when the command fails or cannot start.
+- `status` is the command's [exit status](#exit-status). When it is not `0`,
+  `error` says why, with the message standard error also shows:
+
+  ```json
+  {
+    "status": 2,
+    "error": "Nothing is named \"nope\". `liatir list` shows the names."
+  }
+  ```
+
+[Commands](./commands) lists what each command's document contains. For
+example, `jq`, a small program that picks values out of JSON, prints the id of
+the run:
+
+```sh
+liatir run fastqc --input input=sample.fastq --json | jq -r .run.id
+```
+
 ## Examples
 
 ### On a server

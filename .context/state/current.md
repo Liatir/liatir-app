@@ -277,6 +277,11 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   AppImage), `dnf` on Fedora and `zypper` on openSUSE, all passing. On a bare
   server the AppImage cannot load `libEGL.so.1`; the guide sends servers to the
   packages.
+- **`--json` on every command, 2026-12-07, not released yet.** The first of the
+  owner's [three command-line upgrades](./roadmap/command-line-next.md): one JSON
+  document on standard output, whatever happens, with the exit status in it
+  (see the [decision](../decisions/headless-cli-linux-only.md#json-output)).
+  `npm run test:cli` passed 36 of 36 in WSL2, ten `--json` cases included.
 
 ## Website sharing
 
