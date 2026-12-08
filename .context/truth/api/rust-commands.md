@@ -250,6 +250,28 @@ Types and exit statuses are in `packages/liatir-core/src/headless.ts`.
 
 ---
 
+### lia_remote_connect, lia_remote_call, lia_remote_file, lia_remote_put, lia_remote_fetch
+
+```typescript
+api.invoke('lia_remote_connect', { server: LiatirServer, password: string | null }) → void
+api.invoke('lia_remote_call', { server: LiatirServer, words: string[], input: string | null }) → object | null
+api.invoke('lia_remote_file', { path: string }) → LiatirRemoteFile
+api.invoke('lia_remote_put', { server: LiatirServer, runId: string, index: number, path: string, jobId: string }) → void
+api.invoke('lia_remote_fetch', { server: LiatirServer, runId: string, dest: string, jobId: string }) → void
+```
+
+Pipelines run on a server; see [the decision](../../decisions/remote-runs.md). Each
+command makes one SSH connection (`src-tauri/src/bridge/remote.rs`), except
+`lia_remote_file`, which only describes a local file. `lia_remote_connect` checks that
+the server lets Liatir in and has a Liatir it can work with; with a password, it first
+makes the server let Liatir in. `lia_remote_call` runs `liatir --remote <words>` there and
+returns the JSON it answers. `lia_remote_put` sends a file, and `lia_remote_fetch` brings
+the run's folders back into `dest`, a path in Liatir's data; both show their progress on a
+Job, and stopping the Job stops them. All fail with a `LiatirRemoteError`. Only
+`frontend/src/lib/remote/` and the servers store call them.
+
+---
+
 ### lia_liatir_run
 
 ```typescript

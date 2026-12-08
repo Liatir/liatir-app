@@ -30,7 +30,11 @@ export type LiatirHeadlessRequest =
    * `liatir status`: what the background Liatir is doing. It never starts one, and it is answered
    * whatever environment it was typed in, since it only reads.
    */
-  | { command: "status" };
+  | { command: "status" }
+  /** Whether this server can run a pipeline the app wants to send; `job` is a file (`remote.ts`). */
+  | { command: "remote-check"; job: string }
+  /** Runs a pipeline the app sent, whose files are at `files`, and writes `report` when it ends. */
+  | { command: "remote-run"; job: string; report: string; files: string[]; workspace: string };
 
 /**
  * A request with the directory it was typed in, against which relative file paths resolve, and
@@ -221,6 +225,11 @@ export interface LiatirHeadlessStatusJson {
   commands: LiatirHeadlessCommandReport[];
 }
 
+/** A command of the app on this server (`remote-check`, `remote-run`) that did what it was asked. */
+export interface LiatirHeadlessRemoteJson {
+  status: 0;
+}
+
 /** The document `--json` prints. */
 export type LiatirHeadlessJson =
   | LiatirHeadlessRunJson
@@ -231,4 +240,5 @@ export type LiatirHeadlessJson =
   | LiatirHeadlessPipelineImportJson
   | LiatirHeadlessSettingsJson
   | LiatirHeadlessStatusJson
+  | LiatirHeadlessRemoteJson
   | LiatirHeadlessFailureJson;

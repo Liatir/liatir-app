@@ -712,6 +712,9 @@ export * from "./mcp.js";
 // `liatir run` and the other commands of a headless app.
 export * from "./headless.js";
 
+// Pipelines the app runs on a server.
+export * from "./remote.js";
+
 // Built-in AI model catalog — the single source of truth shared by the app UI
 // and the plugin API (@liatir/api Liatir.ai). Model ids, metadata, and runtime
 // specs live here so neither side hand-duplicates the list.

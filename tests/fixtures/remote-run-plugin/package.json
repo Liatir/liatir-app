@@ -1,0 +1,11 @@
+{
+  "name": "remote-run-plugin",
+  "version": "1.0.0",
+  "description": "Plugin fixture for the tests of pipelines that run on a server.",
+  "type": "module",
+  "liatir": {
+    "displayName": "Remote Run Plugin",
+    "category": "Testing",
+    "tags": ["server"]
+  }
+}

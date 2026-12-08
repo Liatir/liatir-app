@@ -78,6 +78,15 @@ fn command_line(identifier: &str) -> Option<(String, std::path::PathBuf)> {
         std::process::exit(EXIT_ENVIRONMENT);
       }
     }
+    Launch::Remote(args) => {
+      #[cfg(target_os = "linux")]
+      if let Some(data_dir) = helpers::command_host::linux_data_dir(identifier) {
+        std::process::exit(helpers::remote_server::serve(&args, &data_dir));
+      }
+      let _ = args;
+      print_failure("pipelines run on Linux servers only.", EXIT_ENVIRONMENT, false);
+      std::process::exit(EXIT_ENVIRONMENT);
+    }
     Launch::Host { fingerprint, socket } => {
       // Only a command starts a background Liatir, and commands run on Linux only.
       if cfg!(not(target_os = "linux")) {
@@ -103,6 +112,8 @@ fn command_line(identifier: &str) -> Option<(String, std::path::PathBuf)> {
 }
 
 fn main() {
+  // Started by `ssh` to ask for the password of a server the app is adding.
+  bridge::remote::answer_askpass();
   let context = tauri::generate_context!();
   // First, while this is the only thread: providing a display sets environment variables.
   let host_launch = command_line(&context.config().identifier);
@@ -636,6 +647,13 @@ fn main() {
       bridge::headless::lia_headless_take,
       bridge::headless::lia_headless_print,
       bridge::headless::lia_headless_finish,
+
+      // pipelines run on a server
+      bridge::remote::lia_remote_connect,
+      bridge::remote::lia_remote_call,
+      bridge::remote::lia_remote_file,
+      bridge::remote::lia_remote_put,
+      bridge::remote::lia_remote_fetch,
 
       // .lia plugins
       lia_liatir_read_manifest,

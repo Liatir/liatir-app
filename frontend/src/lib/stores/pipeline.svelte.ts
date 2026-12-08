@@ -149,6 +149,8 @@ interface PipelineRunOptions {
   runtimeKey?: string;
   /** Cancels the run, as the Stop button does, when it aborts. */
   signal?: AbortSignal;
+  /** The pipelines its sub-pipeline steps run, instead of the workspace's saved ones. */
+  pipelines?: SavedPipeline[];
 }
 
 /** The options a saved pipeline run passes on to {@link PipelineRunOptions}. */
@@ -483,6 +485,8 @@ function createPipelineStore(owner: string | null) {
   let runtimeByPipeline = $state(new Map<string, PipelineRuntimeState>());
   const activeExecutions = new Map<string, ActivePipelineExecution>();
   const runRegistries = new Map<string, Map<string, PipelineRegistryEntry>>();
+  /** What {@link PipelineRunOptions.pipelines} gave each run in progress, by its root run. */
+  const runPipelines = new Map<string, SavedPipeline[]>();
   const pendingCancellations = new Set<string>();
 
   let savedPipelines = $state<SavedPipeline[]>([]);
@@ -977,7 +981,8 @@ function createPipelineStore(owner: string | null) {
           await executionRuns.finish(identity.runId, 'error', error.message);
           throw error;
         }
-        const sub = savedPipelines.find((pipeline) => pipeline.id === d.pipelineId);
+        const sub = (runPipelines.get(parentContext.execution.rootRunId) ?? savedPipelines)
+          .find((pipeline) => pipeline.id === d.pipelineId);
         if (!sub) {
           patch({ executionRunId: identity.runId, status: 'error', error: 'Pipeline not found' });
           await executionRuns.finish(identity.runId, 'error', 'Pipeline not found');
@@ -1351,7 +1356,9 @@ function createPipelineStore(owner: string | null) {
       for (const n of graphNodes) fresh.set(n.id, initNodeState());
       const pipelineRunId = options.runId ?? crypto.randomUUID();
       const registrySnapshot = new Map<string, PipelineRegistryEntry>();
-      for (const node of [...graphNodes, ...savedPipelines.flatMap(saved => saved.nodes)]) {
+      const subPipelines = options.pipelines ?? savedPipelines;
+      if (options.pipelines) runPipelines.set(pipelineRunId, options.pipelines);
+      for (const node of [...graphNodes, ...subPipelines.flatMap(saved => saved.nodes)]) {
         if (node.type !== 'tool') continue;
         const stepId = String(node.data?.stepId ?? '');
         const entry = resolveStepEntry(stepId);
@@ -1617,7 +1624,7 @@ function createPipelineStore(owner: string | null) {
             await executionRuns.finish(childIdentity.runId, 'error', 'No pipeline selected');
             break;
           }
-          const sub = savedPipelines.find(p => p.id === d.pipelineId);
+          const sub = subPipelines.find(p => p.id === d.pipelineId);
           if (!sub) {
             patchRunState(nodeId, { status: 'error', error: 'Pipeline not found' });
             await executionRuns.finish(childIdentity.runId, 'error', 'Pipeline not found');
@@ -1848,6 +1855,7 @@ function createPipelineStore(owner: string | null) {
           }
         }
         runRegistries.delete(pipelineRunId);
+        runPipelines.delete(pipelineRunId);
         pendingCancellations.delete(cancellationKey);
         options.signal?.removeEventListener('abort', cancelFromCaller);
         const active = activeExecutions.get(runKey);

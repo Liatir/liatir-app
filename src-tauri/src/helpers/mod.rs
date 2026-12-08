@@ -9,6 +9,9 @@ pub mod command_client;
 // the bridge commands the frontend calls name it; only Linux serves commands.
 #[cfg_attr(not(target_os = "linux"), allow(dead_code))]
 pub mod command_host;
+// The server's half of a pipeline the app runs on a server. Linux only, like the command line.
+#[cfg(target_os = "linux")]
+pub mod remote_server;
 // Currently empty: declared as the home for shared constants, but nothing lives here yet.
 pub mod constants;
 // Turns the declarative menu/tray configuration into Tauri menu objects.

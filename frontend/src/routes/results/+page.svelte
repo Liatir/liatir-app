@@ -297,8 +297,8 @@
   <div class="flex items-start justify-between gap-3 mb-4" bind:clientWidth={headerWidth}>
     <div class="min-w-0">
       <p class="text-sm font-semibold text-text truncate" title={run.label}>{run.label}</p>
-      <p class="text-xs text-text-subtle mt-0.5 truncate">
-        {toolLabel(run.tool)} · {fmtDate(run.startedAt)} · {fmtDuration(run.startedAt, run.endedAt)}{run.outputSize != null ? ' · ' + fmtBytes(run.outputSize) : ''}
+      <p class="text-xs text-text-subtle mt-0.5 truncate" data-testid="result-summary">
+        {toolLabel(run.tool)}{run.execution?.server ? ` on ${run.execution.server.name}` : ''} · {fmtDate(run.startedAt)} · {fmtDuration(run.startedAt, run.endedAt)}{run.outputSize != null ? ' · ' + fmtBytes(run.outputSize) : ''}
       </p>
     </div>
 

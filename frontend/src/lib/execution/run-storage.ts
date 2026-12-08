@@ -31,7 +31,8 @@ import type {
 
 const RUNS_DIR = 'runs';
 
-function runsRoot(runId: string): string {
+/** The folder that holds this run's folder and its steps'. */
+export function runsRoot(runId: string): string {
   return `${runWorkspacePrefix(runId)}${RUNS_DIR}`;
 }
 
@@ -59,6 +60,11 @@ async function dataRoot(): Promise<string> {
  */
 export async function runDirPath(runId: string): Promise<string> {
   return `${await dataRoot()}/${runDirRel(runId)}`;
+}
+
+/** Absolute path of {@link runsRoot}. */
+export async function runsRootPath(runId: string): Promise<string> {
+  return `${await dataRoot()}/${runsRoot(runId)}`;
 }
 
 /**

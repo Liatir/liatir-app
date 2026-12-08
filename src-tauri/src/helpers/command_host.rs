@@ -335,7 +335,7 @@ impl CommandHost {
     }
 }
 
-#[cfg(unix)]
+#[cfg(target_os = "linux")]
 mod serve {
     use super::*;
     use std::os::unix::fs::PermissionsExt;
@@ -450,12 +450,12 @@ mod serve {
     }
 }
 
-#[cfg(unix)]
+#[cfg(target_os = "linux")]
 pub use serve::serve;
 
 /// Points this process's standard output and error at the background Liatir's log, so what it and
 /// the tools it runs write is kept. The log starts empty with each background Liatir.
-#[cfg(unix)]
+#[cfg(target_os = "linux")]
 pub fn write_output_to(log: &Path) -> std::io::Result<()> {
     use std::os::fd::AsRawFd;
     let file = std::fs::File::create(log)?;

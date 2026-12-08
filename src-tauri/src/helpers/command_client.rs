@@ -45,6 +45,8 @@ pub fn run(request: HeadlessRequest, install_xvfb: bool, json: bool, data_dir: &
     }
     let fingerprint = fingerprint();
     let asks_status = request == HeadlessRequest::Status;
+    // These only read, so it does not matter in whose environment.
+    let any_environment = asks_status || matches!(request, HeadlessRequest::RemoteCheck { .. });
     let command = HeadlessCommand {
         request,
         cwd: crate::bridge::open_files::launch_dir().to_string_lossy().into_owned(),
@@ -52,7 +54,7 @@ pub fn run(request: HeadlessRequest, install_xvfb: bool, json: bool, data_dir: &
     };
     let request = Request {
         fingerprint: fingerprint.clone(),
-        any_environment: asks_status,
+        any_environment,
         command: serde_json::to_value(&command).expect("a command serializes"),
     };
     let request = format!("{}\n", serde_json::to_string(&request).expect("a request serializes"));
@@ -194,7 +196,7 @@ fn processes() -> Vec<(i32, i32)> {
 }
 
 /// Whether `done` comes true within `limit`.
-fn within(limit: Duration, done: impl Fn() -> bool) -> bool {
+pub fn within(limit: Duration, done: impl Fn() -> bool) -> bool {
     let deadline = Instant::now() + limit;
     while !done() {
         if Instant::now() >= deadline {
@@ -218,15 +220,9 @@ fn start_host(data_dir: &Path, socket: &Path, fingerprint: &str) -> Started {
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
         .stderr(Stdio::null());
-    // A session of its own: Ctrl+C in this terminal, or closing it, does not reach the commands of
-    // other terminals the background Liatir runs.
-    // SAFETY: setsid is async-signal-safe, which is all that may run between fork and exec.
-    unsafe {
-        command.pre_exec(|| match libc::setsid() {
-            -1 => Err(std::io::Error::last_os_error()),
-            _ => Ok(()),
-        });
-    }
+    // Ctrl+C in this terminal, or closing it, must not reach the commands of other terminals the
+    // background Liatir runs.
+    in_own_session(&mut command);
     let mut child = match command.spawn() {
         Ok(child) => child,
         Err(error) => {
@@ -245,6 +241,17 @@ fn start_host(data_dir: &Path, socket: &Path, fingerprint: &str) -> Started {
         let _ = child.kill();
         Started::Failed { status: EXIT_ENVIRONMENT, error: could_not_start(data_dir) }
     })
+}
+
+/// Makes `command` start in a session of its own: closing this terminal does not reach it.
+pub fn in_own_session(command: &mut Command) {
+    // SAFETY: setsid is async-signal-safe, which is all that may run between fork and exec.
+    unsafe {
+        command.pre_exec(|| match libc::setsid() {
+            -1 => Err(std::io::Error::last_os_error()),
+            _ => Ok(()),
+        });
+    }
 }
 
 fn could_not_start(data_dir: &Path) -> String {
@@ -272,16 +279,10 @@ mod tests {
     use super::*;
 
     /// A shell in a session of its own, as a background Liatir, that runs `script`.
-    fn in_own_session(script: &str) -> std::process::Child {
+    fn shell(script: &str) -> std::process::Child {
         let mut command = Command::new("sh");
         command.args(["-c", script]);
-        // SAFETY: setsid is async-signal-safe.
-        unsafe {
-            command.pre_exec(|| match libc::setsid() {
-                -1 => Err(std::io::Error::last_os_error()),
-                _ => Ok(()),
-            });
-        }
+        in_own_session(&mut command);
         command.spawn().unwrap()
     }
 
@@ -292,7 +293,7 @@ mod tests {
     #[test]
     fn stops_what_a_dead_background_liatir_left_running() {
         // The second one ignores the polite signal.
-        let mut host = in_own_session("sleep 300 & (trap '' TERM; sleep 300; sleep 300) & wait");
+        let mut host = shell("sleep 300 & (trap '' TERM; sleep 300; sleep 300) & wait");
         let session = host.id() as i32;
         assert!(within(Duration::from_secs(5), || running_in(session) >= 4));
         // Not waited for: like the command that started it, which leaves it a zombie.
@@ -304,7 +305,7 @@ mod tests {
 
     #[test]
     fn leaves_a_background_liatir_that_still_runs_alone() {
-        let mut host = in_own_session("sleep 300 & wait");
+        let mut host = shell("sleep 300 & wait");
         let session = host.id() as i32;
         assert!(within(Duration::from_secs(5), || running_in(session) == 2));
         stop_leftovers(session, session);

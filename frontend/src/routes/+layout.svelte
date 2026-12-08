@@ -32,7 +32,8 @@
 	import { mcpController } from '$lib/mcp/mcp-controller.svelte';
 	import { listenForOpenedPluginFiles } from '$lib/stores/opened-plugin-files';
 	import { serveHeadlessCommands } from '$lib/headless/runner';
-	import { onDestroy, onMount } from 'svelte';
+	import { serverRuns } from '$lib/remote/runs.svelte';
+	import { onDestroy, onMount, untrack } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { sidebarWidth } from '$lib/stores/sidebar';
@@ -75,6 +76,13 @@
 		if (!initialized || isPluginDevRoute || !workspaceStore.activeId) return;
 		void finalizeCompletedAIDirectRuns(jobs);
 		void finalizeCompletedToolRuntimeDirectRuns(jobs);
+	});
+
+	// Runs on servers go on while Liatir is closed, or in another workspace: pick up the ones of the
+	// workspace that opens. Only the main window follows them.
+	$effect(() => {
+		if (!initialized || isPluginDevRoute || isStandaloneQuenta || !workspaceStore.activeId) return;
+		untrack(() => void serverRuns.resume());
 	});
 
 	async function initializeApplication() {

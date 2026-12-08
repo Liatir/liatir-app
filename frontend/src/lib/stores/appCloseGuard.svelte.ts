@@ -4,6 +4,7 @@ import { aiModelsStore } from './aiModels.svelte';
 import { depsStore, type DependencyProcessState } from './deps.svelte';
 import { jobsStore, type JobEntry } from './jobs.svelte';
 import { pipelineStore } from './pipeline.svelte';
+import { SERVER_RUN_JOB_KIND, serverRuns } from '$lib/remote/runs.svelte';
 import { viewerRuntimesStore } from './viewerRuntimes.svelte';
 import { toolRuntimesStore } from './toolRuntimes.svelte';
 
@@ -56,11 +57,15 @@ function safeCount(read: () => number): number {
 async function activeProcessSummary(): Promise<ActiveProcessSummary> {
 	const labels: string[] = [];
 
-	const runningJobs = (await listRunningJobs()).length;
+	// A run on a server goes on there once it has started, so only one on its way is lost.
+	const runningJobs = (await listRunningJobs()).filter((job) => job.kind !== SERVER_RUN_JOB_KIND).length;
 	if (runningJobs > 0) labels.push(plural(runningJobs, 'background job'));
 
 	const runningPipelines = safeCount(() => pipelineStore.runningCount);
 	if (runningPipelines > 0) labels.push(plural(runningPipelines, 'pipeline run'));
+
+	const sendingToServers = safeCount(() => serverRuns.sendingCount);
+	if (sendingToServers > 0) labels.push(plural(sendingToServers, 'pipeline on its way to a server', 'pipelines on their way to a server'));
 
 	const aiModelInstalls = safeCount(() => Object.keys(aiModelsStore.installing).length);
 	if (aiModelInstalls > 0) labels.push(plural(aiModelInstalls, 'AI Model install'));
@@ -85,6 +90,7 @@ async function activeProcessSummary(): Promise<ActiveProcessSummary> {
 		count:
 			runningJobs +
 			runningPipelines +
+			sendingToServers +
 			aiModelInstalls +
 			toolRuntimeInstalls +
 			dependencyProcesses +

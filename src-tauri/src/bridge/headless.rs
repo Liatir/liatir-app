@@ -20,6 +20,10 @@ use tauri::State;
 pub const EXIT_USAGE: i32 = 2;
 pub const EXIT_ENVIRONMENT: i32 = 3;
 
+/// The flag of the commands the app runs on a server over SSH (`helpers::remote_server`). Not part
+/// of the public grammar: only the app and a run started by it use it.
+pub const REMOTE_FLAG: &str = "--remote";
+
 /// `LIATIR_PARALLEL_RUNS_MAX` in `@liatir/core`; a test keeps the two equal.
 pub const MAX_PARALLEL_RUNS: u32 = 64;
 
@@ -127,6 +131,12 @@ pub enum HeadlessRequest {
         parallel_runs: Option<u32>,
     },
     Status,
+    /// Whether this server can run a pipeline the app wants to send (`helpers::remote_server`).
+    #[cfg_attr(not(target_os = "linux"), allow(dead_code))]
+    RemoteCheck { job: String },
+    /// Runs a pipeline the app sent.
+    #[cfg_attr(not(target_os = "linux"), allow(dead_code))]
+    RemoteRun { job: String, report: String, files: Vec<String>, workspace: String },
 }
 
 /// `LiatirHeadlessCommand` in `@liatir/core`.
@@ -151,6 +161,8 @@ pub enum Launch {
     /// The background Liatir a command started (`helpers::command_host`), with what it is given:
     /// the environment fingerprint of the command that started it, and the socket to listen on.
     Host { fingerprint: String, socket: PathBuf },
+    /// A command the app runs on this server, with its words (`helpers::remote_server`).
+    Remote(Vec<String>),
 }
 
 /// Reads the launch arguments, without the program name.
@@ -160,6 +172,9 @@ pub fn parse(args: &[String]) -> Launch {
         if flag == HOST_FLAG {
             return Launch::Host { fingerprint: fingerprint.clone(), socket: PathBuf::from(socket) };
         }
+    }
+    if first == REMOTE_FLAG {
+        return Launch::Remote(args[1..].to_vec());
     }
     if matches!(first.as_str(), "--help" | "-h") || (first == "help" && args.len() == 1) {
         return Launch::Usage;
@@ -523,6 +538,11 @@ mod tests {
     }
 
     #[test]
+    fn reads_what_the_app_runs_on_a_server() {
+        assert_eq!(parse(&args(&[REMOTE_FLAG, "status", "x", "0"])), Launch::Remote(args(&["status", "x", "0"])));
+    }
+
+    #[test]
     fn refuses_a_wrong_command_line() {
         assert!(error(&["run"]).contains("needs <name>"));
         assert!(error(&["run", "a", "b"]).contains("does not take `b`"));
@@ -580,6 +600,11 @@ mod tests {
         assert_eq!(
             serde_json::to_value(status).unwrap(),
             serde_json::json!({ "command": "status", "cwd": "/srv", "json": true }),
+        );
+        let remote = HeadlessCommand { request: HeadlessRequest::RemoteCheck { job: "/job.json".into() }, cwd: "/srv".into(), json: false };
+        assert_eq!(
+            serde_json::to_value(remote).unwrap(),
+            serde_json::json!({ "command": "remote-check", "job": "/job.json", "cwd": "/srv", "json": false }),
         );
     }
 

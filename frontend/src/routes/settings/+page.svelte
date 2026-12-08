@@ -23,6 +23,7 @@
   import { dataFiles, type DataFile } from '$lib/stores/dataFiles.svelte';
   import { confirm } from '$lib/stores/confirm.svelte';
   import McpConnectPanel from '$lib/components/mcp/McpConnectPanel.svelte';
+  import ServersPanel from '$lib/components/remote/ServersPanel.svelte';
 
   let apiVersion = $state<string | null>(null);
   let appVersion = $state<string | null>(null);
@@ -692,6 +693,12 @@
           </details>
         {/if}
       </Card>
+    </section>
+
+    <!-- Servers -->
+    <section>
+      <h2 class="text-xs font-medium text-text-muted uppercase tracking-wider mb-3">Servers</h2>
+      <ServersPanel />
     </section>
 
     <!-- Command line -->

@@ -26,6 +26,7 @@ import {
   type LiatirHeadlessModelInstallJson,
   type LiatirHeadlessPipelineImportJson,
   type LiatirHeadlessPluginImportJson,
+  type LiatirHeadlessRemoteJson,
   type LiatirHeadlessRunJson,
   type LiatirHeadlessRunnable,
   type LiatirHeadlessRunnableKind,
@@ -34,18 +35,23 @@ import {
   type LiatirHeadlessStatusJson,
   type LiatirMcpPipelineInputDescriptor,
   type LiatirMcpPipelineInputs,
+  type LiatirRemoteJob,
+  type LiatirRemotePlugin,
+  type LiatirRemoteReport,
   type LiatirStepDefinition,
 } from '@liatir/core';
 import { aiModelTurns } from '$lib/ai/model-turns';
 import { liatir } from '$lib/api';
 import { reconcileExecutionResults } from '$lib/execution/finalization';
+import { runsRootPath } from '$lib/execution/run-storage';
 import {
   mcpPipelineInputSchema,
   resolveMcpPipelineInputs,
   type ResolvedMcpPipelineInputs,
 } from '$lib/mcp/pipeline-inputs';
-import { allStepDefinitions } from '$lib/tools/pipeline-registry';
-import { LIA_PLUGIN_STEP_PREFIX } from '$lib/tools/plugin-step';
+import { incomingPipelines, missingOnServer } from '$lib/remote/graph';
+import { allStepDefinitions, resolveStepEntry } from '$lib/tools/pipeline-registry';
+import { LIA_PLUGIN_STEP_PREFIX, pluginStepId } from '$lib/tools/plugin-step';
 import { aiModelsStore } from '$lib/stores/aiModels.svelte';
 import { analysisRuns } from '$lib/stores/analysisRuns.svelte';
 import { dataFiles } from '$lib/stores/dataFiles.svelte';
@@ -105,7 +111,7 @@ interface Job extends QueuedCommand {
 }
 
 /** Commands that take no place in the queue: they only read, or change a setting. */
-const TAKE_NO_PLACE = new Set<LiatirHeadlessCommand['command']>(['list', 'help', 'settings', 'status']);
+const TAKE_NO_PLACE = new Set<LiatirHeadlessCommand['command']>(['list', 'help', 'settings', 'status', 'remote-check']);
 
 const queue: Job[] = [];
 const running = new Map<number, Job>();
@@ -230,6 +236,8 @@ async function execute(job: Job): Promise<LiatirHeadlessJson> {
     case 'pipelines-import': return importPipeline(command, resolvePath(command.cwd, command.file), job);
     case 'settings': return settings(command, job.terminal);
     case 'status': return status(job);
+    case 'remote-check': return remoteCheck(await readRemoteJob(command.job));
+    case 'remote-run': return remoteRun(command, job);
   }
 }
 
@@ -436,20 +444,89 @@ async function run(command: Extract<LiatirHeadlessCommand, { command: 'run' }>, 
     throw new UsageError(error instanceof Error ? error.message : String(error));
   }
 
+  await job.terminal.say(`Running ${target.label} in the workspace "${workspace}".`);
+  const execution = await watchedRun(target.label, crypto.randomUUID(), job, (runId, keeping) =>
+    target.start(runId, supplied, resolved, keeping));
+  return report(execution, workspace, job.terminal);
+}
+
+/** Runs `start` as the command's run, printing its progress, and returns how it ended. */
+async function watchedRun(
+  label: string,
+  runId: string,
+  job: Job,
+  start: (runId: string, keeping: RunKeeping) => Promise<LiatirExecutionRecord | null>,
+): Promise<LiatirExecutionRecord> {
   // Stopped while it got ready: there is no run to record.
   if (job.stop.signal.aborted) throw new Error('The command was stopped.');
-  await job.terminal.say(`Running ${target.label} in the workspace "${workspace}".`);
-  const runId = crypto.randomUUID();
   job.runId = runId;
   const progress = watchProgress(runId, job.terminal);
   let execution: LiatirExecutionRecord | null;
   try {
-    execution = await target.start(runId, supplied, resolved, { runtimeKey: `cli:${runId}`, signal: job.stop.signal });
+    execution = await start(runId, { runtimeKey: `cli:${runId}`, signal: job.stop.signal });
   } finally {
     await progress.stop();
   }
-  if (!execution) throw new Error(`${target.label} could not start.`);
-  return report(execution, workspace, job.terminal);
+  if (!execution) throw new Error(`${label} could not start.`);
+  return execution;
+}
+
+async function readRemoteJob(path: string): Promise<LiatirRemoteJob> {
+  return JSON.parse(await liatir()!.invoke('lia_read_file_text', { path }) as string) as LiatirRemoteJob;
+}
+
+/** The step of this server's copy of a Plugin. */
+function remotePluginStep({ name, version }: LiatirRemotePlugin): string | undefined {
+  const plugin = liaPluginsStore.plugins.find((candidate) => candidate.name === name && candidate.version === version);
+  return plugin && pluginStepId(plugin.id);
+}
+
+/** Refuses a pipeline the app wants to send when this server lacks something it needs. */
+async function remoteCheck(remote: LiatirRemoteJob): Promise<LiatirHeadlessRemoteJson> {
+  await Promise.all([aiModelsStore.init(), liaPluginsStore.init()]);
+  const missing = missingOnServer(remote, {
+    definition: (stepId) => resolveStepEntry(stepId)?.definition,
+    pluginStep: remotePluginStep,
+    models: aiModelsStore.runnableModels,
+  });
+  if (missing.length > 0) throw new UsageError(`The server does not have ${missing.join(', ')}.`);
+  return { status: LIATIR_HEADLESS_EXIT.success };
+}
+
+/** Runs a pipeline the app sent, and writes the report the app makes its Result from. */
+async function remoteRun(
+  command: Extract<LiatirHeadlessCommand, { command: 'remote-run' }>,
+  job: Job,
+): Promise<LiatirHeadlessRemoteJson> {
+  await openWorkspace(command.workspace, job);
+  const remote = await readRemoteJob(command.job);
+  await remoteCheck(remote);
+  const { pipeline, pipelines } = incomingPipelines(remote, command.files, remotePluginStep);
+  const execution = await watchedRun(pipeline.name, remote.runId, job, (runId, keeping) =>
+    pipelineStore.run(pipeline.nodes, pipeline.edges, {
+      pipelineId: pipeline.id,
+      pipelineName: pipeline.name,
+      pipelines: pipelines.map((sub) => ({ ...sub, updatedAt: 0 })),
+      runId,
+      initiator: { kind: 'cli' },
+      ...keeping,
+    }));
+
+  await analysisRuns.init();
+  const result = analysisRuns.runs.find((candidate) => candidate.id === remote.runId);
+  if (!result) throw new Error(`${pipeline.name} left no Result.`);
+  const remoteReport: LiatirRemoteReport = {
+    status: result.status,
+    error: result.error,
+    durationMs: result.durationMs,
+    params: result.params,
+    outputFiles: result.outputFiles ?? [],
+    runsRoot: await runsRootPath(remote.runId),
+    runIds: [remote.runId, ...steps(remote.runId).map((step) => step.identity.runId)],
+  };
+  await liatir()!.invoke('lia_write_file_path', { path: command.report, content: JSON.stringify(remoteReport) });
+  if (execution.status !== 'done') throw new Error(execution.error ?? `The run ended ${execution.status}.`);
+  return { status: LIATIR_HEADLESS_EXIT.success };
 }
 
 /** Every step of a run, sub-pipeline steps included: the engine records each as a child run. */

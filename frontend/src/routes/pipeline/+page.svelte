@@ -17,6 +17,7 @@
 
   import PageHeader from '$lib/components/layout/PageHeader.svelte';
   import Button from '$lib/components/ui/Button.svelte';
+  import Select from '$lib/components/ui/Select.svelte';
   import ToolNode from '$lib/components/pipeline/ToolNode.svelte';
   import StartNode from '$lib/components/pipeline/StartNode.svelte';
   import VariableNode from '$lib/components/pipeline/VariableNode.svelte';
@@ -32,6 +33,9 @@
   import { dataFiles } from '$lib/stores/dataFiles.svelte';
   import { apiConnections } from '$lib/stores/apiConnections.svelte';
   import { pipelineStore } from '$lib/stores/pipeline.svelte';
+  import { executionRuns } from '$lib/stores/executionRuns.svelte';
+  import { serversStore } from '$lib/stores/servers.svelte';
+  import { serverRuns } from '$lib/remote/runs.svelte';
   import { liaPluginsStore } from '$lib/stores/lia-plugins.svelte';
   import { aiModelsStore } from '$lib/stores/aiModels.svelte';
   import { resolveStepEntry, allStepDefinitions } from '$lib/tools/pipeline-registry';
@@ -402,7 +406,7 @@
     }
     if (key === 'enter') {
       event.preventDefault();
-      if (canRun) void pipelineStore.run(nodes, edges);
+      if (canRun) void runPipeline();
       return;
     }
 
@@ -518,6 +522,29 @@
     executableNodes.filter(n => n.type === 'condition').every(n => isConditionConfigured(n.data))
   );
 
+  const whereToRun = $derived([
+    { value: '', label: 'This computer' },
+    ...serversStore.servers.map(({ id, name }) => ({ value: id, label: name })),
+  ]);
+
+  // This pipeline's runs on servers. They do not keep it from being edited or run again.
+  const onServers = $derived(executionRuns.active.filter(
+    ({ identity }) => identity.server && (identity.pipelineId ?? null) === pipelineStore.pipelineId,
+  ));
+
+  async function runPipeline() {
+    const server = serversStore.selected;
+    if (!server) {
+      await pipelineStore.run(nodes, edges);
+      return;
+    }
+    try {
+      await serverRuns.start(server, { id: pipelineStore.pipelineId, name: nameInput || 'Untitled Pipeline', nodes, edges });
+    } catch (error) {
+      toast.error(error instanceof Error ? error.message : String(error));
+    }
+  }
+
   // Steps that have finished (done or skipped) — drives the running progress banner.
   const doneCount = $derived(
     executableNodes.filter(n => {
@@ -542,6 +569,7 @@
     await pipelineStore.init();
     dataFiles.init();
     apiConnections.init();
+    void serversStore.init();
     liaPluginsStore.init(); // make imported .lia plugins available as pipeline steps
     await aiModelsStore.init();
 
@@ -805,11 +833,20 @@
             Cancel pipeline
           </Button>
         {:else}
+          {#if serversStore.servers.length > 0}
+            <div class="w-40" data-testid="pipeline-run-on" title="Where to run it">
+              <Select
+                value={serversStore.selected?.id ?? ''}
+                options={whereToRun}
+                onchange={(id) => serversStore.select(id || null)}
+              />
+            </div>
+          {/if}
           <Button
             variant="primary"
             testId="pipeline-run-button"
             disabled={!canRun}
-            onclick={() => pipelineStore.run(nodes, edges)}
+            onclick={runPipeline}
           >
             <Icon icon="lucide:play" width="12" height="12" />
             Run pipeline
@@ -895,6 +932,25 @@
       </div>
     {/if}
   </div>
+
+  {#each onServers as run (run.identity.runId)}
+    <div class="border-t border-sky-200 bg-sky-50 px-4 py-2 flex items-center gap-2.5" data-testid="pipeline-server-run">
+      <Icon icon="svg-spinners:ring-resize" width="14" height="14" class="shrink-0 text-sky-500" />
+      <p class="min-w-0 flex-1 truncate text-sm text-sky-800">
+        <span class="font-medium">Running on {run.identity.server?.name}.</span>
+        {serverRuns.news(run.identity.runId) ?? ''}
+      </p>
+      <Button
+        variant="danger"
+        size="sm"
+        testId="pipeline-server-run-stop"
+        loading={run.status === 'cancelling'}
+        onclick={() => executionRuns.cancel(run.identity.runId)}
+      >
+        Stop
+      </Button>
+    </div>
+  {/each}
 
   <div class="border-t border-border bg-surface px-4 py-2 flex items-center gap-3">
     <button

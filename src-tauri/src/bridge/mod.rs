@@ -20,6 +20,7 @@ pub mod fs;
 pub mod deeplink;
 pub mod open_files;
 pub mod headless;
+pub mod remote;
 pub mod menu;
 pub mod tray;
 pub mod diagnostics;
@@ -58,7 +59,7 @@ pub mod external_workflows;
 pub mod native_tools;
 pub mod single_cell_indexes;
 
-// Flattened re-exports. Four modules declared above are deliberately missing from this list,
+// Flattened re-exports. The modules below are deliberately missing from this list,
 // because nothing needs to reach them through `bridge::*` — each is referenced by its full path
 // from the one place that uses it:
 //   - `ipc_server`          started by main.rs
@@ -68,6 +69,7 @@ pub mod single_cell_indexes;
 //   - `python_env`          wrapped by ai_runtime, runtime_boxes, lia_plugins and plugin_dev
 //   - `headless`            the command line, read by main.rs; its names (`parse`, `exit`) are too
 //                           generic to flatten
+//   - `remote`              pipelines run on a server; main.rs lists its commands by full path
 
 pub use notifications::*;
 pub use clipboard::*;

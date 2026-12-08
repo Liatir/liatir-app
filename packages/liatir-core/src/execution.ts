@@ -51,6 +51,12 @@ export type LiatirExecutionInitiator =
       clientVersion?: string;
     };
 
+/** The server a run was sent to, as the user called it then (`remote.ts`). */
+export interface LiatirExecutionServer {
+  id: string;
+  name: string;
+}
+
 /**
  * Stable identity allocated before work starts and copied unchanged into Jobs,
  * Results and artifact provenance.
@@ -68,6 +74,8 @@ export interface LiatirExecutionIdentity {
   nodeId?: string;
   entityId?: string;
   initiator?: LiatirExecutionInitiator;
+  /** Present when the run runs on a server: it goes on while the app is closed. */
+  server?: LiatirExecutionServer;
 }
 
 /** External workflows have their own stable identity, whether direct or nested. */
@@ -116,6 +124,7 @@ export interface LiatirRootExecutionIdentityInput {
   pipelineId?: string | null;
   entityId?: string;
   initiator?: LiatirExecutionInitiator;
+  server?: LiatirExecutionServer;
 }
 
 export interface LiatirChildExecutionIdentityInput {
@@ -151,6 +160,7 @@ export function createLiatirRootExecutionIdentity(
     ...(input.pipelineId !== undefined ? { pipelineId: input.pipelineId } : {}),
     ...(input.entityId ? { entityId: input.entityId } : {}),
     ...(input.initiator ? { initiator: input.initiator } : {}),
+    ...(input.server ? { server: input.server } : {}),
   };
 
   if (input.runKind === "pipeline") identity.pipelineRunId = input.runId;

@@ -138,6 +138,11 @@ function createExecutionRunsStore() {
         }).map((record) => {
           rememberRunWorkspace(record.identity.runId, record.identity.workspaceId);
           if (isLiatirExecutionTerminalStatus(record.status)) return record;
+          if (record.identity.server) {
+            // It goes on there while Liatir is closed; `$lib/remote/runs` picks it up again.
+            controllers.set(record.identity.runId, new AbortController());
+            return record;
+          }
           recovered = true;
           return finalizeLiatirExecutionRecord(
             record,
@@ -227,6 +232,13 @@ function createExecutionRunsStore() {
         logs: [...record.logs, entry].slice(-MAX_LOGS_PER_EXECUTION),
         updatedAt: entry.timestampMs,
       });
+      await enqueuePersist(record.identity.workspaceId);
+    },
+
+    /** Replaces the run's transcript with one recorded elsewhere, as by the server it ran on. */
+    async setLogs(runId: string, logs: LiatirExecutionLogEntry[]): Promise<void> {
+      const record = requireRecord(runId);
+      replace({ ...record, logs: logs.slice(-MAX_LOGS_PER_EXECUTION), updatedAt: Date.now() });
       await enqueuePersist(record.identity.workspaceId);
     },
 

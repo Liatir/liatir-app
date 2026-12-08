@@ -162,6 +162,38 @@ describe.sequential('durable execution store', () => {
     expect(analysisRuns.runs[0]?.error).toMatch(/interrupted/i);
   });
 
+  it('leaves a run on a server running across a restart, and takes its transcript from there', async () => {
+    const runId = 'run-on-server';
+    await executionRuns.begin({
+      identity: createLiatirRootExecutionIdentity({
+        runId,
+        runKind: 'pipeline',
+        workspaceId: 'workspace-a',
+        entityId: 'pipeline',
+        server: { id: 'lab', name: 'Lab' },
+      }),
+      label: 'Pipeline',
+      resultPolicy: 'own',
+      resultId: runId,
+    });
+    executionRuns.reset();
+    await reconcileExecutionResults();
+    expect(executionRuns.active.map((record) => record.identity.server?.name)).toEqual(['Lab']);
+    expect(analysisRuns.runs).toEqual([]);
+
+    await executionRuns.setLogs(runId, [{ timestampMs: 1, level: 'info', stream: 'stdout', message: 'from the server' }]);
+    await finalizeExecutionResult(runId, 'done', result(runId));
+    expect(executionRuns.active).toEqual([]);
+    expect(analysisRuns.runs[0]).toMatchObject({ id: runId, status: 'done', execution: { server: { name: 'Lab' } } });
+    expect(harness.invocations).toContainEqual({
+      command: 'lia_fs_write_text',
+      payload: expect.objectContaining({
+        rel: `workspaces/workspace-a/runs/${runId}/log.jsonl`,
+        contents: expect.stringContaining('from the server'),
+      }),
+    });
+  });
+
   it('keeps an interrupted External Workflow in its saved definition history', async () => {
     const runId = 'external-restart';
     await executionRuns.begin({

@@ -82,6 +82,7 @@
     "test:fast": "node tests/run-test-matrix.mjs --profile fast",
     "test:verify": "node tests/run-test-matrix.mjs --profile verify",
     "test:cli": "node scripts/run-command-line-e2e.mjs",
+    "test:remote": "node scripts/run-remote-run-e2e.mjs",
     "test:ui": "node tests/run-test-matrix.mjs --profile ui",
     "test:ui:visual": "node tests/run-test-matrix.mjs --profile visual",
     "test:heavy:ai": "node tests/run-test-matrix.mjs --profile heavy-ai --include-heavy",

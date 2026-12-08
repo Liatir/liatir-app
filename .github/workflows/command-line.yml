@@ -10,6 +10,8 @@ name: Command line (Linux)
 #   AI Model install (0.8 GB);
 # - Fedora and openSUSE, in containers: `dnf install liatir` and `zypper install liatir`, then a
 #   command that makes Liatir install Xvfb with that package manager and start.
+# - Another machine drives the app itself, which sends pipelines over SSH to a second user of the
+#   machine, the server, and brings their Results back (`scripts/run-remote-run-e2e.mjs`).
 # The packages are unsigned test builds: they pass between machines as an artifact that is deleted
 # when the tests end, and are never published.
 #
@@ -33,13 +35,20 @@ on:
       - 'src-tauri/src/main.rs'
       - 'src-tauri/src/bridge/headless.rs'
       - 'src-tauri/src/bridge/open_files.rs'
+      - 'src-tauri/src/bridge/remote.rs'
       - 'src-tauri/src/helpers/command_client.rs'
       - 'src-tauri/src/helpers/command_host.rs'
+      - 'src-tauri/src/helpers/remote_server.rs'
       - 'src-tauri/src/helpers/xvfb.rs'
       - 'frontend/src/lib/headless/**'
+      - 'frontend/src/lib/remote/**'
       - 'packages/liatir-core/src/headless.ts'
+      - 'packages/liatir-core/src/remote.ts'
       - 'conf-templates/tauri.conf.template.prod.json'
       - 'scripts/run-command-line-e2e.mjs'
+      - 'scripts/run-remote-run-e2e.mjs'
+      - 'tests/e2e/specs/remote-run*'
+      - 'tests/e2e/support/remote-*'
       - 'scripts/build-desktop-linux-adhoc.mjs'
       - 'scripts/linux-package-archive.mjs'
       - '.github/workflows/command-line.yml'
@@ -209,6 +218,46 @@ jobs:
             liatir --help
             liatir list --workspace Demo --install-xvfb
           '
+
+  remote:
+    name: The app and a server
+    if: ${{ !inputs.published }}
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm ci --prefix packages/liatir-cli
+      - run: npm ci --prefix packages/liatir-api
+      - run: npm ci --prefix frontend
+      - run: npm run build --prefix packages/liatir-cli
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - name: Install the Tauri system libraries, Xvfb and the SSH service
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
+            librsvg2-dev libssl-dev libxdo-dev build-essential file xvfb openssh-server
+      # `test:tauri:prepare` without the Native Tools box, which this test does not use.
+      - name: Build the app
+        env:
+          CARGO_BUILD_JOBS: '4'
+        run: |
+          npm run localdevconf
+          npm run build --prefix packages/liatir-core
+          npm run gen:sdk-types
+          npm run check --prefix frontend
+          npm run build --prefix frontend
+          npm run ts:compile --prefix src-tauri
+          node scripts/build-tauri-test-binary.mjs
+      - name: Run pipelines on the server
+        run: xvfb-run --auto-servernum npm run test:remote
 
   published:
     name: ${{ matrix.name }}, from updates.liatir.com
