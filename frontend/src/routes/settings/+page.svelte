@@ -14,6 +14,7 @@
   import type { NavHref } from '$lib/sidebarUtils';
   import type { LiatirMcpAuditRecord, LiatirMcpServerStatus } from '@liatir/core';
   import {
+    LIATIR_PARALLEL_RUNS_MAX,
     liatirMcpDataFolderCovers,
     liatirMcpGrantableFolder,
     liatirMcpIsSourceFolder,
@@ -29,6 +30,11 @@
   let javaPathInput = $state('');
   let javaSaving = $state(false);
   let javaSaved = $state(false);
+
+  let parallelRunsInput = $state<number | null>(1);
+  let parallelRunsSaving = $state(false);
+  let parallelRunsSaved = $state(false);
+  let parallelRunsError = $state<string | null>(null);
 
   let mcpStatus = $state<LiatirMcpServerStatus | null>(null);
   let mcpAudit = $state<LiatirMcpAuditRecord[]>([]);
@@ -65,7 +71,10 @@
         if (!disposed) appVersion = info?.version ?? null;
       } catch {}
       await settingsStore.init();
-      if (!disposed) javaPathInput = settingsStore.javaPath;
+      if (!disposed) {
+        javaPathInput = settingsStore.javaPath;
+        parallelRunsInput = settingsStore.parallelRuns;
+      }
       await Promise.all([pipelineStore.init(), dataFiles.init()]);
       await refreshMcp();
 
@@ -92,6 +101,20 @@
     javaSaving = false;
     javaSaved = true;
     setTimeout(() => { javaSaved = false; }, 2000);
+  }
+
+  async function saveParallelRuns() {
+    parallelRunsError = null;
+    parallelRunsSaving = true;
+    try {
+      await settingsStore.setParallelRuns(Number(parallelRunsInput));
+      parallelRunsSaved = true;
+      setTimeout(() => { parallelRunsSaved = false; }, 2000);
+    } catch (error) {
+      parallelRunsError = readableError(error);
+    } finally {
+      parallelRunsSaving = false;
+    }
   }
 
   async function setMcpEnabled(enabled: boolean) {
@@ -667,6 +690,46 @@
               {/each}
             </div>
           </details>
+        {/if}
+      </Card>
+    </section>
+
+    <!-- Command line -->
+    <section>
+      <h2 class="text-xs font-medium text-text-muted uppercase tracking-wider mb-3">Command line</h2>
+      <Card class="p-4 space-y-1.5">
+        <label class="text-sm text-text-secondary" for="parallel-runs">Commands at the same time</label>
+        <p class="text-[11px] text-text-subtle">
+          How many <code class="font-mono">liatir</code> commands this computer runs at once, from 1 to {LIATIR_PARALLEL_RUNS_MAX}.
+          1 runs them one after another, the safest choice: several heavy runs at once can use up the memory.
+          AI Models always run one at a time. Runs you start in the app do not follow this setting.
+          On a server, change it with <code class="font-mono">liatir settings --parallel-runs &lt;number&gt;</code>.
+        </p>
+        <div class="flex gap-2">
+          <input
+            id="parallel-runs"
+            type="number"
+            min="1"
+            max={LIATIR_PARALLEL_RUNS_MAX}
+            step="1"
+            bind:value={parallelRunsInput}
+            data-testid="settings-parallel-runs"
+            class="w-24 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-mono
+                   focus:outline-none focus:ring-2 focus:ring-brand/30"
+          />
+          <Button
+            variant="secondary"
+            size="sm"
+            loading={parallelRunsSaving}
+            disabled={parallelRunsInput === settingsStore.parallelRuns && !parallelRunsSaving}
+            onclick={saveParallelRuns}
+            testId="settings-parallel-runs-save"
+          >
+            {parallelRunsSaved ? 'Saved' : 'Save'}
+          </Button>
+        </div>
+        {#if parallelRunsError}
+          <p role="alert" data-testid="settings-parallel-runs-error" class="rounded-lg border border-red-500/30 bg-red-500/10 px-3 py-2 text-xs text-red-400">{parallelRunsError}</p>
         {/if}
       </Card>
     </section>

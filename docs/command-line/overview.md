@@ -70,12 +70,12 @@ The rest of this page explains how it all works, in more detail.
 a Plugin, a Python Script, an External Workflow — or a pipeline you saved in
 the app. A single tool runs on its own: you do not build a pipeline for it.
 
-The run is the same one the app makes. Liatir starts with its window hidden,
-hands the work to the same engine, and records it the same way: your input
-files are added to the workspace's **Data**, and the outcome becomes a
-**Result** you can open later in the app. While it runs, the command prints each
-step as it starts and ends; when it finishes, it prints the output files and
-exits with a [status](#exit-status) a script can check.
+The run is the same one the app makes. The command hands the work to Liatir
+running with its window hidden, which uses the same engine and records the run
+the same way: your input files are added to the workspace's **Data**, and the
+outcome becomes a **Result** you can open later in the app. While it runs, the
+command prints each step as it starts and ends; when it finishes, it prints the
+output files and exits with a [status](#exit-status) a script can check.
 
 Every command is described in [Commands](./commands).
 
@@ -105,8 +105,8 @@ and a window needs a display. On a Linux desktop the display is already there
 and Liatir uses it.
 
 A server usually has none. Then Liatir starts **Xvfb**, a virtual display that
-exists only in memory, uses it for the run, and stops it at the end. Nothing is
-shown anywhere.
+exists only in memory, uses it for the runs, and stops it when the last command
+ends. Nothing is shown anywhere.
 
 If Xvfb is not installed, Liatir offers to install it:
 
@@ -124,16 +124,81 @@ does not ask: it stops with status 3 and says how to install Xvfb. Add
 `--install-xvfb` to any command to install it without asking. In a script,
 `sudo` must work without a password, or the command must run as root.
 
-## One Liatir at a time
+## Several commands at once
 
-A command and the open app would change the same workspace files, so they never
-run together for the same Linux user:
+You can start a command while another one is still running, from a second
+terminal or from a script. It does not fail: it waits for its turn, says so, and
+then runs.
 
-- A command started while the app is open, or while another command runs,
-  stops with status 3.
-- The app opened while a command runs says so, and closes.
+```text
+$ liatir run fastqc --input input=sample2.fastq
+Waiting for its turn: 1 command ahead of it.
+Running FastQC in the workspace "My project".
+```
 
-Run commands one after another, or in separate Linux user accounts.
+To see what is running and what is waiting, ask from any terminal:
+
+```text
+$ liatir status
+Running in the workspace "My project":
+  run "Nightly QC"  started 2 min ago, at FastQC
+Waiting:
+  run fastqc        arrived 12 s ago, waits for its turn
+```
+
+By default Liatir runs **one command at a time**. That is the safest choice:
+each analysis has the whole computer to itself, and two heavy ones cannot use up
+its memory together. On a big computer, such as a lab server, you can let
+several run at once, here 4:
+
+```sh
+liatir settings --parallel-runs 4
+```
+
+The same setting is in the app, under **Settings › Command line**. It is kept,
+so you set it once. The steps inside one pipeline still run one after another.
+
+Whatever the setting, a few rules keep the runs safe:
+
+- **AI Models run one at a time.** Two AI Models on the same graphics card
+  usually stop with an out-of-memory error, so each waits for the one before it
+  to finish, and its command says so.
+- **One workspace at a time.** A command for another workspace waits until the
+  commands running finish.
+- **`liatir list`, `liatir help`, `liatir settings` and `liatir status` never wait
+  for a turn**: they only look, or change a setting.
+- **Ctrl+C stops only your command.** Its run stops, its Result records it as
+  cancelled, and the other commands go on.
+
+::: info Coming in the next version
+Running several commands at once arrives with the next release of Liatir. In
+Liatir 1.1.0, a command started while another one runs stops with status 3.
+:::
+
+### How it works
+
+The first command starts Liatir in the background, with its window hidden. Every
+command, the first included, hands its work to that background Liatir and
+prints what it reports. The background Liatir ends by itself when no command is
+left. It is the only Liatir that changes your workspace files, so runs never
+overwrite each other's Results.
+
+Two consequences:
+
+- **The app and the commands do not run together** for the same Linux user,
+  because both would change the same files. A command started while the app is
+  open stops with status 3; the app opened while commands run says so, and
+  closes.
+- **A command typed with another environment waits.** A run uses the
+  environment it starts in, such as the `PATH` where tools are found. A command
+  whose environment differs from the background Liatir's, for example in a
+  terminal with another conda environment active, waits until the commands
+  running finish, then gets a background Liatir of its own. Variables that only
+  describe the terminal, such as `PWD` or `SSH_TTY`, do not count.
+
+What the background Liatir and the tools write outside a command's own output
+is kept in `~/.local/share/app.liatir.app/command-host.log`, replaced each time
+a background Liatir starts.
 
 ## Workspaces
 
@@ -151,12 +216,13 @@ Every command ends with one of these statuses:
 | `0` | Done. |
 | `1` | It ran and failed: a step ended in error, for example. The message says why. |
 | `2` | The command line is wrong: an unknown name or flag, a missing or malformed input, a file that does not exist. Nothing ran. |
-| `3` | Liatir cannot run on this machine now: Liatir is already open, there is no display and Xvfb cannot be used, or this is not Linux. Nothing ran. |
+| `3` | Liatir cannot run on this machine now: the Liatir app is open, there is no display and Xvfb cannot be used, or this is not Linux. Nothing ran. |
 
 Messages go to standard error; progress and outputs go to standard output.
 
-If you stop a command with Ctrl+C, the run stops with it. The next time Liatir
-starts, as the app or as a command, it records that run as interrupted.
+If you stop a command with Ctrl+C, its run stops with it and its Result records
+it as cancelled. If Liatir itself is stopped, the next time it starts, as the
+app or for a command, it records the runs it had in progress as interrupted.
 
 ## JSON output
 

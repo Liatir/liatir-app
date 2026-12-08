@@ -33,6 +33,8 @@ on:
       - 'src-tauri/src/main.rs'
       - 'src-tauri/src/bridge/headless.rs'
       - 'src-tauri/src/bridge/open_files.rs'
+      - 'src-tauri/src/helpers/command_client.rs'
+      - 'src-tauri/src/helpers/command_host.rs'
       - 'src-tauri/src/helpers/xvfb.rs'
       - 'frontend/src/lib/headless/**'
       - 'packages/liatir-core/src/headless.ts'

@@ -2,26 +2,32 @@
 //!
 //! Only the command line is handled here. The work happens in the frontend, which owns the pipeline
 //! engine (see `.context/decisions/headless-cli-linux-only.md`): Rust decides before anything starts
-//! whether this launch is headless, provides a display when there is none (`helpers::xvfb`), hands the
-//! frontend the parsed command, prints what it reports and exits with the status it chooses. The
-//! shape of the command is `LiatirHeadlessCommand` in `packages/liatir-core/src/headless.ts`.
+//! whether this launch is a command, and hands it to the background Liatir that runs the commands of
+//! this Linux user (`helpers::command_client`, `helpers::command_host`). There the frontend takes
+//! each command, prints through the commands below and finishes it with the status it chooses. The
+//! shape of a command is `LiatirHeadlessCommand` in `packages/liatir-core/src/headless.ts`.
 
+use crate::helpers::command_host::{CommandHost, HostBatch, HOST_FLAG};
 use fs2::FileExt;
 use serde::Serialize;
 use std::fs::{File, OpenOptions};
 use std::io::Write;
-use std::path::Path;
-use std::sync::{Mutex, OnceLock};
-use tauri::{AppHandle, State};
+use std::path::{Path, PathBuf};
+use std::sync::{Arc, Mutex, OnceLock};
+use tauri::State;
 
 /// Exit statuses; their meanings are `LIATIR_HEADLESS_EXIT` in `@liatir/core`.
 pub const EXIT_USAGE: i32 = 2;
 pub const EXIT_ENVIRONMENT: i32 = 3;
 
+/// `LIATIR_PARALLEL_RUNS_MAX` in `@liatir/core`; a test keeps the two equal.
+pub const MAX_PARALLEL_RUNS: u32 = 64;
+
 const WORKSPACE: &str = "--workspace <name>";
 const INPUT: &str = "--input <name>=<value>";
 const INSTALL_XVFB: &str = "--install-xvfb";
 const JSON: &str = "--json";
+const PARALLEL_RUNS: &str = "--parallel-runs <number>";
 
 /// One command of the grammar. The usage text and the documentation test both read this list, so a
 /// command cannot be added without appearing in both.
@@ -70,6 +76,18 @@ pub const COMMANDS: &[CommandSpec] = &[
         flags: &[WORKSPACE, INSTALL_XVFB, JSON],
         summary: "Import a pipeline exported from the Pipelines page.",
     },
+    CommandSpec {
+        words: &["settings"],
+        argument: None,
+        flags: &[PARALLEL_RUNS, INSTALL_XVFB, JSON],
+        summary: "Show the settings of the command line, or change one.",
+    },
+    CommandSpec {
+        words: &["status"],
+        argument: None,
+        flags: &[JSON],
+        summary: "Show the commands Liatir is running, and those waiting.",
+    },
 ];
 
 #[derive(Debug, Clone, PartialEq, Serialize)]
@@ -104,6 +122,11 @@ pub enum HeadlessRequest {
         #[serde(skip_serializing_if = "Option::is_none")]
         workspace: Option<String>,
     },
+    Settings {
+        #[serde(rename = "parallelRuns", skip_serializing_if = "Option::is_none")]
+        parallel_runs: Option<u32>,
+    },
+    Status,
 }
 
 /// `LiatirHeadlessCommand` in `@liatir/core`.
@@ -125,11 +148,19 @@ pub enum Launch {
     /// A wrong command line: report it and exit with [`EXIT_USAGE`], starting nothing.
     Refused { message: String, json: bool },
     Headless { request: HeadlessRequest, install_xvfb: bool, json: bool },
+    /// The background Liatir a command started (`helpers::command_host`), with what it is given:
+    /// the environment fingerprint of the command that started it, and the socket to listen on.
+    Host { fingerprint: String, socket: PathBuf },
 }
 
 /// Reads the launch arguments, without the program name.
 pub fn parse(args: &[String]) -> Launch {
     let Some(first) = args.first() else { return Launch::Window };
+    if let [flag, fingerprint, socket] = args {
+        if flag == HOST_FLAG {
+            return Launch::Host { fingerprint: fingerprint.clone(), socket: PathBuf::from(socket) };
+        }
+    }
     if matches!(first.as_str(), "--help" | "-h") || (first == "help" && args.len() == 1) {
         return Launch::Usage;
     }
@@ -159,6 +190,7 @@ fn parse_command(args: &[String]) -> Result<Launch, String> {
     let mut argument: Option<String> = None;
     let mut workspace: Option<String> = None;
     let mut inputs = Vec::new();
+    let mut parallel_runs: Option<u32> = None;
     let mut install_xvfb = false;
     let mut json = false;
     let mut rest = args[spec.words.len()..].iter();
@@ -200,6 +232,14 @@ fn parse_command(args: &[String]) -> Result<Launch, String> {
                 return Err("`--workspace` needs a name.".into());
             }
             workspace = Some(value);
+        } else if flag == "--parallel-runs" {
+            if parallel_runs.is_some() {
+                return Err("`--parallel-runs` was given twice.".into());
+            }
+            let number = value.trim().parse::<u32>().ok().filter(|n| (1..=MAX_PARALLEL_RUNS).contains(n));
+            parallel_runs = Some(number.ok_or_else(|| {
+                format!("`--parallel-runs` must be a whole number from 1 to {MAX_PARALLEL_RUNS}, not `{value}`.")
+            })?);
         } else {
             let (name, value) = value
                 .split_once('=')
@@ -220,6 +260,8 @@ fn parse_command(args: &[String]) -> Result<Launch, String> {
         ["models", "install"] => HeadlessRequest::ModelsInstall { name: argument },
         ["plugins", "import"] => HeadlessRequest::PluginsImport { file: argument },
         ["pipelines", "import"] => HeadlessRequest::PipelinesImport { file: argument, workspace },
+        ["settings"] => HeadlessRequest::Settings { parallel_runs },
+        ["status"] => HeadlessRequest::Status,
         _ => unreachable!("every command in COMMANDS has a request"),
     };
     Ok(Launch::Headless { request, install_xvfb, json })
@@ -251,6 +293,9 @@ pub fn usage() -> String {
         "                          A file input takes a path.\n",
         "  --install-xvfb          With no display, install Xvfb without asking if it is missing.\n",
         "  --json                  Print the outcome as one JSON document, for scripts.\n",
+        "  --parallel-runs <number>\n",
+        "                          How many commands run at once, from 1 to 64. 1, the default,\n",
+        "                          runs them one after another; AI Models always do.\n",
         "\n",
         "Exit status: 0 done, 1 failed, 2 wrong command line, 3 cannot run on this machine now.\n",
         "Documentation: https://liatir.com/command-line/overview\n",
@@ -258,21 +303,18 @@ pub fn usage() -> String {
     text
 }
 
-/// The command waiting for the frontend, and whether this process is headless at all.
+/// The commands this process runs when it is the background Liatir; empty in the app.
 #[derive(Default)]
-pub struct HeadlessState {
-    active: bool,
-    command: Mutex<Option<HeadlessCommand>>,
-}
+pub struct HeadlessState(OnceLock<Arc<CommandHost>>);
 
 impl HeadlessState {
-    pub fn new(request: HeadlessRequest, json: bool) -> Self {
-        let cwd = super::open_files::launch_dir().to_string_lossy().into_owned();
-        Self { active: true, command: Mutex::new(Some(HeadlessCommand { request, cwd, json })) }
+    /// Makes this process the background Liatir. Called once, from setup.
+    pub fn serve(&self, host: Arc<CommandHost>) {
+        let _ = self.0.set(host);
     }
 
-    pub fn is_active(&self) -> bool {
-        self.active
+    fn host(&self) -> Result<&Arc<CommandHost>, String> {
+        self.0.get().ok_or_else(|| "Liatir is not running commands.".to_string())
     }
 }
 
@@ -324,7 +366,8 @@ pub fn reserve_stdout() -> std::io::Result<()> {
     Ok(())
 }
 
-/// Prints a message from the headless run to the terminal.
+/// Prints to the command's terminal: standard error when `error`, otherwise the standard output
+/// [`reserve_stdout`] kept.
 pub fn print(text: &str, error: bool) {
     // A closed terminal must not stop the run; the Result is saved either way.
     if error {
@@ -338,9 +381,9 @@ pub fn print(text: &str, error: bool) {
     }
 }
 
-/// Reports a command that ends without the frontend reporting it: the message on standard error
-/// and, with `--json`, the document scripts read on standard output (`LiatirHeadlessFailureJson`
-/// in `@liatir/core`).
+/// Reports a command that ends without the background Liatir reporting it: the message on standard
+/// error and, with `--json`, the document scripts read on standard output
+/// (`LiatirHeadlessFailureJson` in `@liatir/core`).
 pub fn print_failure(message: &str, status: i32, json: bool) {
     print(&format!("liatir: {message}\n"), true);
     if json {
@@ -354,33 +397,25 @@ pub fn print_failure(message: &str, status: i32, json: bool) {
     }
 }
 
-/// Hands the frontend the command this process was started with, once. `None` for the app.
+/// Hands the frontend the commands that arrived and the ones whose terminal went away since it last
+/// asked (`LiatirHeadlessHostBatch` in `@liatir/core`). `None` for the app.
 #[tauri::command]
-pub fn lia_headless_take(state: State<'_, HeadlessState>) -> Option<HeadlessCommand> {
-    state.command.lock().unwrap_or_else(std::sync::PoisonError::into_inner).take()
+pub fn lia_headless_take(state: State<'_, HeadlessState>) -> Option<HostBatch> {
+    state.0.get().map(|host| host.take())
 }
 
-/// Prints one block of the command's output. Only a headless process has a terminal to print to.
+/// Prints one block of a command's output on its terminal.
 #[tauri::command]
-pub fn lia_headless_print(state: State<'_, HeadlessState>, text: String, error: bool) -> Result<(), String> {
-    if !state.is_active() {
-        return Err("Liatir is not running a command.".into());
-    }
-    print(&text, error);
+pub fn lia_headless_print(state: State<'_, HeadlessState>, id: u64, text: String, error: bool) -> Result<(), String> {
+    state.host()?.print(id, text, error);
     Ok(())
 }
 
-/// Ends a headless process with the status of its command.
+/// Ends a command with its exit status. The background Liatir ends after its last command.
 #[tauri::command]
-pub fn lia_headless_exit(app: AppHandle, state: State<'_, HeadlessState>, status: i32) -> Result<(), String> {
-    if !state.is_active() {
-        return Err("Liatir is not running a command.".into());
-    }
-    // Not `app.exit(status)`: Tauri (tauri-runtime-wry 2.11) ends the process with status 0
-    // whatever it is given, and a command's status is how a script learns its result. This is
-    // the cleanup Tauri does before exiting, then the exit with the status kept.
-    app.cleanup_before_exit();
-    std::process::exit(status);
+pub fn lia_headless_finish(state: State<'_, HeadlessState>, id: u64, status: i32) -> Result<(), String> {
+    state.host()?.finish(id, status);
+    Ok(())
 }
 
 #[cfg(test)]
@@ -449,6 +484,42 @@ mod tests {
         );
         assert_eq!(headless(&["list"]).0, HeadlessRequest::List { workspace: None });
         assert_eq!(headless(&["help", "fastqc"]).0, HeadlessRequest::Help { name: "fastqc".into(), workspace: None });
+        assert_eq!(headless(&["settings"]).0, HeadlessRequest::Settings { parallel_runs: None });
+        assert_eq!(headless(&["settings", "--parallel-runs", "4"]).0, HeadlessRequest::Settings { parallel_runs: Some(4) });
+        assert_eq!(headless(&["settings", "--parallel-runs=64"]).0, HeadlessRequest::Settings { parallel_runs: Some(64) });
+        assert_eq!(headless(&["status"]).0, HeadlessRequest::Status);
+    }
+
+    #[test]
+    fn refuses_a_parallel_runs_outside_its_range() {
+        for value in ["0", "65", "two", "-1", "1.5"] {
+            assert!(
+                error(&["settings", "--parallel-runs", value]).contains("must be a whole number from 1 to 64"),
+                "{value}",
+            );
+        }
+        assert!(error(&["settings", "--parallel-runs", "2", "--parallel-runs", "3"]).contains("given twice"));
+        assert!(error(&["run", "x", "--parallel-runs", "2"]).contains("does not accept `--parallel-runs`"));
+    }
+
+    #[test]
+    fn the_largest_parallel_runs_is_the_shared_contract_s() {
+        let contract = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/../packages/liatir-core/src/headless.ts"))
+            .expect("packages/liatir-core/src/headless.ts");
+        assert!(contract.contains(&format!("export const LIATIR_PARALLEL_RUNS_MAX = {MAX_PARALLEL_RUNS};")));
+    }
+
+    #[test]
+    fn reads_the_background_liatir_launch() {
+        assert_eq!(
+            parse(&args(&[HOST_FLAG, "0123abcd", "/home/me/.local/share/app.liatir.app/liatir.sock"])),
+            Launch::Host {
+                fingerprint: "0123abcd".into(),
+                socket: PathBuf::from("/home/me/.local/share/app.liatir.app/liatir.sock"),
+            },
+        );
+        // Anything else that starts with the flag is the app, as any unknown argument is.
+        assert_eq!(parse(&args(&[HOST_FLAG])), Launch::Window);
     }
 
     #[test]
@@ -463,6 +534,9 @@ mod tests {
         assert!(error(&["list", "--workspace", "A", "--workspace", "B"]).contains("given twice"));
         assert!(error(&["run", "a", "--install-xvfb=yes"]).contains("takes no value"));
         assert!(error(&["list", "--json=true"]).contains("`--json` takes no value"));
+        assert!(error(&["status", "fastqc"]).contains("does not take `fastqc`"));
+        // It starts nothing, so it never needs Xvfb.
+        assert!(error(&["status", "--install-xvfb"]).contains("does not accept `--install-xvfb`"));
     }
 
     #[test]
@@ -492,6 +566,20 @@ mod tests {
         assert_eq!(
             serde_json::to_value(command).unwrap(),
             serde_json::json!({ "command": "models-install", "name": "uce", "cwd": "/srv", "json": true }),
+        );
+        let settings = HeadlessCommand {
+            request: HeadlessRequest::Settings { parallel_runs: Some(4) },
+            cwd: "/srv".into(),
+            json: false,
+        };
+        assert_eq!(
+            serde_json::to_value(settings).unwrap(),
+            serde_json::json!({ "command": "settings", "parallelRuns": 4, "cwd": "/srv", "json": false }),
+        );
+        let status = HeadlessCommand { request: HeadlessRequest::Status, cwd: "/srv".into(), json: true };
+        assert_eq!(
+            serde_json::to_value(status).unwrap(),
+            serde_json::json!({ "command": "status", "cwd": "/srv", "json": true }),
         );
     }
 

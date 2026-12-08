@@ -586,7 +586,9 @@ export async function runSingleCellEmbeddingStep(
 				...(runContext ? aiRunMetadata(runContext) : {})
 			},
 			signal: runContext?.signal,
-			onJobId: runContext?.onJobId
+			onJobId: runContext?.onJobId,
+			runId: runContext?.execution.runId,
+			onLog
 		}
 	);
 

@@ -18,8 +18,9 @@ import {
   packageChecksForModel,
   type AiRuntimePackageCheck,
 } from '@liatir/core';
-import { throwIfRunCancelled } from '$lib/pipeline/cancellation';
+import { RunCancelledError, throwIfRunCancelled } from '$lib/pipeline/cancellation';
 import { waitForJobSettlement } from '$lib/pipeline/job-settlement';
+import { AI_MODEL_WAIT_JOB, AI_MODEL_WAIT_MESSAGE, aiModelTurns } from './model-turns';
 import { runtimeBoxActivationFromMetadata } from './runtime-box-provenance';
 
 export {
@@ -66,6 +67,10 @@ export interface AIPythonRunOptions {
   onJobId?: (jobId: string) => void;
   signal?: AbortSignal;
   workspaceId?: LiatirExecutionIdentity['workspaceId'];
+  /** The execution run this belongs to, for `aiModelTurns.waiting`. */
+  runId?: string;
+  /** The run's log, told when it must first wait for another AI Model to finish. */
+  onLog?: (line: string) => void;
 }
 
 export function cachePathForModel(model: LiatirAIModelRecord): string | null {
@@ -155,6 +160,8 @@ export async function removeAIRuntimeBox(model: LiatirAIModelMetadata): Promise<
   return api.runtimeBoxes.remove('ai-model', runtimeIdForModel(model), model.install.runtimeBox.boxId);
 }
 
+type LiatirBridge = NonNullable<ReturnType<typeof liatir>>;
+
 export async function runAIPython(
   model: LiatirAIModelRecord,
   script: string,
@@ -167,6 +174,7 @@ export async function runAIPython(
   if (!runtimeId) throw new Error(`AI Model has no Runtime Box: ${model.name}`);
   throwIfRunCancelled(options.signal);
 
+  // A short probe that loads no model, such as a structure preflight, takes no turn.
   if (options.trackJob === false) {
     return await api.invoke('lia_ai_python_run', {
       runtimeId,
@@ -177,12 +185,46 @@ export async function runAIPython(
     }) as AIPythonRunResult;
   }
 
-  const startedAt = Date.now();
-  const { jobId } = await api.invoke('lia_ai_python_spawn', {
-    runtimeId,
-    script,
-    args: options.args ?? [],
-    inputJson,
+  const turn = aiModelTurns.take(options.runId);
+  try {
+    if (turn.wait) await waitForTurn(api, model, turn.wait, options);
+    return await runAIPythonJob(api, model, runtimeId, script, inputJson, options);
+  } finally {
+    turn.end();
+  }
+}
+
+/**
+ * Waits for the model's turn (`model-turns`). Meanwhile the run is a Job that does nothing, so Jobs
+ * lists it and can stop it, and its page shows it busy, although it has no process yet.
+ */
+async function waitForTurn(
+  api: LiatirBridge,
+  model: LiatirAIModelRecord,
+  turnCame: Promise<void>,
+  options: AIPythonRunOptions,
+): Promise<void> {
+  options.onLog?.(AI_MODEL_WAIT_MESSAGE);
+  const job = jobDescription(model, options);
+  const { jobId } = await api.invoke('lia_jobs_begin_logical', {
+    ...job,
+    name: AI_MODEL_WAIT_JOB,
+    label: `${job.label} (waiting for another AI Model)`,
+    kind: 'ai-python',
+  }) as { jobId: string };
+  options.onJobId?.(jobId);
+  const settled = waitForJobSettlement(api, jobId, { signal: options.signal, pollIntervalMs: 500 });
+  const { entry } = await Promise.race([
+    settled,
+    turnCame.then(() => api.invoke('lia_jobs_finish_logical', { jobId, ok: true })).then(() => settled),
+  ]);
+  // Stopped from Jobs, perhaps just as its turn came.
+  if (entry.status.type !== 'done') throw new RunCancelledError();
+}
+
+/** How Jobs lists a run of the model. */
+function jobDescription(model: LiatirAIModelRecord, options: AIPythonRunOptions) {
+  return {
     workspaceId: options.workspaceId === undefined ? workspaceStore.activeId : options.workspaceId,
     label: options.jobLabel ?? `AI Model: ${model.name}`,
     metadata: {
@@ -190,6 +232,25 @@ export async function runAIPython(
       modelName: model.name,
       ...(options.metadata ?? {}),
     },
+  };
+}
+
+/** Runs the model as a Job, during its turn, and waits until the Job settles. */
+async function runAIPythonJob(
+  api: LiatirBridge,
+  model: LiatirAIModelRecord,
+  runtimeId: string,
+  script: string,
+  inputJson: Record<string, JsonValue>,
+  options: AIPythonRunOptions,
+): Promise<AIPythonRunResult> {
+  const startedAt = Date.now();
+  const { jobId } = await api.invoke('lia_ai_python_spawn', {
+    runtimeId,
+    script,
+    args: options.args ?? [],
+    inputJson,
+    ...jobDescription(model, options),
   }) as { jobId: string };
   options.onJobId?.(jobId);
   const timeoutMs = (options.timeoutSeconds ?? 3600) * 1000;

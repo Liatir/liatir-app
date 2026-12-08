@@ -373,6 +373,8 @@ export async function runStructurePrediction(
     },
     signal: runContext?.signal,
     onJobId: runContext?.onJobId,
+    runId: runContext?.execution.runId,
+    onLog,
   });
   return finalizeStructurePredictionResult(model, params, result, onLog, outputDir);
 }

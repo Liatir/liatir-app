@@ -11,15 +11,45 @@ this order:
    passed 36 of 36 in WSL2 with its ten `--json` cases. Not released yet: the next version's
    release notes must name it, and the "Coming in the next version" notes in
    `docs/command-line/overview.md` and `docs/command-line/commands.md` must go.
-2. **Several runs at once, handed to the Liatir already running.** Today a second Liatir for
+2. **Several commands at once, through one background Liatir.** Today a second Liatir for
    the same Linux user stops with status 3, because two processes writing the same workspace
-   files would silently drop each other's Results. Instead, a command that finds Liatir
-   running sends it the run and follows it: the running Liatir executes it beside the others,
-   as one more Job, and the command prints its progress and exits with its status. One process
-   still writes the files, so the reason for the lock stays satisfied. The app already runs
-   several different pipelines at once (`runtimeByPipeline` in
-   `frontend/src/lib/stores/pipeline.svelte.ts`); whether the same saved pipeline can run
-   twice at once is unverified.
+   files would silently drop each other's Results. The owner agreed this design on 2026-12-07:
+   - Every `liatir` command hands its work to a hidden background Liatir over a local socket
+     that only the same Linux user can open, prints what it reports and exits with its status.
+     The first command starts that background Liatir; it ends by itself when no command is
+     left. Only it writes the files, so the reason for the lock stays satisfied. Not the first
+     command doing everyone's work: its terminal would stay blocked until the others finished,
+     and its Ctrl+C would stop their runs.
+   - **Safe by default: one command at a time, as before.** A second command waits its turn
+     instead of being refused. How many commands run at once is a setting, `parallel runs`,
+     changed in the app's Settings or with `liatir settings --parallel-runs <n>` (a server has
+     no window). It applies to command-line runs only; the app keeps running its pipelines
+     together as it does today.
+   - **AI Tool steps always run one at a time**, whatever the setting: two AI Models on one
+     GPU usually crash for lack of memory instead of just going slower. The app had the same
+     risk; on the owner's word it now waits too (2026-12-07).
+   - Tools differ hugely in cost, and the cost depends on the data, so Liatir does not guess a
+     weight per tool. The thread count each tool uses is not touched either: with some tools it
+     changes the results.
+   - Steps inside one pipeline keep running one after another (owner, 2026-12-07).
+   - With the app open, a command still stops with status 3, as today.
+   Found in the code before starting: the engine keeps one run state per saved pipeline (and
+   one for every single-tool run), so the same pipeline twice, or two tools, could not run
+   together; switching workspace cancels the runs in progress; and every command settled
+   leftover runs at its start, which with several commands would mark live runs interrupted.
+   Each pipeline step already writes into its own `runs/<runId>/`, so parallel runs cannot
+   overwrite each other's files.
+   Implemented on 2026-12-07; see
+   [the decision](../../decisions/headless-cli-linux-only.md#several-commands-at-once). Each
+   command's run now has its own run state, the queue opens a workspace only when nothing runs,
+   and leftover runs are settled once per workspace opening. `npm run test:cli` passed 47 of 47
+   in WSL2, with its new cases: a command waiting its turn, three runs at once with
+   `--parallel-runs 3` (their reports written within 3 s of each other), Ctrl+C on one command,
+   a killed command, a killed background Liatir, another environment and another workspace.
+   Then, the same day and on the owner's request: AI Models one at a time in the app too, the
+   wait shown in the terminal, and `liatir status`; `npm run test:cli` passed 50 of 50.
+   Not released yet: the next version's release notes must name it, and the "Coming in the next
+   version" notes in the two command-line pages and in `docs/ai/guide.md` must go.
 3. **Running on a remote server from the app.** The most important of the three for the
    owner: the desktop app on a laptop sends a run to Liatir on a lab server and shows its Jobs
    and Results. It builds on 1 and 2.

@@ -58,13 +58,14 @@ by `<step>.<key>` only when two steps of a pipeline share a key; a pipeline
 variable by its label (`frontend/src/lib/headless/inputs.ts`). Keys are stable,
 while labels are prose that changes with the interface.
 
-**One Liatir at a time per Linux user.** The app and a command would rewrite
-the same workspace files, so whichever starts second stops: a command exits
-with status 3, the app says a command is running and closes. The lock is a file
-lock on `liatir.lock` in the app data directory, which the operating system
-releases when the process ends, even on a crash. Letting both run was rejected:
-neither side reloads what the other writes, so the last writer would silently
-drop the other's Results.
+**One Liatir at a time per Linux user.** The app and the background Liatir
+that runs commands would rewrite the same workspace files, so whichever starts
+second stops: a command exits with status 3, the app says commands are running
+and closes. The lock is a file lock on `liatir.lock` in the app data directory,
+which the operating system releases when the process ends, even on a crash.
+Letting both run was rejected: neither side reloads what the other writes, so
+the last writer would silently drop the other's Results. Commands themselves
+share one background Liatir; see [Several commands at once](#several-commands-at-once).
 
 **Supported on Linux only.** Servers are Linux. Windows and macOS headless runs
 are not a goal; there the desktop app is the product.
@@ -133,6 +134,70 @@ the messages that explain a failure (a person who wants progress runs the
 command without `--json`); and **one JSON line per event**, more than a script
 needs to read an outcome. Live progress for remote runs from the app belongs to
 that feature's own protocol, not to this flag.
+
+## Several commands at once
+
+Decided with the owner on 2026-12-07, the second command-line upgrade.
+
+**Every command hands its work to one background Liatir.** The first command
+starts it (`liatir --command-host <fingerprint> <socket>`, in a session of its
+own); every command connects to `liatir.sock` in the data folder (mode 0600,
+peer uid checked), prints what it reports, and exits with its status. The
+background Liatir ends when no command is left, or 60 s after starting if its
+first command never arrives. Its output goes to `command-host.log`. It is the
+only process writing the workspace files, so the single-writer rule above
+holds.
+
+**The default is safe: one command at a time, as before.** A second command
+waits for its turn instead of failing. The limit, `parallelRuns`, is a kept
+setting, changed in the app's Settings or with `liatir settings
+--parallel-runs <n>` (1 to 64, `LIATIR_PARALLEL_RUNS_MAX`). It applies only to
+commands.
+
+- **Steps inside a pipeline stay sequential.** The owner chose to keep that.
+- **AI Models run one at a time in every Liatir, the app included**, whatever
+  the setting: two on one GPU usually run out of memory. The owner extended it
+  from commands to the app on 2026-12-07. The turn
+  (`frontend/src/lib/ai/model-turns.ts`) is taken in `runAIPython`, the one place
+  an AI Model starts, so pipeline steps, model pages and commands all take it,
+  and a run's time limit does not count the wait. A waiting run is a logical Job
+  (`ai-model-turn`): Jobs lists and stops it, and it survives a page change. A
+  turn kept only by the page was rejected because the run would be invisible; a
+  lock in the model's Python because it would alter the script that runs. The
+  command's terminal says that it waits.
+- **`liatir status`** shows what runs and what waits. It starts no background
+  Liatir and is admitted whatever its environment, since it only reads.
+- `list`, `help`, `settings` and `status` take no place in the queue.
+- **One workspace open at a time.** Opening another cancels runs in progress, so
+  a command naming another workspace waits until nothing runs, and every
+  command behind it waits too, so none is overtaken forever
+  (`frontend/src/lib/headless/queue.ts`).
+- **Each command's run has its own runtime state** (`runtimeKey: cli:<runId>`),
+  so the same pipeline, or two single tools, can run at once.
+- **Ctrl+C stops only its command:** the closed connection aborts its run,
+  which is recorded as cancelled.
+- **A command from another environment waits.** The run uses the background
+  Liatir's environment (PATH, conda, CUDA variables), so a command whose
+  environment fingerprint differs — the app version, the program, and every
+  variable except those that only describe the terminal (`SESSION_VARIABLES`
+  in `command_host.rs`) — waits until the commands running finish, then gets a
+  background Liatir of its own. Running it with the wrong environment would
+  silently change which tools it finds. An AppImage mounts itself in a new
+  folder at each launch and writes it into variables; the fingerprint replaces
+  that folder with a placeholder, or no two AppImage commands could ever share
+  a background Liatir.
+
+Rejected:
+
+- **Several independent Liatir processes** sharing the workspace files: the
+  single-writer problem above, again.
+- **Guessing each tool's cost** to decide how many run at once. Nothing in the
+  catalog measures it reliably, and a wrong guess overloads a server. The owner
+  picks the number; per-tool thread counts are left as they are.
+- **Refusing a second command, as before.** A script would have to retry by
+  itself.
+- **Letting the app take commands while it is open.** The app's state belongs to
+  the person at the window; a command must not switch their workspace.
 
 ## Command names
 

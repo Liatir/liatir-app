@@ -74,6 +74,17 @@ The embedded AnnData file is the main scientific artifact. An embedding is a
 numeric representation for comparison, clustering, visualization, or later
 analysis; it is not a final biological conclusion.
 
+## One model at a time
+
+Liatir runs one AI Model at a time, because two on the same graphics card usually
+stop with an out-of-memory error. If you start a second one, it waits and starts
+by itself when the first finishes. Meanwhile **Jobs** lists it as waiting, and
+you can stop it there.
+
+::: info Coming in the next version
+Waiting for the model before it arrives with the next release of Liatir.
+:::
+
 ## Hardware support
 
 Liatir installs only a published target that exactly matches the operating

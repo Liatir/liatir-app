@@ -150,7 +150,7 @@ export async function launchSingleCellStudy(request: LiatirSingleCellStudyReques
             species: 'human', batchSize: execution.batchSize, accelerator: execution.accelerator, maxCsvRows: 3, randomSeed: 23,
             verifyEncoderParity: method.id === 'geneformer' && Boolean(request.stabilityCheck),
           }, { jobLabel: `${label} · ${method.label}`, metadata, timeoutSeconds: 24 * 3600,
-            workspaceId: run.identity.workspaceId,
+            workspaceId: run.identity.workspaceId, runId: run.identity.runId, onLog: (line) => void run.appendLog(line),
             signal: run.signal, onJobId: (value) => { jobId = value; void run.attachJob(value); } });
         } catch (failure) {
           if (run.signal?.aborted) throw failure;

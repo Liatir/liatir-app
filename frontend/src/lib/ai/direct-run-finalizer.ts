@@ -21,6 +21,7 @@ import type { LiatirAIModelRecord } from '@liatir/core';
 import type { AIPythonRunResult } from '$lib/ai/runtime';
 import { runtimeBoxActivationFromMetadata } from '$lib/ai/runtime-box-provenance';
 import { parseDirectRunContext } from '$lib/ai/direct-run-context';
+import { AI_MODEL_WAIT_JOB } from '$lib/ai/model-turns';
 import { aiModelsStore } from '$lib/stores/aiModels.svelte';
 import { analysisRuns, type RunOutputFile } from '$lib/stores/analysisRuns.svelte';
 import { jobsStore, type JobBufferedOutput, type JobEntry } from '$lib/stores/jobs.svelte';
@@ -142,6 +143,8 @@ export async function finalizeCompletedAIDirectRuns(jobs: JobEntry[]): Promise<v
 	for (const job of jobs) {
 		const context = parseDirectRunContext(job.metadata);
 		if (!context || job.kind !== 'ai-python' || job.status.type === 'running') continue;
+		// The run only waited for another AI Model in this Job; its own Job comes after.
+		if (job.cmd === AI_MODEL_WAIT_JOB) continue;
 		// Already saved (e.g. finalized before the app was last closed).
 		if (analysisRuns.runs.some((run) => run.id === context.analysisRunId)) continue;
 		// Being saved right now by a concurrent call.

@@ -344,6 +344,8 @@ export async function runMhcFlurryEpitopeStep(
     },
     signal: runContext?.signal,
     onJobId: runContext?.onJobId,
+    runId: runContext?.execution.runId,
+    onLog,
   });
   return finalizeMhcFlurryEpitopeResult(model, inputs, result, onLog);
 }

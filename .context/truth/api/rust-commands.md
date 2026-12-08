@@ -222,25 +222,31 @@ event, and imports every path through `liaPluginsStore.importFromPath`.
 
 ---
 
-### lia_headless_take, lia_headless_print, lia_headless_exit
+### lia_headless_take, lia_headless_print, lia_headless_finish
 
 ```typescript
-api.invoke('lia_headless_take') → LiatirHeadlessCommand | null
-api.invoke('lia_headless_print', { text: string, error: boolean }) → void
-api.invoke('lia_headless_exit', { status: LiatirHeadlessExitStatus }) → void
+api.invoke('lia_headless_take') → LiatirHeadlessHostBatch | null
+api.invoke('lia_headless_print', { id: number, text: string, error: boolean }) → void
+api.invoke('lia_headless_finish', { id: number, status: LiatirHeadlessExitStatus }) → void
 ```
 
 The `liatir run` family of commands (`docs/command-line/`). Rust reads the
-command line before the app starts (`src-tauri/src/bridge/headless.rs`), keeps
-the window hidden and, on Linux without a display, starts Xvfb
-(`src-tauri/src/helpers/xvfb.rs`). `lia_headless_take` hands the command to the
-frontend once, with the directory it was typed in; it returns `null` when the
-process is the app. The frontend runs it (`frontend/src/lib/headless/runner.ts`),
-writes to the terminal with `lia_headless_print` — standard output, or standard
-error when `error` is set — and ends the process with `lia_headless_exit`. The
-last two fail when the process is not a command, so the app can never print to
-a terminal or exit with a command's status. Types and exit statuses are in
-`packages/liatir-core/src/headless.ts`.
+command line before the app starts (`src-tauri/src/bridge/headless.rs`). A
+command is a small client (`src-tauri/src/helpers/command_client.rs`) that hands
+its work over a private socket to the background Liatir, started as
+`liatir --command-host` with its window hidden and, without a display, inside
+Xvfb (`src-tauri/src/helpers/xvfb.rs`); `src-tauri/src/helpers/command_host.rs`
+serves the socket. `lia_headless_take` hands the frontend the commands that
+arrived since it last asked, each with an id, the ids of those whose terminal
+went away, and the commands waiting for this background Liatir to end, which
+`liatir status` reports; it returns `null` when the process is the app. The frontend
+queues and runs them (`frontend/src/lib/headless/runner.ts`, `queue.ts`),
+writes to a command's terminal with `lia_headless_print` — standard output, or
+standard error when `error` is set — and ends it with `lia_headless_finish`.
+After the last command the background Liatir ends. Rust emits
+`headless:changed` when commands arrive or go away. The last two fail when the
+process is not the background Liatir, so the app can never print to a terminal.
+Types and exit statuses are in `packages/liatir-core/src/headless.ts`.
 
 ---
 

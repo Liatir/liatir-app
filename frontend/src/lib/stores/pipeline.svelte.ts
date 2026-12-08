@@ -141,7 +141,18 @@ interface PipelineRunOptions {
   runId?: string;
   initiator?: LiatirExecutionInitiator;
   mcpInputs?: ResolvedMcpPipelineInputs;
+  /**
+   * Keeps this run's state apart from its pipeline's, which the canvas shows, so the same pipeline
+   * can run several times at once. The state is dropped when the run ends. The command line gives
+   * every run its own; without it a pipeline runs once at a time, as the app runs it.
+   */
+  runtimeKey?: string;
+  /** Cancels the run, as the Stop button does, when it aborts. */
+  signal?: AbortSignal;
 }
+
+/** The options a saved pipeline run passes on to {@link PipelineRunOptions}. */
+type SavedPipelineRunOptions = Pick<PipelineRunOptions, 'runtimeKey' | 'signal'>;
 
 const DRAFT_PIPELINE_KEY = '__draft__';
 const EMPTY_NODE_STATES: Map<string, NodeRunState> = new Map();
@@ -579,6 +590,22 @@ function createPipelineStore(owner: string | null) {
     clearTimeout(persistTimer);
     persistTimer = undefined;
     await persist();
+  }
+
+  /** Stops the run kept under `key` as the Stop button does: the engine, its record, its jobs. */
+  async function cancelExecution(key: string) {
+    const execution = activeExecutions.get(key);
+    if (!execution) return;
+
+    execution.controller.abort();
+    await executionRuns.cancel(execution.runId).catch(() => {});
+    const api = liatir();
+    if (!api) return;
+    await Promise.all(
+      [...execution.childJobIds].map((jobId) =>
+        api.invoke('lia_jobs_kill', { jobId }).catch(() => false)
+      )
+    );
   }
 
   /**
@@ -1305,7 +1332,7 @@ function createPipelineStore(owner: string | null) {
     ): Promise<LiatirExecutionRecord | null> {
       const runPipelineId = options.pipelineId === undefined ? pipelineId : options.pipelineId;
       const runPipelineName = (options.pipelineName ?? pipelineName) || 'Pipeline';
-      const runKey = runtimeKeyFor(runPipelineId);
+      const runKey = options.runtimeKey ?? runtimeKeyFor(runPipelineId);
       const existingRuntime = runtimeFor(runKey, runPipelineId, runPipelineName);
       const { nodes: graphNodes, edges: graphEdges } = executableGraph(nodes, edges);
       if (existingRuntime.running || graphNodes.length === 0) return null;
@@ -1355,6 +1382,9 @@ function createPipelineStore(owner: string | null) {
       activeExecutions.set(runKey, execution);
       const cancellationKey = `${runKey}:${pipelineRunId}`;
       if (pendingCancellations.delete(cancellationKey)) controller.abort();
+      const cancelFromCaller = () => { void cancelExecution(runKey); };
+      if (options.signal?.aborted) controller.abort();
+      options.signal?.addEventListener('abort', cancelFromCaller, { once: true });
       setRuntime(runKey, {
         pipelineId: runPipelineId,
         pipelineName: runPipelineName,
@@ -1819,8 +1849,16 @@ function createPipelineStore(owner: string | null) {
         }
         runRegistries.delete(pipelineRunId);
         pendingCancellations.delete(cancellationKey);
+        options.signal?.removeEventListener('abort', cancelFromCaller);
         const active = activeExecutions.get(runKey);
         if (active?.runId === pipelineRunId) activeExecutions.delete(runKey);
+        // A run with a state of its own leaves nothing for the canvas: its Result holds what it did.
+        if (options.runtimeKey) {
+          const remaining = new Map(runtimeByPipeline);
+          remaining.delete(runKey);
+          runtimeByPipeline = remaining;
+          await flushPersist();
+        }
       }
       return executionRuns.byId(pipelineRunId);
     },
@@ -1832,6 +1870,7 @@ function createPipelineStore(owner: string | null) {
       initiator: LiatirExecutionInitiator,
       expectedInputSchema: LiatirMcpPipelineInputDescriptor[],
       inputs: LiatirMcpPipelineInputs,
+      runOptions: SavedPipelineRunOptions = {},
     ): Promise<LiatirExecutionRecord> {
       const saved = savedPipelines.find((candidate) => candidate.id === id);
       if (!saved) throw new Error(`Saved pipeline not found: ${id}`);
@@ -1856,25 +1895,14 @@ function createPipelineStore(owner: string | null) {
         runId,
         initiator,
         mcpInputs,
+        ...runOptions,
       });
       if (!result) throw new Error('The saved pipeline could not start.');
       return result;
     },
 
     async cancel(id: string | null = pipelineId) {
-      const key = runtimeKeyFor(id);
-      const execution = activeExecutions.get(key);
-      if (!execution) return;
-
-      execution.controller.abort();
-      await executionRuns.cancel(execution.runId).catch(() => {});
-      const api = liatir();
-      if (!api) return;
-      await Promise.all(
-        [...execution.childJobIds].map((jobId) =>
-          api.invoke('lia_jobs_kill', { jobId }).catch(() => false)
-        )
-      );
+      await cancelExecution(runtimeKeyFor(id));
     },
 
     async cancelRun(id: string, runId: string): Promise<boolean> {

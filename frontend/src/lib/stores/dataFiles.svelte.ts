@@ -217,6 +217,8 @@ function createDataFilesStore() {
           // The file remains usable as a backward-compatible path. Validation can be retried later.
         }
       }
+      // Two runs given the same file at once both get here; the first to finish adds it.
+      if (files.some(f => f.path === path)) return;
       files = [{
         id: crypto.randomUUID(),
         name,

@@ -4,19 +4,21 @@
  * The `liatir` command line, end to end, on Linux: every command and error case of
  * `docs/command-line/`, against the compiled debug binary, as cron runs it.
  *
- * Each command runs with no display, so the app must start its own Xvfb, and with only `PATH` and an
- * isolated `HOME` in its environment: no session bus, no runtime directory. After each one the suite
- * checks the exit status and output the guide documents, that standard error holds nothing but
- * Liatir's own messages, and that no Xvfb or D-Bus daemon outlives it. Faults this caught before it
- * existed: every status was 0, every run under cron left Xvfb and a dbus-daemon running, Mesa's
- * warnings filled the terminal, and the first command after boot lost its display.
+ * Each command runs with no display, so the background Liatir must start its own Xvfb, and with only
+ * `PATH` and an isolated `HOME` in its environment: no session bus, no runtime directory. After each
+ * one the suite checks the exit status and output the guide documents, that standard error holds
+ * nothing but Liatir's own messages, and that no background Liatir, Xvfb or D-Bus daemon outlives
+ * it. Faults this caught before it existed: every status was 0, every run under cron left Xvfb and a
+ * dbus-daemon running, Mesa's warnings filled the terminal, and the first command after boot lost
+ * its display. Then several commands at once: the queue, the parallel-runs setting, the status, Ctrl+C
+ * on one of them, another environment and another workspace.
  *
  * Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its socket, which no
  * server does. The suite then reruns itself in a private mount namespace with a writable one.
  *
  * Two runs do what the default one never does:
  * - `--models` runs `liatir models install`, which downloads: it installs the smallest Linux AI
- *   Model, about 0.8 GB, and runs an AI Tool with it.
+ *   Model, about 0.8 GB, runs an AI Tool with it, then two at once, the second waiting for the first.
  * - `--xvfb-install` removes the system's Xvfb package and lets Liatir install it again, at its
  *   question and with `--install-xvfb`. It is for a disposable machine where sudo needs no password,
  *   such as a GitHub runner (`.github/workflows/command-line.yml`), and refuses to start elsewhere.
@@ -107,12 +109,40 @@ function liatir(args, { cwd = data, env = cronEnvironment, timeoutMs = 300_000 }
   return { status: result.status, signal: result.signal, stdout: result.stdout, stderr: result.stderr };
 }
 
+/**
+ * A command running beside others. `waitFor` resolves once its output matches; `ended` resolves to
+ * what `liatir` returns once it exits.
+ */
+function startLiatir(args, { env = cronEnvironment } = {}) {
+  const child = spawn(BINARY, args, { cwd: data, env, stdio: ['ignore', 'pipe', 'pipe'] });
+  const output = { stdout: '', stderr: '' };
+  child.stdout.setEncoding('utf8').on('data', (text) => { output.stdout += text; });
+  child.stderr.setEncoding('utf8').on('data', (text) => { output.stderr += text; });
+  // Listened for from the start: a command that cannot start exits before anything else is awaited.
+  const ended = once(child, 'close').then(([status, signal]) => ({ status, signal, ...output }));
+  const waitFor = async (pattern, timeoutMs = 120_000) => {
+    const deadline = Date.now() + timeoutMs;
+    let done = false;
+    void ended.then(() => { done = true; });
+    while (!pattern.test(output.stdout)) {
+      if (done || Date.now() > deadline) {
+        throw new Error(`never printed ${pattern}:\n${output.stdout.trim()}\n${output.stderr.trim()}`);
+      }
+      await new Promise((resolve) => setTimeout(resolve, 100));
+    }
+  };
+  return { child, ended, waitFor };
+}
+
 /** Lines on standard error that are not Liatir's own: library warnings, panics, crash reports. */
 function strayErrors(stderr) {
   return stderr.split('\n').filter((line) => line.trim() && !/^(liatir: |Run )/.test(line));
 }
 
-/** Xvfb and session-bus processes this suite's commands start; none may outlive its command. */
+/**
+ * The background Liatir, and the Xvfb and session-bus processes it starts: none may outlive the
+ * commands it runs.
+ */
 function helperProcesses() {
   const helpers = [];
   for (const pid of fs.readdirSync('/proc').filter((name) => /^\d+$/.test(name))) {
@@ -122,16 +152,45 @@ function helperProcesses() {
     } catch {
       continue;
     }
-    if (/Xvfb -displayfd 1 -screen 0 1280x1024x24/.test(cmdline) || /dbus-(daemon|launch) .*(--fork|--autolaunch)/.test(cmdline)) {
+    if (
+      /Xvfb -displayfd 1 -screen 0 1280x1024x24/.test(cmdline)
+      || /dbus-(daemon|launch) .*(--fork|--autolaunch)/.test(cmdline)
+      || /^\S+ --command-host /.test(cmdline)
+    ) {
       helpers.push(`${pid} ${cmdline.trim()}`);
     }
   }
   return helpers;
 }
 
+/**
+ * The pid of the background Liatir running now, once it has started its Xvfb. From an AppImage, a
+ * second process shares its command line, the one serving its mount: the background Liatir is the
+ * one Xvfb is the child of.
+ */
+async function backgroundLiatir() {
+  for (let attempt = 0; attempt < 600; attempt += 1) {
+    const pid = (helper) => helper.split(' ')[0];
+    const hosts = helperProcesses().filter((helper) => / --command-host /.test(helper)).map(pid);
+    const xvfb = helperProcesses().find((helper) => /Xvfb/.test(helper) && hosts.includes(parentOf(pid(helper))));
+    if (xvfb) return Number(parentOf(pid(xvfb)));
+    await new Promise((resolve) => setTimeout(resolve, 100));
+  }
+  throw new Error(`no background Liatir with its Xvfb:\n${helperProcesses().join('\n')}`);
+}
+
+function parentOf(pid) {
+  try {
+    return fs.readFileSync(`/proc/${pid}/stat`, 'utf8').split(') ')[1].split(' ')[1];
+  } catch {
+    return null;
+  }
+}
+
 /** Helpers that appeared since `before` and are still there after a moment to exit. */
 async function leftovers(before) {
-  for (let attempt = 0; attempt < 30; attempt += 1) {
+  // The background Liatir ends once its last command has; a run it stops may take a moment.
+  for (let attempt = 0; attempt < 100; attempt += 1) {
     const extra = helperProcesses().filter((helper) => !before.includes(helper));
     if (extra.length === 0) return [];
     await new Promise((resolve) => setTimeout(resolve, 100));
@@ -149,7 +208,9 @@ const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
  * `json` is what the one document standard output may hold must contain; see `mismatches`.
  */
 const cases = [
-  { name: '--help lists the commands', args: ['--help'], status: 0, stdout: [/liatir run <name>/, /liatir pipelines import <file>/, /--json/] },
+  { name: '--help lists the commands', args: ['--help'], status: 0, stdout: [/liatir run <name>/, /liatir pipelines import <file>/, /liatir settings/, /liatir status/, /--parallel-runs <number>/, /--json/] },
+  { name: 'status says that nothing runs', args: ['status'], status: 0, stdout: [/^No command is running\.\n$/] },
+  { name: 'status --json lists no command', args: ['status', '--json'], status: 0, json: { status: 0, commands: [] } },
   { name: 'an unknown flag is a usage error', args: ['run', 'fastqc', '--bogus'], status: 2, stderr: [/does not accept `--bogus`/] },
   { name: 'a wrong command line is refused as JSON with --json', args: ['run', 'fastqc', '--bogus', '--json'], status: 2, stderr: [/does not accept `--bogus`/], json: { status: 2, error: /does not accept `--bogus`/ } },
   { name: 'with no workspace opened yet, it asks for one', args: ['list'], status: 2, stderr: [/No workspace has been opened in Liatir yet/] },
@@ -181,6 +242,11 @@ const cases = [
   { name: 'a missing Plugin file is a usage error', args: ['plugins', 'import', 'missing.lia'], status: 2, stderr: [/File not found: .*\/missing\.lia/] },
   { name: 'a file that is not a Plugin fails', args: ['plugins', 'import', 'fake.lia'], status: 1, stderr: [/Not a valid \.lia plugin/] },
   { name: 'an unknown AI Model is a usage error', args: ['models', 'install', 'no-such-model'], status: 2, stderr: [/Nothing is named "no-such-model"\./] },
+  { name: 'settings runs one command at a time by default', args: ['settings'], status: 0, stdout: [/parallel-runs {2}1 {2}How many commands run at once\./] },
+  { name: 'settings --parallel-runs changes it', args: ['settings', '--parallel-runs', '3'], status: 0, stdout: [/Set parallel-runs to 3\./, /parallel-runs {2}3 /] },
+  { name: 'the setting is kept', args: ['settings', '--json'], status: 0, json: { status: 0, settings: { parallelRuns: 3 } } },
+  { name: 'a parallel-runs out of range is a usage error', args: ['settings', '--parallel-runs', '0'], status: 2, stderr: [/`--parallel-runs` must be a whole number from 1 to 64, not `0`\./] },
+  { name: 'settings --parallel-runs 1 goes back to one at a time', args: ['settings', '--parallel-runs', '1', '--json'], status: 0, json: { status: 0, settings: { parallelRuns: 1 } } },
 ];
 
 /** The smallest AI Model with a Linux box: installed, then used, as a server would. */
@@ -268,24 +334,50 @@ if (MODE === '--xvfb-install') {
   for (const testCase of MODE === '--models' ? modelCases : cases) {
     await check(testCase.name, (problems) => expectOutput(problems, liatir(testCase.args, testCase), testCase));
   }
-  if (MODE === 'commands') await processChecks();
+  await (MODE === '--models' ? modelChecks() : processChecks());
 }
 
-/** What only a process can show: the lock, a missing Xvfb, a killed Liatir, and many runs in a row. */
-async function processChecks() {
-  await check('another Liatir using the data stops the command with status 3', async (problems) => {
-    const lock = path.join(home, '.local', 'share', 'app.liatir.app', 'liatir.lock');
-    // `flock` holds the lock exactly as the app does, for as long as its `sleep` runs.
-    const holder = spawn('flock', ['--nonblock', lock, 'sleep', '8'], { stdio: 'ignore' });
-    const released = once(holder, 'exit');
-    await new Promise((resolve) => setTimeout(resolve, 500));
-    expectOutput(problems, liatir(['list']), { status: 3, stderr: [/Liatir is already open on this computer/] });
-    expectOutput(problems, liatir(['list', '--json']), {
-      status: 3,
-      stderr: [/Liatir is already open on this computer/],
-      json: { status: 3, error: /^Liatir is already open on this computer/ },
+/** Two AI Tools at once, with commands allowed to run together: the AI Models still take turns. */
+async function modelChecks() {
+  const epitopes = modelCases.at(-1).args;
+  await check('a second AI Model says that it waits for the first, then runs', async (problems) => {
+    expectOutput(problems, liatir(['settings', '--parallel-runs', '2']), { status: 0 });
+    const first = startLiatir(epitopes);
+    await first.waitFor(/MHC-I Epitope Prediction: started/);
+    const second = startLiatir(epitopes);
+    expectOutput(problems, await first.ended, { status: 0, stdout: [runId] });
+    expectOutput(problems, await second.ended, {
+      status: 0,
+      stdout: [/MHC-I Epitope Prediction: waiting for another AI Model to finish\n(.*\n)*.*MHC-I Epitope Prediction: done/, runId],
     });
-    await released;
+  });
+}
+
+/**
+ * What only processes can show: the open app, a missing Xvfb, a killed Liatir, several commands at
+ * once, and many runs in a row.
+ */
+async function processChecks() {
+  await check('with the app open, a command stops with status 3', async (problems) => {
+    const lock = path.join(home, '.local', 'share', 'app.liatir.app', 'liatir.lock');
+    // `flock` holds the lock exactly as the app does. `--close` leaves it to `flock` alone, so
+    // killing its process group releases it. It waits for the lock: the background Liatir of the
+    // case before is gone from the process list a few milliseconds before it releases it.
+    const holder = spawn('flock', ['--timeout', '10', '--close', lock, 'sleep', '120'], { stdio: 'ignore', detached: true });
+    const released = once(holder, 'exit');
+    try {
+      await new Promise((resolve) => setTimeout(resolve, 500));
+      if (holder.exitCode !== null) throw new Error(`flock could not take the lock: status ${holder.exitCode}`);
+      expectOutput(problems, liatir(['list']), { status: 3, stderr: [/Liatir is already open on this computer/] });
+      expectOutput(problems, liatir(['list', '--json']), {
+        status: 3,
+        stderr: [/Liatir is already open on this computer/],
+        json: { status: 3, error: /^Liatir is already open on this computer/ },
+      });
+    } finally {
+      if (holder.exitCode === null) process.kill(-holder.pid, 'SIGKILL');
+      await released;
+    }
   });
 
   await check('without Xvfb and without a terminal, it says how to install it', async (problems) => {
@@ -303,26 +395,118 @@ async function processChecks() {
     });
   });
 
-  await check('Xvfb ends with Liatir, even when Liatir is killed', async (problems) => {
-    const child = spawn(BINARY, ['run', 'Pipeline Settlement Plugin', '--input', 'value=x', '--input', 'delayMs=30000'], {
-      cwd: data, env: cronEnvironment, stdio: 'ignore',
+  // The run waits long enough to be stopped halfway; the check then sees it gone in seconds.
+  const longRun = ['run', 'Pipeline Settlement Plugin', '--input', 'value=x', '--input', 'delayMs=60000'];
+  const fastqc = ['run', 'fastqc', '--input', 'input=sample.fastq'];
+
+  await check('a killed command stops its run, and the background Liatir and Xvfb end', async () => {
+    const command = startLiatir(longRun);
+    await command.waitFor(/Running Pipeline Settlement Plugin/);
+    await backgroundLiatir();
+    command.child.kill('SIGKILL');
+    await command.ended;
+  });
+
+  await check('a killed background Liatir ends its commands with status 1, and Xvfb with it', async (problems) => {
+    const command = startLiatir(longRun);
+    await command.waitFor(/Running Pipeline Settlement Plugin/);
+    process.kill(await backgroundLiatir(), 'SIGKILL');
+    expectOutput(problems, await command.ended, { status: 1, stdout: [/Running/], stderr: [/Liatir stopped before the command finished\./] });
+  });
+
+  await check('a second command waits for its turn, then runs', async (problems) => {
+    const first = startLiatir(longRun.with(-1, 'delayMs=3000'));
+    await first.waitFor(/Running Pipeline Settlement Plugin/);
+    const second = startLiatir(fastqc);
+    await second.waitFor(/Waiting for its turn: 1 command ahead of it\./);
+    // With --json, the wait is not printed: standard output holds the document alone.
+    const third = startLiatir([...fastqc, '--json']);
+    expectOutput(problems, await first.ended, { status: 0, stdout: [runId] });
+    expectOutput(problems, await second.ended, { status: 0, stdout: [/Waiting for its turn/, /Running FastQC/, runId] });
+    expectOutput(problems, await third.ended, { status: 0, json: { status: 0, run: { id: uuid, status: 'done' } } });
+  });
+
+  await check('status shows what runs and what waits, from any environment', async (problems) => {
+    const elsewhere = { ...cronEnvironment, CONDA_PREFIX: '/opt/other' };
+    const first = startLiatir(longRun.with(-1, 'delayMs=8000'));
+    await first.waitFor(/Pipeline Settlement Plugin: started/);
+    const second = startLiatir(fastqc);
+    await second.waitFor(/Waiting for its turn/);
+    // It answers while they run, although a run typed there would wait for them.
+    expectOutput(problems, liatir(['status'], { env: elsewhere }), {
+      status: 0,
+      stdout: [/^Running in the workspace "Demo":\n {2}run "Pipeline Settlement Plugin" {2}started \d+ s ago, at Pipeline Settlement Plugin\nWaiting:\n {2}run fastqc +arrived \d+ s ago, waits for its turn\n$/],
     });
-    // Listened for from the start: a Liatir that cannot start exits before anything else is awaited.
-    const exited = once(child, 'exit');
-    let xvfb = null;
-    for (let attempt = 0; attempt < 100 && !xvfb; attempt += 1) {
-      await new Promise((resolve) => setTimeout(resolve, 100));
-      xvfb = helperProcesses().find((helper) => {
-        try {
-          return /Xvfb/.test(helper) && fs.readFileSync(`/proc/${helper.split(' ')[0]}/stat`, 'utf8').split(') ')[1].split(' ')[1] === String(child.pid);
-        } catch {
-          return false;
-        }
-      });
+    const third = startLiatir(fastqc, { env: elsewhere });
+    await third.waitFor(/Waiting for the commands Liatir is running from another environment/);
+    expectOutput(problems, liatir(['status', '--json']), {
+      status: 0,
+      json: {
+        status: 0,
+        workspace: 'Demo',
+        commands: [
+          { command: 'run "Pipeline Settlement Plugin"', state: 'running', since: /^\d{4}-\d\d-\d\dT/, step: 'Pipeline Settlement Plugin' },
+          { command: 'run fastqc', state: 'waiting', waitingFor: 'turn' },
+          { command: 'run fastqc', state: 'waiting', waitingFor: 'environment' },
+        ],
+      },
+    });
+    for (const command of [first, second, third]) expectOutput(problems, await command.ended, { status: 0, stdout: [runId] });
+  });
+
+  await check('Ctrl+C stops only its own command, and the next one runs', async (problems) => {
+    const first = startLiatir(longRun);
+    await first.waitFor(/Running Pipeline Settlement Plugin/);
+    const second = startLiatir(fastqc);
+    await second.waitFor(/Waiting for its turn/);
+    const interrupted = Date.now();
+    first.child.kill('SIGINT');
+    const stopped = await first.ended;
+    if (stopped.signal !== 'SIGINT') problems.push(`the interrupted command ended with ${stopped.status ?? stopped.signal}`);
+    expectOutput(problems, await second.ended, { status: 0, stdout: [runId] });
+    // Had the interrupted run gone on, the next one would have waited its full minute.
+    if (Date.now() - interrupted > 30_000) problems.push(`the next command waited ${Date.now() - interrupted} ms`);
+  });
+
+  await check('with parallel-runs 3, three runs go at once', async (problems) => {
+    expectOutput(problems, liatir(['settings', '--parallel-runs', '3']), { status: 0 });
+    try {
+      const commands = [0, 1, 2].map(() => startLiatir(longRun.with(-1, 'delayMs=5000')));
+      const ended = await Promise.all(commands.map((command) => command.ended));
+      for (const result of ended) expectOutput(problems, result, { status: 0, stdout: [runId] });
+      if (ended.some((result) => /Waiting/.test(result.stdout))) problems.push('a run waited for its turn');
+      const ids = new Set(ended.map((result) => result.stdout.match(runId)?.[0]));
+      if (ids.size !== 3) problems.push(`the runs share an id: ${[...ids].join(', ')}`);
+      // Run one after another, their reports would be written at least 5 s apart.
+      const written = ended.map((result) => fs.statSync(result.stdout.match(/Settlement report: (\/\S+\.json)/)[1]).mtimeMs);
+      if (Math.max(...written) - Math.min(...written) > 3000) problems.push('the runs did not overlap');
+    } finally {
+      expectOutput(problems, liatir(['settings', '--parallel-runs', '1']), { status: 0 });
     }
-    if (!xvfb) problems.push('Liatir never started Xvfb');
-    child.kill('SIGKILL');
-    await exited;
+  });
+
+  await check('a command from another environment waits for those running', async (problems) => {
+    const first = startLiatir(longRun.with(-1, 'delayMs=3000'));
+    await first.waitFor(/Running Pipeline Settlement Plugin/);
+    // Another conda environment, for example: a variable that is not only the terminal's.
+    const second = startLiatir(fastqc, { env: { ...cronEnvironment, CONDA_PREFIX: '/opt/other' } });
+    expectOutput(problems, await first.ended, { status: 0 });
+    expectOutput(problems, await second.ended, {
+      status: 0,
+      stdout: [/Waiting for the commands Liatir is running from another environment/, runId],
+    });
+  });
+
+  await check('a command for another workspace waits for those running', async (problems) => {
+    const first = startLiatir(longRun.with(-1, 'delayMs=3000'));
+    await first.waitFor(/Running Pipeline Settlement Plugin in the workspace "Demo"/);
+    const second = startLiatir(['list', '--workspace', 'Other']);
+    expectOutput(problems, await first.ended, { status: 0 });
+    expectOutput(problems, await second.ended, {
+      status: 0,
+      stdout: [/Waiting for the commands in the workspace "Demo" to finish\.\n(.*\n)*Created the workspace "Other"\./],
+    });
+    expectOutput(problems, liatir(['list', '--workspace', 'Demo']), { status: 0 });
   });
 
   await check('twenty runs in a row: none fails, none is noisy', async (problems) => {

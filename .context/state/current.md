@@ -281,7 +281,22 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   owner's [three command-line upgrades](./roadmap/command-line-next.md): one JSON
   document on standard output, whatever happens, with the exit status in it
   (see the [decision](../decisions/headless-cli-linux-only.md#json-output)).
-  `npm run test:cli` passed 36 of 36 in WSL2, ten `--json` cases included.
+  `npm run test:cli` passed 36 of 36 in WSL2, ten `--json` cases included, and
+  the `Command line (Linux)` workflow passed on the pushed commit `de8cf34e`
+  ([run 47740453760](https://github.com/Liatir/liatir-app/actions/runs/47740453760):
+  Ubuntu from apt, Fedora from dnf, openSUSE from zypper).
+- **Several commands at once, 2026-12-07, not released yet.** The second upgrade:
+  every command hands its work to one background Liatir, which runs one command
+  at a time by default; the owner can raise the limit in Settings or with
+  `liatir settings --parallel-runs <n>`
+  (see the [decision](../decisions/headless-cli-linux-only.md#several-commands-at-once)).
+  On the owner's request, the same day: AI Models run one at a time in the app
+  too, a command that waits for one says so, and `liatir status` shows what runs
+  and what waits. `npm run test:cli` passed 50 of 50 in WSL2 and `test:verify`
+  passed. The app's UI suite there passed but for two Python cases (that machine
+  has no `python3-venv`) and a Quenta case whose test clicked too early, now
+  fixed. `npm run test:cli -- --models` passed 7 of 7 on 2026-12-08 with real
+  MHCflurry runs, the second waiting for the first.
 
 ## Website sharing
 

@@ -252,7 +252,9 @@ export const tests = [
       expect(chats[0].messages.at(-1).content).toContain('Explain the failure thoroughly');
       expect(chats[0].messages.at(-1).content).toContain('result:v1-failed-run');
       await browser.waitUntil(() => browser.execute(() => document.body.innerText.includes('an input file was missing')), { timeout: 30000, timeoutMsg: 'The answer did not appear' });
-      // Removing the attachment returns to a plain chat.
+      // Removing the attachment returns to a plain chat. The answer shows a moment before the chat
+      // finishes sending, and until then the button is disabled.
+      await browser.waitUntil(() => browser.execute(() => !document.querySelector('[aria-label="Remove attachment"]').disabled), { timeout: 10000, timeoutMsg: 'The attachment could not be removed' });
       await browser.execute(() => document.querySelector('[aria-label="Remove attachment"]').click());
       await browser.waitUntil(() => browser.execute(() => !document.querySelector('[data-testid="quenta-attachment"]')), { timeout: 10000 });
       const saved = await browser.execute(async () => JSON.parse(await window.Liatir.invoke('lia_app_read_text', { rel: 'workspaces/__test__/quenta/conversations.json' })).conversations[0]);

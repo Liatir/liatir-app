@@ -1,11 +1,13 @@
 /**
- * The command a headless Liatir was started with: `liatir run`, `liatir help` and the setup commands
- * a server needs because it has no window to click in.
+ * The commands of `liatir` on the command line: `liatir run`, `liatir help` and the setup commands a
+ * server needs because it has no window to click in.
  *
  * The app parses its command line in Rust (`src-tauri/src/bridge/headless.rs`), because it must
- * decide whether to open a window and provide a display before anything else starts. The pipeline
- * engine lives in the frontend, so Rust hands it the parsed command in this shape, and the frontend
- * reports back by printing lines and choosing the exit status.
+ * decide whether to open a window before anything else starts. Every command is then handed to one
+ * hidden background Liatir, which runs the commands of this Linux user, several at once when the
+ * `parallelRuns` setting allows. The pipeline engine lives in its frontend, so Rust hands it each
+ * parsed command in this shape, and the frontend reports back by printing lines and choosing the
+ * command's exit status.
  */
 
 /** One `--input <name>=<value>` exactly as typed; the frontend decides what the value means. */
@@ -21,13 +23,40 @@ export type LiatirHeadlessRequest =
   | { command: "list"; workspace?: string }
   | { command: "models-install"; name: string }
   | { command: "plugins-import"; file: string }
-  | { command: "pipelines-import"; file: string; workspace?: string };
+  | { command: "pipelines-import"; file: string; workspace?: string }
+  /** `liatir settings`; with `--parallel-runs`, it changes that setting first. */
+  | { command: "settings"; parallelRuns?: number }
+  /**
+   * `liatir status`: what the background Liatir is doing. It never starts one, and it is answered
+   * whatever environment it was typed in, since it only reads.
+   */
+  | { command: "status" };
 
 /**
  * A request with the directory it was typed in, against which relative file paths resolve, and
  * whether `--json` asked for its outcome as a {@link LiatirHeadlessJson} document.
  */
 export type LiatirHeadlessCommand = LiatirHeadlessRequest & { cwd: string; json: boolean };
+
+/**
+ * The most commands the background Liatir runs at once. Rust refuses a larger `--parallel-runs`
+ * before anything starts (`MAX_PARALLEL_RUNS` in `src-tauri/src/bridge/headless.rs`, which a test
+ * keeps equal to this). The default is 1: one command at a time.
+ */
+export const LIATIR_PARALLEL_RUNS_MAX = 64;
+
+/**
+ * What the background Liatir's frontend takes from Rust (`lia_headless_take`): the commands that
+ * arrived since it last took, each with the id it prints and finishes under, the commands whose
+ * terminal went away, such as with Ctrl+C, which it stops, and every command now waiting for this
+ * background Liatir to end because it comes from another environment. It never runs those, only
+ * reports them; `since` is the time they arrived, in milliseconds since 1970.
+ */
+export interface LiatirHeadlessHostBatch {
+  commands: { id: number; command: LiatirHeadlessCommand }[];
+  abandoned: number[];
+  deferred: { command: LiatirHeadlessCommand; since: number }[];
+}
 
 /**
  * Exit statuses, documented on the public site. A script tells a failed analysis from a command
@@ -161,6 +190,37 @@ export interface LiatirHeadlessPipelineImportJson {
   pipeline: { name: string };
 }
 
+export interface LiatirHeadlessSettingsJson {
+  status: 0;
+  /** Every setting, after the change the command asked for. */
+  settings: { parallelRuns: number };
+}
+
+/** A command the background Liatir has, as `liatir status` reports it. */
+export interface LiatirHeadlessCommandReport {
+  /** The command by its words and what it acts on, such as `run fastqc`; inputs are left out. */
+  command: string;
+  /** `running` once it has started; `waiting` before. */
+  state: "running" | "waiting";
+  /** When it started running, or when it arrived if it waits, as an ISO 8601 time. */
+  since: string;
+  /** The step a run is at. */
+  step?: string;
+  /**
+   * What it waits for: its turn, the commands running in another workspace or from another
+   * environment, or, while running, another AI Model to finish. Absent when it does not wait.
+   */
+  waitingFor?: "turn" | "workspace" | "environment" | "ai-model";
+}
+
+export interface LiatirHeadlessStatusJson {
+  status: 0;
+  /** The workspace the running commands work in; absent when none runs. */
+  workspace?: string;
+  /** Running ones first, then waiting ones in the order they will start. Empty when none. */
+  commands: LiatirHeadlessCommandReport[];
+}
+
 /** The document `--json` prints. */
 export type LiatirHeadlessJson =
   | LiatirHeadlessRunJson
@@ -169,4 +229,6 @@ export type LiatirHeadlessJson =
   | LiatirHeadlessModelInstallJson
   | LiatirHeadlessPluginImportJson
   | LiatirHeadlessPipelineImportJson
+  | LiatirHeadlessSettingsJson
+  | LiatirHeadlessStatusJson
   | LiatirHeadlessFailureJson;

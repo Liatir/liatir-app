@@ -13,6 +13,9 @@ accept it yet.
 Names are matched without regard to case. A name with spaces goes in quotes:
 `liatir run "Nightly QC"`.
 
+A command started while others run waits for its turn and says so; see
+[Several commands at once](./overview#several-commands-at-once).
+
 ## `liatir run`
 
 ```text
@@ -216,3 +219,75 @@ the app, so a pipeline built on one computer runs on another. Afterwards
 
 **With `--json`**, the document holds `status`, `workspace` and `pipeline`, with
 the pipeline's `name`.
+
+## `liatir settings`
+
+```text
+liatir settings [--parallel-runs <number>] [--install-xvfb] [--json]
+```
+
+Shows the settings of the command line, or changes one. A setting is kept: it
+holds for every later command, and the app shows the same value under
+**Settings › Command line**.
+
+```text
+$ liatir settings --parallel-runs 4
+Set parallel-runs to 4.
+Settings:
+  parallel-runs  4  How many commands run at once. AI Models always run one at a time.
+```
+
+::: info Coming in the next version
+`liatir settings` arrives with the next release of Liatir.
+:::
+
+**Flags.**
+
+- `--parallel-runs <number>`: how many commands may run at once, a whole number
+  from 1 to 64. The default, 1, runs them one after another. Commands waiting
+  now follow the new value. See
+  [Several commands at once](./overview#several-commands-at-once).
+- `--install-xvfb`: install Xvfb without asking if it is needed and missing.
+- `--json`: print the settings as JSON instead.
+
+**With `--json`**, the document holds `status` and `settings`, with
+`parallelRuns`.
+
+## `liatir status`
+
+```text
+liatir status [--json]
+```
+
+Shows the commands Liatir is running and those waiting, from any terminal of the
+same Linux user. It answers at once and starts nothing.
+
+```text
+$ liatir status
+Running in the workspace "My project":
+  run "Nightly QC"  started 2 min ago, at FastQC
+Waiting:
+  run fastqc        arrived 12 s ago, waits for its turn
+```
+
+With nothing to show, it prints `No command is running.` It shows commands only:
+what runs in the app is on its **Jobs** page.
+
+::: info Coming in the next version
+`liatir status` arrives with the next release of Liatir.
+:::
+
+**Flags.**
+
+- `--json`: print the status as JSON instead.
+
+**With `--json`**, the document holds `status`, `workspace` when commands are
+running in one, and `commands`, empty when there are none. Each command has:
+
+- `command`: what was typed, such as `run fastqc`, without its inputs;
+- `state`: `running` or `waiting`;
+- `since`: when it started or, if it waits, when it arrived;
+- `step`: the step a run is at;
+- `waitingFor`, when it waits: `turn` (its turn), `workspace` (the commands in
+  another workspace), `environment` (the commands from another environment) or
+  `ai-model` (another AI Model, for a run in progress).

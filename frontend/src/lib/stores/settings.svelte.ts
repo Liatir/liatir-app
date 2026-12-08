@@ -1,3 +1,4 @@
+import { LIATIR_PARALLEL_RUNS_MAX } from '@liatir/core';
 import { liatir } from '$lib/api';
 
 export type ThemePreference = 'light' | 'dark' | 'system';
@@ -11,9 +12,21 @@ interface LiatirSettings {
   checkUpdatesAtStartup: boolean;
   /** The one version whose startup notice the user chose not to see again. */
   skippedUpdateVersion: string | null;
+  /**
+   * How many `liatir` commands run at once. 1, the default, runs them one after another, which
+   * no machine is too small for; the app's own runs are not limited by it.
+   */
+  parallelRuns: number;
 }
 
 const SETTINGS_FILE = 'liatir-settings.json';
+
+/** A whole number from 1 to the maximum, or `null`. */
+function validParallelRuns(value: unknown): number | null {
+  return Number.isInteger(value) && (value as number) >= 1 && (value as number) <= LIATIR_PARALLEL_RUNS_MAX
+    ? value as number
+    : null;
+}
 // localStorage mirror so app.html can apply the theme synchronously at boot,
 // before the (async) settings file is read.
 const THEME_STORAGE_KEY = 'liatir-theme';
@@ -35,6 +48,7 @@ function createSettingsStore() {
   let theme = $state<ThemePreference>('system');
   let checkUpdatesAtStartup = $state(true);
   let skippedUpdateVersion = $state<string | null>(null);
+  let parallelRuns = $state(1);
   let resolvedTheme = $state<ResolvedTheme>(themeFromDocument());
   let loaded = $state(false);
   let dataPaths = $state<{ data: string; cache: string } | null>(null);
@@ -82,6 +96,8 @@ function createSettingsStore() {
       javaPath = parsed.javaPath ?? '';
       checkUpdatesAtStartup = parsed.checkUpdatesAtStartup ?? true;
       skippedUpdateVersion = parsed.skippedUpdateVersion ?? null;
+      // A value edited by hand into something else falls back to the safe default.
+      parallelRuns = validParallelRuns(parsed.parallelRuns) ?? 1;
       if (isThemePreference(parsed.theme)) {
         theme = parsed.theme;
         applyTheme();
@@ -104,7 +120,7 @@ function createSettingsStore() {
   async function save() {
     const api = liatir();
     if (!api || !dataPaths) return;
-    const s: LiatirSettings = { javaPath, theme, checkUpdatesAtStartup, skippedUpdateVersion };
+    const s: LiatirSettings = { javaPath, theme, checkUpdatesAtStartup, skippedUpdateVersion, parallelRuns };
     await api.invoke('lia_write_file_path', {
       path: `${dataPaths.data}/${SETTINGS_FILE}`,
       content: JSON.stringify(s, null, 2),
@@ -133,11 +149,21 @@ function createSettingsStore() {
     await save();
   }
 
+  async function setParallelRuns(value: number) {
+    const valid = validParallelRuns(value);
+    if (valid === null) {
+      throw new Error(`Parallel runs must be a whole number from 1 to ${LIATIR_PARALLEL_RUNS_MAX}.`);
+    }
+    parallelRuns = valid;
+    await save();
+  }
+
   return {
     get javaPath() { return javaPath; },
     get theme() { return theme; },
     get checkUpdatesAtStartup() { return checkUpdatesAtStartup; },
     get skippedUpdateVersion() { return skippedUpdateVersion; },
+    get parallelRuns() { return parallelRuns; },
     get resolvedTheme() { return resolvedTheme; },
     get dataPaths() { return dataPaths; },
     get loaded() { return loaded; },
@@ -146,6 +172,7 @@ function createSettingsStore() {
     setTheme,
     setCheckUpdatesAtStartup,
     skipUpdateVersion,
+    setParallelRuns,
   };
 }
 
