@@ -13,7 +13,13 @@ const PLUGIN = `${HOME}/remote-run-plugin.lia`;
 const SSHD_CONFIG = '/etc/ssh/liatir-remote-e2e.conf';
 
 function sudo(args, input) {
-  return execFileSync('sudo', ['-n', ...args], { encoding: 'utf8', input: input ?? '', stdio: ['pipe', 'pipe', 'inherit'] });
+  return execFileSync('sudo', ['-n', ...args], {
+    encoding: 'utf8',
+    input: input ?? '',
+    stdio: ['pipe', 'pipe', 'inherit'],
+    // sudo passes the display of the app on, and the server's user may not open it.
+    env: { PATH: process.env.PATH },
+  });
 }
 
 /** Creates the server, with the Liatir in `binary`, and starts its SSH service. */
