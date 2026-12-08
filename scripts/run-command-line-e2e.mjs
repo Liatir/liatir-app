@@ -140,7 +140,7 @@ function strayErrors(stderr) {
 }
 
 /**
- * The background Liatir, and the Xvfb and session-bus processes it starts: none may outlive the
+ * The background Liatir, and the Xvfb, session-bus and tool processes it starts: none may outlive the
  * commands it runs.
  */
 function helperProcesses() {
@@ -156,6 +156,7 @@ function helperProcesses() {
       /Xvfb -displayfd 1 -screen 0 1280x1024x24/.test(cmdline)
       || /dbus-(daemon|launch) .*(--fork|--autolaunch)/.test(cmdline)
       || /^\S+ --command-host /.test(cmdline)
+      || /\b_runner\.mjs\b/.test(cmdline)
     ) {
       helpers.push(`${pid} ${cmdline.trim()}`);
     }
@@ -407,9 +408,14 @@ async function processChecks() {
     await command.ended;
   });
 
-  await check('a killed background Liatir ends its commands with status 1, and Xvfb with it', async (problems) => {
+  await check('a killed background Liatir ends its commands with status 1, and Xvfb and the tool with it', async (problems) => {
     const command = startLiatir(longRun);
-    await command.waitFor(/Running Pipeline Settlement Plugin/);
+    await command.waitFor(/Pipeline Settlement Plugin: started/);
+    // Otherwise the check that the tool is gone would pass with no tool ever there.
+    for (let attempt = 0; !helperProcesses().some((helper) => /_runner\.mjs/.test(helper)); attempt += 1) {
+      if (attempt === 100) throw new Error('the tool did not start');
+      await new Promise((resolve) => setTimeout(resolve, 100));
+    }
     process.kill(await backgroundLiatir(), 'SIGKILL');
     expectOutput(problems, await command.ended, { status: 1, stdout: [/Running/], stderr: [/Liatir stopped before the command finished\./] });
   });

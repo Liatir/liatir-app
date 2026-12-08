@@ -118,8 +118,8 @@ pub struct Request {
 #[derive(Debug, PartialEq, Serialize, Deserialize)]
 #[serde(tag = "type", rename_all = "kebab-case")]
 pub enum Reply {
-    /// The command is taken; it starts when the frontend lets it.
-    Accepted,
+    /// The command is taken; it starts when the frontend lets it. `pid` is the background Liatir's.
+    Accepted { pid: i32 },
     /// This background Liatir runs commands from another environment or version. The command
     /// waits until they finish and this one ends.
     Wait,
@@ -236,7 +236,7 @@ impl CommandHost {
         }
         state.next_id += 1;
         let id = state.next_id;
-        let _ = output.send(Reply::Accepted);
+        let _ = output.send(Reply::Accepted { pid: std::process::id() as i32 });
         state.outputs.insert(id, output);
         state.waiting.push(HostCommand { id, command: request.command });
         drop(state);

@@ -297,6 +297,18 @@ See the [runtime plan](./r-and-native-plugin-runtime-support.md).
   has no `python3-venv`) and a Quenta case whose test clicked too early, now
   fixed. `npm run test:cli -- --models` passed 7 of 7 on 2026-12-08 with real
   MHCflurry runs, the second waiting for the first.
+  Pushed as `4eb0d442` on 2026-12-08. Its `Command line (Linux)` run
+  ([48075028867](https://github.com/Liatir/liatir-app/actions/runs/48075028867))
+  passed from apt (50 of 50), dnf and zypper; from the AppImage 49 of 50.
+  The failing case: when the background Liatir was killed by force, the tool it
+  was running went on, and from the AppImage so did the process serving its
+  mount, which waits for the tool. **Fixed on 2026-12-08:** the
+  command now stops what is left
+  (see the [decision](../decisions/headless-cli-linux-only.md#several-commands-at-once)).
+  In WSL2 the stricter case failed before the fix and passes after it, with
+  `test:cli` 50 of 50, `test:verify` passed, and the same checked by hand from an
+  AppImage of the debug binary. **Still open:** the desktop app, killed by force,
+  leaves its tool running too, as in 1.1.0.
 
 ## Website sharing
 

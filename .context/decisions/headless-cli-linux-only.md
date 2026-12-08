@@ -176,6 +176,13 @@ commands.
   so the same pipeline, or two single tools, can run at once.
 - **Ctrl+C stops only its command:** the closed connection aborts its run,
   which is recorded as cancelled.
+- **A background Liatir that dies takes its tools with it.** Its commands see the
+  connection close, and once it is gone from the process list they stop every
+  process left in its session: SIGTERM, then SIGKILL after 5 s. A tool that puts
+  itself in a session of its own escapes this; none of Liatir's does on Linux.
+  Having the kernel stop each Job with Liatir, as it does Xvfb, was rejected: it
+  acts when the *thread* that started the Job ends, which would kill healthy
+  Jobs, and it does not reach a tool's own children.
 - **A command from another environment waits.** The run uses the background
   Liatir's environment (PATH, conda, CUDA variables), so a command whose
   environment fingerprint differs — the app version, the program, and every

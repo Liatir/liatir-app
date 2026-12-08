@@ -2,7 +2,8 @@
 //! one when none runs, prints what it reports and returns the command's exit status.
 //!
 //! The command itself runs no app and needs no display: only the background Liatir does. Ctrl+C or
-//! a closed terminal ends the command, and the background Liatir then stops its run.
+//! a closed terminal ends the command, and the background Liatir then stops its run. When the
+//! background Liatir dies instead, the command stops what it left running.
 
 use super::command_host::{fingerprint, log_path, program, socket_path, Reply, Request, Started, HOST_FLAG};
 use crate::bridge::headless::{print, print_failure, reserve_stdout, HeadlessCommand, HeadlessRequest, EXIT_ENVIRONMENT};
@@ -26,6 +27,10 @@ const BUSY_WINDOW: Duration = Duration::from_secs(2);
 /// How often in a row a background Liatir may close the connection before answering, which it does
 /// only while it ends.
 const CLOSED_ATTEMPTS: u32 = 200;
+/// How long a background Liatir that dies may stay in the process list once its connection closed.
+const DEATH_WINDOW: Duration = Duration::from_secs(2);
+/// How long a process a dead background Liatir left running may take to end before it is killed.
+const LEFTOVER_GRACE: Duration = Duration::from_secs(5);
 
 /// Runs `request` through the background Liatir and returns the exit status. `data_dir` is
 /// Liatir's data folder, where the socket and the instance lock are.
@@ -122,14 +127,16 @@ fn follow(mut stream: UnixStream, request: &str, json: bool, said_waiting: &mut 
     if stream.write_all(request.as_bytes()).is_err() {
         return Followed::Closed;
     }
-    let mut accepted = false;
+    // The background Liatir that took the command, and its session.
+    let mut host = None;
     for line in BufReader::new(stream).lines() {
         let Ok(line) = line else { break };
         // A background Liatir of another version says only `wait` and `retry`, which every version
         // reads; anything else it might say is not for this command.
         let Ok(reply) = serde_json::from_str::<Reply>(&line) else { continue };
         match reply {
-            Reply::Accepted => accepted = true,
+            // SAFETY: getsid only reads.
+            Reply::Accepted { pid } => host = Some((pid, unsafe { libc::getsid(pid) })),
             Reply::Wait => {
                 if !json && !std::mem::replace(said_waiting, true) {
                     print(
@@ -143,12 +150,59 @@ fn follow(mut stream: UnixStream, request: &str, json: bool, said_waiting: &mut 
             Reply::Exit { status } => return Followed::Exit(status),
         }
     }
-    if accepted {
-        print_failure("Liatir stopped before the command finished.", 1, json);
-        Followed::Exit(1)
-    } else {
-        Followed::Closed
+    let Some((pid, session)) = host else { return Followed::Closed };
+    stop_leftovers(pid, session);
+    print_failure("Liatir stopped before the command finished.", 1, json);
+    Followed::Exit(1)
+}
+
+/// Stops what the background Liatir `host` left running when it died, such as in a crash: every
+/// process of its session, which `start_host` gave it. Otherwise a tool would go on with nobody
+/// waiting for it, sharing the computer with the next command. Does nothing while `host` runs, as
+/// it may be running the commands of other terminals.
+fn stop_leftovers(host: i32, session: i32) {
+    if !within(DEATH_WINDOW, || processes().iter().all(|(pid, _)| *pid != host)) {
+        return;
     }
+    let leftovers = || processes().into_iter().filter(|(_, of)| *of == session).map(|(pid, _)| pid).collect::<Vec<_>>();
+    for signal in [libc::SIGTERM, libc::SIGKILL] {
+        for pid in leftovers() {
+            // SAFETY: kill only sends a signal.
+            unsafe { libc::kill(pid, signal) };
+        }
+        if within(LEFTOVER_GRACE, || leftovers().is_empty()) {
+            return;
+        }
+    }
+}
+
+/// Every process that has not ended, with its session.
+fn processes() -> Vec<(i32, i32)> {
+    let entries = std::fs::read_dir("/proc").into_iter().flatten().flatten();
+    entries
+        .filter_map(|entry| {
+            let pid = entry.file_name().to_str()?.parse().ok()?;
+            let stat = std::fs::read(entry.path().join("stat")).ok()?;
+            // `pid (name) state parent group session …`; the name may hold spaces and brackets.
+            let stat = String::from_utf8_lossy(&stat);
+            let mut fields = stat.rsplit_once(')')?.1.split_whitespace();
+            let ended = matches!(fields.next()?, "Z" | "X");
+            let session = fields.nth(2)?.parse().ok()?;
+            (!ended).then_some((pid, session))
+        })
+        .collect()
+}
+
+/// Whether `done` comes true within `limit`.
+fn within(limit: Duration, done: impl Fn() -> bool) -> bool {
+    let deadline = Instant::now() + limit;
+    while !done() {
+        if Instant::now() >= deadline {
+            return false;
+        }
+        std::thread::sleep(Duration::from_millis(50));
+    }
+    true
 }
 
 /// Starts a background Liatir and reads the one line it reports when it listens or cannot.
@@ -201,14 +255,7 @@ fn could_not_start(data_dir: &Path) -> String {
 /// soon enough for the command to go on. The app holds the lock with no socket for as long as it is
 /// open; a background Liatir only while it starts or ends.
 fn another_host_will_answer(socket: &Path, data_dir: &Path) -> bool {
-    let deadline = Instant::now() + BUSY_WINDOW;
-    while Instant::now() < deadline {
-        if UnixStream::connect(socket).is_ok() || lock_free(data_dir) {
-            return true;
-        }
-        std::thread::sleep(Duration::from_millis(100));
-    }
-    false
+    within(BUSY_WINDOW, || UnixStream::connect(socket).is_ok() || lock_free(data_dir))
 }
 
 /// Whether no Liatir holds the instance lock (`lock_instance` in `bridge::headless`).
@@ -217,5 +264,53 @@ fn lock_free(data_dir: &Path) -> bool {
         // Released when the file closes, at the end of this function.
         Ok(file) => file.try_lock_exclusive().is_ok(),
         Err(_) => true,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A shell in a session of its own, as a background Liatir, that runs `script`.
+    fn in_own_session(script: &str) -> std::process::Child {
+        let mut command = Command::new("sh");
+        command.args(["-c", script]);
+        // SAFETY: setsid is async-signal-safe.
+        unsafe {
+            command.pre_exec(|| match libc::setsid() {
+                -1 => Err(std::io::Error::last_os_error()),
+                _ => Ok(()),
+            });
+        }
+        command.spawn().unwrap()
+    }
+
+    fn running_in(session: i32) -> usize {
+        processes().iter().filter(|(_, of)| *of == session).count()
+    }
+
+    #[test]
+    fn stops_what_a_dead_background_liatir_left_running() {
+        // The second one ignores the polite signal.
+        let mut host = in_own_session("sleep 300 & (trap '' TERM; sleep 300; sleep 300) & wait");
+        let session = host.id() as i32;
+        assert!(within(Duration::from_secs(5), || running_in(session) >= 4));
+        // Not waited for: like the command that started it, which leaves it a zombie.
+        host.kill().unwrap();
+        stop_leftovers(session, session);
+        assert_eq!(running_in(session), 0);
+        host.wait().unwrap();
+    }
+
+    #[test]
+    fn leaves_a_background_liatir_that_still_runs_alone() {
+        let mut host = in_own_session("sleep 300 & wait");
+        let session = host.id() as i32;
+        assert!(within(Duration::from_secs(5), || running_in(session) == 2));
+        stop_leftovers(session, session);
+        assert_eq!(running_in(session), 2);
+        // SAFETY: kill only sends a signal; a negative pid names the group, which setsid made.
+        unsafe { libc::kill(-session, libc::SIGKILL) };
+        host.wait().unwrap();
     }
 }
