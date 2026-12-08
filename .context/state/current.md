@@ -9,7 +9,8 @@ and in the plans under `history/`; the readiness of each product area, with its 
 
 **Pipelines on a server, from the app** — the owner asked for it on 2026-12-08. The app sends a
 pipeline to a Linux server over SSH, the run goes on there with the laptop off, and the Result comes
-back. Implemented; its tests run on GitHub. Not released. See
+back. Implemented: all seven cases of its test, the app against a real server, passed on GitHub on
+2026-12-08 (run 48132062404, commit `90e78cf5`). Not released. See
 [the decision](../decisions/remote-runs.md) and
 [what comes next for the command line](./roadmap/command-line-next.md).
 

@@ -18,6 +18,8 @@ Whenever nobody sits in front of Liatir's window:
   no screen of its own. You connect to it from your own computer over the
   network, usually with the `ssh` command, and type commands there. The analysis
   then runs on the server's processors and memory instead of your laptop's.
+  If you prefer clicking to typing, the app can do this for you: see
+  [Run a pipeline on a server](../pipeline/servers).
 - **On a schedule.** A command can start by itself at a set time, for example
   every night at 2, to check the data sequenced that day.
 - **In automatic checks.** Developers can make sure a pipeline still works every

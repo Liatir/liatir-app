@@ -35,6 +35,9 @@ Leaving the workspace stops the pipelines running in it, so Liatir asks first.
 Tools, Plugins and Scripts started on their own keep running after you switch
 workspace, and their Results are saved in the workspace where they started.
 
+A heavy pipeline can run on a more powerful computer instead of yours: see
+[Run a pipeline on a server](./servers).
+
 ## Starting from a preset
 
 Choose **Presets** at the top of the Pipelines page to browse small, editable

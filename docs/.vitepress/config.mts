@@ -198,6 +198,7 @@ export default defineConfig({
         items: [
           { text: 'Overview', link: '/pipeline/overview' },
           { text: 'Python Scripts', link: '/pipeline/scripts' },
+          { text: 'Run on a server', link: '/pipeline/servers' },
         ],
       },
       {

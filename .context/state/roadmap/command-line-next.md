@@ -56,7 +56,9 @@ this order:
    computer: a server is added once, with its address and user name; beside Run, the person chooses
    this computer or that server, which must have Liatir installed; Liatir copies the files there and
    the laptop can be turned off; the results come back to the app. Implemented on 2026-12-08; see
-   [the decision](../../decisions/remote-runs.md).
+   [the decision](../../decisions/remote-runs.md). Its test passed on GitHub the same day; signing in
+   with a password from Windows has not been tried yet. Not released: the next version's release notes
+   must name it, and the "Coming in the next version" note in `docs/pipeline/servers.md` must go.
 
 **Later: the engine out of the window, to make the command line truly headless.** The owner's
 target architecture is one pipeline engine, independent of the interface, shared by the app and

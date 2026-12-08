@@ -3,7 +3,7 @@
 
 import type { LiatirQuentaContextDocument } from '@liatir/core';
 
-export const QUENTA_DOCS_SEED_HASH = "0fcab06100d2ea62c705f53f31db380547abeae8876baa1820056c0ca79d5002";
+export const QUENTA_DOCS_SEED_HASH = "f2d665ea68b0751681c3ed54377265a71637a18b19b0a1b918535ae093090249";
 
 export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
   {
@@ -836,7 +836,7 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "title": "Terminal and servers — When it is useful",
     "locator": "Docs / Command Line / Overview / When it is useful",
     "excerpt": "When it is useful Whenever nobody sits in front of Liatir's window: - **On a server.** A server is a powerful computer, such as your lab's, that has no screen of its own. You connect to it from your own computer over the network, usually with the `ssh` comman…",
-    "content": "When it is useful\nWhenever nobody sits in front of Liatir's window:\n\n- **On a server.** A server is a powerful computer, such as your lab's, that has\n  no screen of its own. You connect to it from your own computer over the\n  network, usually with the `ssh` command, and type commands there. The analysis\n  then runs on the server's processors and memory instead of your laptop's.\n- **On a schedule.** A command can start by itself at a set time, for example\n  every night at 2, to check the data sequenced that day.\n- **In automatic checks.** Developers can make sure a pipeline still works every\n  time they change it."
+    "content": "When it is useful\nWhenever nobody sits in front of Liatir's window:\n\n- **On a server.** A server is a powerful computer, such as your lab's, that has\n  no screen of its own. You connect to it from your own computer over the\n  network, usually with the `ssh` command, and type commands there. The analysis\n  then runs on the server's processors and memory instead of your laptop's.\n  If you prefer clicking to typing, the app can do this for you: see\n  [Run a pipeline on a server](../pipeline/servers).\n- **On a schedule.** A command can start by itself at a set time, for example\n  every night at 2, to check the data sequenced that day.\n- **In automatic checks.** Developers can make sure a pipeline still works every\n  time they change it."
   },
   {
     "id": "docs:command-line/overview#try-it-in-three-steps",
@@ -1412,7 +1412,7 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "title": "Pipelines — Running a pipeline",
     "locator": "Docs / Pipeline / Overview / Running a pipeline",
     "excerpt": "Running a pipeline 1. Open **Pipeline** from the sidebar. 2. Add the tools or plugins you want to use. 3. Connect outputs to compatible inputs. 4. Fill in required fields. 5. Click **Run pipeline**. While a pipeline is running, it is locked to prevent acciden…",
-    "content": "Running a pipeline\n1. Open **Pipeline** from the sidebar.\n2. Add the tools or plugins you want to use.\n3. Connect outputs to compatible inputs.\n4. Fill in required fields.\n5. Click **Run pipeline**.\n\nWhile a pipeline is running, it is locked to prevent accidental edits. You can\nstill work in other pipelines and elsewhere in the app.\n\nLeaving the workspace stops the pipelines running in it, so Liatir asks first.\nTools, Plugins and Scripts started on their own keep running after you switch\nworkspace, and their Results are saved in the workspace where they started."
+    "content": "Running a pipeline\n1. Open **Pipeline** from the sidebar.\n2. Add the tools or plugins you want to use.\n3. Connect outputs to compatible inputs.\n4. Fill in required fields.\n5. Click **Run pipeline**.\n\nWhile a pipeline is running, it is locked to prevent accidental edits. You can\nstill work in other pipelines and elsewhere in the app.\n\nLeaving the workspace stops the pipelines running in it, so Liatir asks first.\nTools, Plugins and Scripts started on their own keep running after you switch\nworkspace, and their Results are saved in the workspace where they started.\n\nA heavy pipeline can run on a more powerful computer instead of yours: see\n[Run a pipeline on a server](./servers)."
   },
   {
     "id": "docs:pipeline/overview#starting-from-a-preset",
@@ -1485,6 +1485,54 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "locator": "Docs / Pipeline / Scripts / Reuse and history",
     "excerpt": "Reuse and history **Export .py** in the editor saves the script's Python code as a `.py` file, for example to share it or keep a copy. The file holds the code only: inputs, outputs and packages are part of the script in Liatir. Saved scripts appear under **Sc…",
     "content": "Reuse and history\n**Export .py** in the editor saves the script's Python code as a `.py` file, for\nexample to share it or keep a copy. The file holds the code only: inputs,\noutputs and packages are part of the script in Liatir.\n\nSaved scripts appear under **Scripts** in the pipeline's step menu. Connect their\ndeclared outputs to compatible inputs. Each execution keeps a copy of its code,\ncontracts and package list in its own run folder, and the Job records the exact\ninstalled package versions. Editing a saved script does not change an execution\nalready begun. The copy lives with the run's other files.\n\nScripts belong to one workspace. **Copy to workspace** creates a new independent\nscript in another workspace, without copying execution history or Results. Later\nedits do not propagate between copies.\n\nEarlier JavaScript scripts remain under **Older JavaScript scripts** on the\nScripts page, for reading and export. They are not run or automatically\ntranslated to Python."
+  },
+  {
+    "id": "docs:pipeline/servers",
+    "sourceKind": "documentation",
+    "title": "Run a pipeline on a server",
+    "locator": "Docs / Pipeline / Servers",
+    "excerpt": "Some analyses are too heavy for a laptop, or take all night. If your lab has a more powerful computer, Liatir can run your pipeline **there** instead: you prepare everything in the app as usual, press Run, and the other computer does the work. You can turn yo…",
+    "content": "Some analyses are too heavy for a laptop, or take all night. If your lab has a\nmore powerful computer, Liatir can run your pipeline **there** instead: you\nprepare everything in the app as usual, press Run, and the other computer does\nthe work. You can turn yours off meanwhile. When the analysis is done, the\nresults are in your app.\n\nThat other computer is called a **server**: a computer you use from your own,\nover the network, without sitting in front of it.\n\n::: info Coming in the next version\nRunning pipelines on a server arrives with the next release of Liatir.\n:::"
+  },
+  {
+    "id": "docs:pipeline/servers#what-you-need",
+    "sourceKind": "documentation",
+    "title": "Run a pipeline on a server — What you need",
+    "locator": "Docs / Pipeline / Servers / What you need",
+    "excerpt": "What you need - **A server with Linux** that you can enter with a user name and a password. In a lab, ask the person who looks after it for three things: its **address** (such as `server.example.org`), your **user name** and your **password**. - **Liatir inst…",
+    "content": "What you need\n- **A server with Linux** that you can enter with a user name and a password.\n  In a lab, ask the person who looks after it for three things: its **address**\n  (such as `server.example.org`), your **user name** and your **password**.\n- **Liatir installed on the server**, the same version as yours. The same\n  person can do it, as\n  [Install Liatir](../getting-started/install#with-your-package-manager)\n  describes."
+  },
+  {
+    "id": "docs:pipeline/servers#add-the-server-once",
+    "sourceKind": "documentation",
+    "title": "Run a pipeline on a server — Add the server, once",
+    "locator": "Docs / Pipeline / Servers / Add the server, once",
+    "excerpt": "Add the server, once 1. In Liatir, open **Settings** and find **Servers**. 2. Fill in a **name** of your choice, such as \"Lab server\", the **address** and your **user name** there. 3. Press **Add server**. If Liatir asks for your password, type it. Liatir use…",
+    "content": "Add the server, once\n1. In Liatir, open **Settings** and find **Servers**.\n2. Fill in a **name** of your choice, such as \"Lab server\", the **address** and\n   your **user name** there.\n3. Press **Add server**. If Liatir asks for your password, type it. Liatir uses it\n   once, so that the server recognizes it from then on, and does not keep it."
+  },
+  {
+    "id": "docs:pipeline/servers#run-a-pipeline-there",
+    "sourceKind": "documentation",
+    "title": "Run a pipeline on a server — Run a pipeline there",
+    "locator": "Docs / Pipeline / Servers / Run a pipeline there",
+    "excerpt": "Run a pipeline there 1. Open your pipeline. Beside **Run pipeline** there is now a list that says **This computer**: choose your server. 2. Press **Run pipeline**. Liatir copies the files the pipeline needs to the server and starts it. A bar at the bottom of…",
+    "content": "Run a pipeline there\n1. Open your pipeline. Beside **Run pipeline** there is now a list that says\n   **This computer**: choose your server.\n2. Press **Run pipeline**. Liatir copies the files the pipeline needs to the\n   server and starts it. A bar at the bottom of the page says what is happening.\n3. Once the bar says that it **started**, you can close Liatir or turn your\n   computer off.\n4. Open Liatir when you like. If the analysis is done, Liatir brings its files\n   to your computer and you find it in **Results**, as always. If it is not, the\n   bar shows how it is going.\n\nTo end it early, press **Stop** on the bar."
+  },
+  {
+    "id": "docs:pipeline/servers#if-it-does-not-work",
+    "sourceKind": "documentation",
+    "title": "Run a pipeline on a server — If it does not work",
+    "locator": "Docs / Pipeline / Servers / If it does not work",
+    "excerpt": "If it does not work | Liatir says | What to do | | --- | --- | | Liatir is not installed on the server | [Install it](../getting-started/install#with-your-package-manager) there. | | Liatir on the server is too old | Update Liatir on the server. | | The serve…",
+    "content": "If it does not work\n| Liatir says | What to do |\n| --- | --- |\n| Liatir is not installed on the server | [Install it](../getting-started/install#with-your-package-manager) there. |\n| Liatir on the server is too old | Update Liatir on the server. |\n| The server does not have the Plugin, or the AI Model | Install it on the server, with [`liatir plugins import`](../command-line/commands) or [`liatir models install`](../command-line/commands). A Plugin must have the same version as yours. |\n| A step can only run on this computer | The pipeline has an API Connector request, a Python Script or an External Workflow. Those run only on your own computer for now. |\n| Lost the connection | Nothing is lost: the server goes on, and Liatir keeps trying until the server answers again. |"
+  },
+  {
+    "id": "docs:pipeline/servers#in-more-detail",
+    "sourceKind": "documentation",
+    "title": "Run a pipeline on a server — In more detail",
+    "locator": "Docs / Pipeline / Servers / In more detail",
+    "excerpt": "In more detail **The connection.** Liatir connects with SSH, the usual way to enter a Linux server, through the `ssh` program your computer already has. The server needs nothing but SSH and Liatir. If the server does not use the usual port, 22, write the port…",
+    "content": "In more detail\n**The connection.** Liatir connects with SSH, the usual way to enter a Linux\nserver, through the `ssh` program your computer already has. The server needs\nnothing but SSH and Liatir. If the server does not use the usual port, 22, write\nthe port after the address: `server.example.org:2222`.\n\n**Signing in.** Liatir makes a key of its own and adds it to the\n`~/.ssh/authorized_keys` file of your account on the server, on the line that\nends in `Liatir`. Delete that line to keep Liatir out again. If your own SSH key\nalready opens the server, Liatir uses it and adds nothing.\n\n**On the server.** The pipeline runs like a [`liatir` command](../command-line/overview),\nin a workspace called \"Runs from the app\". If others are running there, it waits\nits turn.\n\n**Files.** A file is copied once, even when several pipelines use it. The copies\nstay on the server, in `~/.local/share/app.liatir.app/remote`."
   },
   {
     "id": "docs:plugins/api/deps/check-many",
