@@ -295,6 +295,8 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: src-tauri
+          # A failed test must not cost the next run the whole build again.
+          cache-on-failure: true
       - name: Install the Tauri system libraries
         if: runner.os == 'Linux'
         run: |

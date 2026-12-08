@@ -15,11 +15,11 @@ const HOME = `/home/${SERVER.user}`;
 const PLUGIN = `${HOME}/remote-run-plugin.lia`;
 const SSHD_CONFIG = '/etc/ssh/liatir-remote-e2e.conf';
 
-/** What runs a command as root on the server's machine. */
+/** What runs a command as root on the server's machine. In WSL2, sudo also finds root's programs. */
 const [PROGRAM, ...AS_ROOT] = {
   linux: ['sudo', '-n'],
   darwin: ['limactl', 'shell', '--workdir', '/', 'server', 'sudo', '-n'],
-  win32: ['wsl.exe', '--distribution', 'Ubuntu-24.04', '--user', 'root', '--cd', '/', '--exec'],
+  win32: ['wsl.exe', '--distribution', 'Ubuntu-24.04', '--user', 'root', '--cd', '/', '--exec', 'sudo', '-n'],
 }[process.platform];
 
 // sudo passes the display of the app on, and the server's user may not open it.
@@ -82,7 +82,7 @@ export function pluginRunsOnServer(delayMs = '') {
 export function filesOnServer() {
   const files = `${HOME}/.local/share/app.liatir.app/remote/files`;
   if (!onServerFinds(['test', '-d', files])) return [];
-  return onServer(['find', files, '-type', 'f', '-printf', '%f\n']).split('\n').filter(Boolean);
+  return onServer(['find', files, '-type', 'f', '-printf', '%f/']).split('/').filter(Boolean);
 }
 
 /** The size and the SHA-256 of the server's file called `name`. */
