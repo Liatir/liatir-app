@@ -80,9 +80,12 @@ fn main() {
             std::env::var("CARGO_CFG_TARGET_OS").as_deref(),
             Ok("windows")
         ) {
-        let bytes = std::fs::read(&wsl_consumer_path)
-            .expect("read the static Native Tools WSL2 Scrollcase consumer");
-        format!("{:x}", Sha256::digest(bytes))
+        match std::fs::read(&wsl_consumer_path) {
+            Ok(bytes) => format!("{:x}", Sha256::digest(bytes)),
+            // Like the box, only a release cannot go without it.
+            Err(_) if std::env::var("PROFILE").as_deref() == Ok("debug") => String::new(),
+            Err(error) => panic!("read the static Native Tools WSL2 Scrollcase consumer: {error}"),
+        }
     } else {
         String::new()
     };

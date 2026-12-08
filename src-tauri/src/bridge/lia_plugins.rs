@@ -27,7 +27,7 @@ const SIG_ENTRY_PUBKEY: &str = "_pubkey";
 const SIG_ENTRY_SIGNATURE: &str = "_signature";
 const SIG_ALG_ED25519: &str = "ed25519";
 
-const RUNNER: &str = r#"import * as _mod from './index.js';
+const RUNNER: &str = r#"import * as _mod from './index.mjs';
 // definePlugin(...) returns an object with .run; legacy shapes are accepted for older bundles.
 const _m = _mod.default ?? _mod;
 const _run = typeof _m === 'function' ? _m : (_m && (_m.run ?? _mod.run));
@@ -955,13 +955,13 @@ pub(crate) async fn run_lia_plugin_bundle(
     let temp_dir = std::env::temp_dir().join(format!("liatir-run-{run_id}"));
     std::fs::create_dir_all(&temp_dir).map_err(|e| e.to_string())?;
 
-    // Extract index.js
+    // The bundle is an ES module, which Node before version 22 recognizes only by the name `.mjs`.
     {
         let mut entry = zip.by_name("index.js")
             .map_err(|_| "index.js not found in bundle".to_string())?;
         let mut buf = Vec::new();
         entry.read_to_end(&mut buf).map_err(|e| e.to_string())?;
-        std::fs::write(temp_dir.join("index.js"), buf).map_err(|e| e.to_string())?;
+        std::fs::write(temp_dir.join("index.mjs"), buf).map_err(|e| e.to_string())?;
     }
 
     // Write runner shim

@@ -241,7 +241,8 @@ jobs:
       run:
         shell: bash
     env:
-      # What root runs on an Ubuntu machine, beside Liatir's package, to make it a server.
+      # What root runs on an Ubuntu machine, beside Liatir's package, to make it a server. Ubuntu's own
+      # Node is an old one, which Plugins must run with too.
       MAKE_SERVER: >-
         export DEBIAN_FRONTEND=noninteractive
         && apt-get update -q
@@ -274,7 +275,7 @@ jobs:
         if: runner.os == 'macOS'
         run: |
           brew install lima
-          limactl start --tty=false --name=server --cpus=3 --memory=6 template:ubuntu-24.04
+          limactl start --tty=false --name=server --containerd=none --cpus=3 --memory=6 template:ubuntu-24.04
           on_server() { limactl shell --workdir / server sudo -n "$@"; }
           for package in "$RUNNER_TEMP"/handoff/archive/apt/pool/*.deb; do
             on_server dd "of=/srv/$(basename "$package")" status=none < "$package"
