@@ -45,7 +45,7 @@ export function stopSsh() {
 
 /** Imports the test Plugin on the server, as its owner would. */
 export function importPluginOnServer() {
-  sudo(['-iu', SERVER.user, 'liatir', 'plugins', 'import', PLUGIN, '--workspace', 'Demo']);
+  sudo(['-iu', SERVER.user, 'liatir', 'plugins', 'import', PLUGIN]);
 }
 
 /** Whether a Plugin runs on the server now. */

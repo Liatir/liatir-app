@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 
 import { navigateInApp, navigateSidebar, setAppInputValue } from '../support/liatir-app.mjs';
-import { readAppJson, runOnServer, seedApp, waitForNews, waitForResult } from '../support/remote-run.mjs';
+import { readAppJson, runOnServer, seedApp, waitForNews, waitForPlugin, waitForResult } from '../support/remote-run.mjs';
 import {
   SERVER,
   filesOnServer,
@@ -19,12 +19,6 @@ import {
 
 const requiredEnv = ['LIATIR_REMOTE_E2E_PASSWORD', 'LIATIR_REMOTE_E2E_PLUGIN', 'LIATIR_REMOTE_E2E_SAMPLE'];
 const { LIATIR_REMOTE_E2E_PASSWORD: password, LIATIR_REMOTE_E2E_PLUGIN: plugin, LIATIR_REMOTE_E2E_SAMPLE: sample } = process.env;
-
-const pluginStarts = (browser) => browser.waitUntil(pluginRunsOnServer, {
-  timeout: 120_000,
-  interval: 500,
-  timeoutMsg: 'The Plugin never ran on the server',
-});
 
 export const tests = [
   {
@@ -95,7 +89,7 @@ export const tests = [
     requiredEnv,
     async run({ browser, expect }) {
       await runOnServer(browser, 'stopped');
-      await pluginStarts(browser);
+      await waitForPlugin(browser, 'stopped');
       await (await browser.$('[data-testid="pipeline-server-run-stop"]')).click();
       const result = await waitForResult(browser, 'stopped');
       expect(result.status).toBe('cancelled');
@@ -107,7 +101,7 @@ export const tests = [
     requiredEnv,
     async run({ browser, expect }) {
       await runOnServer(browser, 'disconnected');
-      await pluginStarts(browser);
+      await waitForPlugin(browser, 'disconnected');
       stopSsh();
       try {
         await waitForNews(browser, /Lost the connection/);
@@ -124,7 +118,7 @@ export const tests = [
     requiredEnv,
     async run({ browser }) {
       await runOnServer(browser, 'resumed');
-      await pluginStarts(browser);
+      await waitForPlugin(browser, 'resumed');
       await waitForNews(browser, /Running on/);
       await navigateSidebar(browser, '/results');
     },

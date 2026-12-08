@@ -1,6 +1,6 @@
 /** Drives the app in the remote-run tests. */
 import { chooseAppSelectOption, navigateSidebar, openSandboxWorkspace, reloadLiatirApp, waitForLiatirBridge } from './liatir-app.mjs';
-import { SERVER } from './remote-server.mjs';
+import { SERVER, pluginRunsOnServer } from './remote-server.mjs';
 
 const PLUGIN_ID = 'e2e-remote-run-plugin';
 
@@ -89,12 +89,26 @@ export async function waitForNews(browser, pattern, timeout = 60_000) {
     .catch((error) => { throw new Error(`${error.message}. It says: ${text.trim() || 'nothing'}`); });
 }
 
+async function readResult(browser, pipelineId) {
+  const results = await readAppJson(browser, 'workspaces/__test__/analysis-runs/index.json') ?? [];
+  return results.find((result) => result.params?.pipelineId === pipelineId);
+}
+
+/** Waits until the pipeline's Plugin runs on the server. */
+export async function waitForPlugin(browser, pipelineId) {
+  await browser.waitUntil(async () => {
+    if (pluginRunsOnServer()) return true;
+    const result = await readResult(browser, pipelineId);
+    if (result) throw new Error(`the run already ended: ${result.error ?? result.status}`);
+    return false;
+  }, { timeout: 60_000, interval: 500, timeoutMsg: 'The Plugin never ran on the server' });
+}
+
 /** The Result of a pipeline, once there is one. */
 export async function waitForResult(browser, pipelineId, timeout = 120_000) {
   let result;
   await browser.waitUntil(async () => {
-    const results = await readAppJson(browser, 'workspaces/__test__/analysis-runs/index.json') ?? [];
-    result = results.find((candidate) => candidate.params?.pipelineId === pipelineId);
+    result = await readResult(browser, pipelineId);
     return Boolean(result);
   }, { timeout, interval: 500, timeoutMsg: `${pipelineId} on ${SERVER.name} left no Result` });
   return result;
