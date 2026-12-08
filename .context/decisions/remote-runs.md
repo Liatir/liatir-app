@@ -37,7 +37,7 @@ that may take days. Stopping a run whose server cannot be reached ends it in the
 may go on there.
 
 **Every file of the Result comes back.** `fetch` sends the folders of the run and of its steps, and
-the output files that are elsewhere, as a Plugin's are. The app changes the server's paths in the
+the output files that are elsewhere, where a Plugin put them itself. The app changes the server's paths in the
 Result to its own (`frontend/src/lib/remote/report.ts`).
 
 **The password is used once and never kept.** Liatir signs in with a key of its own, in its data
@@ -51,9 +51,9 @@ Liatir's own program as its `SSH_ASKPASS`, through the environment of that one p
   refused, with the name of the step: they depend on things only this computer has.
 - The editor offers only the AI Models installed on this computer.
 - What was copied to the server stays there, in `remote/` in its data folder.
-- A Plugin that names its output file writes it to one place for all its runs, on a server as in the
-  app (`lia_plugin_save_output`). A later run replaces the file of an earlier one, whose Result then
-  shows, or brings back, the later run's data.
+- A Plugin that returns the path of a file it wrote itself chooses where, on a server as in the app.
+  If it chooses one place for all its runs, a later run replaces the file of an earlier one. A file
+  returned as content is safe: since 2026-12-08 Liatir saves it in the folder of its run.
 
 ## Rejected
 

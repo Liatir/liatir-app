@@ -1,19 +1,8 @@
 use base64::{engine::general_purpose, Engine as _};
-use serde::Serialize;
+use std::fs::{self, File};
+use std::io::{self, Write};
 use std::path::{Component, Path, PathBuf};
 use tauri::{AppHandle, Manager};
-
-/// Result of saving a plugin output file.
-#[derive(Debug, Serialize)]
-#[serde(rename_all = "camelCase")]
-pub struct PluginFileEntry {
-    /// Absolute path of the written file.
-    pub path: String,
-    /// Virtual folder label used by the Data/Results view (e.g. "Results/MyPlugin").
-    pub virtual_folder: String,
-    /// Detected file extension (lowercase).
-    pub ext: String,
-}
 
 /// Base data dir: app_data_dir/.liatir/.main/data
 fn data_root(app: &AppHandle) -> Result<PathBuf, String> {
@@ -39,89 +28,58 @@ fn safe_segment(seg: &str) -> Result<String, String> {
     Ok(clean.to_string())
 }
 
-/// Sanitize a folder-name from a plugin label (keep it readable but safe).
-fn safe_plugin_name(name: &str) -> String {
-    let cleaned: String = name
-        .chars()
-        .filter(|c| c.is_ascii_alphanumeric() || *c == ' ' || *c == '_' || *c == '-')
-        .collect();
-    let cleaned = cleaned
-        .trim()
-        .split_whitespace()
-        .collect::<Vec<_>>()
-        .join("-");
-    if cleaned.is_empty() { "plugin".to_string() } else { cleaned }
-}
-
-/// Validate that an optional workspace prefix only contains safe components
-/// (e.g. "workspaces/<id>/"). Returns the cleaned relative prefix path.
-fn safe_prefix(prefix: &str) -> Result<PathBuf, String> {
-    let mut out = PathBuf::new();
-    for comp in Path::new(prefix).components() {
-        match comp {
-            Component::Normal(c) => out.push(c),
-            Component::CurDir => {}
-            _ => return Err("invalid workspace prefix".into()),
-        }
+/// A folder in the data folder, named by its path there.
+fn safe_folder(folder: &str) -> Result<PathBuf, String> {
+    let parts = Path::new(folder).components();
+    if !parts.clone().all(|part| matches!(part, Component::Normal(_))) {
+        return Err(format!("invalid folder: {folder:?}"));
     }
-    Ok(out)
+    // Rebuilt from its parts, it has this system's separators.
+    Ok(parts.collect())
 }
 
-fn detect_ext(name: &str) -> String {
-    let lower = name.to_lowercase();
-    for multi in ["fastq.gz", "fq.gz", "fasta.gz", "fa.gz", "vcf.gz", "bcf.gz"] {
-        if lower.ends_with(&format!(".{multi}")) {
-            return multi.to_string();
-        }
-    }
-    Path::new(&lower)
-        .extension()
-        .and_then(|e| e.to_str())
-        .unwrap_or("")
-        .to_string()
-}
-
-/// Save a file produced by a .lia plugin under the workspace-scoped, plugin-relative
-/// `Results/<plugin>/` folder so it appears in Results exactly like a tool output.
-///
-/// - `content` is written as UTF-8 text, or decoded from base64 when `is_base64` is true.
-/// - `workspace_prefix` is the active workspace's data prefix (e.g. "workspaces/<id>/")
-///   or empty/None for the default scope.
+/// Saves a file that a Plugin or a Script returned as content, and returns its path. `dir` is the
+/// output folder of the run, so that no run replaces the files of another. `content` is text, or
+/// base64 with `is_base64`.
 #[tauri::command]
 pub fn lia_plugin_save_output(
     app: AppHandle,
-    plugin: String,
+    dir: String,
     file_name: String,
     content: String,
-    is_base64: Option<bool>,
-    workspace_prefix: Option<String>,
-) -> Result<PluginFileEntry, String> {
-    let safe_plugin = safe_plugin_name(&plugin);
-    let safe_file = safe_segment(&file_name)?;
-
-    let prefix = safe_prefix(workspace_prefix.as_deref().unwrap_or(""))?;
-    let dir = data_root(&app)?
-        .join(&prefix)
-        .join("Results")
-        .join(&safe_plugin);
-
-    std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
-    let dest = dir.join(&safe_file);
-
-    if is_base64.unwrap_or(false) {
-        let bytes = general_purpose::STANDARD
+    is_base64: bool,
+) -> Result<String, String> {
+    let name = safe_segment(&file_name)?;
+    let dir = data_root(&app)?.join(safe_folder(&dir)?);
+    let bytes = if is_base64 {
+        general_purpose::STANDARD
             .decode(content.as_bytes())
-            .map_err(|e| format!("base64 decode failed: {e}"))?;
-        std::fs::write(&dest, bytes).map_err(|e| e.to_string())?;
+            .map_err(|e| format!("base64 decode failed: {e}"))?
     } else {
-        std::fs::write(&dest, content.as_bytes()).map_err(|e| e.to_string())?;
-    }
+        content.into_bytes()
+    };
+    let dest = save_new(&dir, &name, &bytes).map_err(|e| format!("cannot save {name}: {e}"))?;
+    Ok(dest.to_string_lossy().to_string())
+}
 
-    Ok(PluginFileEntry {
-        path: dest.to_string_lossy().to_string(),
-        virtual_folder: format!("Results/{safe_plugin}"),
-        ext: detect_ext(&safe_file),
-    })
+/// Saves `bytes` as `name` in `dir`, or in a numbered folder there when that name is taken: two
+/// outputs of one run may have the same.
+fn save_new(dir: &Path, name: &str, bytes: &[u8]) -> io::Result<PathBuf> {
+    let mut dest = dir.join(name);
+    let mut number = 2;
+    loop {
+        if let Some(parent) = dest.parent() {
+            fs::create_dir_all(parent)?;
+        }
+        match File::create_new(&dest) {
+            Ok(mut file) => return file.write_all(bytes).map(|()| dest),
+            Err(e) if e.kind() == io::ErrorKind::AlreadyExists => {
+                dest = dir.join(number.to_string()).join(name);
+                number += 1;
+            }
+            Err(e) => return Err(e),
+        }
+    }
 }
 
 /// Delete a file previously saved by a .lia plugin. The path MUST live inside the
@@ -144,4 +102,29 @@ pub fn lia_plugin_delete_output(app: AppHandle, path: String) -> Result<(), Stri
         std::fs::remove_file(&target_canon).map_err(|e| e.to_string())?;
     }
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn files_of_one_name_never_replace_each_other() {
+        let root = std::env::temp_dir().join(format!("liatir-plugin-files-{}", uuid::Uuid::new_v4()));
+        let dir = root.join("runs").join("a").join("output");
+        for (content, place) in [("one", "report.csv"), ("two", "2/report.csv"), ("three", "3/report.csv")] {
+            assert_eq!(save_new(&dir, "report.csv", content.as_bytes()).unwrap(), dir.join(place));
+        }
+        for (content, place) in [("one", "report.csv"), ("two", "2/report.csv"), ("three", "3/report.csv")] {
+            assert_eq!(fs::read_to_string(dir.join(place)).unwrap(), content);
+        }
+        fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn a_folder_stays_in_the_data_folder() {
+        assert!(safe_folder("workspaces/w/runs/a/output").is_ok());
+        assert!(safe_folder("runs/../../secrets").is_err());
+        assert!(safe_folder("/etc").is_err());
+    }
 }

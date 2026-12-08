@@ -1,6 +1,6 @@
 import { runWorkspacePrefix } from '$lib/execution/run-ownership';
+import { saveRunOutput } from '$lib/execution/run-storage';
 import { liatir } from '$lib/api';
-import { getDataPrefix } from '$lib/stores/workspace.svelte';
 import { dataFiles } from '$lib/stores/dataFiles.svelte';
 import { safeResultName } from './results';
 import { detectFileExtension } from './file-extensions';
@@ -9,48 +9,12 @@ import type { LiatirFileOutputValue, LiatirOutputFieldSchema, RunOutputFile } fr
 /**
  * Bridge for persisting/removing files produced by .lia plugins.
  *
- * Files are written under the workspace-scoped, plugin-relative folder
- * `Results/<plugin>/` (via the Rust `lia_plugin_*` commands) and registered in
- * the Data store so they appear in Results exactly like native-tool outputs.
+ * Files are written in the run that produced them and registered in the Data
+ * store under `Results/<plugin>`, exactly like native-tool outputs.
  */
 
 export interface PluginSaveResult extends RunOutputFile {
   virtualFolder: string;
-}
-
-interface RawPluginSaveResult {
-  path: string;
-  virtualFolder: string;
-  ext: string;
-}
-
-/** Save a single plugin output file and register it in Results. */
-export async function savePluginOutput(
-  pluginName: string,
-  fileName: string,
-  content: string,
-  opts: { base64?: boolean; label?: string; fieldKey?: string; workspacePrefix?: string } = {}
-): Promise<PluginSaveResult | null> {
-  const api = liatir();
-  if (!api) throw new Error('Liatir API not available');
-
-  const entry = await api.invoke('lia_plugin_save_output', {
-    plugin: pluginName,
-    fileName,
-    content,
-    isBase64: opts.base64 ?? false,
-    workspacePrefix: opts.workspacePrefix ?? getDataPrefix(),
-  }) as RawPluginSaveResult;
-
-  // Mirror the tool-output flow: ensure the virtual Results folders exist,
-  // then register the file by absolute path.
-  await dataFiles.registerOutputs([{ path: entry.path }], entry.virtualFolder, opts.workspacePrefix);
-
-  return {
-    ...entry,
-    label: opts.label ?? fileName,
-    fieldKey: opts.fieldKey,
-  };
 }
 
 /** Delete a plugin output file (from disk + Data store). */
@@ -70,7 +34,7 @@ export async function deletePluginOutput(path: string): Promise<void> {
  */
 export type PluginFileValue = LiatirFileOutputValue;
 
-async function registerExistingPluginOutput(
+async function registerPluginOutput(
   pluginName: string,
   path: string,
   opts: { label: string; fieldKey: string; workspacePrefix: string }
@@ -134,27 +98,18 @@ export async function savePluginResultFiles(
     const raw = obj[key] as LiatirFileOutputValue | undefined;
     if (raw == null) continue;
 
-    const label = field.label ?? key;
-    const path = getFilePath(raw);
-    if (path) {
-      saved.push(await registerExistingPluginOutput(pluginName, path, { label, fieldKey: key, workspacePrefix: runWorkspacePrefix(runId) }));
-      continue;
+    let path = getFilePath(raw);
+    if (!path) {
+      const file = getFileContent(raw);
+      if (!file) continue;
+      const fileName = file.fileName ?? `${key}-${runId}.${getDefaultOutputExtension(field)}`;
+      path = await saveRunOutput(runId, fileName, file.content, file.base64 ?? false);
     }
-
-    const fileContent = getFileContent(raw);
-    if (!fileContent) {
-      continue;
-    }
-
-    const defaultExt = getDefaultOutputExtension(field);
-    const fileName = fileContent.fileName ?? `${key}-${runId}.${defaultExt}`;
-    const entry = await savePluginOutput(pluginName, fileName, fileContent.content, {
-      workspacePrefix: runWorkspacePrefix(runId),
-      base64: fileContent.base64 ?? false,
-      label,
+    saved.push(await registerPluginOutput(pluginName, path, {
+      label: field.label ?? key,
       fieldKey: key,
-    });
-    if (entry) saved.push(entry);
+      workspacePrefix: runWorkspacePrefix(runId),
+    }));
   }
 
   return saved;

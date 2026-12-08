@@ -396,6 +396,16 @@ async function processChecks() {
     });
   });
 
+  await check('two runs of a Plugin keep a file each, though it gives both the same name', async (problems) => {
+    const outputs = ['first', 'second'].map((value) => {
+      const run = liatir(['run', 'Pipeline Settlement Plugin', '--input', `value=${value}`, '--input', 'delayMs=0', '--json']);
+      expectOutput(problems, run, { status: 0 });
+      return JSON.parse(run.stdout).run.outputs[0].path;
+    });
+    const values = outputs.map((file) => JSON.parse(fs.readFileSync(file, 'utf8')).value);
+    if (values.join() !== 'first,second') problems.push(`the files hold ${values.join(' and ')}: ${outputs.join(', ')}`);
+  });
+
   // The run waits long enough to be stopped halfway; the check then sees it gone in seconds.
   const longRun = ['run', 'Pipeline Settlement Plugin', '--input', 'value=x', '--input', 'delayMs=60000'];
   const fastqc = ['run', 'fastqc', '--input', 'input=sample.fastq'];
