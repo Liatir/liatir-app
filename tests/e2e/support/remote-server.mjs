@@ -1,10 +1,13 @@
 /**
- * The server of the remote-run tests: a second user of this machine, with Liatir installed, reached
- * through an SSH service of the tests' own, which they can stop to cut the connection.
+ * The server of the remote-run tests: a user of an Ubuntu machine with Liatir installed, reached
+ * through an SSH service of the tests' own, which they can stop to cut the connection. On Linux that
+ * machine is this one; on Windows it runs in WSL2, and on macOS in a virtual machine of Lima
+ * (`.github/workflows/command-line.yml` makes them).
  *
  * It changes the machine as root, so it is only for one that is thrown away afterwards.
  */
 import { execFileSync, spawnSync } from 'node:child_process';
+import fs from 'node:fs';
 
 export const SERVER = { name: 'Test server', address: '127.0.0.1:2222', user: 'liatir-server' };
 
@@ -12,23 +15,36 @@ const HOME = `/home/${SERVER.user}`;
 const PLUGIN = `${HOME}/remote-run-plugin.lia`;
 const SSHD_CONFIG = '/etc/ssh/liatir-remote-e2e.conf';
 
-function sudo(args, input) {
-  return execFileSync('sudo', ['-n', ...args], {
+/** What runs a command as root on the server's machine. */
+const [PROGRAM, ...AS_ROOT] = {
+  linux: ['sudo', '-n'],
+  darwin: ['limactl', 'shell', '--workdir', '/', 'server', 'sudo', '-n'],
+  win32: ['wsl.exe', '--distribution', 'Ubuntu-24.04', '--user', 'root', '--cd', '/', '--exec'],
+}[process.platform];
+
+// sudo passes the display of the app on, and the server's user may not open it.
+const { DISPLAY: _, ...environment } = process.env;
+
+function onServer(args, input = '') {
+  return execFileSync(PROGRAM, [...AS_ROOT, ...args], {
     encoding: 'utf8',
-    input: input ?? '',
+    input,
     stdio: ['pipe', 'pipe', 'inherit'],
-    // sudo passes the display of the app on, and the server's user may not open it.
-    env: { PATH: process.env.PATH },
+    env: environment,
   });
 }
 
-/** Creates the server, with the Liatir in `binary`, and starts its SSH service. */
-export function createServer({ binary, plugin, password }) {
-  sudo(['useradd', '--create-home', '--shell', '/bin/bash', SERVER.user]);
-  sudo(['chpasswd'], `${SERVER.user}:${password}\n`);
-  sudo(['install', '-m', '755', binary, '/usr/local/bin/liatir']);
-  sudo(['install', '-o', SERVER.user, '-m', '644', plugin, PLUGIN]);
-  sudo(['tee', SSHD_CONFIG], [
+/** Whether a command finds anything on the server. */
+function onServerFinds(args) {
+  return spawnSync(PROGRAM, [...AS_ROOT, ...args], { env: environment }).status === 0;
+}
+
+/** Makes the server's user, and starts its SSH service. */
+export function createServer({ plugin, password }) {
+  onServer(['useradd', '--create-home', '--shell', '/bin/bash', SERVER.user]);
+  onServer(['chpasswd'], `${SERVER.user}:${password}\n`);
+  onServer(['dd', `of=${PLUGIN}`, 'status=none'], fs.readFileSync(plugin));
+  onServer(['tee', SSHD_CONFIG], [
     'Port 2222',
     'ListenAddress 127.0.0.1',
     'PasswordAuthentication yes',
@@ -41,31 +57,44 @@ export function createServer({ binary, plugin, password }) {
 
 export function startSsh() {
   // The system removes it when its own SSH service ends.
-  sudo(['mkdir', '-p', '/run/sshd']);
-  sudo(['/usr/sbin/sshd', '-f', SSHD_CONFIG]);
+  onServer(['mkdir', '-p', '/run/sshd']);
+  onServer(['/usr/sbin/sshd', '-f', SSHD_CONFIG]);
 }
 
 /** Cuts every connection to the server, and lets no new one in. */
 export function stopSsh() {
-  sudo(['pkill', '--signal', 'KILL', 'sshd']);
+  // Only the tests' own: Lima reaches its machine through another. All of them name the server's
+  // user or the configuration above.
+  onServer(['pkill', '--signal', 'KILL', '--full', '^sshd.*liatir']);
 }
 
 /** Imports the test Plugin on the server, as its owner would. */
 export function importPluginOnServer() {
-  sudo(['-iu', SERVER.user, 'liatir', 'plugins', 'import', PLUGIN]);
+  onServer(['sudo', '-iu', SERVER.user, 'liatir', 'plugins', 'import', PLUGIN]);
 }
 
 /** Whether the test Plugin runs on the server now, with the delay `delayMs` or, without it, with any. */
 export function pluginRunsOnServer(delayMs = '') {
-  return spawnSync('pgrep', ['-u', SERVER.user, '-f', `_runner.mjs.*delayMs[^0-9]*${delayMs}[^0-9]`]).status === 0;
+  return onServerFinds(['pgrep', '-u', SERVER.user, '-f', `_runner.mjs.*delayMs[^0-9]*${delayMs}[^0-9]`]);
 }
 
-/** The files the server got from the app. */
+/** The names of the files the server got from the app. One that is not whole yet ends in `.part`. */
 export function filesOnServer() {
-  const found = spawnSync('sudo', ['-n', 'find', `${HOME}/.local/share/app.liatir.app/remote/files`, '-type', 'f'], { encoding: 'utf8' });
-  return found.stdout.split('\n').filter(Boolean);
+  const files = `${HOME}/.local/share/app.liatir.app/remote/files`;
+  if (!onServerFinds(['test', '-d', files])) return [];
+  return onServer(['find', files, '-type', 'f', '-printf', '%f\n']).split('\n').filter(Boolean);
+}
+
+/** The size and the SHA-256 of the server's file called `name`. */
+export function fileOnServer(name) {
+  const [path] = onServer(['find', HOME, '-type', 'f', '-name', name]).split('\n');
+  if (!path) throw new Error(`The server has no file called ${name}`);
+  return {
+    size: Number(onServer(['stat', '--format', '%s', path])),
+    sha256: onServer(['sha256sum', path]).split(' ')[0],
+  };
 }
 
 export function readOnServer(file) {
-  return sudo(['cat', `${HOME}/${file}`]);
+  return onServer(['cat', `${HOME}/${file}`]);
 }

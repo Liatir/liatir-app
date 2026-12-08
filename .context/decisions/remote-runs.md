@@ -68,6 +68,7 @@ Liatir's own program as its `SSH_ASKPASS`, through the environment of that one p
 
 ## Tests
 
-`npm run test:remote` (`scripts/run-remote-run-e2e.mjs`) drives the real app against a second user of
-the same machine, reached through SSH. It changes the machine as root, so it runs only on GitHub, as
-the job "The app and a server" of `.github/workflows/command-line.yml`.
+`npm run test:remote` (`scripts/run-remote-run-e2e.mjs`) drives the real app, on Linux, Windows and
+macOS, against a real Linux server on the same machine, reached through SSH. It changes the machine as
+root, so it runs only on GitHub, as the jobs "The app on … and a server" of
+`.github/workflows/command-line.yml`. See [the testing strategy](../truth/testing/overview.md).

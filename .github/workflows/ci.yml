@@ -1,8 +1,13 @@
 name: CI
 
 on:
-  # Direct pushes are intentionally batched into one weekly run to avoid
-  # spending macOS runner minutes on every small stabilization commit.
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+      - '.context/**'
+  # Also when nothing is pushed: a new Rust or a new runner image can break the build.
   schedule:
     - cron: '0 3 * * 1'
   workflow_dispatch:

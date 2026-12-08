@@ -33,9 +33,10 @@ C++ signoff must run both targets, including the Native -> WASM file pipeline.
   Normal visual runs fail when a baseline is missing instead of silently
   creating one.
 
-GitHub Actions runs the repository CI weekly, on manual dispatch, and for pull
-requests that change code. Direct pushes to `main` are intentionally covered by
-the weekly batch instead of starting a macOS runner for every small commit.
+GitHub Actions runs the repository CI at every push to `main` and for pull
+requests that change code, weekly, and on manual dispatch. Until 2026-12-08 direct
+pushes waited for the weekly run, to spare macOS runners; for this repository, public,
+GitHub's standard runners are free.
 
 Runtime Box workflows have their own trigger and cost policy and are not
 described by that general rule. Heavy model-native jobs resolve to reviewed
@@ -213,13 +214,22 @@ and with `--install-xvfb` (that mode refuses to start unless sudo needs no
 password), then the whole suite against `/usr/bin/liatir` and against the
 AppImage. Fedora and openSUSE containers install with `dnf install liatir` and
 `zypper install liatir` and make Liatir install Xvfb with their package manager.
-The `models` input adds `--models`. It runs by hand and on pushes to `main` that
-touch the command line or the packaging: an exception to the weekly CI batch,
-which exists to spare macOS runners, while this workflow uses only Linux runners,
-free for this public repository. The packages pass between runners as an
-artifact deleted when the tests end. Dispatched with `published` after a release,
+The `models` input adds `--models`. It runs by hand and at every push to `main`
+that changes the app. The packages pass between runners as an artifact deleted
+when the tests end. Dispatched with `published` after a release,
 it builds nothing and installs the released Liatir from the real archive at
 `updates.liatir.com` in clean Ubuntu, Fedora and openSUSE containers instead.
+
+The same workflow tests [pipelines run on a server from the app](../../decisions/remote-runs.md),
+with `npm run test:remote` (`scripts/run-remote-run-e2e.mjs`): a Linux, a Windows
+and a Mac runner each build the app and drive it against a real Linux server on
+the same machine, an Ubuntu with Liatir from those packages, reached through SSH.
+On Windows it is in WSL2, with its desktop turned off; on macOS in a virtual
+machine of Lima, which only the Macs with an Intel processor can hold, although
+Liatir ships for Apple silicon alone. One case analyzes 1 GB of reads with fastp
+and seqkit on the server and cuts the connection while they go there and while
+the trimmed ones come back. On Windows the app runs from a folder with a space in
+its name, as `ssh` starts Liatir to get the server's password.
 
 Under WSL2, WSLg mounts `/tmp/.X11-unix` read-only and Xvfb cannot create its
 socket, which no server does; the suite then reruns itself in a private mount

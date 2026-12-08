@@ -5,7 +5,7 @@ import { waitForResult } from '../support/remote-run.mjs';
 export const tests = [
   {
     name: 'brings back the Result of a run that ended on the server while the app was closed',
-    requiredEnv: ['LIATIR_REMOTE_E2E_PASSWORD'],
+    requiredEnv: ['LIATIR_REMOTE_E2E'],
     async run({ browser, expect }) {
       await openSandboxWorkspace(browser);
       const result = await waitForResult(browser, 'resumed');

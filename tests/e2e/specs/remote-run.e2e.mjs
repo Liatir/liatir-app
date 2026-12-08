@@ -3,29 +3,65 @@
  * (`scripts/run-remote-run-e2e.mjs`). The last case leaves a run going on the server when the app
  * closes, for `remote-run-resume.e2e.mjs`.
  */
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
+import path from 'node:path';
+import { pipeline } from 'node:stream/promises';
+import { createGunzip } from 'node:zlib';
 
-import { navigateInApp, navigateSidebar, setAppInputValue } from '../support/liatir-app.mjs';
-import { readAppJson, runOnServer, seedApp, waitForNews, waitForPlugin, waitForResult } from '../support/remote-run.mjs';
+import { navigateInApp, navigateSidebar, readDataJson, setAppInputValue } from '../support/liatir-app.mjs';
+import {
+  filesOfRuns,
+  loseConnection,
+  readAppJson,
+  runOnServer,
+  seedApp,
+  waitForNews,
+  waitForPlugin,
+  waitForResult,
+} from '../support/remote-run.mjs';
 import {
   SERVER,
+  fileOnServer,
   filesOnServer,
   importPluginOnServer,
   pluginRunsOnServer,
   readOnServer,
-  startSsh,
-  stopSsh,
 } from '../support/remote-server.mjs';
+import { comparablePath, isolatedTestHome } from '../support/tauri-process.mjs';
 
-const requiredEnv = ['LIATIR_REMOTE_E2E_PASSWORD', 'LIATIR_REMOTE_E2E_PLUGIN', 'LIATIR_REMOTE_E2E_SAMPLE'];
-const { LIATIR_REMOTE_E2E_PASSWORD: password, LIATIR_REMOTE_E2E_PLUGIN: plugin, LIATIR_REMOTE_E2E_SAMPLE: sample } = process.env;
+const requiredEnv = ['LIATIR_REMOTE_E2E'];
+/** What `scripts/run-remote-run-e2e.mjs` made for these tests. */
+const { password, plugin, sample, reads, readCount } = JSON.parse(process.env.LIATIR_REMOTE_E2E ?? '{}');
+
+/** The SHA-256 of a compressed file, and how many lines it holds. */
+async function readGzip(file) {
+  const hash = createHash('sha256');
+  let lines = 0;
+  await pipeline(
+    fs.createReadStream(file),
+    async function* (chunks) {
+      for await (const chunk of chunks) {
+        hash.update(chunk);
+        yield chunk;
+      }
+    },
+    createGunzip(),
+    async (chunks) => {
+      for await (const chunk of chunks) {
+        for (let at = chunk.indexOf(10); at >= 0; at = chunk.indexOf(10, at + 1)) lines += 1;
+      }
+    },
+  );
+  return { lines, sha256: hash.digest('hex') };
+}
 
 export const tests = [
   {
     name: 'adds a server with its password, and does not keep the password',
     requiredEnv,
     async run({ browser, expect }) {
-      await seedApp(browser, plugin, sample);
+      await seedApp(browser, { plugin, sample, reads });
       await navigateInApp(browser, '/settings');
       const add = await browser.$('[data-testid="server-add"]');
       await add.waitForDisplayed();
@@ -72,7 +108,7 @@ export const tests = [
       expect(result.status).toBe('done');
       expect(result.execution.server.name).toBe(SERVER.name);
       const report = result.outputFiles.find((file) => file.path.endsWith('.json'));
-      expect(report.path.startsWith(process.env.LIATIR_E2E_TEST_HOME)).toBe(true);
+      expect(comparablePath(report.path)).toContain(isolatedTestHome());
       expect(JSON.parse(fs.readFileSync(report.path, 'utf8'))).toEqual({
         user: SERVER.user,
         sample: fs.readFileSync(sample, 'utf8'),
@@ -82,6 +118,38 @@ export const tests = [
       const summary = await browser.$('[data-testid="result-summary"]');
       await summary.waitForDisplayed();
       expect(await summary.getText()).toContain(`on ${SERVER.name}`);
+    },
+  },
+  {
+    name: 'analyzes a large file with real tools, though the connection is lost while it is copied there and back',
+    requiredEnv,
+    async run({ browser, expect }) {
+      await runOnServer(browser, 'analysis');
+      await loseConnection(browser, () => filesOnServer().some((name) => name.endsWith('.part')), async () => {
+        expect(filesOnServer()).not.toContain(path.basename(reads));
+        await waitForNews(browser, /Lost the connection/);
+      });
+
+      let trimmed;
+      await waitForNews(browser, /Copying the results from/, 900_000);
+      await loseConnection(browser, async () => {
+        [trimmed] = await filesOfRuns(browser, '.fastq.gz');
+        return trimmed?.size > 0;
+      }, async () => {
+        [trimmed] = await filesOfRuns(browser, '.fastq.gz');
+        expect(trimmed.size).toBeLessThan(fileOnServer(path.basename(trimmed.path)).size);
+      });
+
+      const result = await waitForResult(browser, 'analysis', 600_000);
+      expect(result.error).toBeNull();
+      expect(result.status).toBe('done');
+      const output = result.outputFiles.find((file) => file.path.endsWith('.fastq.gz'));
+      expect(path.resolve(output.path)).toBe(path.resolve(trimmed.path));
+      const { lines, sha256 } = await readGzip(output.path);
+      expect(sha256).toBe(fileOnServer(path.basename(output.path)).sha256);
+      expect(lines).toBe(4 * readCount);
+      const shown = JSON.stringify(await readDataJson(browser, `workspaces/__test__/runs/${result.id}/result.json`));
+      expect(shown).toContain(readCount.toLocaleString('en-US'));
     },
   },
   {
@@ -102,12 +170,7 @@ export const tests = [
     async run({ browser, expect }) {
       await runOnServer(browser, 'disconnected');
       await waitForPlugin(browser, 'disconnected');
-      stopSsh();
-      try {
-        await waitForNews(browser, /Lost the connection/);
-      } finally {
-        startSsh();
-      }
+      await loseConnection(browser, () => true, () => waitForNews(browser, /Lost the connection/));
       const result = await waitForResult(browser, 'disconnected');
       expect(result.error).toBeNull();
       expect(result.status).toBe('done');

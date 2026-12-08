@@ -1,6 +1,6 @@
-name: Command line (Linux)
+name: Command line and servers
 
-# The `liatir` command line as a server gets and runs it. One machine builds the Linux packages and,
+# The `liatir` command line as a server gets and runs it, and the app that sends pipelines to a server. One machine builds the Linux packages and,
 # from them, the package archive (`scripts/linux-package-archive.mjs`), signed with a key made for
 # this run. Other, clean machines install Liatir from that archive exactly as the install guide says,
 # with the archive served on localhost in place of updates.liatir.com:
@@ -10,13 +10,17 @@ name: Command line (Linux)
 #   AI Model install (0.8 GB);
 # - Fedora and openSUSE, in containers: `dnf install liatir` and `zypper install liatir`, then a
 #   command that makes Liatir install Xvfb with that package manager and start.
-# - Another machine drives the app itself, which sends pipelines over SSH to a second user of the
-#   machine, the server, and brings their Results back (`scripts/run-remote-run-e2e.mjs`).
+# - A Linux, a Windows and a Mac machine drive the app itself, which sends pipelines over SSH to a
+#   server and brings their Results back (`scripts/run-remote-run-e2e.mjs`). The server is Ubuntu, with
+#   Liatir from the same packages: on the same Linux, in WSL2 on Windows, in a virtual machine on the Mac.
 # The packages are unsigned test builds: they pass between machines as an artifact that is deleted
 # when the tests end, and are never published.
 #
 # Dispatched with `published`, it builds nothing and instead installs the released Liatir from the
 # real archive at updates.liatir.com on clean Ubuntu, Fedora and openSUSE: the check after a release.
+#
+# It runs at every push that changes the app, as most of the app is behind a command or a run on a
+# server. For a public repository these machines are free.
 
 on:
   workflow_dispatch:
@@ -32,25 +36,23 @@ on:
   push:
     branches: [main]
     paths:
-      - 'src-tauri/src/main.rs'
-      - 'src-tauri/src/bridge/headless.rs'
-      - 'src-tauri/src/bridge/open_files.rs'
-      - 'src-tauri/src/bridge/remote.rs'
-      - 'src-tauri/src/helpers/command_client.rs'
-      - 'src-tauri/src/helpers/command_host.rs'
-      - 'src-tauri/src/helpers/remote_server.rs'
-      - 'src-tauri/src/helpers/xvfb.rs'
-      - 'frontend/src/lib/headless/**'
-      - 'frontend/src/lib/remote/**'
-      - 'packages/liatir-core/src/headless.ts'
-      - 'packages/liatir-core/src/remote.ts'
-      - 'conf-templates/tauri.conf.template.prod.json'
+      - 'src-tauri/**'
+      - 'src-ts/**'
+      - 'frontend/**'
+      - 'packages/**'
+      - 'conf-templates/**'
+      - 'package-lock.json'
+      # What the app's assistant knows of the guides: text.
+      - '!frontend/src/lib/quenta/generated/**'
+      - '!**/*.md'
       - 'scripts/run-command-line-e2e.mjs'
       - 'scripts/run-remote-run-e2e.mjs'
-      - 'tests/e2e/specs/remote-run*'
-      - 'tests/e2e/support/remote-*'
       - 'scripts/build-desktop-linux-adhoc.mjs'
       - 'scripts/linux-package-archive.mjs'
+      - 'tests/e2e/run-tauri-e2e.mjs'
+      - 'tests/e2e/specs/remote-run*'
+      - 'tests/e2e/support/**'
+      - 'tests/fixtures/*-plugin/**'
       - '.github/workflows/command-line.yml'
 
 permissions:
@@ -220,12 +222,65 @@ jobs:
           '
 
   remote:
-    name: The app and a server
-    if: ${{ !inputs.published }}
-    runs-on: ubuntu-22.04
-    timeout-minutes: 90
+    name: The app on ${{ matrix.name }} and a server
+    needs: package
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux
+            os: ubuntu-22.04
+          - name: Windows
+            os: windows-2025
+          # The Macs with an Intel processor are the ones that can hold a virtual machine.
+          - name: macOS
+            os: macos-15-intel
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    env:
+      # What root runs on an Ubuntu machine, beside Liatir's package, to make it a server.
+      MAKE_SERVER: >-
+        export DEBIAN_FRONTEND=noninteractive
+        && apt-get update -q
+        && apt-get install -qy openssh-server xvfb ./liatir_*.deb
+        && { command -v node || apt-get install -qy nodejs; }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: unsigned-linux-packages-for-tests
+          path: ${{ runner.temp }}/handoff
+      - name: Make the server, this machine
+        if: runner.os == 'Linux'
+        working-directory: ${{ runner.temp }}/handoff/archive/apt/pool
+        run: sudo bash -c "$MAKE_SERVER"
+      - name: Make the server, in WSL2
+        if: runner.os == 'Windows'
+        shell: pwsh
+        working-directory: ${{ runner.temp }}/handoff/archive/apt/pool
+        run: |
+          # A server has no desktop; WSL2's would keep Liatir from starting its own display.
+          "[wsl2]`nguiApplications=false" | Set-Content "$HOME\.wslconfig"
+          wsl --install --distribution Ubuntu-24.04 --no-launch --web-download
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          # Windows ends it as soon as nothing from here runs in it.
+          Start-Process -WindowStyle Hidden wsl -ArgumentList '--distribution Ubuntu-24.04 --user root --exec sleep infinity'
+          wsl --distribution Ubuntu-24.04 --user root --exec bash -c "$env:MAKE_SERVER"
+          exit $LASTEXITCODE
+      - name: Make the server, a virtual machine
+        if: runner.os == 'macOS'
+        run: |
+          brew install lima
+          limactl start --tty=false --name=server --cpus=3 --memory=6 template:ubuntu-24.04
+          on_server() { limactl shell --workdir / server sudo -n "$@"; }
+          for package in "$RUNNER_TEMP"/handoff/archive/apt/pool/*.deb; do
+            on_server dd "of=/srv/$(basename "$package")" status=none < "$package"
+          done
+          on_server bash -c "cd /srv && $MAKE_SERVER"
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -239,12 +294,13 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: src-tauri
-      - name: Install the Tauri system libraries, Xvfb and the SSH service
+      - name: Install the Tauri system libraries
+        if: runner.os == 'Linux'
         run: |
-          sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
-            librsvg2-dev libssl-dev libxdo-dev build-essential file xvfb openssh-server
-      # `test:tauri:prepare` without the Native Tools box, which this test does not use.
+            librsvg2-dev libssl-dev libxdo-dev build-essential file
+      # `test:tauri:prepare` without the Native Tools box, which the app here does not use: the server
+      # has its own.
       - name: Build the app
         env:
           CARGO_BUILD_JOBS: '4'
@@ -252,12 +308,11 @@ jobs:
           npm run localdevconf
           npm run build --prefix packages/liatir-core
           npm run gen:sdk-types
-          npm run check --prefix frontend
           npm run build --prefix frontend
           npm run ts:compile --prefix src-tauri
           node scripts/build-tauri-test-binary.mjs
       - name: Run pipelines on the server
-        run: xvfb-run --auto-servernum npm run test:remote
+        run: ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} npm run test:remote
 
   published:
     name: ${{ matrix.name }}, from updates.liatir.com
@@ -300,7 +355,7 @@ jobs:
 
   cleanup:
     name: Delete the unsigned packages
-    needs: [package, ubuntu, other-distributions]
+    needs: [package, ubuntu, other-distributions, remote]
     if: ${{ always() && needs.package.result == 'success' }}
     runs-on: ubuntu-24.04
     permissions:
