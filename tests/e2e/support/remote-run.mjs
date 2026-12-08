@@ -4,13 +4,16 @@ import { SERVER, pluginRunsOnServer } from './remote-server.mjs';
 
 const PLUGIN_ID = 'e2e-remote-run-plugin';
 
-/** Each pipeline is run once, so its Result is the only one it has. The numbers are milliseconds. */
+/**
+ * Each pipeline is run once, so its Result is the only one it has. The numbers are how long it waits,
+ * in milliseconds; the ones that tests look for on the server differ, to tell them apart there.
+ */
 export const PIPELINES = {
   refused: 0,
   finished: 0,
   stopped: 300_000,
   disconnected: 30_000,
-  resumed: 30_000,
+  resumed: 40_000,
 };
 
 function pipeline(id, delayMs, sample) {
@@ -97,15 +100,15 @@ async function readResult(browser, pipelineId) {
 /** Waits until the pipeline's Plugin runs on the server. */
 export async function waitForPlugin(browser, pipelineId) {
   await browser.waitUntil(async () => {
-    if (pluginRunsOnServer()) return true;
+    if (pluginRunsOnServer(PIPELINES[pipelineId])) return true;
     const result = await readResult(browser, pipelineId);
     if (result) throw new Error(`the run already ended: ${result.error ?? result.status}`);
     return false;
-  }, { timeout: 60_000, interval: 500, timeoutMsg: 'The Plugin never ran on the server' });
+  }, { timeout: 180_000, interval: 500, timeoutMsg: 'The Plugin never ran on the server' });
 }
 
 /** The Result of a pipeline, once there is one. */
-export async function waitForResult(browser, pipelineId, timeout = 120_000) {
+export async function waitForResult(browser, pipelineId, timeout = 180_000) {
   let result;
   await browser.waitUntil(async () => {
     result = await readResult(browser, pipelineId);

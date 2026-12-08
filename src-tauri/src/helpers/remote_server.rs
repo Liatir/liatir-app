@@ -65,6 +65,16 @@ struct Report {
     runs_root: PathBuf,
     /// The run and its steps, each with a folder there when it wrote something.
     run_ids: Vec<String>,
+    /// Files that are in none of those folders.
+    elsewhere: Vec<Elsewhere>,
+}
+
+#[derive(Deserialize)]
+struct Elsewhere {
+    path: PathBuf,
+    /// The path the app gets it under, as if it were in the folder of the runs.
+    #[serde(rename = "as")]
+    name: String,
 }
 
 /// `LiatirRemoteStatus` in `@liatir/core`.
@@ -368,29 +378,24 @@ fn stop(run: &Run) -> Result<(), String> {
     Ok(())
 }
 
-/// Sends every file of the run's folders, after the first `skip`, which the app already has: a line
-/// with the bytes all of them hold, then for each a line with its path and size, and its bytes, then
-/// a last line. The run has ended, so the files and their order are always the same.
+/// Sends every file of the run, after the first `skip`, which the app already has: a line with the
+/// bytes all of them hold, then for each a line with its path and size, and its bytes, then a last
+/// line. The run has ended, so the files and their order are always the same.
 fn fetch(run: &Run, skip: usize, output: &mut impl Write) -> Result<(), String> {
     let report = run.report().ok_or("the run has nothing to send yet.")?;
     let report: Report = serde_json::from_value(report).map_err(|e| format!("cannot read the run's report: {e}"))?;
     let failed = |e: io::Error| format!("cannot send the results: {e}");
     let mut output = BufWriter::with_capacity(1 << 20, output);
-    let files: Vec<(PathBuf, u64)> = report
-        .run_ids
-        .iter()
-        .filter(|id| is_run_id(id))
-        .flat_map(|id| WalkDir::new(report.runs_root.join(id)).sort_by_file_name())
-        .filter_map(Result::ok)
-        .filter(|entry| entry.file_type().is_file())
-        .filter_map(|entry| Some((entry.path().to_path_buf(), entry.metadata().ok()?.len())))
-        .collect();
+    let run_ids = report.run_ids.iter().filter(|id| is_run_id(id));
+    let folders = run_ids.map(|id| (report.runs_root.join(id), id.as_str()));
+    let elsewhere = report.elsewhere.iter().map(|file| (file.path.clone(), file.name.as_str()));
+    let files: Vec<(PathBuf, PathBuf, u64)> =
+        folders.chain(elsewhere).flat_map(|(root, name)| files_in(&root, name)).collect();
     let line = |value: Value| format!("{value}\n");
-    let total: u64 = files.iter().skip(skip).map(|(_, size)| size).sum();
+    let total: u64 = files.iter().skip(skip).map(|(_, _, size)| size).sum();
     output.write_all(line(serde_json::json!({ "total": total })).as_bytes()).map_err(failed)?;
-    for (path, size) in files.iter().skip(skip) {
-        let name = path.strip_prefix(&report.runs_root).ok().and_then(Path::to_str);
-        let name = name.ok_or_else(|| format!("cannot send {}: its name is not text.", path.display()))?;
+    for (path, name, size) in files.iter().skip(skip) {
+        let name = name.to_str().ok_or_else(|| format!("cannot send {}: its name is not text.", path.display()))?;
         output.write_all(line(serde_json::json!({ "path": name, "size": size })).as_bytes()).map_err(failed)?;
         let copied = io::copy(&mut File::open(path).map_err(failed)?.take(*size), &mut output).map_err(failed)?;
         if copied != *size {
@@ -399,6 +404,23 @@ fn fetch(run: &Run, skip: usize, output: &mut impl Write) -> Result<(), String> 
     }
     output.write_all(line(serde_json::json!({ "end": true })).as_bytes()).map_err(failed)?;
     output.flush().map_err(failed)
+}
+
+/// The files in the folder `root`, or `root` itself when it is a file: their path, the path they are
+/// sent under, where `root` is `name`, and their size.
+fn files_in(root: &Path, name: &str) -> Vec<(PathBuf, PathBuf, u64)> {
+    WalkDir::new(root)
+        .sort_by_file_name()
+        .into_iter()
+        .filter_map(Result::ok)
+        .filter(|entry| entry.file_type().is_file())
+        .filter_map(|entry| {
+            let inner = entry.path().strip_prefix(root).ok()?;
+            // Joining nothing would add a slash to the name of a file.
+            let sent = if inner.as_os_str().is_empty() { PathBuf::from(name) } else { Path::new(name).join(inner) };
+            Some((entry.path().to_path_buf(), sent, entry.metadata().ok()?.len()))
+        })
+        .collect()
 }
 
 #[cfg(test)]
@@ -510,7 +532,13 @@ mod tests {
         fs::write(root.join(ID).join("output").join("a.txt"), "first").unwrap();
         fs::write(root.join(ID).join("steps.json"), "{}").unwrap();
         fs::write(root.join("secret.txt"), "not a run's").unwrap();
-        let report = serde_json::json!({ "runsRoot": root, "runIds": [ID, "../results"] });
+        let plugin = scratch.0.join("plugin.txt");
+        fs::write(&plugin, "third").unwrap();
+        let report = serde_json::json!({
+            "runsRoot": root,
+            "runIds": [ID, "../results"],
+            "elsewhere": [{ "path": plugin, "as": format!("{ID}/files/1/plugin.txt") }],
+        });
         fs::write(run.path("report.json"), report.to_string()).unwrap();
 
         let sent = |skip| {
@@ -520,8 +548,9 @@ mod tests {
         };
         let first = format!("{{\"path\":\"{ID}/output/a.txt\",\"size\":5}}\nfirst");
         let second = format!("{{\"path\":\"{ID}/steps.json\",\"size\":2}}\n{{}}");
-        assert_eq!(sent(0), format!("{{\"total\":7}}\n{first}{second}{{\"end\":true}}\n"));
-        assert_eq!(sent(1), format!("{{\"total\":2}}\n{second}{{\"end\":true}}\n"));
+        let third = format!("{{\"path\":\"{ID}/files/1/plugin.txt\",\"size\":5}}\nthird");
+        assert_eq!(sent(0), format!("{{\"total\":12}}\n{first}{second}{third}{{\"end\":true}}\n"));
+        assert_eq!(sent(1), format!("{{\"total\":7}}\n{second}{third}{{\"end\":true}}\n"));
     }
 
     #[test]

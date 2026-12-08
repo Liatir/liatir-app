@@ -84,10 +84,12 @@ export interface LiatirRemoteReport {
   durationMs: number;
   params: Record<string, unknown>;
   outputFiles: import("./index").LiatirFileArtifact[];
-  /** The folder on the server that holds the folders of the runs. Every path above is in it. */
+  /** The folder on the server that holds the folders of the runs. */
   runsRoot: string;
   /** The run and its steps, each with a folder there when it wrote something. */
   runIds: string[];
+  /** Output files in none of those folders, such as a Plugin's: `as` is where the app puts them in its own. */
+  elsewhere: { path: string; as: string }[];
 }
 
 /** How a run is doing on the server; `lines` are the ones it printed since the app last asked. */

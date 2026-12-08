@@ -38,6 +38,7 @@ import { LEGACY_LIA_PLUGIN_STEP_PREFIX, LIA_PLUGIN_STEP_PREFIX } from '$lib/tool
 import type { ToolOutput } from '$lib/types/tool-output';
 import { remoteError } from './error';
 import { mapStrings, outgoingPipeline, type OutgoingPipeline, type PipelineGraph } from './graph';
+import { localPaths } from './report';
 
 /** The kind of Job that follows a run on a server. Closing the app does not stop the run. */
 export const SERVER_RUN_JOB_KIND = 'server-run';
@@ -310,9 +311,8 @@ async function saveResult(record: LiatirExecutionRecord, { status, error, report
   let output: ToolOutput | null = null;
   let outputFiles: RunOutputFile[] = [];
   if (report) {
-    // Its files have the same place under this computer's folder of runs as under the server's.
-    const here = await runsRootPath(runId);
-    const local = <T>(value: T): T => mapStrings(value, (text) => text.replaceAll(`${report.runsRoot}/`, `${here}/`));
+    const toLocal = localPaths(report, await runsRootPath(runId));
+    const local = <T>(value: T): T => mapStrings(value, toLocal);
     output = local(await readRunResult<ToolOutput>(runId));
     outputFiles = local(report.outputFiles);
     const log = await readRunLog(runId);

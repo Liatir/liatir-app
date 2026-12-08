@@ -36,6 +36,10 @@ there, a lost connection is tried again for as long as it takes, since giving up
 that may take days. Stopping a run whose server cannot be reached ends it in the app and says that it
 may go on there.
 
+**Every file of the Result comes back.** `fetch` sends the folders of the run and of its steps, and
+the output files that are elsewhere, as a Plugin's are. The app changes the server's paths in the
+Result to its own (`frontend/src/lib/remote/report.ts`).
+
 **The password is used once and never kept.** Liatir signs in with a key of its own, in its data
 folder, or with the person's keys. When the server accepts none, the app asks for the password, adds
 its key to the server's `authorized_keys` with it, and forgets it. `ssh` gets the password from

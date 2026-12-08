@@ -36,11 +36,12 @@ export function createServer({ binary, plugin, password }) {
     `AllowUsers ${SERVER.user}`,
     '',
   ].join('\n'));
-  sudo(['mkdir', '-p', '/run/sshd']);
   startSsh();
 }
 
 export function startSsh() {
+  // The system removes it when its own SSH service ends.
+  sudo(['mkdir', '-p', '/run/sshd']);
   sudo(['/usr/sbin/sshd', '-f', SSHD_CONFIG]);
 }
 
@@ -54,9 +55,9 @@ export function importPluginOnServer() {
   sudo(['-iu', SERVER.user, 'liatir', 'plugins', 'import', PLUGIN]);
 }
 
-/** Whether a Plugin runs on the server now. */
-export function pluginRunsOnServer() {
-  return spawnSync('pgrep', ['-u', SERVER.user, '-f', '_runner.mjs']).status === 0;
+/** Whether the test Plugin runs on the server now, with the delay `delayMs` or, without it, with any. */
+export function pluginRunsOnServer(delayMs = '') {
+  return spawnSync('pgrep', ['-u', SERVER.user, '-f', `_runner.mjs.*delayMs[^0-9]*${delayMs}[^0-9]`]).status === 0;
 }
 
 /** The files the server got from the app. */

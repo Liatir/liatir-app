@@ -50,6 +50,7 @@ import {
   type ResolvedMcpPipelineInputs,
 } from '$lib/mcp/pipeline-inputs';
 import { incomingPipelines, missingOnServer } from '$lib/remote/graph';
+import { filesElsewhere } from '$lib/remote/report';
 import { allStepDefinitions, resolveStepEntry } from '$lib/tools/pipeline-registry';
 import { LIA_PLUGIN_STEP_PREFIX, pluginStepId } from '$lib/tools/plugin-step';
 import { aiModelsStore } from '$lib/stores/aiModels.svelte';
@@ -515,14 +516,17 @@ async function remoteRun(
   await analysisRuns.init();
   const result = analysisRuns.runs.find((candidate) => candidate.id === remote.runId);
   if (!result) throw new Error(`${pipeline.name} left no Result.`);
+  const runsRoot = await runsRootPath(remote.runId);
+  const outputFiles = result.outputFiles ?? [];
   const remoteReport: LiatirRemoteReport = {
     status: result.status,
     error: result.error,
     durationMs: result.durationMs,
     params: result.params,
-    outputFiles: result.outputFiles ?? [],
-    runsRoot: await runsRootPath(remote.runId),
+    outputFiles,
+    runsRoot,
     runIds: [remote.runId, ...steps(remote.runId).map((step) => step.identity.runId)],
+    elsewhere: filesElsewhere(outputFiles, runsRoot, remote.runId),
   };
   await liatir()!.invoke('lia_write_file_path', { path: command.report, content: JSON.stringify(remoteReport) });
   if (execution.status !== 'done') throw new Error(execution.error ?? `The run ended ${execution.status}.`);
