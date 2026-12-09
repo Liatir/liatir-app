@@ -406,9 +406,9 @@ async function processChecks() {
     fs.writeFileSync(config, `<busconfig>
       <listen>unix:tmpdir=${work}</listen>
       <servicedir>${services}</servicedir>
-      <policy context="default"><allow send_destination="*"/><allow own="*"/></policy>
+      <policy context="default"><allow send_destination="*"/><allow receive_sender="*"/><allow own="*"/></policy>
     </busconfig>`);
-    const bus = spawn('dbus-daemon', ['--nofork', '--print-address', `--config-file=${config}`], { stdio: ['ignore', 'pipe', 'inherit'] });
+    const bus = spawn('dbus-daemon', ['--nofork', '--print-address', `--config-file=${config}`], { stdio: ['ignore', 'pipe', 'ignore'] });
     try {
       const [address] = await once(bus.stdout, 'data');
       const env = { ...cronEnvironment, DBUS_SESSION_BUS_ADDRESS: String(address).trim() };
