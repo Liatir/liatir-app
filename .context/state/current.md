@@ -14,6 +14,12 @@ server, passed on GitHub on 2026-12-09 (run 48216017792, commit `dabc703d`). Not
 [the decision](../decisions/remote-runs.md) and
 [what comes next for the command line](./roadmap/command-line-next.md).
 
+**The app's UI tests on every system** — the `App UI tests` workflow (`.github/workflows/ui.yml`),
+started by hand, runs every suite of `npm run test:ui` on GitHub's Linux, Windows and macOS. All
+passed on 2026-12-09 (run 48403343040, commit `9661d8e8`), and the server tests again on all three
+(run 48387414567). On the way they found two faults of the app, both fixed: on Windows the bridge
+reached the sandboxed frames of a page, and on Linux the app could abort under X11.
+
 **Liatir 1.1.0** — authorized and **published for macOS and Linux on 2026-12-05** (GitHub release
 v1.1.0, the update feed, and the first [Linux package archive](../decisions/linux-package-archive.md)
 for `apt`/`dnf`/`zypper install liatir`); the MSIX is handed to the owner for Partner Center. It
