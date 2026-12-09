@@ -149,7 +149,8 @@ function resolveSpecs(specArgs, visual, heavy) {
 }
 
 function startTauriApp() {
-  if (!fs.existsSync(appBinary)) {
+  // Not followed: the alias of a packaged app is a link that only starting a program can follow.
+  if (!fs.lstatSync(appBinary, { throwIfNoEntry: false })) {
     throw new Error(`Tauri test binary was not found at ${appBinary}. Run npm run test:tauri:prepare first.`);
   }
 

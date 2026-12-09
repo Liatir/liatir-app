@@ -249,7 +249,9 @@ it builds nothing and installs the released Liatir from the real archive at
 The same workflow tests [pipelines run on a server from the app](../../decisions/remote-runs.md),
 with `npm run test:remote` (`scripts/run-remote-run-e2e.mjs`): a Linux, a Windows
 and a Mac runner each build the app and drive it against a real Linux server on
-the same machine, an Ubuntu with Liatir from those packages, reached through SSH.
+the same machine, an Ubuntu 24.04 with Liatir from those packages, reached through SSH.
+The server keeps Ubuntu's own Node, older than 22, with which Plugins once failed to
+start; the suite refuses a newer one, as GitHub's own put first on its Linux machines.
 On Windows it is in WSL2, with its desktop turned off; on macOS in a virtual
 machine of Lima, which only the Macs with an Intel processor can hold, although
 Liatir ships for Apple silicon alone. One case analyzes 1 GB of reads with fastp

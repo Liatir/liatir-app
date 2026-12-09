@@ -239,8 +239,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          # The Ubuntu the servers on Windows and macOS run, for its Node.
           - name: Linux
-            os: ubuntu-22.04
+            os: ubuntu-24.04
           - name: Windows
             os: windows-2025
           # Installed as the Microsoft Store installs it: in its package, which Windows runs apart.
@@ -257,12 +258,13 @@ jobs:
         shell: bash
     env:
       # What root runs on an Ubuntu machine, beside Liatir's package, to make it a server. Ubuntu's own
-      # Node is an old one, which Plugins must run with too.
+      # Node is an old one, which Plugins must run with too; the newer one GitHub puts first on its
+      # machines would hide it.
       MAKE_SERVER: >-
         export DEBIAN_FRONTEND=noninteractive
         && apt-get update -q
-        && apt-get install -qy openssh-server psmisc xvfb ./liatir_*.deb
-        && { command -v node || apt-get install -qy nodejs; }
+        && apt-get install -qy openssh-server psmisc xvfb nodejs ./liatir_*.deb
+        && rm -f /usr/local/bin/node
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4

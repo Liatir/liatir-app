@@ -59,9 +59,12 @@ const packageFamily = execFileSync('powershell.exe', ['-NoProfile', '-NonInterac
   stdio: ['ignore', 'pipe', 'inherit'],
 }).trim().split(/\r?\n/).at(-1);
 
+// An alias is a link that only starting a program follows: reading what it names fails, as
+// `fs.existsSync` does on Windows.
 const app = path.join(process.env.LOCALAPPDATA, 'Microsoft', 'WindowsApps', ALIAS);
-if (!packageFamily || !fs.existsSync(app)) {
-  throw new Error(`The package was installed, but not as expected: package family "${packageFamily}", ${app} ${fs.existsSync(app) ? 'present' : 'missing'}.`);
+if (!packageFamily || !fs.lstatSync(app, { throwIfNoEntry: false })) {
+  const aliases = fs.existsSync(path.dirname(app)) ? fs.readdirSync(path.dirname(app)).join(', ') : 'nothing, as it is missing';
+  throw new Error(`The package was installed as "${packageFamily}", but not its alias ${app}. Its folder holds ${aliases}.`);
 }
 fs.appendFileSync(process.env.GITHUB_ENV, `LIATIR_TAURI_APP=${app}\nLIATIR_E2E_PACKAGE_FAMILY=${packageFamily}\n`);
 console.log(`Installed ${msix} as ${packageFamily}; the tests start it as ${app}.`);
