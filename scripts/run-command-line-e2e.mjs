@@ -31,7 +31,6 @@
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { once } from 'node:events';
 import fs from 'node:fs';
-import net from 'node:net';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -356,7 +355,7 @@ async function modelChecks() {
 }
 
 /**
- * What only processes can show: the open app, a missing Xvfb, a desktop that does not answer, a
+ * What only processes can show: the open app, a missing Xvfb, a desktop service that fails, a
  * killed Liatir, several commands at once, and many runs in a row.
  */
 async function processChecks() {
@@ -397,13 +396,27 @@ async function processChecks() {
     });
   });
 
-  await check('a session bus that never answers holds no command up', async (problems) => {
-    const socket = path.join(work, 'bus');
-    const bus = net.createServer().listen(socket);
-    await once(bus, 'listening');
-    const env = { ...cronEnvironment, DBUS_SESSION_BUS_ADDRESS: `unix:path=${socket}` };
-    expectOutput(problems, liatir(['list'], { env, timeoutMs: 60_000 }), { status: 0 });
-    bus.close();
+  await check('a desktop service that does not start holds no command up', async (problems) => {
+    // A session bus whose portal, the service GTK asks for as it starts, never comes up.
+    const services = path.join(work, 'bus-services');
+    fs.mkdirSync(services);
+    fs.writeFileSync(path.join(services, 'portal.service'),
+      '[D-BUS Service]\nName=org.freedesktop.portal.Desktop\nExec=/bin/sleep 60\n');
+    const config = path.join(work, 'bus.conf');
+    fs.writeFileSync(config, `<busconfig>
+      <listen>unix:tmpdir=${work}</listen>
+      <servicedir>${services}</servicedir>
+      <policy context="default"><allow send_destination="*"/><allow own="*"/></policy>
+    </busconfig>`);
+    const bus = spawn('dbus-daemon', ['--nofork', '--print-address', `--config-file=${config}`], { stdio: ['ignore', 'pipe', 'inherit'] });
+    try {
+      const [address] = await once(bus.stdout, 'data');
+      const env = { ...cronEnvironment, DBUS_SESSION_BUS_ADDRESS: String(address).trim() };
+      // GTK waits 25 seconds for the portal.
+      expectOutput(problems, liatir(['list'], { env, timeoutMs: 20_000 }), { status: 0 });
+    } finally {
+      bus.kill();
+    }
   });
 
   await check('two runs of a Plugin keep a file each, though it gives both the same name', async (problems) => {
