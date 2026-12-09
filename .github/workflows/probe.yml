@@ -1,0 +1,46 @@
+# Temporary: what the AppImage waits for on a machine whose desktop services do not start.
+name: Probe
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/probe.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - shell: bash {0}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP"
+          gh release download v1.1.0 --repo "$GITHUB_REPOSITORY" --pattern '*.AppImage' --output Liatir.AppImage
+          chmod +x Liatir.AppImage
+          sudo apt-get update -q; sudo apt-get install -qy xvfb libwebkit2gtk-4.1-0 > /dev/null
+          ls /usr/lib/x86_64-linux-gnu/libfuse.so.2 || sudo apt-get install -qy libfuse2t64 > /dev/null
+          mkdir services home
+          printf '[D-BUS Service]\nName=org.freedesktop.portal.Desktop\nExec=/bin/sleep 60\n' > services/portal.service
+          cat > bus.conf <<XML
+          <busconfig>
+            <listen>unix:tmpdir=$PWD</listen>
+            <servicedir>$PWD/services</servicedir>
+            <policy context="default"><allow send_destination="*"/><allow own="*"/></policy>
+          </busconfig>
+          XML
+          dbus-daemon --nofork --print-address --config-file="$PWD/bus.conf" > address &
+          sleep 1
+          address=$(cat address); echo "bus: $address"
+          ./Liatir.AppImage --appimage-extract 'apprun-hooks/*' > /dev/null; cat squashfs-root/apprun-hooks/*
+          bus() { env -i PATH="$PATH" HOME="$PWD/home" DBUS_SESSION_BUS_ADDRESS="$address" "$@"; }
+          echo "== names"; time bus dbus-send --session --dest=org.freedesktop.DBus --print-reply /org/freedesktop/DBus org.freedesktop.DBus.ListNames
+          echo "== dbus-send"; time bus dbus-send --session --dest=org.freedesktop.portal.Desktop --type=method_call --print-reply --reply-timeout=1000 /org/freedesktop/portal/desktop org.freedesktop.portal.Settings.Read string:org.freedesktop.appearance string:color-scheme
+          echo "== gsettings"; time bus timeout 60 gsettings get org.gnome.desktop.interface color-scheme
+          echo "== AppImage"
+          bus ./Liatir.AppImage list > out.txt 2>&1 &
+          for second in $(seq 2 3 50); do sleep 3; echo "-- $second"; ps -eo pid,ppid,etimes,args --forest | grep -E "[L]iatir|[l]iatir|[g]settings|[d]bus-send|[A]ppRun|[X]vfb" | grep -v bash | cut -c1-160; done
+          head -5 out.txt
