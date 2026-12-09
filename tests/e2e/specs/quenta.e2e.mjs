@@ -325,6 +325,27 @@ async function seedQuentaConversations(browser, baseUrl) {
   }, { baseUrl });
 }
 
+/**
+ * The saved messages of the conversation that holds `content`, once it has a response. The response
+ * shows before it is saved, which comes a moment later.
+ */
+async function savedMessages(browser, content) {
+  let messages = [];
+  await browser.waitUntil(async () => {
+    messages = await browser.execute(async (text) => {
+      const raw = await window.Liatir.invoke('lia_app_read_text', {
+        rel: 'workspaces/__test__/quenta/conversations.json',
+      });
+      const conversations = JSON.parse(raw).conversations;
+      return conversations
+        .find((conversation) => conversation.messages.some((message) => message.content === text))
+        ?.messages ?? [];
+    }, content);
+    return messages.some((message) => message.role === 'assistant');
+  }, { timeout: 10_000, timeoutMsg: 'Quenta did not save the response' });
+  return messages;
+}
+
 async function openSandboxWorkspaceForQuenta(browser) {
   await waitForLiatirBridge(browser);
   await browser.execute(async () => {
@@ -1012,15 +1033,7 @@ export const tests = [
           { timeout: 20_000, timeoutMsg: 'Quenta retry did not produce a response' },
         );
 
-        const messages = await browser.execute(async (content) => {
-          const raw = await window.Liatir.invoke('lia_app_read_text', {
-            rel: 'workspaces/__test__/quenta/conversations.json',
-          });
-          const conversations = JSON.parse(raw).conversations;
-          return conversations
-            .find((conversation) => conversation.messages.some((message) => message.content === content))
-            ?.messages ?? [];
-        }, prompt);
+        const messages = await savedMessages(browser, prompt);
         expect(messages.filter((message) => message.role === 'user')).toHaveLength(1);
         expect(messages.filter((message) => message.role === 'assistant')).toHaveLength(1);
       } finally {
@@ -1081,15 +1094,7 @@ export const tests = [
           { timeout: 20_000, timeoutMsg: 'Reloaded Quenta response did not finish normally' },
         );
 
-        const messages = await browser.execute(async (content) => {
-          const raw = await window.Liatir.invoke('lia_app_read_text', {
-            rel: 'workspaces/__test__/quenta/conversations.json',
-          });
-          const conversations = JSON.parse(raw).conversations;
-          return conversations
-            .find((conversation) => conversation.messages.some((message) => message.content === content))
-            ?.messages ?? [];
-        }, prompt);
+        const messages = await savedMessages(browser, prompt);
         expect(messages.filter((message) => message.role === 'user')).toHaveLength(1);
         expect(messages.filter((message) => message.role === 'assistant')).toHaveLength(1);
       } finally {
