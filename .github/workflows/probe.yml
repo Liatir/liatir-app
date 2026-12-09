@@ -1,26 +1,41 @@
-# Temporary: how Windows's ssh ends when the tests' server in WSL2 cuts the connection.
+# Temporary: why Liatir takes 30 seconds to start on a server that people reach over SSH.
 name: Probe
 
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/probe.yml', 'scripts/probe.mjs']
+    paths: ['.github/workflows/probe.yml']
 
 permissions:
   contents: read
 
 jobs:
-  windows:
-    runs-on: windows-2025
-    timeout-minutes: 25
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - shell: pwsh
+      - run: |
+          sudo wget -qO /etc/apt/sources.list.d/liatir.sources https://updates.liatir.com/apt/liatir.sources
+          sudo apt-get update -q
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -qy liatir xvfb openssh-server dbus > /dev/null
+          sudo useradd --create-home --shell /bin/bash probe
+          cd "$RUNNER_TEMP"
+          ssh-keygen -q -t ed25519 -N '' -f key
+          sudo install -d -o probe -m 700 /home/probe/.ssh
+          sudo install -o probe -m 600 key.pub /home/probe/.ssh/authorized_keys
+          sudo mkdir -p /run/sshd
+          printf 'Port 2222\nUsePAM yes\n' > conf
+          sudo /usr/sbin/sshd -f "$PWD/conf"
+      - working-directory: ${{ runner.temp }}
+        shell: bash {0}
         run: |
-          "[wsl2]`nguiApplications=false" | Set-Content "$HOME\.wslconfig"
-          wsl --install --distribution Ubuntu-24.04 --no-launch --web-download
-          if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          Start-Process -WindowStyle Hidden wsl -ArgumentList '--distribution Ubuntu-24.04 --user root --exec sleep infinity'
-          wsl --distribution Ubuntu-24.04 --user root --exec bash -c "apt-get update -q && DEBIAN_FRONTEND=noninteractive apt-get install -qy openssh-server"
-          exit $LASTEXITCODE
-      - run: node scripts/probe.mjs
+          on() { ssh -p 2222 -i key -o StrictHostKeyChecking=accept-new probe@127.0.0.1 "$@"; }
+          echo "== environment"; on env
+          echo "== first"; time on liatir list --workspace Demo
+          echo "== again"; time on liatir list --workspace Demo
+          echo "== with no bus"; time on DBUS_SESSION_BUS_ADDRESS=disabled: liatir list --workspace Demo
+          echo "== again"; time on DBUS_SESSION_BUS_ADDRESS=disabled: liatir list --workspace Demo
+          echo "== what it asks on the bus"
+          on 'timeout 60 dbus-monitor --session > bus.txt 2>&1 & sleep 2; time liatir list --workspace Demo; pkill dbus-monitor; grep -E "^(method|error|signal)" -A3 bus.txt | head -150'
+          echo "== journal"; sudo journalctl _UID="$(id -u probe)" --no-pager | tail -60
+          loginctl list-sessions
