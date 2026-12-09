@@ -31,6 +31,7 @@
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { once } from 'node:events';
 import fs from 'node:fs';
+import net from 'node:net';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -355,8 +356,8 @@ async function modelChecks() {
 }
 
 /**
- * What only processes can show: the open app, a missing Xvfb, a killed Liatir, several commands at
- * once, and many runs in a row.
+ * What only processes can show: the open app, a missing Xvfb, a desktop that does not answer, a
+ * killed Liatir, several commands at once, and many runs in a row.
  */
 async function processChecks() {
   await check('with the app open, a command stops with status 3', async (problems) => {
@@ -394,6 +395,15 @@ async function processChecks() {
       status: 3,
       stderr: [/Xvfb is not installed/, /Run the command again with --install-xvfb/],
     });
+  });
+
+  await check('a session bus that never answers holds no command up', async (problems) => {
+    const socket = path.join(work, 'bus');
+    const bus = net.createServer().listen(socket);
+    await once(bus, 'listening');
+    const env = { ...cronEnvironment, DBUS_SESSION_BUS_ADDRESS: `unix:path=${socket}` };
+    expectOutput(problems, liatir(['list'], { env, timeoutMs: 60_000 }), { status: 0 });
+    bus.close();
   });
 
   await check('two runs of a Plugin keep a file each, though it gives both the same name', async (problems) => {

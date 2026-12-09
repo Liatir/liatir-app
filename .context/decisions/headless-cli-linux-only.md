@@ -80,8 +80,11 @@ Liatir ends. Xvfb's own `-terminate` was rejected after it failed in WSL2 on
 2026-12-05: it ends Xvfb when its last client disconnects, so a program that
 connected for a moment first — WSL2 does at boot, on display 0 — ended it before
 Liatir connected, and a client that lingered (GLib's session bus under cron)
-kept it open forever. Where no D-Bus session bus exists, the app also gives GLib
-an unreachable bus address, so no bus is started for nothing.
+kept it open forever. The app also gives GLib
+an unreachable D-Bus address. Under cron, no bus is then started for nothing; on
+a server people sign in to, GTK no longer waits half a minute, at every start,
+for desktop services that fail to start there (measured on a GitHub machine on
+2026-12-09: `liatir list` took 31 seconds, and 1 without the bus).
 
 **When Xvfb is missing, the app offers to install it:** `Install Xvfb? [Y/n]`,
 Enter means yes. It installs through the system package manager, which asks

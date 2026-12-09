@@ -406,8 +406,8 @@ fn last_json(reply: &str) -> Option<Value> {
     reply.lines().rev().find_map(|line| serde_json::from_str(line).ok().filter(Value::is_object))
 }
 
-/// What the end of an `ssh` means. It ends with 255 when the connection failed, and otherwise as
-/// the command it ran on the server did.
+/// What the end of an `ssh` means. It ends with 255 when the connection failed, or on Windows -1 when
+/// it was lost, and otherwise as the command it ran on the server did.
 fn outcome(status: ExitStatus, errors: &str) -> Result<(), RemoteError> {
     understand(status.code(), errors)
 }
@@ -425,7 +425,7 @@ fn understand(code: Option<i32>, errors: &str) -> Result<(), RemoteError> {
             "The server at this address is not the one Liatir knew. If that is expected, such as after \
              reinstalling it, forget the old one with the command `ssh-keygen -R <address>`.",
         ),
-        Some(255) | None => error(
+        Some(255 | -1) | None => error(
             RemoteErrorKind::Connection,
             if last.is_empty() { "The connection to the server was lost." } else { last },
         ),
@@ -609,6 +609,7 @@ mod tests {
         assert_eq!(kind(Some(255), "ada@lab: Permission denied (publickey,password).\r\n"), RemoteErrorKind::Password);
         assert_eq!(kind(Some(255), "Host key verification failed.\n"), RemoteErrorKind::Failed);
         assert_eq!(kind(Some(255), "ssh: connect to host lab port 22: Connection timed out"), RemoteErrorKind::Connection);
+        assert_eq!(kind(Some(-1), "Connection to lab closed by remote host.\r\n"), RemoteErrorKind::Connection);
         assert_eq!(kind(None, ""), RemoteErrorKind::Connection);
         assert_eq!(understand(Some(127), "sh: 1: liatir: not found").unwrap_err().message, NOT_INSTALLED);
         assert_eq!(understand(Some(2), "noise\nliatir: no such Plugin\n").unwrap_err(), failed("no such Plugin"));

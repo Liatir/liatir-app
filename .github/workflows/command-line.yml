@@ -246,7 +246,7 @@ jobs:
       MAKE_SERVER: >-
         export DEBIAN_FRONTEND=noninteractive
         && apt-get update -q
-        && apt-get install -qy openssh-server xvfb ./liatir_*.deb
+        && apt-get install -qy openssh-server psmisc xvfb ./liatir_*.deb
         && { command -v node || apt-get install -qy nodejs; }
     steps:
       - uses: actions/checkout@v4

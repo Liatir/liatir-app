@@ -63,9 +63,8 @@ export function startSsh() {
 
 /** Cuts every connection to the server, and lets no new one in. */
 export function stopSsh() {
-  // Only the tests' own: Lima reaches its machine through another. All of them name the server's
-  // user or the configuration above.
-  onServer(['pkill', '--signal', 'KILL', '--full', '^sshd.*liatir']);
+  // Only the tests' own: Lima reaches its machine through another.
+  onServer(['fuser', '--silent', '--kill', '2222/tcp']);
 }
 
 /** Imports the test Plugin on the server, as its owner would. */
