@@ -316,6 +316,16 @@ jobs:
           node scripts/build-tauri-test-binary.mjs
       - name: Run pipelines on the server
         run: ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} npm run test:remote
+      - name: Keep the screenshots and logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-tests-${{ matrix.name }}
+          path: |
+            tests/.artifacts/screenshots/
+            tests/.artifacts/tauri-logs/
+          include-hidden-files: true
+          retention-days: 7
 
   published:
     name: ${{ matrix.name }}, from updates.liatir.com

@@ -131,7 +131,9 @@ export const tests = [
       });
 
       let trimmed;
-      await waitForNews(browser, /Copying the results from/, 900_000);
+      // In a virtual machine on a Mac of GitHub the analysis took 8 minutes, and on a slower Mac of the
+      // same kind more than 15 (2026-12-09).
+      await waitForNews(browser, /Copying the results from/, 1_800_000);
       await loseConnection(browser, async () => {
         [trimmed] = await filesOfRuns(browser, '.fastq.gz');
         return trimmed?.size > 0;

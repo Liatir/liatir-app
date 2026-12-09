@@ -63,8 +63,9 @@ export function startSsh() {
 
 /** Cuts every connection to the server, and lets no new one in. */
 export function stopSsh() {
-  // Only the tests' own: Lima reaches its machine through another.
-  onServer(['fuser', '--silent', '--kill', '2222/tcp']);
+  // Only the tests' own: Lima reaches its machine through another. Again until none is left: one the
+  // service was taking in as it was killed lived on, and answered the app (run 48361599996).
+  onServer(['sh', '-c', 'while fuser --silent --kill 2222/tcp; do sleep 0.2; done']);
 }
 
 /** Imports the test Plugin on the server, as its owner would. */

@@ -131,7 +131,9 @@ The `App UI tests` workflow (`.github/workflows/ui.yml`), started by hand, runs 
 suites of the `ui` profile on GitHub's Linux, Windows and macOS machines: the app is
 built as `test:tauri:prepare` builds it, with the Native Tools box reused, and Windows
 runs the native tools in WSL2 as a person's computer does. A failed run keeps
-`tests/.artifacts/` for a week.
+`tests/.artifacts/` for a week. To find out why a suite fails, start it with only that
+suite (`suites`) and with every request to the app logged (`trace`, which sets
+`LIATIR_E2E_TRACE=1`): `gh workflow run ui.yml -f suites=<id> -f trace=true`.
 
 Useful commands:
 

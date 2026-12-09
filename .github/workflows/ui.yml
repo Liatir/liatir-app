@@ -3,9 +3,19 @@ name: App UI tests
 # The app driven as a person drives it: every suite of the `ui` profile in `tests/test-matrix.mjs`
 # (`npm run test:ui` locally), against a real compiled app on Linux, Windows and macOS. Started by
 # hand, before a release, as it takes about an hour. For a public repository these machines are free.
+# To find out why a suite fails, start it alone, with every request the tests make to the app logged.
 
 on:
   workflow_dispatch:
+    inputs:
+      suites:
+        description: Only these suites, separated by spaces (all when empty)
+        type: string
+        default: ''
+      trace:
+        description: Log every request the tests make to the app
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -133,12 +143,17 @@ jobs:
 
       # Every suite of the profile but the build, each where it runs: the matrix skips the others.
       - name: Drive the app
+        env:
+          SUITES: ${{ inputs.suites }}
+          LIATIR_E2E_TRACE: ${{ inputs.trace && '1' || '' }}
         run: |
-          ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} node tests/run-test-matrix.mjs --continue-on-failure \
-            --suite tauri-e2e --suite single-cell-index-e2e --suite snpeff-suite-e2e \
-            --suite pipeline-settlement-restart-e2e --suite runtime-box-security-e2e \
-            --suite desktop-beta-lifecycle-e2e --suite desktop-beta-windows-lifecycle-e2e \
-            --suite desktop-beta-linux-lifecycle-e2e --suite command-line-e2e
+          suites=(tauri-e2e single-cell-index-e2e snpeff-suite-e2e pipeline-settlement-restart-e2e
+            runtime-box-security-e2e desktop-beta-lifecycle-e2e desktop-beta-windows-lifecycle-e2e
+            desktop-beta-linux-lifecycle-e2e command-line-e2e)
+          if [[ -n $SUITES ]]; then read -ra suites <<< "$SUITES"; fi
+          args=()
+          for suite in "${suites[@]}"; do args+=(--suite "$suite"); done
+          ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} node tests/run-test-matrix.mjs --continue-on-failure "${args[@]}"
       - name: Keep the reports, screenshots and logs
         if: failure()
         uses: actions/upload-artifact@v4
