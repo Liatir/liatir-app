@@ -1,6 +1,6 @@
 # Current project status
 
-Last updated 2026-12-08. This page says where Liatir stands and what comes next. How each piece got
+Last updated 2026-12-09. This page says where Liatir stands and what comes next. How each piece got
 here is in the [status log, July to September 2026](../history/status-log-2026-07-to-2026-09.md)
 and in the plans under `history/`; the readiness of each product area, with its evidence, is in
 [Beta 1 readiness](./roadmap/beta-readiness.md).
@@ -9,8 +9,8 @@ and in the plans under `history/`; the readiness of each product area, with its 
 
 **Pipelines on a server, from the app** — the owner asked for it on 2026-12-08. The app sends a
 pipeline to a Linux server over SSH, the run goes on there with the laptop off, and the Result comes
-back. Implemented: all seven cases of its test, the app against a real server, passed on GitHub on
-2026-12-08 (run 48132062404, commit `90e78cf5`). Not released. See
+back. Implemented: all eight cases of its test, the app on Linux, Windows and macOS against a real
+server, passed on GitHub on 2026-12-09 (run 48216017792, commit `dabc703d`). Not released. See
 [the decision](../decisions/remote-runs.md) and
 [what comes next for the command line](./roadmap/command-line-next.md).
 

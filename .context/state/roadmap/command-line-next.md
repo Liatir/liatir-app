@@ -56,8 +56,11 @@ this order:
    computer: a server is added once, with its address and user name; beside Run, the person chooses
    this computer or that server, which must have Liatir installed; Liatir copies the files there and
    the laptop can be turned off; the results come back to the app. Implemented on 2026-12-08; see
-   [the decision](../../decisions/remote-runs.md). Its test passed on GitHub the same day; signing in
-   with a password from Windows has not been tried yet. Not released: the next version's release notes
+   [the decision](../../decisions/remote-runs.md). Its test passed on GitHub the same day, and
+   on 2026-12-09 also with the app on Windows and macOS, which found and fixed three faults: Plugins
+   failed on a server with a Node older than 22, a connection lost on Windows while files were copied
+   ended the run, and Liatir took half a minute to start on some servers. The app from the
+   Microsoft Store has not been tried. Not released: the next version's release notes
    must name it, and the "Coming in the next version" note in `docs/pipeline/servers.md` must go.
 
 **Later: the engine out of the window, to make the command line truly headless.** The owner's
