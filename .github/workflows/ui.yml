@@ -1,0 +1,142 @@
+name: App UI tests
+
+# The app driven as a person drives it: every suite of the `ui` profile in `tests/test-matrix.mjs`
+# (`npm run test:ui` locally), against a real compiled app on Linux, Windows and macOS. Started by
+# hand, before a release, as it takes about an hour. For a public repository these machines are free.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ui-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native-tools:
+    name: The Native Tools box for Linux and Windows
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The same box as `command-line.yml` builds, under the same key.
+      - name: Reuse the Native Tools box
+        id: native-tools
+        uses: actions/cache@v4
+        with:
+          path: src-tauri/resources/native-tools/
+          key: native-tools-linux-x86_64-cpu-${{ hashFiles('runtime-boxes/native-tools/**', 'runtime-boxes/scrolls/native-tools/linux-x86_64-cpu/**', 'runtime-boxes/legal/audits/native-tools-*-conda.json', 'tools/native-tools-box-consumer/**', 'scripts/build-native-tools-box.mjs', 'scripts/build-native-tools-wsl-consumer.mjs', '.github/actions/native-tools-box/**', 'package-lock.json') }}
+      - if: steps.native-tools.outputs.cache-hit != 'true'
+        uses: ./.github/actions/native-tools-box
+        with:
+          target-id: linux-x86_64-cpu
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-tools-linux-x86_64-cpu
+          path: src-tauri/resources/native-tools/
+          if-no-files-found: error
+          retention-days: 1
+
+  ui:
+    name: The app on ${{ matrix.name }}
+    needs: native-tools
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux
+            os: ubuntu-22.04
+          - name: Windows
+            os: windows-2025
+          - name: macOS
+            os: macos-15
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 150
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm ci --prefix packages/liatir-cli
+      - run: npm ci --prefix packages/liatir-api
+      - run: npm ci --prefix frontend
+      - run: npm run build --prefix packages/liatir-cli
+
+      # Windows runs the Linux box in WSL2.
+      - if: runner.os != 'macOS'
+        uses: actions/download-artifact@v4
+        with:
+          name: native-tools-linux-x86_64-cpu
+          path: src-tauri/resources/native-tools/
+      - name: Reuse the Native Tools box
+        if: runner.os == 'macOS'
+        id: native-tools
+        uses: actions/cache@v4
+        with:
+          path: src-tauri/resources/native-tools/
+          key: native-tools-macos-aarch64-cpu-${{ hashFiles('runtime-boxes/native-tools/**', 'runtime-boxes/scrolls/native-tools/macos-aarch64-cpu/**', 'runtime-boxes/legal/audits/native-tools-*-conda.json', 'scripts/build-native-tools-box.mjs', '.github/actions/native-tools-box/**', 'package-lock.json') }}
+      - if: runner.os == 'macOS' && steps.native-tools.outputs.cache-hit != 'true'
+        uses: ./.github/actions/native-tools-box
+        with:
+          target-id: macos-aarch64-cpu
+
+      - name: Install the Tauri system libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
+            librsvg2-dev libssl-dev libxdo-dev build-essential file xvfb
+      - name: Install WSL2, where Windows runs the native tools
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          wsl --install --distribution Ubuntu-24.04 --no-launch --web-download
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          wsl --set-default Ubuntu-24.04
+          exit $LASTEXITCODE
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+          cache-on-failure: true
+      # `test:tauri:prepare`, with the box above in place of one built again.
+      - name: Build the app
+        env:
+          CARGO_BUILD_JOBS: '4'
+        run: |
+          npm run localdevconf
+          npm run build --prefix packages/liatir-core
+          npm run gen:sdk-types
+          npm run build --prefix frontend
+          npm run ts:compile --prefix src-tauri
+          npm run native-tools:require
+          node scripts/build-tauri-test-binary.mjs
+
+      # Every suite of the profile but the build, each where it runs: the matrix skips the others.
+      - name: Drive the app
+        run: |
+          ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} node tests/run-test-matrix.mjs --continue-on-failure \
+            --suite tauri-e2e --suite single-cell-index-e2e --suite snpeff-suite-e2e \
+            --suite pipeline-settlement-restart-e2e --suite runtime-box-security-e2e \
+            --suite desktop-beta-lifecycle-e2e --suite desktop-beta-windows-lifecycle-e2e \
+            --suite desktop-beta-linux-lifecycle-e2e --suite command-line-e2e
+      - name: Keep the reports, screenshots and logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-tests-${{ matrix.name }}
+          path: tests/.artifacts/
+          retention-days: 7

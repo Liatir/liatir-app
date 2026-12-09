@@ -138,6 +138,8 @@ These are the current commands. If one no longer exists, read the `scripts` sect
 - `npm run test:fast` — unit and contract tests. Use this while working.
 - `npm run test:verify` — **the gate before declaring work done**: unit + SDK type generation + core build + frontend check/build + `src-ts` compile.
 - `npm run test:ui` — end-to-end against a real compiled binary. `npm run test:ui:visual` for visual snapshots.
+  On GitHub, the hand-dispatched `App UI tests` workflow (`.github/workflows/ui.yml`) runs the same suites
+  on Linux, Windows and macOS: the place to run them before a release.
 - **Command-line and server work is tested on GitHub, not on the owner's computer** (owner, 2026-12-08):
   the `Command line and servers` workflow below, which the owner asked for. Do not build or run its
   suites in their WSL2.

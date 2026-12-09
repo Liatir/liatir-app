@@ -127,6 +127,12 @@ runtime tests without mixing their risk profiles:
   test app storage. The default is 7 days. Set a negative value to disable
   cleanup for debugging.
 
+The `App UI tests` workflow (`.github/workflows/ui.yml`), started by hand, runs the
+suites of the `ui` profile on GitHub's Linux, Windows and macOS machines: the app is
+built as `test:tauri:prepare` builds it, with the Native Tools box reused, and Windows
+runs the native tools in WSL2 as a person's computer does. A failed run keeps
+`tests/.artifacts/` for a week.
+
 Useful commands:
 
 ```bash
