@@ -144,6 +144,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ui-tests-${{ matrix.name }}
-          path: tests/.artifacts/
+          path: |
+            tests/.artifacts/reports/
+            tests/.artifacts/screenshots/
+            tests/.artifacts/tauri-logs/
           include-hidden-files: true
           retention-days: 7

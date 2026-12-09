@@ -111,7 +111,22 @@ fn command_line(identifier: &str) -> Option<(String, std::path::PathBuf)> {
   }
 }
 
+/// Xlib aborts a process whose threads share a connection to the X server unless it was told so before
+/// anything else reached that server. Without it the app aborted at random under X11, as it did under
+/// Xvfb on GitHub on 2026-12-09 ("[xcb] Unknown sequence number while awaiting reply").
+#[cfg(target_os = "linux")]
+fn allow_x11_threads() {
+  #[link(name = "X11")]
+  extern "C" {
+    fn XInitThreads() -> std::os::raw::c_int;
+  }
+  // SAFETY: the first thing the process does, as Xlib requires.
+  unsafe { XInitThreads() };
+}
+
 fn main() {
+  #[cfg(target_os = "linux")]
+  allow_x11_threads();
   // Started by `ssh` to ask for the password of a server the app is adding.
   bridge::remote::answer_askpass();
   let context = tauri::generate_context!();

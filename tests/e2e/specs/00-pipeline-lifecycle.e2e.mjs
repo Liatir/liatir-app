@@ -1179,7 +1179,9 @@ export const tests = [
               && job.metadata?.runKind === 'pipeline-step',
           );
         }, PIPELINE_NATIVE_JOB_ID),
-        { timeout: 30_000, timeoutMsg: 'Pipeline child Job was not attributed' },
+        // The first native tool on a new computer waits for the Native Tools box to be unpacked, which
+        // takes longest in WSL2.
+        { timeout: 300_000, timeoutMsg: 'Pipeline child Job was not attributed' },
       );
 
       const jobs = await browser.execute(async (pipelineId) => {
