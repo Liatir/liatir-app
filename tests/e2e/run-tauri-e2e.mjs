@@ -210,6 +210,20 @@ async function waitForWebDriver(app) {
   throw new Error(`Timed out waiting for embedded WebDriver at ${baseUrl}/status: ${lastError?.message ?? 'unknown error'}`);
 }
 
+/**
+ * Waits until the app's page answers a script. One sent while WebKit still replaces its first
+ * document goes with that document and is never answered: on macOS the second app process of the
+ * lifecycle suites waited on it until the suite timed out (run 48380387901). A short script timeout
+ * makes that an error, and the next try reaches the page.
+ */
+async function waitForFirstDocument(browser) {
+  await browser.request('POST', '/timeouts', { script: 5_000 });
+  await browser.waitUntil(
+    () => browser.execute(() => document.readyState === 'complete' && window.location.href !== 'about:blank'),
+    { timeout: 60_000, interval: 250, timeoutMsg: 'The app page never answered a script' },
+  );
+}
+
 async function createSession() {
   const response = await fetch(`${baseUrl}/session`, {
     method: 'POST',
@@ -560,6 +574,7 @@ async function run() {
     await waitForWebDriver(app);
     const session = await createSession();
     browser = new NativeWebDriverClient(session, app);
+    await waitForFirstDocument(browser);
     // Heavy Runtime Box Jobs (cold torch/scipy/anndata imports plus real inference) can exceed the
     // W3C default 30s script timeout, especially on slower Windows CPU runners, so a slow-but-
     // successful Job would be reported as "Script execution timed out". Raise the script timeout to
