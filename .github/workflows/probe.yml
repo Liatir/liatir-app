@@ -1,0 +1,26 @@
+# Temporary: how Windows's ssh ends when the tests' server in WSL2 cuts the connection.
+name: Probe
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/probe.yml', 'scripts/probe.mjs']
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          "[wsl2]`nguiApplications=false" | Set-Content "$HOME\.wslconfig"
+          wsl --install --distribution Ubuntu-24.04 --no-launch --web-download
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Start-Process -WindowStyle Hidden wsl -ArgumentList '--distribution Ubuntu-24.04 --user root --exec sleep infinity'
+          wsl --distribution Ubuntu-24.04 --user root --exec bash -c "apt-get update -q && DEBIAN_FRONTEND=noninteractive apt-get install -qy openssh-server"
+          exit $LASTEXITCODE
+      - run: node scripts/probe.mjs
