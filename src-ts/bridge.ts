@@ -47,9 +47,13 @@ import { buildRuntimeBoxes } from "./modules/rs/runtimeBoxes/_main";
 import { buildQc } from "./modules/qc/_main";
 import { isBrowser } from "./utils";
 
+// The app's own page, and nothing else: no window means no browser context to attach to, and a frame is a
+// sandboxed document, such as a presentation an AI Model wrote, that must not reach the app. WebView2 runs
+// this script in every frame, where the other systems run it in the page alone.
+const appPage = typeof window !== "undefined" && window.top === window.self;
+
 (() => {
-  // No window: not a browser context, nothing to attach to.
-  if (typeof window === "undefined") return;
+  if (!appPage) return;
   // Idempotent: the init script can be evaluated more than once per webview, and re-building the API would
   // discard the live event listeners the existing one holds.
   if ((window as any).Liatir) return;
@@ -120,6 +124,7 @@ import { isBrowser } from "./utils";
 // that need a live connection (event listeners, deep links, and so on). Any call made before that point still
 // works: `core.invoke` awaits readiness itself.
 (async () => {
+  if (!appPage) return;
   await waitTauri();
 
   if (tauriReadyCheck()) {

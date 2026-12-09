@@ -104,7 +104,13 @@ jobs:
         run: |
           wsl --install --distribution Ubuntu-24.04 --no-launch --web-download
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          # Set up as a person sets it up the first time: a user of their own, which it starts as.
+          wsl --distribution Ubuntu-24.04 --user root --exec /usr/sbin/useradd --create-home --shell /bin/bash --groups sudo person
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          wsl --distribution Ubuntu-24.04 --user root --cd / --exec sh -c 'echo [user] >> /etc/wsl.conf && echo default=person >> /etc/wsl.conf'
+          wsl --terminate Ubuntu-24.04
           wsl --set-default Ubuntu-24.04
+          wsl --exec whoami
           exit $LASTEXITCODE
 
       - uses: dtolnay/rust-toolchain@stable
@@ -139,4 +145,5 @@ jobs:
         with:
           name: ui-tests-${{ matrix.name }}
           path: tests/.artifacts/
+          include-hidden-files: true
           retention-days: 7
