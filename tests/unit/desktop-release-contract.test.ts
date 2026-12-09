@@ -118,6 +118,17 @@ describe('Gate 7 desktop release contract', () => {
     expect(manifest).toContain('R&#38;D');
     // MakeAppx rejects a large square tile without a wide one (error 80080204).
     expect(manifest).not.toContain('Square310x310Logo');
+    // Only the package the tests install can be started from a command line.
+    expect(manifest).not.toContain('appExecutionAlias');
+    expect(msixManifest({
+      identity: { name: 'Liatir.Tests', publisher: 'CN=Liatir Tests', publisherDisplayName: 'Liatir Tests' },
+      version: msixVersion('0.1.0'),
+      displayName: 'Liatir',
+      executable: 'liatir.exe',
+      schemes: [],
+      fileAssociations: [],
+      executionAlias: 'liatir-tests.exe',
+    })).toContain('<desktop:ExecutionAlias Alias="liatir-tests.exe" />');
     expect(() => msixVersion('0.1.0-beta.1')).toThrow('numeric X.Y.Z');
   });
 

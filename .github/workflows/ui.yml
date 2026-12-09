@@ -1,8 +1,9 @@
 name: App UI tests
 
 # The app driven as a person drives it: every suite of the `ui` profile in `tests/test-matrix.mjs`
-# (`npm run test:ui` locally), against a real compiled app on Linux, Windows and macOS. Started by
-# hand, before a release, as it takes about an hour. For a public repository these machines are free.
+# (`npm run test:ui` locally), against a real compiled app on Linux, Windows and macOS, and on
+# Windows once more installed from its Microsoft Store package. Started by hand, before a release, as
+# it takes about an hour. For a public repository these machines are free.
 # To find out why a suite fails, start it alone, with every request the tests make to the app logged.
 
 on:
@@ -65,6 +66,10 @@ jobs:
             os: ubuntu-22.04
           - name: Windows
             os: windows-2025
+          # Installed as the Microsoft Store installs it: in its package, which Windows runs apart.
+          - name: Windows, from the Microsoft Store package
+            os: windows-2025
+            store: true
           - name: macOS
             os: macos-15
     runs-on: ${{ matrix.os }}
@@ -128,28 +133,37 @@ jobs:
         with:
           workspaces: src-tauri
           cache-on-failure: true
-      # `test:tauri:prepare`, with the box above in place of one built again.
+      # `test:tauri:prepare`, with the box above in place of one built again. The Store's package is
+      # built from the production configuration, as `build-desktop-release.mjs --msix` builds it.
       - name: Build the app
         env:
           CARGO_BUILD_JOBS: '4'
+          DISTRIBUTION: ${{ matrix.store && 'msix' || '' }}
         run: |
-          npm run localdevconf
+          npm run ${{ matrix.store && 'prodconf' || 'localdevconf' }}
           npm run build --prefix packages/liatir-core
           npm run gen:sdk-types
           npm run build --prefix frontend
           npm run ts:compile --prefix src-tauri
           npm run native-tools:require
-          node scripts/build-tauri-test-binary.mjs
+          node scripts/build-tauri-test-binary.mjs ${{ matrix.store && '--store' || '' }}
+      - name: Install the app from its Store package
+        if: matrix.store
+        run: node scripts/install-store-test-package.mjs
 
-      # Every suite of the profile but the build, each where it runs: the matrix skips the others.
+      # Every suite of the profile but the build, each where it runs: the matrix skips the others. The
+      # Store's package is not the installer the lifecycle suites install.
       - name: Drive the app
         env:
           SUITES: ${{ inputs.suites }}
           LIATIR_E2E_TRACE: ${{ inputs.trace && '1' || '' }}
         run: |
           suites=(tauri-e2e single-cell-index-e2e snpeff-suite-e2e pipeline-settlement-restart-e2e
-            runtime-box-security-e2e desktop-beta-lifecycle-e2e desktop-beta-windows-lifecycle-e2e
-            desktop-beta-linux-lifecycle-e2e command-line-e2e)
+            runtime-box-security-e2e)
+          if [[ -z '${{ matrix.store }}' ]]; then
+            suites+=(desktop-beta-lifecycle-e2e desktop-beta-windows-lifecycle-e2e
+              desktop-beta-linux-lifecycle-e2e command-line-e2e)
+          fi
           if [[ -n $SUITES ]]; then read -ra suites <<< "$SUITES"; fi
           args=()
           for suite in "${suites[@]}"; do args+=(--suite "$suite"); done

@@ -38,6 +38,11 @@ requests that change code, weekly, and on manual dispatch. Until 2026-12-08 dire
 pushes waited for the weekly run, to spare macOS runners; for this repository, public,
 GitHub's standard runners are free.
 
+**Effective tests come before cheap ones** (owner, 2026-12-09): the app must be tested in
+every respect by automation, since the owner cannot test it by hand, and small costs on
+GitHub are accepted for that. GPU runs and heavy AI suites still need asking first (see
+AGENTS.md).
+
 Runtime Box workflows have their own trigger and cost policy and are not
 described by that general rule. Heavy model-native jobs resolve to reviewed
 on-demand self-hosted runner profiles; hosted jobs are coordination/preflight
@@ -134,6 +139,19 @@ runs the native tools in WSL2 as a person's computer does. A failed run keeps
 `tests/.artifacts/` for a week. To find out why a suite fails, start it with only that
 suite (`suites`) and with every request to the app logged (`trace`, which sets
 `LIATIR_E2E_TRACE=1`): `gh workflow run ui.yml -f suites=<id> -f trace=true`.
+
+Both that workflow and `command-line.yml` (the server tests) run Windows twice, the second
+time with the app installed as the Microsoft Store installs it
+(`scripts/install-store-test-package.mjs`). That is the Store's package, built from the
+production configuration with `DISTRIBUTION=msix`, around the test binary built with
+`build-tauri-test-binary.mjs --store`; only its identity differs, with an alias the tests
+start it through, and it is signed with a certificate made for the run. Windows runs a
+packaged app apart: its own files sit in a folder nobody may write to, and what it writes in
+its user's AppData may be kept out of other programs' sight. So the tests run it with the
+machine's real profile, never an isolated one, and read its files as any other program does;
+the harness empties the app's folders before each run instead (`LIATIR_E2E_PACKAGE_FAMILY`),
+and refuses to do so off GitHub's own machines. It runs every suite but the installer
+lifecycles and the command line.
 
 Useful commands:
 

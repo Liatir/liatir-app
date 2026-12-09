@@ -5,11 +5,15 @@
  * Tauri capability files only for the duration of this build and reverted immediately afterwards.
  * The revert runs in a `finally`, so an interrupted or failed build cannot leave test permissions
  * behind in the working tree — where they might later be committed, or worse, released.
+ *
+ * `--store` builds it with the features of the Microsoft Store package, which has no in-app
+ * updater, for `scripts/install-store-test-package.mjs`.
  */
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { storeFeatures } from './desktop-msix.mjs';
 import { localNodeCliInvocation } from './node-cli.mjs';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -85,13 +89,16 @@ try {
   // `--debug` keeps debug assertions and the debug-only test commands (optimisation comes from the
   // environment above), `--features wdio` compiles in the WebDriver hooks, and `--ci` keeps
   // cargo-tauri non-interactive.
+  const store = process.argv.includes('--store');
+  const features = store ? ['wdio', ...storeFeatures(srcTauriDir)] : ['wdio'];
   const result = spawnSync(
     tauriCli.command,
     [
       ...tauriCli.args,
-      'build', '--debug', '--features', 'wdio',
+      'build', '--debug', '--features', features.join(','),
       ...(process.platform === 'darwin' ? ['--bundles', 'app'] : ['--no-bundle']),
-      '--ci'
+      '--ci',
+      ...(store ? ['--', '--no-default-features'] : []),
     ],
     {
       cwd: srcTauriDir,

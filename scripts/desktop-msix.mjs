@@ -7,11 +7,22 @@
  * root. The package is left unsigned: the Store signs what it certifies.
  */
 
-import { spawnSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { localNodeCliInvocation } from './node-cli.mjs';
+
+/** The crate's default features but the in-app updater: the Store updates the app itself. */
+export function storeFeatures(tauriRoot) {
+  const metadata = JSON.parse(execFileSync('cargo', ['metadata', '--no-deps', '--format-version', '1'], {
+    cwd: tauriRoot,
+    encoding: 'utf8',
+  }));
+  const crate = metadata.packages.find((entry) => entry.name === 'liatir');
+  if (!crate) throw new Error('The liatir crate is missing from cargo metadata');
+  return crate.features.default.filter((feature) => feature !== 'tauri-plugin-updater');
+}
 
 /**
  * Store tile images `tauri icon` generates; the manifest references exactly these. The large square
@@ -31,7 +42,7 @@ function escapeXml(value) {
   return String(value).replace(/[<>&'"]/g, (character) => `&#${character.charCodeAt(0)};`);
 }
 
-export function msixManifest({ identity, version, displayName, executable, schemes, fileAssociations }) {
+export function msixManifest({ identity, version, displayName, executable, schemes, fileAssociations, executionAlias }) {
   const protocols = schemes.map((scheme) => `
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="${escapeXml(scheme)}" />
@@ -46,16 +57,26 @@ export function msixManifest({ identity, version, displayName, executable, schem
             </uap:SupportedFileTypes>
           </uap:FileTypeAssociation>
         </uap:Extension>`).join('');
+  // Only the package the tests install has one. Started through it, the app runs in its package
+  // with the caller's environment and output, which the tests need and the Start menu gives none of.
+  const alias = executionAlias ? `
+        <uap3:Extension Category="windows.appExecutionAlias">
+          <uap3:AppExecutionAlias>
+            <desktop:ExecutionAlias Alias="${escapeXml(executionAlias)}" />
+          </uap3:AppExecutionAlias>
+        </uap3:Extension>` : '';
   // Deep links and file types are registered by the manifest here: a packaged app's own registry
   // writes are virtualized and would never reach the shell.
-  const extensions = protocols || fileTypes ? `
-      <Extensions>${protocols}${fileTypes}
+  const extensions = protocols || fileTypes || alias ? `
+      <Extensions>${protocols}${fileTypes}${alias}
       </Extensions>` : '';
   return `<?xml version="1.0" encoding="utf-8"?>
 <Package
   xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
   xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   IgnorableNamespaces="uap uap10 rescap">
   <Identity Name="${escapeXml(identity.name)}" Publisher="${escapeXml(identity.publisher)}" Version="${version}" ProcessorArchitecture="x64" />
@@ -85,7 +106,7 @@ export function msixManifest({ identity, version, displayName, executable, schem
 }
 
 /** Newest x64 copy of a Windows SDK tool; the SDK installs one directory per version. */
-function windowsSdkTool(name) {
+export function windowsSdkTool(name) {
   const bin = join(process.env['ProgramFiles(x86)'] ?? 'C:\\Program Files (x86)', 'Windows Kits', '10', 'bin');
   const versions = existsSync(bin) ? readdirSync(bin).filter((entry) => /^10\./.test(entry)) : [];
   versions.sort((left, right) => left.localeCompare(right, undefined, { numeric: true }));
@@ -102,13 +123,16 @@ function run(command, args, cwd) {
   if (result.status !== 0) throw new Error(`${command} exited with ${result.status ?? result.signal}`);
 }
 
-/** Builds the package and returns its path. `executable` is the compiled release binary. */
-export function assembleMsix({ root, appVersion, identity, executable }) {
+/**
+ * Builds the package beside the compiled `executable` and returns its path. `executionAlias` is for
+ * the package the tests install alone.
+ */
+export function assembleMsix({ root, appVersion, identity, executable, executionAlias }) {
   const tauriRoot = join(root, 'src-tauri');
   const config = JSON.parse(readFileSync(join(tauriRoot, 'tauri.conf.json'), 'utf8'));
-  const releaseDir = join(tauriRoot, 'target', 'release');
-  const layout = join(releaseDir, 'msix-layout');
-  const outputDir = join(releaseDir, 'bundle', 'msix');
+  const buildDir = dirname(executable);
+  const layout = join(buildDir, 'msix-layout');
+  const outputDir = join(buildDir, 'bundle', 'msix');
   rmSync(layout, { recursive: true, force: true });
   mkdirSync(join(layout, 'Assets'), { recursive: true });
   mkdirSync(outputDir, { recursive: true });
@@ -137,6 +161,7 @@ export function assembleMsix({ root, appVersion, identity, executable }) {
     executable: executableName,
     schemes: config.plugins?.['deep-link']?.desktop?.schemes ?? [],
     fileAssociations: config.bundle.fileAssociations ?? [],
+    executionAlias,
   }));
 
   const makepri = windowsSdkTool('makepri.exe');

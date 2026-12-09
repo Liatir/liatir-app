@@ -13,6 +13,7 @@ name: Command line and servers
 # - A Linux, a Windows and a Mac machine drive the app itself, which sends pipelines over SSH to a
 #   server and brings their Results back (`scripts/run-remote-run-e2e.mjs`). The server is Ubuntu, with
 #   Liatir from the same packages: on the same Linux, in WSL2 on Windows, in a virtual machine on the Mac.
+#   Windows does it twice, the second time with the app installed from its Microsoft Store package.
 # The packages are unsigned test builds: they pass between machines as an artifact that is deleted
 # when the tests end, and are never published.
 #
@@ -49,6 +50,9 @@ on:
       - 'scripts/run-remote-run-e2e.mjs'
       - 'scripts/build-desktop-linux-adhoc.mjs'
       - 'scripts/linux-package-archive.mjs'
+      - 'scripts/build-tauri-test-binary.mjs'
+      - 'scripts/desktop-msix.mjs'
+      - 'scripts/install-store-test-package.mjs'
       - 'tests/e2e/run-tauri-e2e.mjs'
       - 'tests/e2e/specs/remote-run*'
       - 'tests/e2e/support/**'
@@ -129,6 +133,13 @@ jobs:
         with:
           name: unsigned-linux-packages-for-tests
           path: ${{ runner.temp }}/handoff/
+          if-no-files-found: error
+          retention-days: 1
+      # For the Store's package, which carries it.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-tools-linux-x86_64-cpu
+          path: src-tauri/resources/native-tools/
           if-no-files-found: error
           retention-days: 1
 
@@ -232,6 +243,10 @@ jobs:
             os: ubuntu-22.04
           - name: Windows
             os: windows-2025
+          # Installed as the Microsoft Store installs it: in its package, which Windows runs apart.
+          - name: Windows, from the Microsoft Store package
+            os: windows-2025
+            store: true
           # The Macs with an Intel processor are the ones that can hold a virtual machine.
           - name: macOS
             os: macos-15-intel
@@ -302,18 +317,28 @@ jobs:
         run: |
           sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
             librsvg2-dev libssl-dev libxdo-dev build-essential file
+      - if: matrix.store
+        uses: actions/download-artifact@v4
+        with:
+          name: native-tools-linux-x86_64-cpu
+          path: src-tauri/resources/native-tools/
       # `test:tauri:prepare` without the Native Tools box, which the app here does not use: the server
-      # has its own.
+      # has its own. The Store's package carries it, and is built from the production configuration,
+      # as `build-desktop-release.mjs --msix` builds it.
       - name: Build the app
         env:
           CARGO_BUILD_JOBS: '4'
+          DISTRIBUTION: ${{ matrix.store && 'msix' || '' }}
         run: |
-          npm run localdevconf
+          npm run ${{ matrix.store && 'prodconf' || 'localdevconf' }}
           npm run build --prefix packages/liatir-core
           npm run gen:sdk-types
           npm run build --prefix frontend
           npm run ts:compile --prefix src-tauri
-          node scripts/build-tauri-test-binary.mjs
+          node scripts/build-tauri-test-binary.mjs ${{ matrix.store && '--store' || '' }}
+      - name: Install the app from its Store package
+        if: matrix.store
+        run: node scripts/install-store-test-package.mjs
       - name: Run pipelines on the server
         run: ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} npm run test:remote
       - name: Keep the screenshots and logs

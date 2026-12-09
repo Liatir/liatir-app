@@ -17,7 +17,7 @@ import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from '
 import { basename, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { packageAppVersion } from './app-version.mjs';
-import { assembleMsix } from './desktop-msix.mjs';
+import { assembleMsix, storeFeatures } from './desktop-msix.mjs';
 import { localNodeCliInvocation, npmInvocation } from './node-cli.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
@@ -150,16 +150,6 @@ function runTauri(args) {
 }
 
 /** Every default Cargo feature except the updater, which a Store build must not contain. */
-function storeFeatures() {
-  const metadata = JSON.parse(execFileSync('cargo', ['metadata', '--no-deps', '--format-version', '1'], {
-    cwd: join(ROOT, 'src-tauri'),
-    encoding: 'utf8',
-  }));
-  const crate = metadata.packages.find((entry) => entry.name === 'liatir');
-  if (!crate) throw new Error('The liatir crate is missing from cargo metadata');
-  return crate.features.default.filter((feature) => feature !== 'tauri-plugin-updater');
-}
-
 function captureGeneratedConfig() {
   return new Map(GENERATED_CONFIG.map((relative) => {
     const path = join(ROOT, relative);
@@ -315,7 +305,7 @@ function buildDirectRelease() {
 function buildStorePackage() {
   const buildStartedAt = Date.now();
   runNpm(['run', 'build:prepare', '--prefix', 'src-tauri'], { env: { ...process.env, DISTRIBUTION: 'msix' } });
-  runTauri(['build', '--ci', '--no-bundle', '--features', storeFeatures().join(','), '--', '--no-default-features']);
+  runTauri(['build', '--ci', '--no-bundle', '--features', storeFeatures(join(ROOT, 'src-tauri')).join(','), '--', '--no-default-features']);
 
   const executable = join(ROOT, 'src-tauri', 'target', 'release', 'liatir.exe');
   if (statSync(executable).mtimeMs < buildStartedAt - 2_000) {

@@ -47,7 +47,15 @@ if (testHomeOverride) {
   });
   if (!isTestOwned) throw new Error(`LIATIR_E2E_TEST_HOME_OVERRIDE must be inside a test temporary root: ${testHomeOverride}`);
 }
-const testHome = testHomeOverride ?? (process.platform === 'win32'
+// The app as the Microsoft Store installs it (`scripts/install-store-test-package.mjs`). Windows keeps
+// a packaged app's writes apart only in its user's real AppData, so it runs with the machine's own
+// profile, never an isolated one: what the package hides from other programs stays hidden from the
+// tests too. The profile of a GitHub machine, which is thrown away afterwards, and no other.
+const packageFamily = process.env.LIATIR_E2E_PACKAGE_FAMILY || null;
+if (packageFamily && process.env.RUNNER_ENVIRONMENT !== 'github-hosted') {
+  throw new Error('The packaged app runs with the real profile of the machine, so only on a GitHub machine.');
+}
+const testHome = packageFamily ? os.homedir() : testHomeOverride ?? (process.platform === 'win32'
   ? path.join(path.parse(os.tmpdir()).root, `lt-${process.pid}`)
   : path.join(artifactsDir, 'home', `${Date.now()}-${process.pid}`));
 const logDir = path.join(artifactsDir, 'tauri-logs');
@@ -64,10 +72,31 @@ cleanupTestArtifacts(rootDir);
 for (const dir of [logDir, screenshotDir, baselineDir, diffDir]) {
   fs.mkdirSync(dir, { recursive: true });
 }
-const tauriEnvironment = prepareTauriTestEnvironment(testHome);
+const tauriEnvironment = packageFamily ? {} : prepareTauriTestEnvironment(testHome);
+if (packageFamily) forgetPackagedAppData();
 // Published to the specs, which assert the app writes under this isolated home rather than the
 // developer's real profile. It is no longer a fixed path they can spell out.
 process.env.LIATIR_E2E_TEST_HOME = testHome;
+
+/**
+ * Removes what the packaged app wrote before, as an isolated home starts empty. The app processes of
+ * one test that share a home override share the app's files too: only the first starts from nothing.
+ */
+function forgetPackagedAppData() {
+  if (testHomeOverride) {
+    const marker = path.join(testHomeOverride, '.packaged-app-started');
+    if (fs.existsSync(marker)) return;
+    fs.mkdirSync(testHomeOverride, { recursive: true });
+    fs.writeFileSync(marker, '');
+  }
+  const { identifier } = JSON.parse(fs.readFileSync(path.join(rootDir, 'src-tauri', 'tauri.conf.json'), 'utf8'));
+  // What Windows kept apart for the package, and what reached the real folders.
+  const packageCache = path.join(process.env.LOCALAPPDATA, 'Packages', packageFamily, 'LocalCache');
+  const kept = fs.existsSync(packageCache) ? fs.readdirSync(packageCache).map((entry) => path.join(packageCache, entry)) : [];
+  for (const directory of [...kept, path.join(process.env.APPDATA, identifier), path.join(process.env.LOCALAPPDATA, identifier)]) {
+    fs.rmSync(directory, { recursive: true, force: true });
+  }
+}
 
 function slugify(value) {
   return value

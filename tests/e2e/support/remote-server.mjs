@@ -42,6 +42,12 @@ function onServerFinds(args) {
 /** Makes the server's user, and starts its SSH service. */
 export function createServer({ plugin, password }) {
   onServer(['useradd', '--create-home', '--shell', '/bin/bash', SERVER.user]);
+  // A Node before 22, as Ubuntu's own, took a Plugin's bundle for another kind of module and refused
+  // to start it: the Plugin the tests run there proves it starts, if the server keeps an old one.
+  const node = onServer(['sudo', '-iu', SERVER.user, 'node', '--version']).trim();
+  if (!(Number(/^v(\d+)\./.exec(node)?.[1]) < 22)) {
+    throw new Error(`The server's Node is ${node}: the tests need one older than 22, as Ubuntu's own.`);
+  }
   onServer(['chpasswd'], `${SERVER.user}:${password}\n`);
   onServer(['dd', `of=${PLUGIN}`, 'status=none'], fs.readFileSync(plugin));
   onServer(['tee', SSHD_CONFIG], [

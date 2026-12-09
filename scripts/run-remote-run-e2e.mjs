@@ -67,9 +67,12 @@ function buildPlugin() {
   return path.join(source, '.liatir', 'remote-run-plugin.lia');
 }
 
-/** On Windows, the app in a folder with a space in its name, as where programs are: `ssh` starts it. */
+/**
+ * On Windows, the app in a folder with a space in its name, as where programs are: `ssh` starts it.
+ * One installed from its package already is (`scripts/install-store-test-package.mjs`).
+ */
 function installedApp() {
-  if (process.platform !== 'win32') return {};
+  if (process.platform !== 'win32' || process.env.LIATIR_E2E_PACKAGE_FAMILY) return {};
   const app = path.join(work, 'Program Files', 'liatir.exe');
   fs.mkdirSync(path.dirname(app));
   fs.copyFileSync(path.join(ROOT, 'src-tauri', 'target', 'debug', 'liatir.exe'), app);
