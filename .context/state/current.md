@@ -20,6 +20,13 @@ passed on 2026-12-09 (run 48403343040, commit `9661d8e8`), and the server tests 
 (run 48387414567). On the way they found two faults of the app, both fixed: on Windows the bridge
 reached the sandboxed frames of a page, and on Linux the app could abort under X11.
 
+**The Microsoft Store package, tested** — since 2026-12-09 both workflows also install the app from
+a signed test MSIX and drive that installed copy. Its first run showed 1.1.0's MSIX cannot work on
+Windows: WSL2 cannot reach the Store's install folder, and Windows hid the app's files from every
+other program. Fixed in `2879894a` and passed on the Store package (UI run 48439149246, server run
+48439151771). The owner pastes one justification in Partner Center at the next submission; see
+[the release ledger](./roadmap/release-signed-distribution.md#the-windows-decision-microsoft-store-2026-08-20).
+
 **Liatir 1.1.0** — authorized and **published for macOS and Linux on 2026-12-05** (GitHub release
 v1.1.0, the update feed, and the first [Linux package archive](../decisions/linux-package-archive.md)
 for `apt`/`dnf`/`zypper install liatir`); the MSIX is handed to the owner for Partner Center. It
