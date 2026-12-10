@@ -21,6 +21,10 @@ on:
         description: Also install real AI Models in the app, and compare its screens with their pictures (downloads gigabytes)
         type: boolean
         default: false
+      pictures:
+        description: Take the screens' pictures again instead of comparing them, and keep them to look at and commit
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -78,6 +82,8 @@ jobs:
             os: macos-15
     runs-on: ${{ matrix.os }}
     timeout-minutes: 150
+    env:
+      LIATIR_UPDATE_SNAPSHOTS: ${{ inputs.pictures && '1' || '' }}
     defaults:
       run:
         shell: bash
@@ -174,22 +180,23 @@ jobs:
           ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} node tests/run-test-matrix.mjs --continue-on-failure "${args[@]}"
       # What the `all` profile has beyond them, in a step of its own: `LIATIR_RUN_HEAVY_AI` would also
       # wake the specs of every Runtime Box in `tauri-e2e`, which belong to each box's own workflow
-      # and hardware. The AI Models are ones each machine runs without a graphics card: MHCflurry,
-      # through WSL2 on Windows, and Geneformer, which has no such build for Linux, on the Mac too.
-      # The screens' pictures were taken on a Mac and are compared only there.
+      # and hardware. The AI Model is MHCflurry, which runs without a graphics card, through WSL2 on
+      # Windows. GitHub's free Mac has 7 GB of memory and every AI Model built for a Mac asks for 8,
+      # so there it compares the screens instead: their pictures are taken on that Mac, and with
+      # `pictures` taken again.
       - name: Install real AI Models, and compare the screens
         if: inputs.heavy && !cancelled()
         env:
           LIATIR_E2E_TRACE: ${{ inputs.trace && '1' || '' }}
           LIATIR_RUN_HEAVY_AI: '1'
           LIATIR_HEAVY_AI_INSTALL: '1'
-          LIATIR_HEAVY_AI_MODELS: ${{ runner.os == 'macOS' && 'ctheodoris-geneformer-v1-10m,openvax-mhcflurry-class1-presentation' || 'openvax-mhcflurry-class1-presentation' }}
+          LIATIR_HEAVY_AI_MODELS: openvax-mhcflurry-class1-presentation
         run: |
           args=(--include-heavy --suite heavy-ai-e2e)
-          if [[ $RUNNER_OS == macOS ]]; then args+=(--suite visual-e2e); fi
+          if [[ $RUNNER_OS == macOS ]]; then args=(--suite visual-e2e); fi
           ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} node tests/run-test-matrix.mjs --continue-on-failure "${args[@]}"
       - name: Keep the reports, screenshots and logs
-        if: failure()
+        if: failure() || inputs.pictures
         uses: actions/upload-artifact@v4
         with:
           name: ui-tests-${{ matrix.name }}
@@ -198,5 +205,6 @@ jobs:
             tests/.artifacts/screenshots/
             tests/.artifacts/tauri-logs/
             tests/.artifacts/visual-diffs/
+            tests/e2e/__snapshots__/
           include-hidden-files: true
           retention-days: 7

@@ -139,11 +139,18 @@ runs the native tools in WSL2 as a person's computer does. A failed run keeps
 `tests/.artifacts/` for a week. To find out why a suite fails, start it with only that
 suite (`suites`) and with every request to the app logged (`trace`, which sets
 `LIATIR_E2E_TRACE=1`): `gh workflow run ui.yml -f suites=<id> -f trace=true`.
-`-f heavy=true` adds the rest of the `all` profile: `heavy-ai-e2e` installs real AI Models
-through the app on every machine (MHCflurry, through WSL2 on Windows, and Geneformer on the
-Mac, the models each runs without a graphics card), and `visual-e2e` compares the screens on
-the Mac, where the baselines are taken. With `command-line.yml -f models=true` it is how every
-suite runs before a release (owner, 2026-12-10: a release only after all of them).
+`-f heavy=true` adds the rest of the `all` profile: `heavy-ai-e2e` installs a real AI Model
+through the app on Linux and Windows (MHCflurry, which runs without a graphics card, through
+WSL2 on Windows), and `visual-e2e` compares the screens on the Mac. With
+`command-line.yml -f models=true` it is how every suite runs before a release (owner,
+2026-12-10: a release only after all of them).
+
+GitHub's free Mac (`macos-15`) has 7 GB of memory, and every AI Model built for a Mac asks for
+8, so no AI Model installs there; bigger Macs need a paid GitHub plan (measured 2026-12-10).
+Its screen is 1024x768, so the app's window is 1024x681, and the screens' pictures in
+`tests/e2e/__snapshots__/` are taken on that machine: `gh workflow run ui.yml
+-f suites=visual-e2e -f pictures=true` takes them again and keeps them in the run's
+`ui-tests-macOS` artifact, to look at one by one before committing them.
 
 Both that workflow and `command-line.yml` (the server tests) run Windows twice, the second
 time with the app installed as the Microsoft Store installs it

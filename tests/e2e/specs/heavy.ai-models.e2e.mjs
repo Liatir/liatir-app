@@ -57,9 +57,11 @@ async function waitForModelActionState(browser, modelId) {
   );
   return browser.execute((cardSelector) => {
     const card = document.querySelector(cardSelector);
+    // The button stays on the card, disabled, when this computer cannot run the model.
+    const install = card?.querySelector('[data-testid="ai-model-install-button"]');
     return {
       canFixDependency: Boolean(card?.querySelector('[data-testid="ai-model-fix-dependency-button"]')),
-      canInstall: Boolean(card?.querySelector('[data-testid="ai-model-install-button"]')),
+      canInstall: Boolean(install) && !install.disabled,
       canRun: Boolean(card?.querySelector('[data-testid="ai-model-run-button"]')),
       statusText: card?.textContent ?? '',
     };
@@ -85,7 +87,7 @@ export const tests = [
     name: 'installs selected heavy AI Models when explicitly requested',
     heavy: true,
     requiredEnv: ['LIATIR_HEAVY_AI_INSTALL'],
-    async run({ browser, expect }) {
+    async run({ browser }) {
       if (process.env.LIATIR_HEAVY_AI_INSTALL !== '1') {
         throw new Error('Set LIATIR_HEAVY_AI_INSTALL=1 to run heavy AI installation checks.');
       }
@@ -98,20 +100,21 @@ export const tests = [
         if (initialState.canFixDependency) {
           throw new Error(`AI Model ${modelId} is blocked by a dependency check: ${initialState.statusText}`);
         }
-        expect(initialState.canInstall).toBe(true);
+        if (!initialState.canInstall) {
+          throw new Error(`AI Model ${modelId} cannot be installed on this computer: ${initialState.statusText}`);
+        }
 
         const selector = `[data-testid="ai-model-card"][data-model-id="${modelId}"]`;
         await browser.execute((cardSelector) => {
           document.querySelector(cardSelector)?.querySelector('[data-testid="ai-model-install-button"]')?.click();
         }, selector);
 
+        // Only an installed model has a Run button; its card's text says "not installed" until then.
         await browser.waitUntil(
-          async () => browser.execute((cardSelector) => {
-            const card = document.querySelector(cardSelector);
-            if (!card) return false;
-            const text = card.textContent?.toLowerCase() ?? '';
-            return Boolean(card.querySelector('[data-testid="ai-model-run-button"]')) || text.includes('installed');
-          }, selector),
+          async () => browser.execute(
+            (cardSelector) => Boolean(document.querySelector(cardSelector)?.querySelector('[data-testid="ai-model-run-button"]')),
+            selector,
+          ),
           {
             timeout: installTimeoutMs(),
             timeoutMsg: `AI Model ${modelId} did not finish installing before timeout`,
