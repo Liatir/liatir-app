@@ -17,6 +17,10 @@ on:
         description: Log every request the tests make to the app
         type: boolean
         default: false
+      heavy:
+        description: Also install real AI Models in the app, and compare its screens with their pictures (downloads gigabytes)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -153,10 +157,17 @@ jobs:
 
       # Every suite of the profile but the build, each where it runs: the matrix skips the others. The
       # Store's package is not the installer the lifecycle suites install.
+      # `heavy` adds what the `all` profile has beyond them. The AI Models are ones each machine can run
+      # without a graphics card: MHCflurry everywhere, through WSL2 on Windows, and Geneformer, which
+      # has no such build for Linux, on the Mac. The screens' pictures were taken on a Mac and are
+      # compared only there.
       - name: Drive the app
         env:
           SUITES: ${{ inputs.suites }}
           LIATIR_E2E_TRACE: ${{ inputs.trace && '1' || '' }}
+          LIATIR_RUN_HEAVY_AI: ${{ inputs.heavy && '1' || '' }}
+          LIATIR_HEAVY_AI_INSTALL: ${{ inputs.heavy && '1' || '' }}
+          LIATIR_HEAVY_AI_MODELS: ${{ runner.os == 'macOS' && 'ctheodoris-geneformer-v1-10m,openvax-mhcflurry-class1-presentation' || 'openvax-mhcflurry-class1-presentation' }}
         run: |
           suites=(tauri-e2e single-cell-index-e2e snpeff-suite-e2e pipeline-settlement-restart-e2e
             runtime-box-security-e2e)
@@ -164,8 +175,12 @@ jobs:
             suites+=(desktop-beta-lifecycle-e2e desktop-beta-windows-lifecycle-e2e
               desktop-beta-linux-lifecycle-e2e command-line-e2e)
           fi
+          if [[ -n $LIATIR_RUN_HEAVY_AI ]]; then
+            suites+=(heavy-ai-e2e)
+            if [[ $RUNNER_OS == macOS ]]; then suites+=(visual-e2e); fi
+          fi
           if [[ -n $SUITES ]]; then read -ra suites <<< "$SUITES"; fi
-          args=()
+          args=(--include-heavy)
           for suite in "${suites[@]}"; do args+=(--suite "$suite"); done
           ${{ runner.os == 'Linux' && 'xvfb-run --auto-servernum' || '' }} node tests/run-test-matrix.mjs --continue-on-failure "${args[@]}"
       - name: Keep the reports, screenshots and logs
@@ -177,5 +192,6 @@ jobs:
             tests/.artifacts/reports/
             tests/.artifacts/screenshots/
             tests/.artifacts/tauri-logs/
+            tests/.artifacts/visual-diffs/
           include-hidden-files: true
           retention-days: 7

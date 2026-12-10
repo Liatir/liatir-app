@@ -139,6 +139,11 @@ runs the native tools in WSL2 as a person's computer does. A failed run keeps
 `tests/.artifacts/` for a week. To find out why a suite fails, start it with only that
 suite (`suites`) and with every request to the app logged (`trace`, which sets
 `LIATIR_E2E_TRACE=1`): `gh workflow run ui.yml -f suites=<id> -f trace=true`.
+`-f heavy=true` adds the rest of the `all` profile: `heavy-ai-e2e` installs real AI Models
+through the app on every machine (MHCflurry, through WSL2 on Windows, and Geneformer on the
+Mac, the models each runs without a graphics card), and `visual-e2e` compares the screens on
+the Mac, where the baselines are taken. With `command-line.yml -f models=true` it is how every
+suite runs before a release (owner, 2026-12-10: a release only after all of them).
 
 Both that workflow and `command-line.yml` (the server tests) run Windows twice, the second
 time with the app installed as the Microsoft Store installs it
