@@ -9,10 +9,6 @@ results are in your app.
 That other computer is called a **server**: a computer you use from your own,
 over the network, without sitting in front of it.
 
-::: info Coming in the next version
-Running pipelines on a server arrives with the next release of Liatir.
-:::
-
 ## What you need
 
 - **A server with Linux** that you can enter with a user name and a password.

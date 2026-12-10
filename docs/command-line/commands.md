@@ -237,10 +237,6 @@ Settings:
   parallel-runs  4  How many commands run at once. AI Models always run one at a time.
 ```
 
-::: info Coming in the next version
-`liatir settings` arrives with the next release of Liatir.
-:::
-
 **Flags.**
 
 - `--parallel-runs <number>`: how many commands may run at once, a whole number
@@ -272,10 +268,6 @@ Waiting:
 
 With nothing to show, it prints `No command is running.` It shows commands only:
 what runs in the app is on its **Jobs** page.
-
-::: info Coming in the next version
-`liatir status` arrives with the next release of Liatir.
-:::
 
 **Flags.**
 

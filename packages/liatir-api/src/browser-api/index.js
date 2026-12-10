@@ -444,7 +444,7 @@ var Liatir = new Proxy({}, {
 // src-ts/bridge.constants.json
 var bridge_constants_default = {
   appUrl: "",
-  apiVersion: "1.1.0"
+  apiVersion: "1.2.0"
 };
 
 // src-ts/constants.ts
@@ -1591,8 +1591,9 @@ function buildPluginRuntimes(core) {
 }
 
 // src-ts/bridge.ts
+var appPage = typeof window !== "undefined" && window.top === window.self;
 (() => {
-  if (typeof window === "undefined") return;
+  if (!appPage) return;
   if (window.Liatir) return;
   console.log("[Liatir bridge] init script evaluated");
   const core = buildCore();
@@ -1649,6 +1650,7 @@ function buildPluginRuntimes(core) {
   console.log("[Liatir bridge] window.Liatir assigned", window.Liatir);
 })();
 (async () => {
+  if (!appPage) return;
   await waitTauri();
   if (tauriReadyCheck()) {
     liaInitiators();

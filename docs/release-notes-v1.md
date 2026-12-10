@@ -1,5 +1,51 @@
 # Liatir 1 release notes
 
+## 1.2.0
+
+### Run a pipeline on a server
+
+If your lab has a more powerful computer, Liatir can now run a pipeline there.
+Choose the server beside **Run pipeline** and press Run: the work goes on there,
+even with your own computer turned off, and when it is done the Result is in
+your workspace like any other. The server can be your lab's own, inside its
+network. Liatir connects to it directly with SSH, the standard way to sign in to
+a server, and through no service of ours. See
+[Run a pipeline on a server](./pipeline/servers).
+
+### Several terminal commands at once
+
+A `liatir` command started while another one runs now waits for its turn,
+instead of stopping with status 3. You choose how many run at the same time in
+**Settings › Command line**, or with `liatir settings --parallel-runs`.
+`liatir status` shows what is running and what waits, and `--json` makes any
+command print its outcome as JSON, for a script to read. See
+[Terminal and servers](./command-line/overview).
+
+### AI Models one at a time
+
+Two AI Models on the same graphics card usually stop with an out-of-memory
+error, so Liatir now runs one at a time, in the app and in the terminal. A
+second one waits and starts by itself; **Jobs** lists it as waiting, and you can
+stop it there.
+
+### Fixes
+
+- **Windows.** Liatir from the Microsoft Store could not start its
+  bioinformatics tools, and FastQC and some Plugins failed: Windows kept the
+  files Liatir writes out of reach of the other programs it works with. Every
+  version is now tested as the Microsoft Store installs it.
+- **Plugins.** A Plugin that gives its file the same name at every run no longer
+  replaces the file of an earlier run, whose Result then showed the later run's
+  data. Plugins also start with a Node older than version 22, such as the one
+  Ubuntu installs.
+- **Linux.** The app no longer closes at random on X11, the display system many
+  Linux computers still use. On a server, `liatir` commands start at once
+  instead of half a minute late.
+- **Terminal.** If the background Liatir stops unexpectedly, the tool it was
+  running stops too, instead of going on alone.
+- **Pages written by an AI Model.** Such a page runs apart from the app, but on
+  Windows it could still reach Liatir's commands. It no longer can.
+
 ## 1.1.0
 
 ### Liatir from a Linux terminal

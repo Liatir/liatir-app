@@ -128,6 +128,23 @@ the version (`Cargo.toml`, `tauri.conf.json`, the bridge constants, the `liatir`
 API bundle) differs from it. The SDK version script and the SDK type generator now read
 `package.json` directly.
 
+## 1.2.0 release checkpoint (2026-12-10)
+
+1.2.0 ships [pipelines run on a server](../../decisions/remote-runs.md), several terminal commands
+at once with `liatir status` and `--json`, AI Models one at a time, and the Store package fixed
+(see consequence 3 below). The owner authorized on 2026-12-10 the release of 1.2.0 exactly as
+1.1.0, **only once every test suite has run**: every suite of the `all` profile, on GitHub
+(`ui.yml -f heavy=true`, `command-line.yml -f models=true`, CI), at the release revision. The
+owner reported the same day that 1.1.0 is downloadable from the Microsoft Store; the owner uploads
+the 1.2.0 MSIX to Partner Center personally, with the `unvirtualizedResources` justification
+below. No Store action, Runtime Box or GPU workflow, or force-push is authorized. Work not yet committed
+stays out of the release.
+
+- [x] Version 1.2.0 in `package.json` and its tracked copies (`localdevconf`, `sdk:syncVersion`,
+  `gen:sdk-types`); release notes in `docs/release-notes-v1.md`, and the six "Coming in the next
+  version" notes removed from the guides. `gen:sdk-types` also rebuilt
+  `packages/liatir-api/src/browser-api/index.js`, which had missed the frame fix of `72c22110`.
+
 ## 1.1.0 release checkpoint (2026-12-05)
 
 1.1.0 ships the Linux [command line](../../decisions/headless-cli-linux-only.md), `.lia` files

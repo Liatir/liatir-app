@@ -172,11 +172,6 @@ Whatever the setting, a few rules keep the runs safe:
 - **Ctrl+C stops only your command.** Its run stops, its Result records it as
   cancelled, and the other commands go on.
 
-::: info Coming in the next version
-Running several commands at once arrives with the next release of Liatir. In
-Liatir 1.1.0, a command started while another one runs stops with status 3.
-:::
-
 ### How it works
 
 The first command starts Liatir in the background, with its window hidden. Every
@@ -232,11 +227,6 @@ The commands print sentences meant for a person. A **script**, a program that
 runs commands for you, reads sentences badly: if a word changes, it breaks. Add
 `--json` to any command and it prints its outcome as **JSON** instead: a
 standard way of writing data as text, which every programming language reads.
-
-::: info Coming in the next version
-`--json` arrives with the next release of Liatir. Liatir 1.1.0 does not accept
-it yet.
-:::
 
 ```sh
 liatir run fastqc --input input=sample.fastq --json
