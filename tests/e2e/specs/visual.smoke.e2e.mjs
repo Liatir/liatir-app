@@ -86,6 +86,14 @@ async function waitForPage(browser, page) {
     async () => browser.execute(() => !document.querySelector('[data-testid="toast-item"]')),
     { timeout: 10_000, timeoutMsg: 'Transient toast did not settle before visual capture' },
   );
+  // The sidebar fades its highlight from the last page to this one. On a slow machine the picture
+  // was taken halfway through, with both pages half highlighted. Endless animations never finish.
+  await browser.waitUntil(
+    async () => browser.execute(() => document.getAnimations().every(
+      (animation) => animation.playState !== 'running' || animation.effect?.getComputedTiming().endTime === Infinity,
+    )),
+    { timeout: 10_000, timeoutMsg: 'Animations did not finish before visual capture' },
+  );
 }
 
 async function compareStableScreenshot(browser, expect, name, compareScreenshot) {
