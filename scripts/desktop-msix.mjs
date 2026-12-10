@@ -77,13 +77,18 @@ export function msixManifest({ identity, version, displayName, executable, schem
   xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
   xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
   xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:desktop6="http://schemas.microsoft.com/appx/manifest/desktop/windows10/6"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
-  IgnorableNamespaces="uap uap10 rescap">
+  IgnorableNamespaces="uap uap10 desktop6 rescap">
   <Identity Name="${escapeXml(identity.name)}" Publisher="${escapeXml(identity.publisher)}" Version="${version}" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>${escapeXml(displayName)}</DisplayName>
     <PublisherDisplayName>${escapeXml(identity.publisherDisplayName)}</PublisherDisplayName>
     <Logo>Assets\\StoreLogo.png</Logo>
+    <!-- Otherwise Windows keeps what the app writes in its user's AppData apart, out of sight of
+         every other program: WSL2 with the native tools, ssh with the key of a server, the
+         Plugins and the person's own programs, all of which use those files. -->
+    <desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>
   </Properties>
   <Resources>
     <Resource Language="en-us" />
@@ -93,6 +98,7 @@ export function msixManifest({ identity, version, displayName, executable, schem
   </Dependencies>
   <Capabilities>
     <rescap:Capability Name="runFullTrust" />
+    <rescap:Capability Name="unvirtualizedResources" />
   </Capabilities>
   <Applications>
     <Application Id="Liatir" Executable="${escapeXml(executable)}" uap10:RuntimeBehavior="packagedClassicApp" uap10:TrustLevel="mediumIL">

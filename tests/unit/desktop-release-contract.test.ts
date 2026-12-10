@@ -118,6 +118,9 @@ describe('Gate 7 desktop release contract', () => {
     expect(manifest).toContain('R&#38;D');
     // MakeAppx rejects a large square tile without a wide one (error 80080204).
     expect(manifest).not.toContain('Square310x310Logo');
+    // Other programs use the files the app writes in AppData, which Windows would otherwise hide.
+    expect(manifest).toContain('<desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>');
+    expect(manifest).toContain('<rescap:Capability Name="unvirtualizedResources" />');
     // Only the package the tests install can be started from a command line.
     expect(manifest).not.toContain('appExecutionAlias');
     expect(msixManifest({

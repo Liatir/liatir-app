@@ -15,10 +15,14 @@ export const tests = [{
     expect((await (await browser.$('[data-testid="app-update-startup-toggle"]')).getText()).trim()).toBe('Turn off');
     await check.click();
 
+    // The Store's package has no updater of its own: the Store updates it.
+    const explanation = process.env.LIATIR_E2E_PACKAGE_FAMILY
+      ? 'updated by the Microsoft Store'
+      : 'not configured for this build';
     const status = await browser.$('[data-testid="app-update-status"]');
     await browser.waitUntil(
-      async () => (await status.getText()).includes('not configured for this build'),
-      { timeout: 20_000, timeoutMsg: 'The development build did not explain its missing update feed' },
+      async () => (await status.getText()).includes(explanation),
+      { timeout: 20_000, timeoutMsg: `The update check did not say that this build is ${explanation}` },
     );
 
     const restartError = await browser.execute(async () => {

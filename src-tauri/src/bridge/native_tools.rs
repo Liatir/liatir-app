@@ -8,7 +8,9 @@
 //! Windows ships the Linux target and delegates the same verification and
 //! extraction to a static Scrollcase consumer inside WSL2. The payload therefore
 //! lands in a Linux filesystem with its executable layout intact; no custom
-//! archive format or shell extractor exists beside Scrollcase.
+//! archive format or shell extractor exists beside Scrollcase. WSL2 reads copies
+//! of the resources in the app's data folder: it cannot reach the folder the
+//! Microsoft Store installs apps in.
 
 use crate::bridge::runtime_boxes::{label, release_label, RUNTIME_LABEL};
 use scrollcase_consumer::{
@@ -224,8 +226,7 @@ pub(crate) fn verified_wsl_consumer(app: &AppHandle) -> Result<PathBuf, String> 
         if !path.is_file() {
             return Err("The WSL2 Scrollcase consumer is missing from this installation.".into());
         }
-        verify_wsl_consumer_path(&path)?;
-        Ok(path)
+        windows::reachable_consumer(app, &path)
     }
 }
 
@@ -656,13 +657,98 @@ mod wsl_plan {
 #[cfg(target_os = "windows")]
 mod windows {
     use super::{
-        resources, signed_archive_digest, verify_platform_resources, PREPARED_BOX, SIMPLEAF_HOME,
-        VERIFIED_ARCHIVE,
+        resources, signed_archive_digest, verify_platform_resources, verify_wsl_consumer_path,
+        Resources, EMBEDDED_WSL_CONSUMER_SHA256, PREPARED_BOX, SIMPLEAF_HOME, VERIFIED_ARCHIVE,
     };
     use crate::helpers::wsl::{
         combined_output, map_host_paths_to_wsl, run_wsl, valid_wsl_distribution,
     };
-    use tauri::AppHandle;
+    use std::path::{Path, PathBuf};
+    use std::sync::Mutex;
+    use tauri::{AppHandle, Manager};
+
+    /// Where WSL2 finds the app's own resources, under its data folder.
+    const REACHABLE_DIR: &str = "wsl-resources";
+    /// Serialises the copies, which the Native Tools and the Runtime Boxes both make.
+    static COPYING: Mutex<()> = Mutex::new(());
+
+    /// WSL2 can neither run nor read what lies in the folder the Microsoft Store installs apps in,
+    /// so it gets copies kept with the app's own files: one folder per digest, written once and
+    /// verified before every use, as the originals are.
+    fn reachable_copy(app: &AppHandle, digest: &str, source: &Path) -> Result<PathBuf, String> {
+        let _copying = COPYING.lock().map_err(|_| "Resource copy lock poisoned")?;
+        let folder = reachable_root(app)?.join(digest);
+        let name = source
+            .file_name()
+            .ok_or("A bundled resource has no file name.")?
+            .to_string_lossy()
+            .to_string();
+        let copy = folder.join(&name);
+        if !copy.is_file() {
+            let failed = |error: std::io::Error| {
+                format!("Liatir could not copy {name} where WSL2 can reach it: {error}")
+            };
+            std::fs::create_dir_all(&folder).map_err(failed)?;
+            // Renamed once whole, so an interrupted copy is never taken for a finished one.
+            let partial = folder.join(format!("{name}.partial"));
+            std::fs::copy(source, &partial).map_err(failed)?;
+            std::fs::rename(&partial, &copy).map_err(failed)?;
+        }
+        Ok(copy)
+    }
+
+    fn reachable_root(app: &AppHandle) -> Result<PathBuf, String> {
+        Ok(app
+            .path()
+            .app_data_dir()
+            .map_err(|error| error.to_string())?
+            .join(REACHABLE_DIR))
+    }
+
+    /// The consumer as WSL2 runs it. A copy that no longer matches this build is removed, so the
+    /// next use copies it again.
+    pub(super) fn reachable_consumer(app: &AppHandle, source: &Path) -> Result<PathBuf, String> {
+        let copy = reachable_copy(app, EMBEDDED_WSL_CONSUMER_SHA256, source)?;
+        if let Err(error) = verify_wsl_consumer_path(&copy) {
+            let _ = std::fs::remove_file(&copy);
+            return Err(error);
+        }
+        Ok(copy)
+    }
+
+    /// The box's resources as WSL2 reads them, verified as the originals are.
+    fn reachable_resources(
+        app: &AppHandle,
+        resources: &Resources,
+        digest: &str,
+    ) -> Result<Resources, String> {
+        let copies = Resources {
+            archive: reachable_copy(app, digest, &resources.archive)?,
+            release: reachable_copy(app, digest, &resources.release)?,
+            trusted_key: reachable_copy(app, digest, &resources.trusted_key)?,
+            wsl_consumer: reachable_consumer(app, &resources.wsl_consumer)?,
+        };
+        if let Err(error) = verify_platform_resources(&copies) {
+            let _ = std::fs::remove_dir_all(reachable_root(app)?.join(digest));
+            return Err(error);
+        }
+        Ok(copies)
+    }
+
+    /// Copies of earlier versions go once this one's box is prepared.
+    fn prune_reachable_copies(app: &AppHandle, digest: &str) {
+        let Ok(entries) = reachable_root(app)
+            .and_then(|root| std::fs::read_dir(root).map_err(|error| error.to_string()))
+        else {
+            return;
+        };
+        for entry in entries.flatten() {
+            let name = entry.file_name();
+            if name != digest && name != EMBEDDED_WSL_CONSUMER_SHA256 {
+                let _ = std::fs::remove_dir_all(entry.path());
+            }
+        }
+    }
 
     pub(super) fn distribution() -> Result<String, String> {
         if let Ok(pinned) = std::env::var("LIATIR_WSL_DISTRIBUTION") {
@@ -706,8 +792,8 @@ mod windows {
         }
         let resources = resources(app)
             .ok_or("The bundled Native Tools Scrollcase box is missing from this installation.")?;
-        verify_platform_resources(&resources)?;
         let digest = signed_archive_digest(&resources)?;
+        let resources = reachable_resources(app, &resources, &digest)?;
         let mapped = map_host_paths_to_wsl(
             distribution,
             &[
@@ -737,6 +823,7 @@ mod windows {
         if !prefix.starts_with('/') {
             return Err("WSL2 did not report where the Native Tools box was prepared.".into());
         }
+        prune_reachable_copies(app, &digest);
         *VERIFIED_ARCHIVE
             .lock()
             .map_err(|_| "Native Tools archive verification lock poisoned")? = Some(digest);
