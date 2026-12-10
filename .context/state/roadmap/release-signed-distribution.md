@@ -1,7 +1,7 @@
 # Release gate — signed public distribution
 
-Status: **Open — 1.1.0 published for macOS/Linux on 2026-12-05, with the first Linux package
-archive; its MSIX is handed to the owner for Partner Center.** The 0.3.0 MSIX must not be
+Status: **Open — 1.2.0 published for macOS/Linux on 2026-12-10, with its Linux package
+archive; its MSIX is handed to the owner for Partner Center. 1.1.0 is in the Microsoft Store.** The 0.3.0 MSIX must not be
 submitted (its WSL2 consumer fails the status check of every installed Runtime Box, fixed in
 `3eb5963c` — see [the OpenMM record](../../history/openmm-cuda-publication.md)). Store
 submission/certification pending. The distribution channel is
@@ -67,7 +67,7 @@ to make it look like one.
 | Apple notarization credentials | The Developer ID Application identity is in the maintainer's keychain; three copies are installed, all valid to 2031, so builds name the newest by its SHA-1, `CF1EC4A38CD20857E8C2A15DA87D06307EE4DCF2`, since the common name is ambiguous. Notarization is already configured through Apple ID credentials in GitHub; a separate App Store Connect API key is not required by the existing workflow. |
 | Developer ID signatures inside the Native Tools box | **Resolved 2026-09-28:** Scrollcase 1.3.0 added `--codesign` and 1.4.0 `--codesign-entitlements`; the signed box (562 Mach-O files) passed its self-test and Apple accepted it on its own (submission `6123de1c-5b9d-484e-bdcd-1c34851fc502`, 0 issues). Original finding: the first notarization of `0.1.0` (submission `3779c3f5-7d35-40bd-b419-b6af768154db`, 2026-09-28, from `c60c7fd`) was rejected: the app itself passed, but Apple unpacks the embedded `native-tools-macos-aarch64-cpu.zip` and found 562 Mach-O files (`venv/lib`, `bin`, `libexec`, `sbin`) without a Developer ID signature, a secure timestamp or, for 104 executables, the hardened runtime. Scrollcase never runs `conda-unpack` and never rewrites a binary on extraction, so signatures applied before archiving stay valid; Scrollcase has no signing step yet. |
 | Updater key pair | Generated 2026-09-28 on the maintainer's Mac: private key `~/.tauri/liatir-updater.key`, its password in the login Keychain item `liatir-updater-key`, public key in `~/.tauri/liatir-updater.key.pub`. In GitHub since 2026-09-28 (`TAURI_SIGNING_PRIVATE_KEY`, `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`, variable `TAURI_SIGNING_PUBLIC_KEY`); backing it up outside that Mac is the maintainer's. Losing the private key means installed copies can never be updated again. |
-| The `updates.liatir.com` feed | R2 bucket `liatir-updates` with custom domain `updates.liatir.com` created 2026-09-28; `scripts/desktop-update-manifest.mjs` writes `desktop/latest.json`. The live feed and public downloads serve 1.1.0 since 2026-12-05; public and R2 feed bytes were read back and matched. Each previous feed is kept before it is replaced. Downloads use the public `Liatir/liatir-releases` repository. |
+| The `updates.liatir.com` feed | R2 bucket `liatir-updates` with custom domain `updates.liatir.com` created 2026-09-28; `scripts/desktop-update-manifest.mjs` writes `desktop/latest.json`. The live feed and public downloads serve 1.2.0 since 2026-12-10; public and R2 feed bytes were read back and matched. Each previous feed is kept before it is replaced. Downloads use the public `Liatir/liatir-releases` repository. |
 | Linux package archive (`apt`/`dnf`/`zypper install liatir`) | Implemented 2026-12-05 ([decision](../../decisions/linux-package-archive.md)): the Linux release job builds it as `liatir-<version>-linux-archive`, and `scripts/publish-linux-package-archive.mjs --publish` uploads it to `liatir-updates` after the GitHub release is public. Its signing key is in GitHub as `LINUX_ARCHIVE_SIGNING_KEY` since 2026-12-05, its only copy by the owner's choice (fingerprint `494373C1…B5288A`). First published with 1.1.0 on 2026-12-05; the install guide carries its commands. |
 | Microsoft Store identity in GitHub | Reserved 2026-09-28 (Store ID `9NDBJVZJVV1Z`, Package Family Name `Desktopr.Liatir_2a6896ac5t66t`): `MSIX_IDENTITY_NAME=Desktopr.Liatir`, `MSIX_IDENTITY_PUBLISHER=CN=B27DF8BD-5700-47C4-9719-CA85B3F0938A`, `MSIX_PUBLISHER_DISPLAY_NAME=Lorenzo Suffritti` (changed from `Desktopr` in Partner Center on 2026-09-29, before the first submission), shown to users as the publisher. Not secret; set as repository variables 2026-09-28. |
 | A clean macOS arm64 machine or user for the install proof | Access, not code. |
@@ -160,7 +160,48 @@ stays out of the release.
   (run 48623304074) caught the sidebar halfway through fading its highlight from the last page,
   so the pictures now wait for every animation to end (`f26820c8`). GitHub's Mac capacity was
   short that day: three of the Mac jobs were cancelled before a machine took them, and re-run.
-- [ ] Every suite again at the release revision.
+- [x] Every suite again at the release revision `b3efc521`, all green: UI
+  [48647039487](https://github.com/Liatir/liatir-app/actions/runs/48647039487) (`heavy`: MHCflurry
+  installed for real on Linux, Windows and the Store package; the screens compared on the Mac),
+  command line [48647045952](https://github.com/Liatir/liatir-app/actions/runs/48647045952)
+  (`models`), CI [48647051964](https://github.com/Liatir/liatir-app/actions/runs/48647051964).
+- [x] `targets=all` at `b3efc521` as
+  [run 48664773895](https://github.com/Liatir/liatir-app/actions/runs/48664773895): every job
+  green; one Mac job got no machine and was re-queued. The macOS job's own checks: Apple accepted
+  the app and the DMG, `stapler validate`, `codesign` valid, `spctl` Notarized Developer ID. The
+  Linux job's archive script finished, which it does only after `gpgv` and `rpm --checksig` pass.
+- [x] Artifacts downloaded by ID, each zip equal to GitHub's digest: macOS `16470070059`, Linux
+  `16466637215`, archive `16464809973`, Store `16466171119`. Both updater signatures verified
+  against `TAURI_SIGNING_PUBLIC_KEY` (key ID `d21d16a461aaa7d9`), one-byte corruption rejected. The
+  macOS updater archive holds the stapled ticket and version 1.2.0. The archive, checked on Windows
+  with Git's `gpgv` and `liatir.asc` alone (fingerprint `494373C1…B5288A`, identical to the live
+  key): good signatures on `InRelease`, `Release.gpg` and `repomd.xml.asc`, a changed `repomd.xml`
+  rejected; `Release` vouches for `Packages`, `Packages` for the `.deb`, `repomd.xml` for its
+  index; its `.deb` and `.rpm` equal the downloads. No WSL2 needed this time.
+- [x] Published [v1.2.0](https://github.com/Liatir/liatir-releases/releases/tag/v1.2.0), release ID
+  `477476108`, `2026-12-10T23:52:40Z`, latest, target `4aa8693d` as before. All seven draft digests
+  and the notes matched before publishing; all seven public URLs answer anonymously with the right
+  length; the anonymous API names v1.2.0 latest.
+- [x] Replaced `liatir-updates/desktop/latest.json` after those URLs answered: public response
+  (`application/json`, `no-cache`) and R2 readback byte-identical to the generated file, SHA-256
+  `61d7195aebddcc122e1279927dd5f981aa9249f749041d93dd017d2d2ea22b2d`. The 1.1.0 feed is kept in
+  the ignored `tests/.artifacts/release-1.2.0/`.
+- [x] The Linux package archive: `publish-linux-package-archive.mjs` without `--publish` listed
+  the 18 files first, then uploaded them all and read every one back identical from
+  `https://updates.liatir.com`.
+- [x] An install from the live archive: `command-line.yml` dispatched with `published` as
+  [run 48676767908](https://github.com/Liatir/liatir-app/actions/runs/48676767908). Clean Ubuntu
+  24.04, Fedora and openSUSE Tumbleweed containers installed `liatir` 1.2.0 exactly as the guide
+  says, then `liatir list --workspace Demo --install-xvfb` installed Xvfb and created the
+  workspace.
+- [x] The test tags `release-test-1.2.0` to `-4`, which pinned the test runs while `main` moved,
+  deleted locally and on GitHub.
+- **Store handoff:** artifact `liatir-1.2.0-microsoft-store` (ID `16466171119`) in run 48664773895,
+  kept until 2026-12-24, and in the ignored `tests/.artifacts/release-1.2.0/microsoft-store/` on
+  the maintainer's Windows machine. File `Liatir_1.2.0_x64.msix`, 273,133,190 bytes, SHA-256
+  `b656b75b8036691b3a3d5f68284a5f6853f9ba19492da76eebbc54d91cebf3f7`, identity `Desktopr.Liatir`,
+  publisher `CN=B27DF8BD-5700-47C4-9719-CA85B3F0938A`, version `1.2.0.0`, x64, unsigned; it
+  declares `unvirtualizedResources`, so Partner Center asks for the justification below.
 
 ## 1.1.0 release checkpoint (2026-12-05)
 

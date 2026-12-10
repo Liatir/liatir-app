@@ -1,6 +1,6 @@
 # Current project status
 
-Last updated 2026-12-09. This page says where Liatir stands and what comes next. How each piece got
+Last updated 2026-12-10. This page says where Liatir stands and what comes next. How each piece got
 here is in the [status log, July to September 2026](../history/status-log-2026-07-to-2026-09.md)
 and in the plans under `history/`; the readiness of each product area, with its evidence, is in
 [Beta 1 readiness](./roadmap/beta-readiness.md).
@@ -10,7 +10,7 @@ and in the plans under `history/`; the readiness of each product area, with its 
 **Pipelines on a server, from the app** — the owner asked for it on 2026-12-08. The app sends a
 pipeline to a Linux server over SSH, the run goes on there with the laptop off, and the Result comes
 back. Implemented: all eight cases of its test, the app on Linux, Windows and macOS against a real
-server, passed on GitHub on 2026-12-09 (run 48216017792, commit `dabc703d`). Not released. See
+server, passed on GitHub on 2026-12-09 (run 48216017792, commit `dabc703d`). Released in 1.2.0. See
 [the decision](../decisions/remote-runs.md) and
 [what comes next for the command line](./roadmap/command-line-next.md).
 
@@ -26,6 +26,14 @@ Windows: WSL2 cannot reach the Store's install folder, and Windows hid the app's
 other program. Fixed in `2879894a` and passed on the Store package (UI run 48439149246, server run
 48439151771). The owner pastes one justification in Partner Center at the next submission; see
 [the release ledger](./roadmap/release-signed-distribution.md#the-windows-decision-microsoft-store-2026-08-20).
+
+**Liatir 1.2.0** — authorized on 2026-12-10 only once every test suite had run, which they did,
+green, at the release revision `b3efc521`; **published for macOS and Linux on 2026-12-10** (GitHub
+release v1.2.0, the update feed, and the Linux package archive); the MSIX is handed to the owner
+for Partner Center. It ships pipelines run on a server, several terminal commands at once, AI
+Models one at a time, and the Store package fixed. By the owner's decision it shipped without a
+real AI Model install on a Mac, which GitHub's free Mac cannot run. Evidence: the
+[1.2.0 release checkpoint](./roadmap/release-signed-distribution.md#120-release-checkpoint-2026-12-10).
 
 **Liatir 1.1.0** — authorized and **published for macOS and Linux on 2026-12-05** (GitHub release
 v1.1.0, the update feed, and the first [Linux package archive](../decisions/linux-package-archive.md)
