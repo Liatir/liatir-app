@@ -144,6 +144,23 @@ stays out of the release.
   `gen:sdk-types`); release notes in `docs/release-notes-v1.md`, and the six "Coming in the next
   version" notes removed from the guides. `gen:sdk-types` also rebuilt
   `packages/liatir-api/src/browser-api/index.js`, which had missed the frame fix of `72c22110`.
+- [x] First full run at `c4cb12ae` (UI 48602578918, command line 48602586953, CI 48602594122):
+  green on Linux, Windows and the Store package, real MHCflurry install included (on Windows
+  through WSL2, also inside the MSIX package: the first Runtime Box installed there). It found
+  two faults on the Mac. The heavy test had passed by mistake: GitHub's free Mac has 7 GB and
+  every AI Model for a Mac asks for 8, so Install was disabled, and the test read "installed"
+  in "not installed". The screens' pictures, taken on a larger screen, could not match its
+  1024x768 one. Both fixed in `c9fee975`.
+- [x] **Owner decision (2026-12-10): 1.2.0 ships without a real AI Model install on a Mac.**
+  No free GitHub Mac can run one; a bigger Mac needs the paid Team plan. Since 1.1.0, only the
+  shared install code changed (`frontend/src/lib/ai/`, AI Models one at a time), and that part
+  is proven on Linux, Windows and the Store package; the Mac-specific path is unchanged.
+- [x] The screens' pictures taken again on GitHub's Mac (`ui.yml -f suites=visual-e2e
+  -f pictures=true`, run 48643446791), looked at one by one, and committed. The first take
+  (run 48623304074) caught the sidebar halfway through fading its highlight from the last page,
+  so the pictures now wait for every animation to end (`f26820c8`). GitHub's Mac capacity was
+  short that day: three of the Mac jobs were cancelled before a machine took them, and re-run.
+- [ ] Every suite again at the release revision.
 
 ## 1.1.0 release checkpoint (2026-12-05)
 
