@@ -1,4 +1,5 @@
-import { LIATIR_SCRIPT_STEP_PREFIX } from '@liatir/core';
+import { CELLGEMMA_MODEL_ID, CELLGEMMA_TOOL_ID, LIATIR_SCRIPT_STEP_PREFIX, cellGemmaDefinition } from '@liatir/core';
+import { runCellGemmaStep } from './ai/cellgemma';
 import { pythonScripts } from '$lib/stores/python-scripts.svelte';
 import { scriptDefinition, scriptRegistryEntry } from './script-step';
 import { liatir } from '$lib/api';
@@ -597,6 +598,7 @@ export const PIPELINE_REGISTRY: Record<string, PipelineRegistryEntry> = {
   'simpleaf-index':     { definition: simpleafIndexDefinition,     run: runSimpleafIndexStep },
   'simpleaf-quant':     { definition: simpleafQuantDefinition,     run: runSimpleafQuantStep },
   'ai-single-cell-embedding': { definition: singleCellEmbeddingDefinition, run: runSingleCellEmbeddingStep },
+  [CELLGEMMA_TOOL_ID]: { definition: cellGemmaDefinition, run: runCellGemmaStep },
   'ai-mhc-class-i-epitope-prediction': { definition: mhcFlurryEpitopeDefinition, run: runMhcFlurryEpitopeStep },
   'neoantigen-prioritization': { definition: neoantigenPrioritizationDefinition, run: runNeoantigenPrioritizationStep },
   'molecular-relaxation': { definition: molecularRelaxationDefinition, run: runMolecularRelaxationStep },
@@ -719,6 +721,9 @@ export function allStepDefinitions(): PipelineStepDefinition[] {
     ...Object.values(PIPELINE_REGISTRY)
       .map((e) => e.definition)
       .filter((definition) => {
+        if (definition.id === CELLGEMMA_TOOL_ID) {
+          return RUNTIME_BOX_AI_MODEL_REGISTRY.some((model) => model.id === CELLGEMMA_MODEL_ID);
+        }
         if (definition.id === mhcFlurryEpitopeDefinition.id) {
           return publishedAiModelSteps.has(definition.id);
         }

@@ -10,6 +10,7 @@ import { resolveStepEntry } from './pipeline-registry';
 import { apiConnections, flattenApiOutputSchema } from '$lib/stores/apiConnections.svelte';
 import type { PickerItem } from '$lib/components/ui/OptionPicker.svelte';
 import { matchesAcceptedExtension } from '$lib/utils/file-extensions';
+import { liatirOutputAvailable } from '@liatir/core';
 
 export interface NodeOutput {
   /** Key used in the `@pipe:nodeId:key` reference token. */
@@ -42,6 +43,7 @@ export function nodeOutputs(node: Node): NodeOutput[] {
       if (!def) return [];
       const out: NodeOutput[] = [];
       for (const [key, s] of Object.entries(def.outputSchema)) {
+        if (!liatirOutputAvailable(def, key, node.data?.inputs as Record<string, unknown> | undefined)) continue;
         if (s.type === 'file')        out.push({ key, label: s.label ?? key, kind: 'file', ext: s.ext?.[0] });
         else if (s.type === 'number') out.push({ key, label: s.label ?? key, kind: 'value', valueType: 'number' });
         else if (s.type === 'boolean') out.push({ key, label: s.label ?? key, kind: 'value', valueType: 'boolean' });

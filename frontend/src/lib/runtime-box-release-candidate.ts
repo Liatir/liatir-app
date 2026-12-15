@@ -1,5 +1,6 @@
 import {
 	RUNTIME_BOX_AI_MODEL_REGISTRY,
+	CELLGEMMA_RELEASE_CANDIDATE_METADATA,
 	PROTENIX_V2_RELEASE_CANDIDATE_METADATA,
 	PROTENIX_MINI_DEFAULT_RELEASE_CANDIDATE_METADATA,
 	OPENMM_RELEASE_CANDIDATE_METADATA,
@@ -28,6 +29,9 @@ export function resolveRuntimeBoxReleaseCandidate(
   // rebuild of a published box (a format migration, a new version) needs no candidate entry.
   const productModel = RUNTIME_BOX_AI_MODEL_REGISTRY.find((model) => model.id === id);
   if (productModel) return { kind: 'ai-model', metadata: productModel };
+  if (id === CELLGEMMA_RELEASE_CANDIDATE_METADATA.id) {
+    return { kind: 'ai-model', metadata: CELLGEMMA_RELEASE_CANDIDATE_METADATA };
+  }
   if (id === PVACTOOLS_RELEASE_CANDIDATE_METADATA.id) {
     return { kind: 'tool-runtime', metadata: PVACTOOLS_RELEASE_CANDIDATE_METADATA };
   }

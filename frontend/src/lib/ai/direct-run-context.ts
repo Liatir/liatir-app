@@ -18,6 +18,7 @@ import type { JsonValue, LiatirExecutionIdentity } from '@liatir/core';
 import type { NativeRunOptions } from '$lib/utils/native-tool';
 
 export type AIDirectRunMode =
+	| 'cellular-perturbation-prediction'
 	| 'single-cell-embedding'
 	| 'mhc-class-i-epitope-prediction'
 	| 'biomolecular-structure-prediction';
@@ -162,7 +163,8 @@ export function parseDirectRunContext(metadata: unknown): AIDirectRunContext | n
 	if (
 		record.mode !== 'single-cell-embedding' &&
 		record.mode !== 'mhc-class-i-epitope-prediction' &&
-		record.mode !== 'biomolecular-structure-prediction'
+		record.mode !== 'biomolecular-structure-prediction' &&
+		record.mode !== 'cellular-perturbation-prediction'
 	) return null;
 	if (typeof record.label !== 'string') return null;
 	if (typeof record.startedAt !== 'number') return null;

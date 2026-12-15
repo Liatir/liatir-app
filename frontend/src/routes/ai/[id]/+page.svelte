@@ -46,6 +46,8 @@
 	import { finalizeExecutionResult } from '$lib/execution/finalization';
 	import { artifactCompatibility } from '$lib/scientific-artifacts';
 	import MhcFlurryModelPage from '$lib/components/ai/MhcFlurryModelPage.svelte';
+	import CellGemmaModelPage from '$lib/components/ai/CellGemmaModelPage.svelte';
+	import { CELLGEMMA_MODEL_ID } from '@liatir/core';
 	import { MHCFLURRY_CLASS1_PRESENTATION_MODEL_ID } from '@liatir/core';
 
 	const modelId = $derived(page.params.id ?? '');
@@ -338,7 +340,9 @@
 	}
 </script>
 
-{#if modelId === MHCFLURRY_CLASS1_PRESENTATION_MODEL_ID}
+{#if modelId === CELLGEMMA_MODEL_ID && model}
+	<CellGemmaModelPage />
+{:else if modelId === MHCFLURRY_CLASS1_PRESENTATION_MODEL_ID}
 	<MhcFlurryModelPage {modelId} />
 {:else}
 <div class="flex h-full overflow-hidden">

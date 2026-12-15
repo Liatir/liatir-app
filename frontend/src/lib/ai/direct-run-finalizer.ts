@@ -17,7 +17,8 @@
  * A failure is recorded too, never dropped: a run that errored still becomes a Result, carrying its
  * log and message, because "it disappeared" is the least debuggable outcome for a user.
  */
-import type { LiatirAIModelRecord } from '@liatir/core';
+import { CELLGEMMA_TOOL_ID, type LiatirAIModelRecord } from '@liatir/core';
+import { finalizeCellGemmaResult } from '$lib/tools/ai/cellgemma';
 import type { AIPythonRunResult } from '$lib/ai/runtime';
 import { runtimeBoxActivationFromMetadata } from '$lib/ai/runtime-box-provenance';
 import { parseDirectRunContext } from '$lib/ai/direct-run-context';
@@ -116,6 +117,9 @@ async function finalizeToolResult(
 	onLog: (line: string) => void,
 	outputDir: string
 ): Promise<FinalizedAIToolResult> {
+	if (toolId === CELLGEMMA_TOOL_ID) {
+		return await finalizeCellGemmaResult(model, params, result, outputDir);
+	}
 	if (toolId === singleCellEmbeddingDefinition.id) {
 		return await finalizeSingleCellEmbeddingResult(model, params, result, onLog);
 	}

@@ -1,0 +1,5 @@
+# CellGemma E4B candidate asset review
+
+The official Google release identifies the model as Apache-2.0. This development box uses the exact release at revision `6212145e0131d3744171739ea5232afc6aaa7c76`, including the two matching expression decoders. The runner adapts the published example and preserves attribution in its source. [Pinned release](https://huggingface.co/google/cellgemma-e4b/tree/6212145e0131d3744171739ea5232afc6aaa7c76) · [License](https://gemma.ai/resources/apache-2/)
+
+Redistribution review is open. Verify the controls and averaged shifts against the original providers' terms and document the attribution chain for the released knowledge-graph descriptions. STRING releases its own data under CC BY 4.0 with source attribution and distinguishes upstream material. Audit the resolved Pixi dependencies, including NVIDIA libraries and PyPI wheels, before production signing. This record supplies attribution for candidate development and carries no distribution approval. [STRING data rights](https://string-db.org/cgi/access?footer_active_subpage=licensing)

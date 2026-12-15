@@ -1,9 +1,15 @@
 # Current project status
 
-Last updated 2026-12-10. This page says where Liatir stands and what comes next. How each piece got
+Last updated 2026-12-11. This page says where Liatir stands and what comes next. How each piece got
 here is in the [status log, July to September 2026](../history/status-log-2026-07-to-2026-09.md)
 and in the plans under `history/`; the readiness of each product area, with its evidence, is in
 [Beta 1 readiness](./roadmap/beta-readiness.md).
+
+## Research and architecture
+
+**CellGemma E4B, 2026-12-11.** The local candidate supports ranked and quantitative modes for Tahoe A549 and K562. A gene list that reaches the 8,192-token limit is now used as Google's reference uses it ([decision](../decisions/cellgemma-token-limit-follows-reference.md)). With that, all twelve registered G1 cases matched Google's reference on native Linux (an A40 on Runpod, seven cases at the limit). The first comparison with experimental measurements, K562 against the published Replogle 2022 screen, is registered and prepared but not yet run ([study](./roadmap/cellgemma/G3_K562_STUDY.md)). Windows/WSL2 inference and the Tahoe comparison remain open. The candidate is unqualified for release. See the [implementation](./roadmap/cellgemma/IMPLEMENTATION.md), [measured results](./roadmap/cellgemma/VALIDATION_RESULTS.md) and [release checklist](./roadmap/cellgemma/RELEASE_CHECKLIST.md).
+
+**Model priorities, 2026-12-09.** The owner prioritized CellGemma validation on Runpod. [MedGemma research](./roadmap/medgemma.md) is deferred until after CellGemma.
 
 ## Active implementation
 

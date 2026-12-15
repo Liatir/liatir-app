@@ -9,6 +9,7 @@
 export * from "./api-connector.js";
 export * from "./snpeff-suite.js";
 export * from "./oncology.js";
+export * from "./cellgemma.js";
 
 export type JsonPrimitive = string | number | boolean | null;
 export type JsonValue =
@@ -73,6 +74,8 @@ export interface LiatirInputFieldSchema<
 }
 
 export interface LiatirOutputFieldSchema extends LiatirFieldSchema {
+  /** An optional output that only exists for a specific literal input value. */
+  availableWhen?: { input: string; equals: string };
   type: LiatirOutputFieldType;
   /** Expected extensions for file outputs. Kept for pipeline-port readability. */
   ext?: string[];
@@ -90,6 +93,16 @@ export interface LiatirStepDefinition {
   category: string;
   inputSchema: Record<string, LiatirInputFieldSchema>;
   outputSchema: Record<string, LiatirOutputFieldSchema>;
+}
+
+export function liatirOutputAvailable(
+  definition: LiatirStepDefinition,
+  key: string,
+  inputs: Record<string, unknown> = {},
+): boolean {
+  const rule = definition.outputSchema[key]?.availableWhen;
+  if (!rule) return true;
+  return (inputs[rule.input] ?? definition.inputSchema[rule.input]?.default) === rule.equals;
 }
 
 export type LiatirPluginRuntime = "node" | "wasm" | "python" | "r" | "native";
@@ -453,6 +466,7 @@ export type LiatirAIModelStatus =
   | "missing"
   | "error";
 export type LiatirAICapability =
+  | "cellular-perturbation-prediction"
   | "text-generation"
   | "summarization"
   | "classification"

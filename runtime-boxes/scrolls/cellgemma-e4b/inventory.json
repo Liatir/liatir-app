@@ -1,0 +1,103 @@
+{
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "assets": {
+    "model-00001-of-00003.safetensors": {
+      "sizeBytes": 4953075430,
+      "sha256": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9"
+    },
+    "model-00002-of-00003.safetensors": {
+      "sizeBytes": 6069289112,
+      "sha256": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088"
+    },
+    "model-00003-of-00003.safetensors": {
+      "sizeBytes": 4438775486,
+      "sha256": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37"
+    },
+    "model.safetensors.index.json": {
+      "sizeBytes": 55978,
+      "sha256": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769"
+    },
+    "config.json": {
+      "sizeBytes": 2754,
+      "sha256": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d"
+    },
+    "generation_config.json": {
+      "sizeBytes": 182,
+      "sha256": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072"
+    },
+    "tokenizer.json": {
+      "sizeBytes": 40629537,
+      "sha256": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe"
+    },
+    "tokenizer_config.json": {
+      "sizeBytes": 822,
+      "sha256": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42"
+    },
+    "controls_sample.json": {
+      "sizeBytes": 65185883,
+      "sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935"
+    },
+    "kg_sentences.json": {
+      "sizeBytes": 30786275,
+      "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3"
+    },
+    "decoders/tahoe/config.json": {
+      "sizeBytes": 68,
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+    },
+    "decoders/k562/config.json": {
+      "sizeBytes": 68,
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+    },
+    "decoders/tahoe/mean_delta_global.json": {
+      "sizeBytes": 680602,
+      "sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407"
+    },
+    "decoders/tahoe/model.safetensors": {
+      "sizeBytes": 12100,
+      "sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0"
+    },
+    "decoders/k562/mean_delta_global.json": {
+      "sizeBytes": 590062,
+      "sha256": "4ad1790a79ce45ee77a1b6b6d022492433d4837a11a8b2e758e969acbfb3d69c"
+    },
+    "decoders/k562/model.safetensors": {
+      "sizeBytes": 12100,
+      "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67"
+    }
+  },
+  "profiles": {
+    "tahoe-a549@1": {
+      "dataset": "tahoe",
+      "cellContext": "A549",
+      "targetDepth": 1543,
+      "conditionKind": "drug",
+      "geneOrderSha256": "aa9c8489eaeee309d01937905182dd6a9342e3a54317015a9f74cba33925014e",
+      "exampleCondition": {
+        "id": "google-card-tahoe-panobinostat",
+        "kind": "drug",
+        "name": "Panobinostat",
+        "smiles": "Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1",
+        "dose": 0.5,
+        "unit": "uM"
+      },
+      "sourceAccession": "tahoebio/Tahoe-100M",
+      "sourceRevision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8"
+    },
+    "replogle-k562@1": {
+      "dataset": "k562",
+      "cellContext": "K562",
+      "targetDepth": 12142,
+      "conditionKind": "knockdown",
+      "geneOrderSha256": "06befa9caeaaf2c0cd0da9ae41b47a2398ab14b01a6c13545e7144eefea61ebe",
+      "exampleCondition": {
+        "id": "google-card-k562-myc",
+        "kind": "knockdown",
+        "gene": "MYC"
+      },
+      "sourceAccession": "10.25452/figshare.plus.20029387.v1",
+      "sourceRevision": "1"
+    }
+  },
+  "modelCardSha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663"
+}

@@ -36,6 +36,7 @@ import {
   createLiatirNestedExternalWorkflowRunIdentity,
   createLiatirRootExecutionIdentity,
   isLiatirExecutionTerminalStatus,
+  liatirOutputAvailable,
   type JsonValue,
   type LiatirExecutionIdentity,
   type LiatirExecutionInitiator,
@@ -360,6 +361,25 @@ function outputsToValues(
 // output. References resolve against the already-computed node states: value
 // outputs (variable / math / tool metrics / API fields) come from outputValues;
 // file outputs are matched by their label.
+function assertAvailableOutput(source: Node | undefined, key: string): void {
+  const definition = resolveStepEntry(String(source?.data?.stepId ?? ''))?.definition;
+  if (definition && !liatirOutputAvailable(definition, key, source?.data?.inputs as Record<string, unknown> | undefined)) {
+    throw new Error(`${definition.outputSchema[key]?.label ?? key} is unavailable with the selected inputs in ${definition.label}.`);
+  }
+}
+
+function assertAvailableGraphOutputs(nodes: Node[]): void {
+  const sources = new Map(nodes.map(node => [node.id, node]));
+  for (const node of nodes) {
+    const data = node.data;
+    for (const value of [...Object.values(data?.inputs ?? {}), data?.value, data?.left, data?.right]) {
+      if (typeof value !== 'string' || !value.startsWith('@pipe:')) continue;
+      const [, source, key] = value.split(':');
+      assertAvailableOutput(sources.get(source), key);
+    }
+  }
+}
+
 function resolveRef(
   ref: unknown,
   nodes: Node[],
@@ -367,6 +387,7 @@ function resolveRef(
 ): string {
   if (typeof ref !== 'string' || !ref.startsWith('@pipe:')) return typeof ref === 'string' ? ref : '';
   const [, srcNodeId, outKey] = ref.split(':');
+  assertAvailableOutput(nodes.find(n => n.id === srcNodeId), outKey);
   const srcState = nodeStates.get(srcNodeId);
   if (!srcState) return '';
 
@@ -733,6 +754,7 @@ function createPipelineStore(owner: string | null) {
     mcpInputs?: ResolvedMcpPipelineInputs,
   ): Promise<RunOutputFile[]> {
     const { nodes: graphNodes, edges: graphEdges } = executableGraph(nodes, edges);
+    assertAvailableGraphOutputs(graphNodes);
     const localStates = new Map<string, NodeRunState>();
     for (const n of graphNodes) localStates.set(n.id, initNodeState());
 
@@ -1341,6 +1363,7 @@ function createPipelineStore(owner: string | null) {
       const existingRuntime = runtimeFor(runKey, runPipelineId, runPipelineName);
       const { nodes: graphNodes, edges: graphEdges } = executableGraph(nodes, edges);
       if (existingRuntime.running || graphNodes.length === 0) return null;
+      assertAvailableGraphOutputs(graphNodes);
       const api = liatir();
       const workspaceId = owner;
       if (!api || !workspaceId) return null;

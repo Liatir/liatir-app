@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "scope": "First prespecified BF16 parity case and official asset integrity on native Linux",
+  "verdict": "blocked-incomplete-generation",
+  "revision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "harness": {
+    "bundleSha256": "b8860a2f1cc64c898c02898b6faddae5e25e553878bb60c72e36cef005d82b0c",
+    "sourceSha256": {
+      "scripts/ai-validation/cellgemma-reference.py": "be3c534033d820d2aa74143bf407f7b36ad8d6197e6c2d07c0d68baa77494ea3",
+      "scripts/ai-validation/cellgemma-first-case.py": "ccf9194d1390a0125c1c3d394b28bfa5727c17470a03852a6bdf1f419a6aaf02",
+      "runtime-boxes/scrolls/cellgemma-e4b/runner.py": "107c9c8d083c76ca72460f045bfe1a276e5e033f5e9b0768eb6aaa8cce692ecb",
+      "runtime-boxes/scrolls/cellgemma-e4b/inventory.json": "205adedcc324e9f65bdb0e4ebb5c5819af9b258609afc27ef7b7b13b94e026d9",
+      "runtime-boxes/scrolls/cellgemma-e4b/linux-x86_64-cuda12.9/pixi.toml": "85238ff0816b6a4012e7010ebeb57787a201b55e386e041947d7f9a5619c2335",
+      "runtime-boxes/scrolls/cellgemma-e4b/linux-x86_64-cuda12.9/pixi.lock": "63b70d8d50139509152c86e3a1de6e214bdcf896845de15a126ec3303cff6ec1"
+    },
+    "verifiedOfficialAssets": 16,
+    "officialModelCardSha256": "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663",
+    "stagingSeconds": 60.37,
+    "fullAttemptSeconds": 549.356,
+    "fullAttemptExitCode": 1,
+    "successfulCompleteCases": 0,
+    "prespecifiedCases": 12
+  },
+  "host": {
+    "provider": "Runpod Secure Cloud",
+    "dataCenter": "EUR-IS-2",
+    "podId": "qp20nyfmml7doc",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "kernel": "6.8.0-149-generic",
+    "architecture": "x86_64",
+    "device": "NVIDIA GeForce RTX 4090",
+    "driver": "595.112.07",
+    "totalGpuMiB": 24564,
+    "availableGpuMiBAtPreflight": 24082,
+    "pixi": "0.77.0",
+    "torch": "2.8.0",
+    "cuda": "12.9",
+    "transformers": "5.20.0",
+    "backbonePrecision": "bfloat16",
+    "sampledWholeGpuPeakMiB": {
+      "initialRun": 16441,
+      "pairedRepeat": 16443
+    }
+  },
+  "firstCase": {
+    "profile": "tahoe-a549@1",
+    "control": "95_006_105-lib_1873",
+    "condition": "google-card-tahoe-panobinostat",
+    "requestedSeed": 0,
+    "seed": 3489679319,
+    "candidateExitCode": 1,
+    "candidateSeconds": 548.1590558681637,
+    "candidatePeakRssKiB": 16209800,
+    "candidateTokens": 8192,
+    "officialTokens": 8192,
+    "candidateTermination": "length",
+    "officialTermination": "length",
+    "inputTokensIdentical": true,
+    "generatedTokensIdentical": true,
+    "firstDifferingTokenIndex": null,
+    "decodedTextIdentical": true,
+    "terminalToken": 278645,
+    "stopTokenIds": [
+      1,
+      106
+    ],
+    "official": {
+      "generationSeconds": 525.2192051890306,
+      "loadSeconds": 12.366590108955279,
+      "peakRssKiB": 16239840,
+      "peakAllocatedGpuBytes": 16163714048,
+      "peakReservedGpuBytes": 16334716928
+    }
+  },
+  "cost": {
+    "rateUsdPerHour": 0.89,
+    "temporaryDiskGb": 60,
+    "temporaryDiskUsdPerGbMonth": 0.1,
+    "startedAtUtc": "2026-12-11T01:53:51.703Z",
+    "stoppedVerifiedAtUtc": "2026-12-11T02:28:58Z",
+    "status": "EXITED",
+    "elapsedSecondsUpperBound": 2107,
+    "estimatedUsd": 0.53,
+    "billingRecordsAvailableAtClose": false
+  },
+  "localArtifacts": {
+    "directory": "tests/.artifacts/cellgemma-runpod/linux-2026-12-11/evidence",
+    "sha256": {
+      "environment.txt": "db16c431816cd80e4ba5330d1f666f4b09f95d247a5a244337ba664f3f8d7038",
+      "first-case-candidate.json": "45d2de2dd1614945fa0c1c0434466290ed9fd48272fb4a0d1318b8d61018347f",
+      "first-case-candidate.log": "48a5668da1aad6af30f945bdec7f7a81974136be1270ad0d72199dde4e201be7",
+      "first-case-comparison.json": "9d51d232528a5d21a6ffe2b08acaa311820b1ac4afc7e772a7e69c3cbf79255b",
+      "first-case-gpu-samples.csv": "09bf499640d95cd8aa22ea71d429a8e2ea1f1b1fc078598056885438342fb952",
+      "first-case-official.json": "47e9b822044a29041b2bf263f6e964e54b735c93163edafa654aa315c66c2af2",
+      "first-case-official.log": "9478691e16751682574e13eca1317a068880a60ff46c7ad4b6c6413f40758fe8",
+      "full.log": "90764c32208f8e8c49a1d6fa9d05be10146925b72eb0206ddfd5afaacb6f5868",
+      "gpu-samples.csv": "cc8006dc52c6659d4b73a94fa74ba1c8e93691f54caa7e0d93852a1d33d133ff",
+      "host.txt": "e431f0ef8a70f729aee7839519eaac541a7725aa710d29bc7e71f2de02f0dff0",
+      "stage-full.json": "2096247c1e3a6fbdc0258105a02f60131ba3b764db1dd4dd224184f5bdbf47e0",
+      "stage.log": "9a835b2ffd2436e7d002e24236b9e64bb02b1f8a97398137ef735552547f4abd"
+    }
+  }
+}

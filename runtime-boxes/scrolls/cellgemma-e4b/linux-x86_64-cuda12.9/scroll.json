@@ -1,0 +1,196 @@
+{
+  "$schema": "https://scrollcase.dev/schema/v3/scroll.schema.json",
+  "schemaVersion": 3,
+  "scrollId": "cellgemma-e4b-linux-x86_64-cuda12.9",
+  "scrollVersion": "1.0.0",
+  "boxId": "cellgemma-e4b",
+  "labels": {
+    "model": "google-cellgemma-e4b",
+    "runtime": "cellgemma-e4b-cuda"
+  },
+  "version": "1.0.0-beta.1",
+  "sourceRevision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "target": {
+    "platform": "linux",
+    "arch": "x86_64",
+    "accelerator": "cuda",
+    "cudaVersion": "12.9"
+  },
+  "compatibility": {
+    "minLiatirVersion": "1.0.0",
+    "minNvidiaDriverVersion": "575.51.03",
+    "hostEnvironments": [
+      "native",
+      "windows-wsl2"
+    ]
+  },
+  "runtime": {
+    "id": "python",
+    "version": "3.11.18",
+    "entryPoint": "venv/bin/python"
+  },
+  "pixiVersion": "0.77.0",
+  "cacheSubdir": "model-cache/cellgemma-e4b",
+  "publishBaseUrl": "https://assets.models.liatir.com/ai-runtime-boxes",
+  "assets": [
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model-00001-of-00003.safetensors",
+      "relativePath": "model-cache/cellgemma-e4b/model-00001-of-00003.safetensors",
+      "sizeBytes": 4953075430,
+      "sha256": "d32c67754e1bf17fe98d5905fe069f31e4d713dd22851bb8e45ee54ff8bbe5b9"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model-00002-of-00003.safetensors",
+      "relativePath": "model-cache/cellgemma-e4b/model-00002-of-00003.safetensors",
+      "sizeBytes": 6069289112,
+      "sha256": "1169c1e380b2058920ef491f7d2ce07349d29ff0d7e8b7d628b65a287eeed088"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model-00003-of-00003.safetensors",
+      "relativePath": "model-cache/cellgemma-e4b/model-00003-of-00003.safetensors",
+      "sizeBytes": 4438775486,
+      "sha256": "8ca25d2f8050af10a6837ff7b281f2e7a890b800f39284ec2c50687eeb5bae37"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/model.safetensors.index.json",
+      "relativePath": "model-cache/cellgemma-e4b/model.safetensors.index.json",
+      "sizeBytes": 55978,
+      "sha256": "7b527e79e83963cb0665780e0a3ca4f4965004193285ca470f2a82bd75d98769"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/config.json",
+      "relativePath": "model-cache/cellgemma-e4b/config.json",
+      "sizeBytes": 2754,
+      "sha256": "5a5168fb3b261feb3af004084ee1f9335a113bbb3eaa065ba6abc6fdb73f595d"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/generation_config.json",
+      "relativePath": "model-cache/cellgemma-e4b/generation_config.json",
+      "sizeBytes": 182,
+      "sha256": "d3624decedd1d0d6eb94a14435aec476554266ab65672a5b9eff1c03920ec072"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/tokenizer.json",
+      "relativePath": "model-cache/cellgemma-e4b/tokenizer.json",
+      "sizeBytes": 40629537,
+      "sha256": "5a30584f1062c75d8817ebf2abc46f94293ecd38d0ad2de2b6a8fc9df8879bfe"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/tokenizer_config.json",
+      "relativePath": "model-cache/cellgemma-e4b/tokenizer_config.json",
+      "sizeBytes": 822,
+      "sha256": "089594a3924fcfd4cb1c596a7906fbf476193519e5198f780912eed02b177e42"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/controls_sample.json",
+      "relativePath": "model-cache/cellgemma-e4b/controls_sample.json",
+      "sizeBytes": 65185883,
+      "sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/kg_sentences.json",
+      "relativePath": "model-cache/cellgemma-e4b/kg_sentences.json",
+      "sizeBytes": 30786275,
+      "sha256": "789851c4a58e60f2affce93b10bcafddb6b30000aeba1f62714a02afd1e697d3"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/tahoe/config.json",
+      "relativePath": "model-cache/cellgemma-e4b/decoders/tahoe/config.json",
+      "sizeBytes": 68,
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/k562/config.json",
+      "relativePath": "model-cache/cellgemma-e4b/decoders/k562/config.json",
+      "sizeBytes": 68,
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/tahoe/mean_delta_global.json",
+      "relativePath": "model-cache/cellgemma-e4b/decoders/tahoe/mean_delta_global.json",
+      "sizeBytes": 680602,
+      "sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/tahoe/model.safetensors",
+      "relativePath": "model-cache/cellgemma-e4b/decoders/tahoe/model.safetensors",
+      "sizeBytes": 12100,
+      "sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/k562/mean_delta_global.json",
+      "relativePath": "model-cache/cellgemma-e4b/decoders/k562/mean_delta_global.json",
+      "sizeBytes": 590062,
+      "sha256": "4ad1790a79ce45ee77a1b6b6d022492433d4837a11a8b2e758e969acbfb3d69c"
+    },
+    {
+      "url": "https://huggingface.co/google/cellgemma-e4b/resolve/6212145e0131d3744171739ea5232afc6aaa7c76/decoders/k562/model.safetensors",
+      "relativePath": "model-cache/cellgemma-e4b/decoders/k562/model.safetensors",
+      "sizeBytes": 12100,
+      "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67"
+    }
+  ],
+  "localFiles": [
+    {
+      "sourcePath": "runtime-boxes/scrolls/cellgemma-e4b/runner.py",
+      "relativePath": "runners/cellgemma/runner.py",
+      "sha256": "91922da2aaf6e97639b44049fc4b9c53429357fe7c66a6c70ad1db8efb88dd42"
+    },
+    {
+      "sourcePath": "runtime-boxes/scrolls/cellgemma-e4b/inventory.json",
+      "relativePath": "runners/cellgemma/inventory.json",
+      "sha256": "205adedcc324e9f65bdb0e4ebb5c5819af9b258609afc27ef7b7b13b94e026d9"
+    },
+    {
+      "sourcePath": "runtime-boxes/legal/licenses/Apache-2.0.txt",
+      "relativePath": "licenses/Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "sourcePath": "runtime-boxes/legal/cellgemma-e4b.md",
+      "relativePath": "THIRD_PARTY_NOTICES/cellgemma-e4b.md",
+      "sha256": "23a102b54b84c624ab4e4bb4b551683c0fdc298007658673c4a758a151a17da9"
+    }
+  ],
+  "selfTest": {
+    "imports": [
+      "torch",
+      "transformers",
+      "accelerate",
+      "safetensors",
+      "anndata",
+      "numpy"
+    ],
+    "files": [
+      "model-cache/cellgemma-e4b/model-00001-of-00003.safetensors",
+      "model-cache/cellgemma-e4b/model-00002-of-00003.safetensors",
+      "model-cache/cellgemma-e4b/model-00003-of-00003.safetensors",
+      "model-cache/cellgemma-e4b/model.safetensors.index.json",
+      "model-cache/cellgemma-e4b/config.json",
+      "model-cache/cellgemma-e4b/generation_config.json",
+      "model-cache/cellgemma-e4b/tokenizer.json",
+      "model-cache/cellgemma-e4b/tokenizer_config.json",
+      "model-cache/cellgemma-e4b/controls_sample.json",
+      "model-cache/cellgemma-e4b/kg_sentences.json",
+      "model-cache/cellgemma-e4b/decoders/tahoe/config.json",
+      "model-cache/cellgemma-e4b/decoders/k562/config.json",
+      "model-cache/cellgemma-e4b/decoders/tahoe/mean_delta_global.json",
+      "model-cache/cellgemma-e4b/decoders/tahoe/model.safetensors",
+      "model-cache/cellgemma-e4b/decoders/k562/mean_delta_global.json",
+      "model-cache/cellgemma-e4b/decoders/k562/model.safetensors",
+      "runners/cellgemma/runner.py",
+      "runners/cellgemma/inventory.json",
+      "licenses/Apache-2.0.txt",
+      "THIRD_PARTY_NOTICES/cellgemma-e4b.md"
+    ],
+    "code": "import torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer, Gemma4ForCausalLM\nfrom pathlib import Path\nassert torch.version.cuda.startswith('12.9')\nAutoTokenizer.from_pretrained(Path('model-cache/cellgemma-e4b'), local_files_only=True, trust_remote_code=False)"
+  },
+  "environment": {
+    "PYTHONNOUSERSITE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1"
+  },
+  "condaDependencyLicenseAudit": "runtime-boxes/legal/audits/cellgemma-e4b-linux-x86_64-cuda12.9.json",
+  "pypiLicenseDeclaration": "runtime-boxes/legal/audits/cellgemma-e4b-linux-x86_64-cuda12.9-pypi-declaration.json"
+}

@@ -534,11 +534,11 @@
 
   async function runPipeline() {
     const server = serversStore.selected;
-    if (!server) {
-      await pipelineStore.run(nodes, edges);
-      return;
-    }
     try {
+      if (!server) {
+        await pipelineStore.run(nodes, edges);
+        return;
+      }
       await serverRuns.start(server, { id: pipelineStore.pipelineId, name: nameInput || 'Untitled Pipeline', nodes, edges });
     } catch (error) {
       toast.error(error instanceof Error ? error.message : String(error));

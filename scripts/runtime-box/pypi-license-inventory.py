@@ -87,6 +87,8 @@ BUNDLED_AGREEMENT_FOR_DECLARED = {
 # Distributions whose own metadata declares nothing usable, settled by reading the licence text they
 # carry. The file named here is the one that settled it, and it travels inside the distribution.
 FROM_BUNDLED_TEXT = {
+    "accelerate": ("Apache-2.0", "accelerate-1.12.0.dist-info/licenses/LICENSE"),
+    "shellingham": ("ISC", "shellingham-1.5.4.dist-info/LICENSE"),
     "boltz": ("MIT", "boltz-2.2.1.dist-info/licenses/LICENSE"),
     "fairscale": ("BSD-3-Clause", "fairscale-0.4.13/LICENSE"),
     # Matplotlib's own agreement, derived from the PSF licence but not it; the classifier says

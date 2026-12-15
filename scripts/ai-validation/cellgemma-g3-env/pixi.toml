@@ -1,0 +1,16 @@
+[workspace]
+name = "cellgemma-g3-cpu"
+description = "Prepares and scores the CellGemma G3 study. The prediction step uses the product's own locked environment."
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.11.*"
+numpy = "2.2.6.*"
+anndata = "0.12.19.*"
+scipy = "1.17.1.*"
+pandas = "2.3.3.*"
+h5py = "3.16.0.*"
+huggingface_hub = ">=0.24"
+pyarrow = ">=26.0.1,<27"
+scikit-learn = ">=1.9.1,<2"

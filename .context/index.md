@@ -27,6 +27,10 @@ Markdown and stays complete and meaningful without the tool.
 
 ## When relevant
 
+- [CellGemma integration plan](./state/roadmap/cellgemma/PLAN.md) — research, architecture, validation and implementation handoff for local cellular perturbation prediction.
+
+- [MedGemma research roadmap](./state/roadmap/medgemma.md) — deferred evaluation of local data extraction from example lab reports.
+
 - [Liatir 1.0.0 implementation](./state/roadmap/liatir-1.0.md) — active workbench changes and verification evidence.
 
 - [Command line and servers: what comes next](./state/roadmap/command-line-next.md) — the owner's order: JSON output, several runs at once, remote runs from the app; the engine out of the window after.

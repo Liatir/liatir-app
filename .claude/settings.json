@@ -1,8 +1,17 @@
 {
   "permissions": {
     "allow": [
-      "Read",
-      "Read(///wsl.localhost/**)"
+      "mcp__plugin_runpod_runpod__get-gpu-type",
+      "mcp__plugin_runpod_runpod__describe-tool",
+      "mcp__plugin_runpod_runpod__create-pod",
+      "mcp__plugin_runpod_runpod__list-gpu-types",
+      "mcp__plugin_runpod_runpod__exec-pod",
+      "mcp__plugin_runpod_runpod__pod-action",
+      "mcp__plugin_runpod_runpod__get-pod",
+      "mcp__plugin_runpod_runpod__list-pods"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\loren\\.claude\\projects\\c--Users-loren-Documents-GitHub-liatir-stack\\ca649306-5261-4b0a-854b-fa0559fd1d2d\\tool-results"
     ]
   }
 }

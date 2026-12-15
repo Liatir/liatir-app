@@ -1,4 +1,5 @@
 import type { LiatirAIModelMetadata, LiatirAIModelRuntimePackage } from './index.js';
+import { CELLGEMMA_MODEL_ID, CELLGEMMA_REVISION } from './cellgemma.js';
 import type { LiatirRuntimeBoxTargetCandidate } from './runtime-box.js';
 import { MHCFLURRY_CLASS1_PRESENTATION_MODEL_ID } from './oncology.js';
 import {
@@ -133,6 +134,41 @@ const LINUX_CUDA_12_9_TARGET: LiatirRuntimeBoxTargetCandidate = {
 	target: { platform: 'linux', arch: 'x86_64', accelerator: 'cuda', cudaVersion: '12.9' },
 	hostEnvironments: ['native', 'windows-wsl2'],
 	minNvidiaDriverVersion: '525.60.13',
+};
+
+export const CELLGEMMA_RELEASE_CANDIDATE_METADATA: LiatirAIModelMetadata = {
+	id: CELLGEMMA_MODEL_ID,
+	name: 'CellGemma E4B',
+	description: 'Predict transcriptomic responses in published human cell studies using a matched reference.',
+	category: 'Single-cell Research',
+	version: '1.0.0-beta.1',
+	runtime: { kind: 'python-venv', name: 'CellGemma Runtime', version: 'Python 3.11' },
+	source: 'runtime-box',
+	localOnly: true,
+	capabilities: ['cellular-perturbation-prediction'],
+	modalities: ['single-cell', 'rna'],
+	contextWindow: 16384,
+	license: { name: 'Apache License 2.0', spdxId: 'Apache-2.0', url: 'https://gemma.ai/resources/apache-2/' },
+	hardware: { cpu: false, gpu: true, notes: 'Requires an NVIDIA GPU with native BF16 support and enough free memory for the official weights and generation.' },
+	install: {
+		method: 'runtime-box',
+		runtimeId: 'cellgemma-e4b-cuda',
+		modelCacheSubdir: 'model-cache/cellgemma-e4b',
+		revision: CELLGEMMA_REVISION,
+		runtimePackages: ['torch', 'transformers', 'anndata', 'safetensors'].map((name) => ({ package: name, importName: name })),
+		runtimeBox: {
+			boxId: 'cellgemma-e4b',
+			channel: 'beta',
+			registryBaseUrl: 'https://models.liatir.com/v1',
+			publishedTargets: [{ ...LINUX_CUDA_12_9_TARGET, minNvidiaDriverVersion: '575.51.03' }],
+		},
+		hostRequirements: { os: ['linux', 'windows'], arch: ['x86_64'] },
+	},
+	documentation: {
+		liatirPath: '/ai/models/google-cellgemma-e4b',
+		officialUrl: 'https://huggingface.co/google/cellgemma-e4b',
+		paperUrl: 'https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf',
+	},
 };
 
 /** Boltz-2 as published on `beta`: the release-built test app and the product share this metadata. */

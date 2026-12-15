@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "kind": "liatir.runtime-box.pypi-dependency-license-inventory",
+  "targetId": "linux-x86_64-cuda12.9",
+  "dependencyLockSha256": "63b70d8d50139509152c86e3a1de6e214bdcf896845de15a126ec3303cff6ec1",
+  "reviewedAt": "2026-12-02",
+  "packages": [
+    {
+      "name": "accelerate",
+      "version": "1.12.0",
+      "source": "pypi",
+      "sha256": "3e2091cd341423207e2f084a6654b1efcd250dc326f2a37d6dde446e07cabb11",
+      "distribution": "accelerate-1.12.0-py3-none-any.whl",
+      "declaredLicense": "Apache-2.0",
+      "determinedFrom": "bundled-license-file",
+      "licenseFile": "accelerate-1.12.0.dist-info/licenses/LICENSE",
+      "declaredText": "Apache"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "source": "pypi",
+      "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+      "distribution": "annotated_doc-0.0.7-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "source": "pypi",
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "distribution": "annotated_types-0.8.0-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "source": "pypi",
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "distribution": "anyio-4.16.0-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "source": "pypi",
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+      "distribution": "click-8.5.1-py3-none-any.whl",
+      "declaredLicense": "BSD-3-Clause",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "source": "pypi",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "distribution": "h11-0.16.0-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-field"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "source": "pypi",
+      "sha256": "29dab7c904cd1914a0439c6e1306c12c7497c8bd32290fbe563ebf51ca4b6d6d",
+      "distribution": "hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "declaredLicense": "Apache-2.0",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.17.0",
+      "source": "pypi",
+      "sha256": "72e3674317e5d6bdfc4ca5ea52e4b05302b0b185f95eecfb7dd9399230c51a6f",
+      "distribution": "httpcore2-2.17.0-py3-none-any.whl",
+      "declaredLicense": "BSD-3-Clause",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.17.0",
+      "source": "pypi",
+      "sha256": "4345a932391496a082b65929f72260dbc9ce5cd2d21bcb28d00f0569935a6eb1",
+      "distribution": "httpx2-2.17.0-py3-none-any.whl",
+      "declaredLicense": "BSD-3-Clause",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "2.5.0",
+      "source": "pypi",
+      "sha256": "f8565260f2031f5a62301d01d8d80bf6f889390f3c3f1b1cfe6d7e10b5a02db8",
+      "distribution": "huggingface_hub-2.5.0-py3-none-any.whl",
+      "declaredLicense": "Apache-2.0",
+      "determinedFrom": "license-field"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "source": "pypi",
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "distribution": "idna-3.20-py3-none-any.whl",
+      "declaredLicense": "BSD-3-Clause",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "source": "pypi",
+      "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+      "distribution": "markdown_it_py-4.3.0-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "classifier",
+      "declaredText": "MIT License"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "source": "pypi",
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "distribution": "mdurl-0.1.2-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "classifier",
+      "declaredText": "MIT License"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "source": "pypi",
+      "sha256": "076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9",
+      "distribution": "psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl",
+      "declaredLicense": "BSD-3-Clause",
+      "determinedFrom": "license-field"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "source": "pypi",
+      "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+      "distribution": "pydantic-2.14.4-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "source": "pypi",
+      "sha256": "488319076ec92908b91fc6265ce761f1d78748f69f85518564fd16bf333e1b70",
+      "distribution": "pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "source": "pypi",
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "distribution": "pygments-2.21.0-py3-none-any.whl",
+      "declaredLicense": "BSD-2-Clause",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "regex",
+      "version": "2026.11.30",
+      "source": "pypi",
+      "sha256": "523c0c729cdce6e1ceb6104de19767fce0a44226fc2e5770e3d87ef09ecaec8f",
+      "distribution": "regex-2026.11.30-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "declaredLicense": "Apache-2.0 AND CNRI-Python",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "source": "pypi",
+      "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+      "distribution": "rich-15.0.0-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-field"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "source": "pypi",
+      "sha256": "fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774",
+      "distribution": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "declaredLicense": "Apache-2.0",
+      "determinedFrom": "classifier",
+      "declaredText": "Apache Software License"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "source": "pypi",
+      "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+      "distribution": "shellingham-1.5.4-py2.py3-none-any.whl",
+      "declaredLicense": "ISC",
+      "determinedFrom": "bundled-license-file",
+      "licenseFile": "shellingham-1.5.4.dist-info/LICENSE",
+      "declaredText": "ISC License"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "source": "pypi",
+      "sha256": "376851d22bcf9d650a5c3090bb83e6cf9e895fbf0595369fa4cd43c1f69b5f87",
+      "distribution": "tokenizers-0.23.3-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "declaredLicense": "Apache-2.0",
+      "determinedFrom": "classifier",
+      "declaredText": "Apache Software License"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "source": "pypi",
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "distribution": "tqdm-4.70.1-py3-none-any.whl",
+      "declaredLicense": "MPL-2.0 AND MIT",
+      "determinedFrom": "license-field"
+    },
+    {
+      "name": "transformers",
+      "version": "5.20.0",
+      "source": "pypi",
+      "sha256": "5f4afd201f9ae5118b006513a0f647962b531de5592043e558a66d326378685b",
+      "distribution": "transformers-5.20.0-py3-none-any.whl",
+      "declaredLicense": "Apache-2.0",
+      "determinedFrom": "license-field",
+      "declaredText": "Apache 2.0 License"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "source": "pypi",
+      "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+      "distribution": "truststore-0.10.5-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "typer",
+      "version": "0.29.3",
+      "source": "pypi",
+      "sha256": "1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c",
+      "distribution": "typer-0.29.3-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "source": "pypi",
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "distribution": "typing_inspection-0.4.5-py3-none-any.whl",
+      "declaredLicense": "MIT",
+      "determinedFrom": "license-expression"
+    }
+  ]
+}

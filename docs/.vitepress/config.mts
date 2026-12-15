@@ -78,7 +78,6 @@ export default defineConfig({
         { text: 'AI Models', link: '/ai/guide' },
         { text: 'Plugins', link: '/plugins/overview' },
         { text: 'Pipelines', link: '/pipeline/overview' },
-        { text: 'Python Scripts', link: '/pipeline/scripts' },
         { text: 'Local MCP', link: '/mcp/overview' },
         { text: 'Terminal and servers', link: '/command-line/overview' },
         { text: 'Showcases', link: '/showcases/overview' },

@@ -73,6 +73,7 @@ const NATIVE_ANALYSIS_TOOLS = new Set([
 ]);
 const AI_ANALYSIS_TOOLS = new Set([
   'ai-single-cell-embedding',
+  'ai-cellular-perturbation-prediction',
   'ai-mhc-class-i-epitope-prediction',
   'biomolecular-structure-prediction',
   'protein-ligand-affinity',
