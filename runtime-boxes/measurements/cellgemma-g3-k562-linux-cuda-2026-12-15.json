@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "study": "cellgemma-g3-k562-held-out-genes",
+  "evaluationClass": "published-data reanalysis",
+  "protocol": ".context/state/roadmap/cellgemma/G3_K562_STUDY.md",
+  "modelRevision": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "adapterVersion": "1.1.0",
+  "profile": "replogle-k562@1",
+  "host": {
+    "provider": "Runpod",
+    "podId": "9lvhuhnwb9fukn",
+    "createdAt": "2026-12-15T19:52:11.365Z",
+    "initialStopAt": "2026-12-15T23:52:00Z",
+    "cloud": "SECURE",
+    "dataCenter": "CA-MTL-1",
+    "gpu": "NVIDIA A40",
+    "gpuCount": 1,
+    "gpuMiB": 46068,
+    "freeGpuMiB": 45490,
+    "driver": "595.112.13",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "kernel": "6.8.0-149-generic",
+    "temporaryDiskGB": 85,
+    "persistentMounts": [],
+    "gpuUSDPerHour": 0.59,
+    "diskUSDPerGBMonth": 0.1,
+    "budgetUSD": 22
+  },
+  "environment": {
+    "pixi": "0.77.0",
+    "torch": "2.8.0",
+    "cuda": "12.9",
+    "transformers": "5.20.0",
+    "numpy": "2.2.6",
+    "anndata": "0.12.19",
+    "productTestsPassed": 8,
+    "studyTestsPassed": 6
+  },
+  "harness": {
+    "bundleSha256": "9bb7cf53c4583d99ef8349d5487c3677d4b24dd3a6196ab137b90536fcc6f996",
+    "sourceSha256": {
+      "scripts/ai-validation/cellgemma-reference.py": "790868ab56824d9ecdc46c6ee6cf8d7ad63bf6c26167f0d65562c04713c76d5b",
+      "scripts/ai-validation/tests/test_cellgemma_reference.py": "c32cf76bddf3213a5d2abf3997ff28171edb1338bfd6eed29f23aa956550ebb0",
+      "runtime-boxes/scrolls/cellgemma-e4b/runner.py": "91922da2aaf6e97639b44049fc4b9c53429357fe7c66a6c70ad1db8efb88dd42",
+      "runtime-boxes/scrolls/cellgemma-e4b/inventory.json": "205adedcc324e9f65bdb0e4ebb5c5819af9b258609afc27ef7b7b13b94e026d9",
+      "runtime-boxes/scrolls/cellgemma-e4b/linux-x86_64-cuda12.9/pixi.toml": "85238ff0816b6a4012e7010ebeb57787a201b55e386e041947d7f9a5619c2335",
+      "runtime-boxes/scrolls/cellgemma-e4b/linux-x86_64-cuda12.9/pixi.lock": "63b70d8d50139509152c86e3a1de6e214bdcf896845de15a126ec3303cff6ec1",
+      "scripts/ai-validation/cellgemma-g3.py": "c31ae73b416e26e197bcf4a8139e715c756bde821d665503fdc7397676a5aef4",
+      "scripts/ai-validation/tests/test_cellgemma_g3.py": "73edd94a979afcb79f5c301a722b7a4a75403dedd80bf174430fa845b5025606",
+      "scripts/ai-validation/cellgemma-g3-env/pixi.toml": "6ee02b63c8dae1b90256aacfc9dc535d4fb854caa65614bd10b13fd9c1edf728",
+      "scripts/ai-validation/cellgemma-g3-env/pixi.lock": "eb624b690496bd115c42d2602894bd68fec41649e5878de339c0428c7b78093a",
+      "scripts/ai-validation/cellgemma-g3-pod/prepare.sh": "da0e8cf2a3f0d336efa5455af1be2e33f764206e3f0865a8d9dd809a2ee06d49",
+      "scripts/ai-validation/cellgemma-g3-pod/predict.sh": "df2ceadcba5a4aa999b6ff344237307bb5c06a5322fb011aba3bb90f81eb87d2"
+    },
+    "verifiedOfficialAssets": 16,
+    "stagingReceiptSha256": "2096247c1e3a6fbdc0258105a02f60131ba3b764db1dd4dd224184f5bdbf47e0"
+  },
+  "freeze": {
+    "preparedAt": "2026-12-15T20:01:56Z",
+    "recordedAt": "2026-12-15T20:02:49.222858+00:00",
+    "protocolAtFreezeSha256": "2f9360affc2547f102c06308a3bea14966874ce66e421b196a350c4fbfaca9ea",
+    "manifestSha256": "f518ab2279c8dab5f2a14dc4ed2f109c120ccfe8029e7145a8edc016d9a84b02",
+    "archiveSha256": "72e2b949b8b5f23e5377a9b409dc73d8685b379c5a98fbdf214eaf13705dbcef",
+    "verifiedPreparedFiles": 90,
+    "conditionsSha256": "a8129018f789a15b70394f4890583c73f364aef715546bf34a2665c0e026ec60",
+    "screen": {
+      "sourceAccession": "10.25452/figshare.plus.20029387.v1",
+      "sourceRevision": "1",
+      "file": "K562_essential_raw_singlecell_01.h5ad",
+      "md5": "4f1122ce1c7f13299a68df6459a266d3",
+      "sha256": "3e5a63a9e892b21029bb55fca4e12517a49aad7af6c14133ca63d12cf68c6cee",
+      "bytes": 10661879995
+    },
+    "reconstruction": {
+      "repository": "ingenix/cellgemma-reproduction",
+      "revision": "78083b1141a4c755b004719743bd5495bda8b6f6"
+    },
+    "heldOutTargets": 298,
+    "included": 83,
+    "excludedByReason": {
+      "fewer than 200 genes changed (reconstruction QC)": 181,
+      "not in the screen": 34
+    },
+    "decoderGenes": 18238,
+    "measuredGenes": 7631,
+    "samplesPerCondition": 16,
+    "buildSeed": 20261201,
+    "runSeed": 0,
+    "bootstrap": {
+      "replicates": 2000,
+      "seed": 20261211
+    },
+    "orderedTargets": [
+      "ARGLU1",
+      "ATP1A1",
+      "ATP6V1B2",
+      "BAP1",
+      "BDP1",
+      "BUB3",
+      "C12ORF60",
+      "CEBPZ",
+      "CHMP6",
+      "DDX24",
+      "DDX41",
+      "DDX46",
+      "DDX56",
+      "DNAJA3",
+      "EIF4G2",
+      "EIF6",
+      "FARSB",
+      "FCF1",
+      "GNL2",
+      "GPN1",
+      "GPS1",
+      "GSPT1",
+      "GTF2A2",
+      "HEATR1",
+      "HGS",
+      "HNRNPC",
+      "INO80",
+      "MAGOH",
+      "MED10",
+      "MED29",
+      "MVD",
+      "NDUFA2",
+      "NIFK",
+      "NOL11",
+      "NOP2",
+      "NUDT21",
+      "NUMA1",
+      "NUP107",
+      "OXA1L",
+      "PCF11",
+      "PDCD11",
+      "PIAS4",
+      "PMPCB",
+      "POLR1A",
+      "POLRMT",
+      "PPIL4",
+      "PRELID3B",
+      "PSMD4",
+      "QARS",
+      "ROMO1",
+      "RPAP2",
+      "RPL23A",
+      "RPL34",
+      "RPL35A",
+      "RPL36",
+      "RPL5",
+      "RPL8",
+      "RPLP2",
+      "RPP40",
+      "RPS15A",
+      "RPS16",
+      "RPS17",
+      "RPS19",
+      "RPS29",
+      "RPS4X",
+      "RPS7",
+      "SART3",
+      "SEC61A1",
+      "SMG5",
+      "SNAPC1",
+      "SNRPE",
+      "SRRM1",
+      "SRSF1",
+      "TARS",
+      "TPR",
+      "TPX2",
+      "TRA2B",
+      "TWISTNB",
+      "USP39",
+      "UTP6",
+      "WDR5",
+      "XPO1",
+      "YEATS4"
+    ]
+  },
+  "pilot": {
+    "startedAt": "2026-12-15T20:02:58Z",
+    "workers": 2,
+    "limit": 2,
+    "status": "completed",
+    "endedAt": "2026-12-15T21:00:16Z",
+    "wallSeconds": 3438,
+    "cases": [
+      {
+        "target": "ARGLU1",
+        "status": "passed",
+        "seconds": 3436.9,
+        "finished": "2026-12-15T21:00:16Z",
+        "controlCount": 16,
+        "controlsAtTokenLimit": 2,
+        "discarded": 186,
+        "duplicates": 3395,
+        "rankCount": 20570,
+        "peakAllocatedGpuBytes": 16167104512,
+        "peakResidentBytes": 16651726848,
+        "studySha256": "14f49230ae7587c983817895263614d22d80fc896d562eaa116d281fe3b039a8",
+        "controlSha256": "c1676bcb17ec2a9266b9e8fa4dc8ebac07312d80f4682a87fab4c6e116e43063",
+        "generatedTokens": 41528
+      },
+      {
+        "target": "ATP1A1",
+        "status": "passed",
+        "seconds": 3420.1,
+        "finished": "2026-12-15T20:59:59Z",
+        "controlCount": 16,
+        "controlsAtTokenLimit": 3,
+        "discarded": 190,
+        "duplicates": 2841,
+        "rankCount": 19733,
+        "peakAllocatedGpuBytes": 16264045568,
+        "peakResidentBytes": 16637235200,
+        "studySha256": "83b39224fc079b3e6e6af8dfe929580a29540899a6e4a9b1694c17408fc82703",
+        "controlSha256": "c1676bcb17ec2a9266b9e8fa4dc8ebac07312d80f4682a87fab4c6e116e43063",
+        "generatedTokens": 39858
+      }
+    ],
+    "archiveSha256": "0e494b087b6f34aa545c8ba9515128a333d2cd25b6ee9df738663d9a06e087b3",
+    "gpuSamples": 115,
+    "peakGpuUsedMiB": 31840
+  },
+  "localEvidence": {
+    "root": "tests/.artifacts/cellgemma-runpod/g3-2026-12-15",
+    "checksumAlgorithm": "SHA-256",
+    "sha256": {
+      "registered-study.md": "2f9360affc2547f102c06308a3bea14966874ce66e421b196a350c4fbfaca9ea",
+      "partial-score.json": "b936099909654ea863a4e3e03cb340e78f130b3a859eb8b2546cb134e4ff0789",
+      "partial-score.tsv": "da618b7f6bec6e278578f8a9f5539af0620ef755c969f114ee254f53051a0d59",
+      "pilot/cg/evidence/conditions.tsv": "a8129018f789a15b70394f4890583c73f364aef715546bf34a2665c0e026ec60",
+      "pilot/cg/evidence/env-product.log": "3b7354123baff7cbf9f1861f74ddb91064672fa0434c7033799b5c9047fd7e46",
+      "pilot/cg/evidence/env-study.log": "b6d2bef0ecf08e5c4a8674e38b0f8d8cd4e167c2c7e6c493a09e9f8e6a142fc8",
+      "pilot/cg/evidence/environment.txt": "735173a2c3f5c44d9dc13c1ead7b0aaa499aedc013ad932b3d92dea63182791c",
+      "pilot/cg/evidence/freeze-receipt.json": "819a639d625843ceb06e0430a3145d8c48f5209739963e93e6852c0f28affa24",
+      "pilot/cg/evidence/host.txt": "8f892d4472f13b14fa12b493758e618a745ba80fa5e098fb9cdee4b947f22deb",
+      "pilot/cg/evidence/manifest.json": "f518ab2279c8dab5f2a14dc4ed2f109c120ccfe8029e7145a8edc016d9a84b02",
+      "pilot/cg/evidence/manifest.sha256": "eb245eab7e3d0cb7fa73a337c1856775b6d969b9bdbbbf5d5446a2d4c1495ebb",
+      "pilot/cg/evidence/pilot-ended.txt": "3527db81dec04fefb668700e665066246cfee4ecc150f8aead0af7234dd24976",
+      "pilot/cg/evidence/pilot-exit.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "pilot/cg/evidence/pilot-gpu-samples.csv": "8a63223f888b8b2132f3a32144aacd61ff606cea9623c4e75a3a6a6b3bfddbca",
+      "pilot/cg/evidence/pilot-launch.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pilot/cg/evidence/pilot-manifest-check.txt": "a76b786006183314d57186a69fdcb14f3162fcfd77caafd9e4f5a5b678b2cf42",
+      "pilot/cg/evidence/pilot-started.txt": "426a7e2b53f1ca7295eda7880ef8014d46afcf55c560abc30f7968ed3e059dcb",
+      "pilot/cg/evidence/pilot.log": "a6c20135efde16a1b2d9333290f9088693f7a2b3ac0c82d5b3326909e952716d",
+      "pilot/cg/evidence/prepare-exit.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "pilot/cg/evidence/prepare-launch.log": "45b03864eddd69e39d103095341c0950f112d2f40630946070b01937ed68dfef",
+      "pilot/cg/evidence/prepare.log": "5640e7dbf5712567411cbed6cec094178c31fcf606919baef31b5b570e28a458",
+      "pilot/cg/evidence/prepared-at.txt": "d852231afbf0bc3e1b7b762835099f49a3637d4e8a438ff1ca33f94e34a14bb3",
+      "pilot/cg/evidence/reconstruction.log": "02a3913c095ea86af06fbf550e69b330f210436488e7cdcfbb228c4e2f6f1412",
+      "pilot/cg/evidence/screen-download.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pilot/cg/evidence/screen-md5.txt": "1601968657fbb045e0732da2d60eb3afd626bf00125688da4abf1f7766a1cd15",
+      "pilot/cg/evidence/stage-full.json": "2096247c1e3a6fbdc0258105a02f60131ba3b764db1dd4dd224184f5bdbf47e0",
+      "pilot/cg/evidence/stage.log": "6ce2c9a0e66998711312b45741853a9fc901240c2d6d15911e071f73c0aa5fdc",
+      "pilot/cg/evidence/tests-product-env.log": "53d3824adc73d5aae88d1dcc70a95df17f62ffc1c4fb2c56112e5af92bfc3275",
+      "pilot/cg/evidence/tests-study-env.log": "9ecf8a175ff6a38e33bd8e970b48f4ff7f22a9092ad15714492321551af4e938",
+      "pilot/cg/sha256sums": "9298050a1578612fe26fed0db36413661a14dba26962fbf2b78f81c8763c8be9",
+      "pilot/g3/predictions/ARGLU1/generation.jsonl": "74c852fbb00c44e3129f3c1d4cb49405495888919544e0a5099b14af55d75372",
+      "pilot/g3/predictions/ARGLU1/predicted-expression.tsv": "da102fad2991da442335ff8c1331dfca15a79115ac587c826f20be9d9c00a6b2",
+      "pilot/g3/predictions/ARGLU1/ranked-genes.tsv": "d2d7f9d2863d7e401ab6c7509ed8d1955a698401c4d12db92b88026d3fcfd355",
+      "pilot/g3/predictions/ARGLU1/runner.log": "2b93add65b0eaae4b72f5a76d0d2fbd7a3b6567fd893f05e2ece48c3c2c167c0",
+      "pilot/g3/predictions/ARGLU1/summary.json": "c1ac5877056b960a78b60204225b19900ed56e66ad4a04b5e0aefb14659c6dd6",
+      "pilot/g3/predictions/ATP1A1/generation.jsonl": "f6c3ceeadb3d1300b47eed56ada318b58a0651d406c80b825e53c7466b0293c4",
+      "pilot/g3/predictions/ATP1A1/predicted-expression.tsv": "396886dd35017bd28f4d66b3b507a5a5d63e1cd7eff2d3f6134a150ec76f8031",
+      "pilot/g3/predictions/ATP1A1/ranked-genes.tsv": "ff93dac8848d52bee725b2614078387fc5602b48f81f51cd3592cee89871b970",
+      "pilot/g3/predictions/ATP1A1/runner.log": "7ff6d0931705514d8c9d1641b7ba17cf6d79c9ea83fc7bf1008b7a561228cf35",
+      "pilot/g3/predictions/ATP1A1/summary.json": "17abb13f57ec3fa11c448fdb1bbb19ee36e90b04bfe0800e6d5067bf02230d4b",
+      "pilot/g3/predictions/predict-log.jsonl": "6ff5f5c2c2d8d81abd1a04ff4bba4a9e379f89f1f8e0f9762d4db482cb963191",
+      "h100-test/inputs.py": "3b7aa7af206a5408a3bf9488e8006a65ccbb0d3bbb4acd165038a51d0f3fcc35",
+      "h100-test/trial.tgz": "0b66d007521d249a43bfe4a21777044119bcf01bb88dbdd9fda51a59c8fba227",
+      "h100-test/result.tgz": "15ae283f9856816e2170ea22605d3ea760272b3006734ac7b2e2ad7350041000",
+      "h100-test/repeat.tgz": "b9b196880b0dae7e878cd5cb775c4dd8130ad438eb3bff07057a1d418bed2824",
+      "h100-test/long.tgz": "55ab64c151c236b03709d14eeaf030c78b92c35a3343670370df479334e03133",
+      "h100-test/long-output.tgz": "da033bd78a947ef4473330813d3503440a99f99c3e8f1e67c9975b98e713115d",
+      "h100-test/long.py": "93dfb8d5d55d04a35c7fcfb270fc1b2d08a774969f26faeac38d0f226ebe065f",
+      "h100-test/reference-long.tgz": "57bd317eda8827d42b0d055a9cd029124d1955b2c9d0ad1e69329c26cb92e439",
+      "collect-resume.py": "ce9c122db4dca86435ba7b7d0d3a56e4fd609b4bc07c7035100d4cae15e6b96d",
+      "watch-draws.py": "3aef4c4887f0090cbbc23e139dc9468ccf5975b86d3916920405b10056be14ea",
+      "drain-a40.py": "654ee448d8401c742a82107cb5a012aeb9e0eebc2c6914c95e9c027baf9401b1",
+      "collect-four.py": "0cba2e30778e3d53204137a67397787387c300a31b07d1513f5bc31d8f5da4d3",
+      "h100-4/job-sums": "2bdad45d04d49c4f4e1abe5d4393072189324ce21e0e18a1a48068c706c12522",
+      "h100-4/allocation.json": "193d7a2fb1c127cb129fc3a62bccdf48418f128b3ce4a1fce47e7daaf0c94326",
+      "h100-4/batch.tar": "289d04acf02f7520767d6b83dc73d26bad374454bb2de100ec256eda3acb87e3",
+      "resume/drain.log": "f6c352e406acdbee74cc4aaab177416e553ff12f872106da0e89eeaa5ffb13b9",
+      "resume/draws.log": "11a5ccc730981cb397e25baaa20818ddb710a938ab38b5fd7c46f2affe176ec0",
+      "resume/verified.a40": "ffde1ab2663118407e10a835c555290cf486b366d01700827cd36cadcc8966ac",
+      "resume/g3/predictions/predict-log.jsonl": "a1a1e9ff1b7b61108c79f71be16bf1dd79b988623ddae804c407ed45fcd43925",
+      "h100-4/checkpoint1/archive.tgz": "a9944c5f68f0b79ef96bd5d3a4de92232ba8ec5a02359219e2e449f96709bd32",
+      "resume/cg/evidence/dispatcher-paused.txt": "65991c10cfcbf136709acae4d89394999ba6725112a508838813d32e2f3675d7",
+      "resume/cg/evidence/env-product.log": "3b7354123baff7cbf9f1861f74ddb91064672fa0434c7033799b5c9047fd7e46",
+      "resume/cg/evidence/environment.txt": "cb17a6d96621f36a255d6efa46cd027946c6597bafb48db440972e8858d60216",
+      "resume/cg/evidence/host.txt": "28b5e28793c0661dca69c6f59110edb79a84b47f610dc211b1a1eab989ca7616",
+      "resume/cg/evidence/restore-started.txt": "2e08be7b9641de2de3957831cba8088e2fa7882b88b6ab09ab17ed92965d1528",
+      "resume/cg/evidence/restore.sh": "e6a23837d3c385aec2520460b20f14c6eae46cf54d289cae20da241292a8328f",
+      "resume/cg/evidence/restored-at.txt": "53bb3e9ceea2053ac481ac1bcd4f2239235a874cd04736a642024c067bae6815",
+      "resume/cg/evidence/resume-gpu-samples.csv": "5231596e9efdff3b57dbe7b65274c6312acbdae2dc3f9e9039a84bbbdd3ba3cb",
+      "resume/cg/evidence/resume-launch.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "resume/cg/evidence/resume-manifest-check.txt": "a76b786006183314d57186a69fdcb14f3162fcfd77caafd9e4f5a5b678b2cf42",
+      "resume/cg/evidence/resume-started.txt": "a04d54fe706b9055bbb2379fba50e2850c242215e89b49d7665a602fb84dfb85",
+      "resume/cg/evidence/resume.log": "bb2d5619618604bfa819001d5312858288351d9c55a4164995bbb62648c9b749",
+      "resume/cg/evidence/resume.pid": "b3537ebc91607c273a7305703b29a3825026cd5850eadb6578e10c43d783e447",
+      "resume/cg/evidence/stage-full.json": "2096247c1e3a6fbdc0258105a02f60131ba3b764db1dd4dd224184f5bdbf47e0",
+      "resume/cg/evidence/stage.log": "6ce2c9a0e66998711312b45741853a9fc901240c2d6d15911e071f73c0aa5fdc",
+      "resume/cg/evidence/staging-started.txt": "083fdbe3beaa4867bd7a37b284138e31a9e84aac9891479408a886ea7693f837",
+      "resume/cg/evidence/tests-product-env.log": "038f28bdd39ed0f6fca6547f3fb85d82b47be53df1462127d8fb576da88d7a84",
+      "h100-4/stream.jsonl": "1c9c09c761dc41f538d66a195756cb86363f3a8beefd87966f4a41a9ae83e8b3",
+      "h100-4/transfers.log": "a06e249653315a9bcff2fbac54dd028ec096c6168679d9d6b8a7deb5cf74b482",
+      "h100-4/draws.log": "ed3400a268ddcdeade9bbd262338adf49414cce285076b41d1a814730bf3b9c9",
+      "h100-4/cut1/archive.tgz": "03caa90f8d778288969d1d62ba07559aa1250f9f8d730975a2db9500eedf3147",
+      "h100-4/cut1/checkpoint.json": "854060b2cee8f65ea514ab2fd0c818f04e3ec63063a2dd89859b647e69bab173",
+      "verify-cut.py": "9adfb43ad24b6f2649b6abf3e45a32959d180eb57ada780373fd0900ff4b37ce",
+      "verify-staged.py": "1a8db682b009d9ed526dea0b94bec11b322d9d3e4288003dcc0c69a6d5cd2a47",
+      "collect-next.py": "6420bafd98ac2ec82c8c37cbbcb8e09675ca3d8658d9de2da834292ddcc03553",
+      "h100-next/batch.tar": "c6601b2cb23653115b5cea05df7fd2d85388e4a0611028bacf33e14a83612664",
+      "h100-next/allocation.json": "14995a80760c904d4c499c2fe4909b909cad16346d2b025e0d6959ca53064a17",
+      "h100-next/resume-prefix.py": "385c6d641d5272be88e05bf3274c61a29f361147551156b8be833eb49845021f",
+      "h100-next/check-saved.py": "2af418864067ace019f34922d499084b823d0e3c8b074f1c91f6ea03193fc46e",
+      "h100-next/job-sums": "cf4da270a5c6e164ba1fc38363196577edd34bdcc891e16ccd67f2561fbbfba3"
+    }
+  },
+  "costCheck": {
+    "decision": "stopped at the registered budget check",
+    "remainingConditions": 81,
+    "meanSecondsPerConcurrentPair": 3428.5,
+    "remainingPairSlots": 41,
+    "estimatedRemainingSeconds": 140568.5,
+    "elapsedSecondsAtPilotEnd": 4084.635,
+    "retrievalAllowanceSeconds": 600,
+    "estimatedUSDPerHourWithTemporaryDisk": 0.60180556,
+    "projectedTotalHours": 40.34809,
+    "projectedTotalUSD": 24.28,
+    "limitUSD": 22,
+    "stoppedConfirmedAt": "2026-12-15T21:00:41Z",
+    "status": "EXITED",
+    "activeRuntime": false,
+    "elapsedSecondsThroughConfirmation": 4109.635,
+    "estimatedUSDThroughConfirmation": 0.69,
+    "billingNote": "Elapsed-time estimate. The first billing read covered only 741.125 seconds."
+  },
+  "partialScore": {
+    "status": "incomplete",
+    "decision": "No study-level conclusion. Only the two timing cases were scored.",
+    "registered": 83,
+    "scored": 2,
+    "generation": {
+      "controls": 32,
+      "atTokenLimit": 5,
+      "discarded": 376,
+      "duplicates": 6236
+    },
+    "primary": {
+      "benefitSupported": false,
+      "reason": "Not every registered condition has predictions."
+    },
+    "randomPrecision": {
+      "20": 0.002620888481195125,
+      "50": 0.006552221202987813
+    },
+    "metrics": {
+      "upperBound": {
+        "mean": 0.5509660764279842,
+        "n": 2,
+        "low": 0.5161912388888383,
+        "high": 0.5857409139671302,
+        "undefined": 0
+      },
+      "controlsAtTokenLimit": {
+        "mean": 2.5,
+        "n": 2,
+        "low": 2.0,
+        "high": 3.0,
+        "undefined": 0
+      },
+      "cellgemma.pearson.measured": {
+        "mean": 0.1407451246192963,
+        "n": 2,
+        "low": 0.03721432370610593,
+        "high": 0.24427592553248667,
+        "undefined": 0
+      },
+      "cellgemma.pearson.all": {
+        "mean": 0.13881083681836953,
+        "n": 2,
+        "low": 0.03663065915380239,
+        "high": 0.2409910144829367,
+        "undefined": 0
+      },
+      "cellgemma.pairedPearson.measured": {
+        "mean": 0.15631436481185154,
+        "n": 2,
+        "low": 0.022544525891529176,
+        "high": 0.2900842037321739,
+        "undefined": 0
+      },
+      "cellgemma.meanAbsoluteError": {
+        "mean": 0.07601677777269225,
+        "n": 2,
+        "low": 0.07094245084708507,
+        "high": 0.08109110469829942,
+        "undefined": 0
+      },
+      "cellgemma.signedBias": {
+        "mean": -0.001844576824874396,
+        "n": 2,
+        "low": -0.0028526275316790865,
+        "high": -0.0008365261180697054,
+        "undefined": 0
+      },
+      "cellgemma.top20R2": {
+        "mean": 0.9347979704564442,
+        "n": 2,
+        "low": 0.9082667819646211,
+        "high": 0.9613291589482673,
+        "undefined": 0
+      },
+      "cellgemma.direction100": {
+        "mean": 0.65,
+        "n": 2,
+        "low": 0.53,
+        "high": 0.77,
+        "undefined": 0
+      },
+      "globalShift.pearson.measured": {
+        "mean": 0.1314485075597698,
+        "n": 2,
+        "low": 0.02993895875685977,
+        "high": 0.23295805636267986,
+        "undefined": 0
+      },
+      "globalShift.pearson.all": {
+        "mean": 0.13139205094572762,
+        "n": 2,
+        "low": 0.030379835097506306,
+        "high": 0.23240426679394893,
+        "undefined": 0
+      },
+      "globalShift.pairedPearson.measured": {
+        "mean": 0.16780053787233215,
+        "n": 2,
+        "low": 0.00856432781224296,
+        "high": 0.3270367479324213,
+        "undefined": 0
+      },
+      "globalShift.meanAbsoluteError": {
+        "mean": 0.07071224645834945,
+        "n": 2,
+        "low": 0.0635141249146615,
+        "high": 0.07791036800203739,
+        "undefined": 0
+      },
+      "globalShift.signedBias": {
+        "mean": 0.0017808537560264346,
+        "n": 2,
+        "low": -0.0023356966860444794,
+        "high": 0.005897404198097349,
+        "undefined": 0
+      },
+      "globalShift.top20R2": {
+        "mean": 0.9326855855816798,
+        "n": 2,
+        "low": 0.8940877725719196,
+        "high": 0.9712833985914399,
+        "undefined": 0
+      },
+      "globalShift.direction100": {
+        "mean": 0.65,
+        "n": 2,
+        "low": 0.52,
+        "high": 0.78,
+        "undefined": 0
+      },
+      "trainShift.pearson.measured": {
+        "mean": 0.1338179788360336,
+        "n": 2,
+        "low": 0.03232623121144525,
+        "high": 0.23530972646062198,
+        "undefined": 0
+      },
+      "trainShift.pearson.all": {
+        "mean": 0.13445912066564025,
+        "n": 2,
+        "low": 0.03298071479443411,
+        "high": 0.2359375265368464,
+        "undefined": 0
+      },
+      "trainShift.pairedPearson.measured": {
+        "mean": 0.16486982423400906,
+        "n": 2,
+        "low": 0.013476169922242494,
+        "high": 0.31626347854577563,
+        "undefined": 0
+      },
+      "trainShift.meanAbsoluteError": {
+        "mean": 0.07145612314343452,
+        "n": 2,
+        "low": 0.06447126716375351,
+        "high": 0.07844097912311554,
+        "undefined": 0
+      },
+      "trainShift.signedBias": {
+        "mean": 0.0007511635776609182,
+        "n": 2,
+        "low": -0.0033555226400494576,
+        "high": 0.004857849795371294,
+        "undefined": 0
+      },
+      "trainShift.top20R2": {
+        "mean": 0.9337872564792633,
+        "n": 2,
+        "low": 0.8957415819168091,
+        "high": 0.9718329310417175,
+        "undefined": 0
+      },
+      "trainShift.direction100": {
+        "mean": 0.635,
+        "n": 2,
+        "low": 0.49,
+        "high": 0.78,
+        "undefined": 0
+      },
+      "control.pearson.measured": {
+        "mean": 0.0543265032103248,
+        "n": 2,
+        "low": 0.0305546381662535,
+        "high": 0.07809836825439609,
+        "undefined": 0
+      },
+      "control.pearson.all": {
+        "mean": 0.05400059003471845,
+        "n": 2,
+        "low": 0.03085563885473545,
+        "high": 0.07714554121470145,
+        "undefined": 0
+      },
+      "control.pairedPearson.measured": {
+        "n": 0,
+        "undefined": 2
+      },
+      "control.meanAbsoluteError": {
+        "mean": 0.06781516224145889,
+        "n": 2,
+        "low": 0.05579005181789398,
+        "high": 0.0798402726650238,
+        "undefined": 0
+      },
+      "control.signedBias": {
+        "mean": -0.0028152717859484255,
+        "n": 2,
+        "low": -0.006956665311008692,
+        "high": 0.0013261217391118407,
+        "undefined": 0
+      },
+      "control.top20R2": {
+        "mean": 0.9122653901576996,
+        "n": 2,
+        "low": 0.8502225279808044,
+        "high": 0.9743082523345947,
+        "undefined": 0
+      },
+      "control.direction100": {
+        "mean": 0.56,
+        "n": 2,
+        "low": 0.49,
+        "high": 0.63,
+        "undefined": 0
+      },
+      "cellgemma.precision20.up": {
+        "mean": 0.0546875,
+        "n": 2,
+        "low": 0.0125,
+        "high": 0.096875,
+        "undefined": 0
+      },
+      "observed20.up": {
+        "mean": 20.0,
+        "n": 2,
+        "low": 20.0,
+        "high": 20.0,
+        "undefined": 0
+      },
+      "cellgemma.precision20.down": {
+        "mean": 0.03125,
+        "n": 2,
+        "low": 0.00625,
+        "high": 0.05625,
+        "undefined": 0
+      },
+      "observed20.down": {
+        "mean": 20.0,
+        "n": 2,
+        "low": 20.0,
+        "high": 20.0,
+        "undefined": 0
+      },
+      "cellgemma.precision50.up": {
+        "mean": 0.045625,
+        "n": 2,
+        "low": 0.0225,
+        "high": 0.06875,
+        "undefined": 0
+      },
+      "observed50.up": {
+        "mean": 50.0,
+        "n": 2,
+        "low": 50.0,
+        "high": 50.0,
+        "undefined": 0
+      },
+      "cellgemma.precision50.down": {
+        "mean": 0.021875,
+        "n": 2,
+        "low": 0.00625,
+        "high": 0.0375,
+        "undefined": 0
+      },
+      "observed50.down": {
+        "mean": 50.0,
+        "n": 2,
+        "low": 50.0,
+        "high": 50.0,
+        "undefined": 0
+      }
+    },
+    "perCondition": [
+      {
+        "target": "ARGLU1",
+        "upperBound": 0.5857409139671302,
+        "controlsAtTokenLimit": 2.0,
+        "cellgemma.pearson.measured": 0.03721432370610593,
+        "cellgemma.pearson.all": 0.03663065915380239,
+        "cellgemma.pairedPearson.measured": 0.022544525891529176,
+        "cellgemma.meanAbsoluteError": 0.07094245084708507,
+        "cellgemma.signedBias": -0.0008365261180697054,
+        "cellgemma.top20R2": 0.9613291589482673,
+        "cellgemma.direction100": 0.53,
+        "globalShift.pearson.measured": 0.02993895875685977,
+        "globalShift.pearson.all": 0.030379835097506306,
+        "globalShift.pairedPearson.measured": 0.00856432781224296,
+        "globalShift.meanAbsoluteError": 0.0635141249146615,
+        "globalShift.signedBias": 0.005897404198097349,
+        "globalShift.top20R2": 0.9712833985914399,
+        "globalShift.direction100": 0.52,
+        "trainShift.pearson.measured": 0.03232623121144525,
+        "trainShift.pearson.all": 0.03298071479443411,
+        "trainShift.pairedPearson.measured": 0.013476169922242494,
+        "trainShift.meanAbsoluteError": 0.06447126716375351,
+        "trainShift.signedBias": 0.004857849795371294,
+        "trainShift.top20R2": 0.9718329310417175,
+        "trainShift.direction100": 0.49,
+        "control.pearson.measured": 0.0305546381662535,
+        "control.pearson.all": 0.03085563885473545,
+        "control.pairedPearson.measured": null,
+        "control.meanAbsoluteError": 0.05579005181789398,
+        "control.signedBias": 0.0013261217391118407,
+        "control.top20R2": 0.9743082523345947,
+        "control.direction100": 0.49,
+        "cellgemma.precision20.up": 0.0125,
+        "observed20.up": 20.0,
+        "cellgemma.precision20.down": 0.00625,
+        "observed20.down": 20.0,
+        "cellgemma.precision50.up": 0.0225,
+        "observed50.up": 50.0,
+        "cellgemma.precision50.down": 0.00625,
+        "observed50.down": 50.0
+      },
+      {
+        "target": "ATP1A1",
+        "upperBound": 0.5161912388888383,
+        "controlsAtTokenLimit": 3.0,
+        "cellgemma.pearson.measured": 0.24427592553248667,
+        "cellgemma.pearson.all": 0.2409910144829367,
+        "cellgemma.pairedPearson.measured": 0.2900842037321739,
+        "cellgemma.meanAbsoluteError": 0.08109110469829942,
+        "cellgemma.signedBias": -0.0028526275316790865,
+        "cellgemma.top20R2": 0.9082667819646211,
+        "cellgemma.direction100": 0.77,
+        "globalShift.pearson.measured": 0.23295805636267986,
+        "globalShift.pearson.all": 0.23240426679394893,
+        "globalShift.pairedPearson.measured": 0.3270367479324213,
+        "globalShift.meanAbsoluteError": 0.07791036800203739,
+        "globalShift.signedBias": -0.0023356966860444794,
+        "globalShift.top20R2": 0.8940877725719196,
+        "globalShift.direction100": 0.78,
+        "trainShift.pearson.measured": 0.23530972646062198,
+        "trainShift.pearson.all": 0.2359375265368464,
+        "trainShift.pairedPearson.measured": 0.31626347854577563,
+        "trainShift.meanAbsoluteError": 0.07844097912311554,
+        "trainShift.signedBias": -0.0033555226400494576,
+        "trainShift.top20R2": 0.8957415819168091,
+        "trainShift.direction100": 0.78,
+        "control.pearson.measured": 0.07809836825439609,
+        "control.pearson.all": 0.07714554121470145,
+        "control.pairedPearson.measured": null,
+        "control.meanAbsoluteError": 0.0798402726650238,
+        "control.signedBias": -0.006956665311008692,
+        "control.top20R2": 0.8502225279808044,
+        "control.direction100": 0.63,
+        "cellgemma.precision20.up": 0.096875,
+        "observed20.up": 20.0,
+        "cellgemma.precision20.down": 0.05625,
+        "observed20.down": 20.0,
+        "cellgemma.precision50.up": 0.06875,
+        "observed50.up": 50.0,
+        "cellgemma.precision50.down": 0.0375,
+        "observed50.down": 50.0
+      }
+    ]
+  },
+  "h100Trial": {
+    "provider": "Runpod",
+    "podId": "ukyxvjnkhooywh",
+    "createdAt": "2026-12-16T15:56:38.564Z",
+    "stopAt": "2026-12-16T16:11:36Z",
+    "confirmedExitedBy": "2026-12-16T16:07:27Z",
+    "persistentMounts": [],
+    "dataCenter": "US-NE-1",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "driver": "595.112.07",
+    "gpuUSDPerHour": 4.39,
+    "temporaryDiskGB": 70,
+    "role": "Timing and validation only. Excluded from the study score.",
+    "replayedA40": {
+      "ARGLU1": {
+        "id": "ARGLU1/00",
+        "seed": 2601460845,
+        "old": 1175,
+        "new": 971,
+        "identical": false,
+        "firstDifferentToken": 5,
+        "sameSignedTop20": 5,
+        "decoderMaxError": 4.76837158203125e-07,
+        "referenceMaxError": 5.364418029785156e-07
+      },
+      "ATP1A1": {
+        "id": "ATP1A1/03",
+        "seed": 1304405611,
+        "old": 1112,
+        "new": 745,
+        "identical": false,
+        "firstDifferentToken": 3,
+        "sameSignedTop20": 7,
+        "decoderMaxError": 2.384185791015625e-07,
+        "referenceMaxError": 7.152557373046875e-07
+      }
+    },
+    "sameHostOfficialMatches": [
+      "ARGLU1/00",
+      "ARGLU1/02"
+    ],
+    "sameHostRepeatedTablesIdentical": true,
+    "additionalTimingCase": {
+      "control": "ARGLU1/02",
+      "seed": 3486694436,
+      "a40Tokens": 8192,
+      "h100Tokens": 662,
+      "a40Stop": "length",
+      "h100Stop": "eos"
+    },
+    "timing": [
+      {
+        "processes": 2,
+        "draws": [
+          "ARGLU1/00",
+          "ATP1A1/03"
+        ],
+        "tokens": 1716,
+        "firstGenerationStartToLastProcessExitSeconds": 41.43316864967346,
+        "tokensPerSecond": 41.416093818678384,
+        "totalWallSeconds": 62.11419081687927
+      },
+      {
+        "processes": 4,
+        "draws": [
+          "ARGLU1/00",
+          "ARGLU1/00",
+          "ARGLU1/00",
+          "ATP1A1/03"
+        ],
+        "tokens": 3658,
+        "firstGenerationStartToLastProcessExitSeconds": 82.83451676368713,
+        "tokensPerSecond": 44.16033488111792,
+        "totalWallSeconds": 103.69124484062195
+      }
+    ],
+    "billedUSD": 0.7923483732156456,
+    "billedMs": 648433
+  },
+  "allocation": {
+    "manifestSha256": "f518ab2279c8dab5f2a14dc4ed2f109c120ccfe8029e7145a8edc016d9a84b02",
+    "allocationSha256": "193d7a2fb1c127cb129fc3a62bccdf48418f128b3ce4a1fce47e7daaf0c94326",
+    "a40PodId": "i7q6uqq32kxsjf",
+    "h100PodId": "d3z1khs3noxvf1",
+    "h100Count": 4,
+    "workersPerGpu": 2,
+    "first20": "A40",
+    "last63": "H100",
+    "h100CreatedAt": "2026-12-16T16:08:27.144Z",
+    "h100InitialStopAt": "2026-12-17T04:08:26Z",
+    "h100USDPerHour": 17.56,
+    "h100TemporaryDiskGB": 70,
+    "h100DataCenter": "US-MO-1",
+    "h100PersistentMounts": [],
+    "h100PredictionStartedAt": "2026-12-16T16:11:23Z"
+  },
+  "a40Resume": {
+    "podId": "i7q6uqq32kxsjf",
+    "startedAt": "2026-12-15T22:20:33.648Z",
+    "predictionStartedAt": "2026-12-15T22:26:06Z",
+    "gpuUSDPerHour": 0.59,
+    "temporaryDiskGB": 70,
+    "verifiedBy": "2026-12-16T17:04:30Z",
+    "confirmedExitedBy": "2026-12-16T17:04:55Z",
+    "persistentMounts": [],
+    "keptPilot": 2,
+    "additionalConditions": 18,
+    "finalTwo": "Dispatcher suspended before GNL2 and GPN1 finished. Their runner receipts and drain.log document completion.",
+    "verifiedTargets": [
+      {
+        "target": "ARGLU1",
+        "summarySha256": "c1ac5877056b960a78b60204225b19900ed56e66ad4a04b5e0aefb14659c6dd6",
+        "runnerLogSha256": "2b93add65b0eaae4b72f5a76d0d2fbd7a3b6567fd893f05e2ece48c3c2c167c0",
+        "elapsedSeconds": 3426.859794787015
+      },
+      {
+        "target": "ATP1A1",
+        "summarySha256": "17abb13f57ec3fa11c448fdb1bbb19ee36e90b04bfe0800e6d5067bf02230d4b",
+        "runnerLogSha256": "7ff6d0931705514d8c9d1641b7ba17cf6d79c9ea83fc7bf1008b7a561228cf35",
+        "elapsedSeconds": 3409.6708274279954
+      },
+      {
+        "target": "ATP6V1B2",
+        "summarySha256": "fe22c9d51e41149888377e7ee9c22689054abeb02b372b7cfa2967f54256f68e",
+        "runnerLogSha256": "c02a99f88f5df3729ea5e8bd50cd0db280283c004ba88c62f905c9587e557859",
+        "elapsedSeconds": 7824.423659475986
+      },
+      {
+        "target": "BAP1",
+        "summarySha256": "60521e70f4eeb574dfa22669cc71a95ae3ed254ad429aa7657393be2251e5da9",
+        "runnerLogSha256": "83aea8587f7d426817166508a67227ee159c17e3b2aca1fc724ddb3c87e35550",
+        "elapsedSeconds": 5426.330414495431
+      },
+      {
+        "target": "BDP1",
+        "summarySha256": "71854e8e11a8e9dec0f76851a69f97a4cf2de04636bf84812593046a9167eb17",
+        "runnerLogSha256": "e13afb7429d37f1c91804d33b259a3045536007551e2f975f3131132c5f9ddab",
+        "elapsedSeconds": 6964.0711495927535
+      },
+      {
+        "target": "BUB3",
+        "summarySha256": "2aa6cfb449e4cbc34a86ca1ecbac224645ebab05b6ab8e95f18c0e6af4d66edc",
+        "runnerLogSha256": "b63b2dc4a648ab846cc5c441c772cea2e226a36d154167a34275b39cd947af77",
+        "elapsedSeconds": 5354.585523293819
+      },
+      {
+        "target": "C12ORF60",
+        "summarySha256": "bfed8ed23eab3b5b97862e755d84af28a16129a0c540f52f3d6744d2acb41ffd",
+        "runnerLogSha256": "4871ac2f23a31d375d8914d394d0597702ce299f047ff407dda8c4ee22a1b0d5",
+        "elapsedSeconds": 6882.012512767222
+      },
+      {
+        "target": "CEBPZ",
+        "summarySha256": "6828db056d26838ca2dddc22693d17881b7b3b83ae3704ccbf91985e3a4543ba",
+        "runnerLogSha256": "6ea6a7e1f684385a63e1001b0e4157776bb4fb14bad1f83f3e6793a50082853f",
+        "elapsedSeconds": 11630.92760935286
+      },
+      {
+        "target": "CHMP6",
+        "summarySha256": "fc6d069e6b28fd5df060e3bb5cf19d701c34607127ff5d2c67c1f4b715288a4a",
+        "runnerLogSha256": "034da1c12a0da47737bb26078961e5c055c6af556bdaed997ddcab14e69974d4",
+        "elapsedSeconds": 7783.4690679623745
+      },
+      {
+        "target": "DDX24",
+        "summarySha256": "cbf1073ca9de42ff0d2829004f0058dfe4d25d80ec63c369a4af3673825a6dc0",
+        "runnerLogSha256": "28a05b2883933a3300cb187a898243757a825e552d9f6b11b28edb5093dc2b7b",
+        "elapsedSeconds": 3796.114681818057
+      },
+      {
+        "target": "DDX41",
+        "summarySha256": "d4c4f9d2c90b11caa3872131f45981cfac67113bbdfeb21245b07d729b329bb0",
+        "runnerLogSha256": "b7d98795ab52b392addd597ace442b8fe5da6c2aacfceed56f180ae1b421f853",
+        "elapsedSeconds": 10396.13935012417
+      },
+      {
+        "target": "DDX46",
+        "summarySha256": "9103c7eafd12fc73be07d1642a6bde73084fa562e1e7248825c717ee9a88d74e",
+        "runnerLogSha256": "4e8425b86bdb2880959b30d04cb61ba6f026faed6d13692f575e16733037a1cf",
+        "elapsedSeconds": 5187.348404098768
+      },
+      {
+        "target": "DDX56",
+        "summarySha256": "67bc96e2e0e9d8adfa39cacb65cdc8a301ebdf85438b8bf2eef4a1d3a76383d1",
+        "runnerLogSha256": "e0e503cf1a63eef0a2cb2b4a5e1a45adf27d1a59c4534d4872487ead3bba2531",
+        "elapsedSeconds": 10119.857303171884
+      },
+      {
+        "target": "DNAJA3",
+        "summarySha256": "a9fd73a2e16e9a99ae59d3c4d8768bb6d8d9b0ef1743ea656b85e576532e30e4",
+        "runnerLogSha256": "ac6c5ff45c4b27eea0029dd047e88a6ba6a9c4369e02698628b514f872284d47",
+        "elapsedSeconds": 4730.9768060501665
+      },
+      {
+        "target": "EIF4G2",
+        "summarySha256": "b6a5ac75e2da7f0a0115560d6cc4a3c3b2f4dcd26598979bdec7cbf6483f3da2",
+        "runnerLogSha256": "7ece9d0c2dac63f758c4f496750a3f9d86c467d8ea423b0cf17d6526f4bd935c",
+        "elapsedSeconds": 8817.87575128721
+      },
+      {
+        "target": "EIF6",
+        "summarySha256": "aed0d03cd97bed34861e297829b56d5b9179302c4cf6a8a13d318fbf087eaca3",
+        "runnerLogSha256": "466ef1b5fdcf49c49989e7badf06d8090c65c1e5d22002f3a5bff0b13996ffd3",
+        "elapsedSeconds": 10499.065074765123
+      },
+      {
+        "target": "FARSB",
+        "summarySha256": "b3eda461163d3d67a5dd0e9a98decb6c177dcc5f70aeab4cbb6629380490d599",
+        "runnerLogSha256": "81585356b9a1522fa922812243e95a7dc7738c75e34e33ecdfd22b56815ce2d4",
+        "elapsedSeconds": 10239.402935390826
+      },
+      {
+        "target": "FCF1",
+        "summarySha256": "08ab486c245070526c2faf2f7e8e4a2278f08a761b0454f3f9bb8da6fb82a6b0",
+        "runnerLogSha256": "4af82a7621b02b210dac1533947e35c59e5639886a579a2a4fd8036de948ff2d",
+        "elapsedSeconds": 2857.667854604777
+      },
+      {
+        "target": "GNL2",
+        "summarySha256": "250d772e6ea10f044557b76d142e42b6b9a8022411c04774b00867d9096c1e4c",
+        "runnerLogSha256": "aedeb47b4635e5a9f2210e76a68e57339e8c2eef8f83d5b51ff19f31b5374573",
+        "elapsedSeconds": 9722.430795705877
+      },
+      {
+        "target": "GPN1",
+        "summarySha256": "b4806a84caea07b5dc6d3528e9e1f0a23d5d68a0f6d1f632e28ccaf987b50427",
+        "runnerLogSha256": "7e450a1c84bedd92a132be9d336a6adfd4daaa6b336bfeac8b7a9bf28517cc31",
+        "elapsedSeconds": 3800.935486952774
+      }
+    ]
+  },
+  "checkpoint": {
+    "reason": "Insufficient remaining Runpod credit. Owner handles top-ups.",
+    "at": "2026-12-16T17:12:08Z",
+    "fourH100Status": "EXITED",
+    "fourH100ActiveRuntime": false,
+    "fourH100PersistentMounts": [],
+    "totalDraws": 1328,
+    "completedDraws": 487,
+    "completedConditions": 27,
+    "validatedExpressionRows": 7878816,
+    "h100CompletedConditions": [
+      "GPS1",
+      "GSPT1",
+      "GTF2A2",
+      "HEATR1",
+      "INO80",
+      "MAGOH",
+      "MED29"
+    ],
+    "h100DrawsIncludingPartial": 167,
+    "savedDrawsInInterruptedConditions": {
+      "HGS": 12,
+      "HNRNPC": 15,
+      "MED10": 11,
+      "MVD": 11,
+      "NDUFA2": 2,
+      "NIFK": 3,
+      "NOL11": 0,
+      "NOP2": 1
+    },
+    "drawsRemaining": 841,
+    "conditionsRemaining": 56,
+    "checkpointSha256": "854060b2cee8f65ea514ab2fd0c818f04e3ec63063a2dd89859b647e69bab173",
+    "remainingAllocationSha256": "14995a80760c904d4c499c2fe4909b909cad16346d2b025e0d6959ca53064a17",
+    "nextArchiveSha256": "c6601b2cb23653115b5cea05df7fd2d85388e4a0611028bacf33e14a83612664",
+    "resumeChecks": {
+      "frozenInputsVerified": true,
+      "validFullConditionTables": 27,
+      "savedTracesChecked": 55,
+      "localTieOrderingDifferences": 55,
+      "localChangedSignalValuesAtThoseRanks": 0,
+      "requireExactPromptAndTokenIdsOnGPU": true,
+      "dispatchDryRun": true,
+      "gpuReplayTested": false
+    }
+  }
+}

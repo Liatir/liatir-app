@@ -76,6 +76,43 @@ Runpod confirmed the Pod `EXITED` with no active runtime or persistent mount at 
 
 `npm run test:verify` stopped at the unit suite on this Windows host: 854 tests passed and two failed in `tests/unit/liatir-v1.test.ts`, which run `python3`; here that command is only the Microsoft Store placeholder. Run with `--continue-on-failure`, the other six suites passed in report `2026-12-11T16-34-17-761Z`. The CellGemma contract tests and both offline harness tests passed.
 
+## K562 checkpoint, 2026-12-16
+
+The owner authorized the [hardware amendment](./G3_K562_STUDY.md#hardware-amendment-2026-12-16). The A40 completed all 20 assigned conditions. Four H100s completed 7 more conditions and 55 individual draws before a low-credit pause. The H100s returned 167 generations in 60 minutes and 45 seconds. The 27 completed conditions passed the local scorer's control, coverage and expected response checks across all 18,238 genes. The complete-cohort comparison is pending.
+
+The H100 snapshot matches all 167 individual local traces. For the 55 additional draws the saved ranked table prefixes and expression rows agree with the recorded responses and controls. Local WSL2 sorting differed among tied genes in all 55 cases, with equal signal at every rank. Reuse requires exact prompt and token matches on the next H100. The GPU recovery path has not run yet. See the [recovery procedure](./SESSION_HANDOFF.md#next-h100-run).
+
+## K562 H100 timing check, 2026-12-16
+
+The owner approved a 15-minute H100 trial. The trial Pod `ukyxvjnkhooywh` was stopped after about eleven minutes with no persistent disk. These three inputs are excluded from scoring as timing runs. The registered A40 pilot predictions stay in the study.
+
+Two H100 processes completed 1,716 generated tokens in 41.43 seconds from first generation start through last process exit, or 41.4 tokens per second. Four processes reached 44.2 over 3,658 tokens. The short trials repeat some inputs and exclude loading. The A40's first sixteen post-pilot conditions averaged about 23 tokens per second including loading. These are planning estimates, not a paired timing benchmark.
+
+- ARGLU1/00 and ARGLU1/02 matched Google's generator and independent product repeats on the same H100. The repeated H100 tables also matched for ATP1A1/03.
+- Independent A40 and H100 samples for ARGLU1/00 and ATP1A1/03 diverged at zero-based indices 5 and 3. Their signed top twenty entries shared 5 and 7 respectively. ARGLU1/02 reached the A40 token limit but stopped normally after 662 tokens on H100. These differences preclude a claim of identical generations across machines.
+- Replaying the same first two A40 traces through the H100 decoder gave a maximum absolute expression difference of 4.77e-7. The H100 outputs for those two inputs matched the official reconstruction within 7.16e-7. The prompts, input token IDs and derived seeds matched across devices.
+
+The [hardware amendment](./G3_K562_STUDY.md#hardware-amendment-2026-12-16) records the allocation and reporting plan. The [measurement record](../../../../runtime-boxes/measurements/cellgemma-g3-k562-linux-cuda-2026-12-15.json) pins the raw evidence.
+
+## K562 cost check, 2026-12-15
+
+The [registered study](./G3_K562_STUDY.md) stopped at its cost check after two conditions. **G3 remains incomplete.** The two timing cases were the first records in the frozen order. There is no study-level estimate of benefit with 81 conditions missing.
+
+The published file matched the registered MD5. The pinned reconstruction included 83 of 298 targets. It found 7,631 measured genes in the 18,238-gene decoder vocabulary. The product read all 1,328 control draws back successfully. The manifest was recorded at 20:02:49 UTC and verified on the Pod before prediction began at 20:02:58 UTC. The [measurement record](../../../../runtime-boxes/measurements/cellgemma-g3-k562-linux-cuda-2026-12-15.json) contains the ordered targets, checksums, timings, partial metrics and per-condition scores.
+
+The two processes ran concurrently on one NVIDIA A40. Both completed all 16 draws. Five of the 32 lists reached the token limit and were used according to the [existing decision](../../../decisions/cellgemma-token-limit-follows-reference.md). Peak sampled GPU memory use was 31,840 MiB. The following correlations describe just the two measured cases.
+
+| Target | Seconds | Lists at limit | CellGemma | Global shift | Train-only shift | Unchanged control |
+|---|---:|---:|---:|---:|---:|---:|
+| ARGLU1 | 3,436.9 | 2 | 0.03721 | 0.02994 | 0.03233 | 0.03055 |
+| ATP1A1 | 3,420.1 | 3 | 0.24428 | 0.23296 | 0.23531 | 0.07810 |
+
+The forecast was USD 24.28 against the USD 22 limit. Runpod confirmed Pod `9lvhuhnwb9fukn` in `CA-MTL-1` was `EXITED` with no active runtime or persistent disk at 21:00:41 UTC. The estimate through confirmation is USD 0.69, including [temporary storage](https://docs.runpod.io/pods/pricing). The first billing read covered only 741.125 seconds of the 4,109.635 seconds through confirmation.
+
+The local copy passed all 90 preparation checks, both product output checks against their receipts, and verification of all 32 control IDs and seeds. Local scoring reported 2 of 83, with the primary decision withheld. A second extraction from the three saved archives kept both completed conditions without loading the model and reproduced the JSON report and per-condition table byte for byte.
+
+The remote product environment passed eight offline tests and the study environment passed six. On Windows, all seven `test:verify` suites passed in report `2026-12-15T19-58-41-598Z`, with 856 unit tests passed and 44 skipped. The test process used a local Python 3 executable named `python3` and Git for Windows utilities on its search path. The earlier attempt could not find `mkdir` in the Runtime Box cost controls test.
+
 ## Engineering
 
 The candidate Pixi lock resolved and installed with the Linux CUDA 12.9 environment. Scrollcase audit matched the checked inventory of 165 distributions, including 27 identified from their wheel metadata or bundled license. This is a technical inventory. The redistribution review remains open.

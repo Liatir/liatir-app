@@ -2,7 +2,7 @@
 
 Registered on 2026-12-11, before any prediction for this cohort was generated or scored. It applies the [G3 protocol](./VALIDATION.md#g3-evaluation-against-published-measurements) to the `replogle-k562@1` profile. Tahoe A549 follows as a separate study: its source is about 315 GB.
 
-**Status:** prepared and dry-run locally. The cohort is frozen on the Pod and its manifest checksum is recorded below before any prediction starts. No result yet.
+**Status, 2026-12-16.** Paused for credit with all study Pods stopped. The saved 487 draws include 20 completed A40 conditions, 7 completed H100 conditions and 55 more H100 draws. The [handoff](./SESSION_HANDOFF.md#resume-here) identifies the recovery files. The [hardware amendment](#hardware-amendment-2026-12-16) divides work between A40 and H100. Both timing cases were retained. The first prediction started at 20:02:58 UTC, after the manifest checksum was recorded here at 20:02:49 UTC. The [measurement record](../../../../runtime-boxes/measurements/cellgemma-g3-k562-linux-cuda-2026-12-15.json) pins the sources, the study at freeze time and the ordered targets. See the [partial results](./VALIDATION_RESULTS.md#k562-cost-check-2026-12-15).
 
 ## Question
 
@@ -62,9 +62,31 @@ Each predictor's mean over a condition's 16 draws is compared with the measured 
 
 Measured on the G1 A40, a K562 generation takes 95–170 s at 1,400–3,000 tokens and 440 s at the 8,192-token limit. With 84 conditions × 16 draws, about 1,344 generations take 25–55 hours on one A40 running two processes. On the community A40, at USD 0.35 per hour on 2026-12-11, that is USD 9–19. After the first two conditions, the measured time per condition gives the projection, which is reported to the owner. The Pod is stopped if the projection exceeds the approved budget.
 
+On 2026-12-15 the Community A40 was unavailable. The owner approved one Secure A40 at USD 0.59 per hour with a USD 22 total limit. The Pod in `CA-MTL-1` has 85 GB of temporary storage, about USD 0.012 per hour at [Runpod's storage rate](https://docs.runpod.io/pods/pricing). It began at 19:52:11 UTC with an initial automatic stop at 23:52 UTC. No persistent disk was attached.
+
+Run the first two registered conditions concurrently and pause. Use their total process time divided by two for the wall time of each remaining pair, plus the time already billed and an allowance for retrieval. Save the frozen files and pilot outputs locally before stopping. Resume only if the projection fits the approved budget. The registered comparison requires the entire cohort.
+
+The two processes took 3,436.9 and 3,420.1 seconds. At 3,428.5 seconds per pair, the remaining 81 conditions take an estimated 41 slots or 39.05 hours. Adding the first 4,084.635 seconds and ten minutes for retrieval gave 40.35 hours and USD 24.28 in total. This exceeded USD 22. The pilot stopped after two conditions. Runpod confirmed the Pod stopped at 21:00:41 UTC.
+
+The owner then authorized completing the study at the same USD 0.59 hourly GPU rate beyond the original USD 22 limit, with any credit top-up handled by the owner. This changes funding only. On 2026-12-15 at 22:26:06 UTC, the same product runner resumed on A40 Pod `i7q6uqq32kxsjf` with the original frozen files. Both pilot conditions were logged as kept. All 83 conditions remain in the comparison.
+
+## Hardware amendment, 2026-12-16
+
+The owner authorized one H100 for up to 15 minutes and, on a successful check, four H100s together at USD 4.39 per GPU hour. The owner handles credit. Keep all completed cases. This amendment follows the two A40 pilot scores and precedes any H100 study predictions. The original freeze, selection, seeds, model, scoring and decision rule are unchanged. Only the execution hardware and concurrency change.
+
+The first engineering check reused two short A40 inputs (ARGLU1/00 and ATP1A1/03) with exactly the original identifiers and seeds. Subsetting the control file for this check changed its checksum only in the temporary records. On one H100 the first matched the official generator exactly. Repeats reproduced both tables on that host. Replaying A40 output through the H100 decoder gave maximum absolute differences below 5e-7. Independent sampling differed from A40 from zero-based token indices 5 and 3. Five and seven of the first twenty signed entries matched, respectively. See the [cross-host validation protocol](./VALIDATION.md). This check does not qualify every profile on H100. An additional check with ARGLU1/02 reached 8,192 tokens on A40 and stopped normally at 662 on H100. Both H100 runs matched each other and the official H100 generation. Exclude all timing runs from scoring.
+
+Allocate the first 20 conditions in the original order to A40, including GNL2 and GPN1 already in progress. Allocate the last 63 in order to four H100s, two product processes per GPU. The two-process test reached 41.4 generated tokens per second on one H100, compared with 44.2 for four processes. Using two retains the registered per-card concurrency and halves the number of predictions exposed to interruption. Allocation SHA-256 is `193d7a2fb1c127cb129fc3a62bccdf48418f128b3ce4a1fce47e7daaf0c94326`. The boundary is determined by the work already started. Do not select or replace a target based on its prediction. Preserve all sixteen draws of each condition on one hardware family. Keep each completed generation off the rental machine. Check the original manifest and receipts on resumption.
+
+In addition to the registered complete-cohort comparison, report its breakdown by GPU family. Since hardware follows condition order, differences between groups cannot isolate a hardware effect. Disclose the mixed hardware and the observed sampling divergence. No completed A40 predictions will be replaced by trial outputs.
+
 ## Freeze
 
-Manifest SHA-256: *recorded here after `prepare` runs on the Pod and before `predict` starts.*
+Manifest SHA-256: `f518ab2279c8dab5f2a14dc4ed2f109c120ccfe8029e7145a8edc016d9a84b02`
+
+The Pod finished preparation at 2026-12-15 20:01:56 UTC. The downloaded copy matched all 90 file hashes before prediction. The Pod confirmed the same manifest and no prediction directory at 20:02:36 UTC. The condition table SHA-256 is `a8129018f789a15b70394f4890583c73f364aef715546bf34a2665c0e026ec60`.
+
+The pinned builder included 83 of 298 targets on this file. Of the 215 excluded targets, 34 were absent and 181 failed the threshold of 200 changed genes. The study keeps all 83 conditions and 16 draws each (1,328 predictions). The published reconstruction's 84 conditions were a planning estimate. There are 7,631 matched genes out of 18,238. The first two registered targets in order are `ARGLU1` and `ATP1A1`.
 
 ## Commands
 

@@ -128,6 +128,21 @@ class ScoreTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "do not cover the registered control draws"):
                 self.score(root)
 
+    def test_undefined_correlation_contributes_zero_paired_gain(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "prepared").mkdir()
+            make_prepared(root / "prepared")
+            for i, condition in enumerate(COHORT):
+                write_outputs(root / "predictions" / condition["target"], i)
+            def metrics(*args):
+                return {"cellgemma.pearson.measured": None, "globalShift.pearson.measured": -0.5,
+                        "trainShift.pearson.measured": -0.2}
+            with patch.object(g3, "condition_metrics", side_effect=metrics):
+                primary = self.score(root)["primary"]
+            self.assertEqual(primary["mean"], 0)
+            self.assertFalse(primary["benefitSupported"])
+
 
 class PredictTest(unittest.TestCase):
     def test_rerun_keeps_finished_conditions_and_sets_aside_a_failed_attempt(self):
@@ -149,7 +164,8 @@ class PredictTest(unittest.TestCase):
             args = argparse.Namespace(prepared=root / "prepared", cache=root, out=root / "predictions",
                                       workers=2, limit=None)
             with patch.object(g3.subprocess, "run", side_effect=product):
-                g3.predict(args)
+                with self.assertRaisesRegex(RuntimeError, "T1"):
+                    g3.predict(args)
                 g3.predict(args)
             self.assertEqual(sorted(calls), ["T1", "T1", "T2"])
             self.assertTrue((root / "predictions" / "T1.attempt-1" / "runner.log").is_file())

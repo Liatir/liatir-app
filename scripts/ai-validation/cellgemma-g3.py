@@ -183,7 +183,8 @@ def prepare(args):
     controls = bundle.sampled_ctrls[keep]
     controls_path, settings = write_product_inputs(out, profile, cohort, genes, controls, source)
     # Read every draw back through the product's own import and checks before any GPU time is spent.
-    product_order = [{gene: i for i, gene in enumerate(genes)}[gene] for gene in product_genes]
+    bundle_position = {gene: i for i, gene in enumerate(genes)}
+    product_order = [bundle_position[gene] for gene in product_genes]
     for condition, draws in zip(cohort, controls):
         rows = list(runner.prepared_controls(controls_path, {**settings, "selector": {"condition": condition["condition_id"]}},
                                              profile, product_genes))
@@ -259,6 +260,7 @@ def predict(args):
                                   stdout=log, stderr=subprocess.STDOUT, check=False).returncode
         return target, "passed" if code == 0 else f"failed with exit {code}", time.monotonic() - start
 
+    failed = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool, (out / "predict-log.jsonl").open("a") as log:
         for done, future in enumerate(as_completed([pool.submit(run_one, c) for c in cohort]), 1):
             target, status, seconds = future.result()
@@ -266,6 +268,10 @@ def predict(args):
                                   "finished": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}) + "\n")
             log.flush()
             print(f"{done}/{len(cohort)} {target}: {status} ({seconds:.0f} s)", flush=True)
+            if status not in ("passed", "kept"):
+                failed.append(target)
+    if failed:
+        raise RuntimeError(f"Prediction failed for {', '.join(failed)}. See each target's runner.log.")
 
 
 def pearson(x, y):
@@ -387,7 +393,10 @@ def score(args):
         shifts = ("globalShift", "trainShift")
         strongest = max(shifts, key=lambda s: report["metrics"][f"{s}.pearson.measured"].get("mean", -1.0))
         # Pearson is undefined only for a constant vector; such a condition counts as no benefit.
-        gain = [(r["cellgemma.pearson.measured"] or 0.0) - (r[f"{strongest}.pearson.measured"] or 0.0) for r in rows]
+        gain = []
+        for row in rows:
+            model, baseline = row["cellgemma.pearson.measured"], row[f"{strongest}.pearson.measured"]
+            gain.append(0.0 if model is None or baseline is None else model - baseline)
         primary = interval(gain, BOOTSTRAP_SEED)
         report["primary"] = {"comparison": f"cellgemma - {strongest}", "metric": "pearson.measured", **primary,
                              "benefitSupported": primary["low"] > 0}
