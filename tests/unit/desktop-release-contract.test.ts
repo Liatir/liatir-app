@@ -108,6 +108,7 @@ describe('Gate 7 desktop release contract', () => {
       version: msixVersion('0.1.0'),
       displayName: 'Liatir',
       executable: 'liatir.exe',
+      dataFolder: 'app.liatir.app',
       schemes: ['liatir'],
       fileAssociations: prod.bundle.fileAssociations,
     });
@@ -118,8 +119,13 @@ describe('Gate 7 desktop release contract', () => {
     expect(manifest).toContain('R&#38;D');
     // MakeAppx rejects a large square tile without a wide one (error 80080204).
     expect(manifest).not.toContain('Square310x310Logo');
-    // Other programs use the files the app writes in AppData, which Windows would otherwise hide.
+    // Other programs use the files the app writes in its two AppData folders, which Windows would
+    // otherwise hide. The Store refused 1.2.0's package-wide switch alone: on every Windows that can,
+    // only those two folders leave virtualization.
     expect(manifest).toContain('<desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>');
+    expect(manifest).toContain('<virtualization:ExcludedDirectory>$(KnownFolder:RoamingAppData)\\app.liatir.app</virtualization:ExcludedDirectory>');
+    expect(manifest).toContain('<virtualization:ExcludedDirectory>$(KnownFolder:LocalAppData)\\app.liatir.app</virtualization:ExcludedDirectory>');
+    expect(manifest.match(/<virtualization:ExcludedDirectory>/g)).toHaveLength(2);
     expect(manifest).toContain('<rescap:Capability Name="unvirtualizedResources" />');
     // Only the package the tests install can be started from a command line.
     expect(manifest).not.toContain('appExecutionAlias');
@@ -128,6 +134,7 @@ describe('Gate 7 desktop release contract', () => {
       version: msixVersion('0.1.0'),
       displayName: 'Liatir',
       executable: 'liatir.exe',
+      dataFolder: 'app.liatir.app',
       schemes: [],
       fileAssociations: [],
       executionAlias: 'liatir-tests.exe',

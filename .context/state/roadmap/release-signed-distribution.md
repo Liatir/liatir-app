@@ -1,7 +1,9 @@
 # Release gate — signed public distribution
 
 Status: **Open — 1.2.0 published for macOS/Linux on 2026-12-10, with its Linux package
-archive; its MSIX is handed to the owner for Partner Center. 1.1.0 is in the Microsoft Store.** The 0.3.0 MSIX must not be
+archive. The Store refused its MSIX on 2026-12-21 over `unvirtualizedResources`; the manifest now
+excludes only Liatir's two folders and waits for a rebuild and a resubmission (see
+[the refusal](#store-refusal-of-unvirtualizedresources-2026-12-21)). 1.1.0 is in the Microsoft Store.** The 0.3.0 MSIX must not be
 submitted (its WSL2 consumer fails the status check of every installed Runtime Box, fixed in
 `3eb5963c` — see [the OpenMM record](../../history/openmm-cuda-publication.md)). Store
 submission/certification pending. The distribution channel is
@@ -71,7 +73,7 @@ to make it look like one.
 | Linux package archive (`apt`/`dnf`/`zypper install liatir`) | Implemented 2026-12-05 ([decision](../../decisions/linux-package-archive.md)): the Linux release job builds it as `liatir-<version>-linux-archive`, and `scripts/publish-linux-package-archive.mjs --publish` uploads it to `liatir-updates` after the GitHub release is public. Its signing key is in GitHub as `LINUX_ARCHIVE_SIGNING_KEY` since 2026-12-05, its only copy by the owner's choice (fingerprint `494373C1…B5288A`). First published with 1.1.0 on 2026-12-05; the install guide carries its commands. |
 | Microsoft Store identity in GitHub | Reserved 2026-09-28 (Store ID `9NDBJVZJVV1Z`, Package Family Name `Desktopr.Liatir_2a6896ac5t66t`): `MSIX_IDENTITY_NAME=Desktopr.Liatir`, `MSIX_IDENTITY_PUBLISHER=CN=B27DF8BD-5700-47C4-9719-CA85B3F0938A`, `MSIX_PUBLISHER_DISPLAY_NAME=Lorenzo Suffritti` (changed from `Desktopr` in Partner Center on 2026-09-29, before the first submission), shown to users as the publisher. Not secret; set as repository variables 2026-09-28. |
 | A clean macOS arm64 machine or user for the install proof | Access, not code. |
-| MSIX containment of Runtime Boxes, Python environments and WSL2 | Tested since 2026-12-09: both test workflows install the app from a signed test MSIX and run the UI suites and the server suite through it (see consequence 3 below). Open: the Partner Center justification for `unvirtualizedResources`, which the owner pastes at submission. |
+| MSIX containment of Runtime Boxes, Python environments and WSL2 | Tested since 2026-12-09: both test workflows install the app from a signed test MSIX and run the UI suites and the server suite through it (see consequence 3 below). Open: the Store refused `unvirtualizedResources` for 1.2.0 on 2026-12-21; the narrowed manifest still has to pass those tests and be resubmitted ([the refusal](#store-refusal-of-unvirtualizedresources-2026-12-21)). |
 | A real signed Beta A to Beta B update through the configured HTTPS feed, on macOS and Linux | Depends on all of the above. |
 
 ## 0.1.0 build evidence (2026-09-28, revision `4544e0e`)
@@ -202,6 +204,92 @@ stays out of the release.
   `b656b75b8036691b3a3d5f68284a5f6853f9ba19492da76eebbc54d91cebf3f7`, identity `Desktopr.Liatir`,
   publisher `CN=B27DF8BD-5700-47C4-9719-CA85B3F0938A`, version `1.2.0.0`, x64, unsigned; it
   declares `unvirtualizedResources`, so Partner Center asks for the justification below.
+
+## Store refusal of `unvirtualizedResources` (2026-12-21)
+
+The owner received Partner Center's report: policy **10.6.3 Capabilities**, "Your request to use
+unvirtualizedResources has been reviewed and was denied based on the information provided." It
+offers two ways on: remove the capability, or resubmit with new or expanded information on six
+points — why the product needs it and what else was explored, the exact functionality, least
+privilege, safeguards, a support contact, and an assurance that the app "will only write to the
+specified paths". A resubmission without new information "will likely result in the same outcome".
+
+The likely reason: 1.2.0 turned write virtualization off for all of AppData
+(`desktop6:FileSystemWriteVirtualization` = `disabled`), which Microsoft's own
+[flexible virtualization guide](https://learn.microsoft.com/en-us/windows/msix/desktop/flexible-virtualization)
+calls "not a fine-grained tool".
+
+- [x] **The manifest now excludes only Liatir's two folders**, `$(KnownFolder:RoamingAppData)\app.liatir.app`
+  and `$(KnownFolder:LocalAppData)\app.liatir.app`, through `virtualization:ExcludedDirectories`
+  (`scripts/desktop-msix.mjs`, folder name taken from the app identifier). Every other AppData
+  location and every registry write stays virtualized. Liatir itself writes in AppData only there:
+  its data (`app_data_dir`), its Python environments and the WebView (`app_local_data_dir`), its
+  cache (`app_cache_dir`); its own SSH key is in `app_data_dir/ssh`, the person's `~/.ssh` is only
+  read, and WSL2 uses the person's existing distribution. The capability itself stays: Microsoft
+  requires it for flexible virtualization too.
+- [x] **Windows 10 keeps working.** Microsoft's pages disagree on when Windows learned to exclude a
+  single folder (the schema says build 20348, the guide says Windows 11); both say a Windows that
+  cannot ignores the new element and honours the old one. So the old package-wide switch stays
+  beside it, as the guide prescribes. Windows ships only through the Store, so dropping Windows 10
+  would leave its users without Liatir.
+- [x] Evidence: `tests/unit/desktop-release-contract.test.ts` checks the two folders and no third
+  (16 of 16 pass). MakeAppx from Windows SDK 10.0.26100 packed a layout with the new manifest
+  ("Package creation succeeded") and refused one with a misspelt element (C00CE014, "is unexpected
+  according to content model"), so the schema check is real.
+- **Owner authorization (2026-12-21):** commit and push the fix, run the Store tests on GitHub, and
+  rebuild the Store package as **1.2.1**. Microsoft's pages do not say whether a refused version
+  number can be uploaded again, hence the new number. 1.2.1 is for the Store only: macOS and Linux
+  stay on 1.2.0, so the site's homepage, which reads `package.json`, shows v1.2.1 while its download
+  buttons, which read the latest GitHub release, still give 1.2.0. The Store never published 1.2.0,
+  so 1.2.1 also brings 1.2.0's changes and those on `main` since then to Windows; CellGemma among
+  them stays hidden, as it is only a release candidate compiled into test binaries. The
+  resubmission itself is not yet authorized: the owner offered to let Claude do it in Partner
+  Center through Claude in Chrome, in the owner's own signed-in browser, stopping before the final
+  submit for the owner's confirmation.
+- [x] Version 1.2.1 in `package.json` and its tracked copies (`localdevconf`, `sdk:syncVersion`,
+  `gen:sdk-types`), and a 1.2.1 entry in `docs/release-notes-v1.md`.
+- [ ] The Store legs of `ui.yml` and `command-line.yml` pass on the narrowed manifest. GitHub's
+  Windows runner is Windows Server 2025, so they exercise the per-folder exclusion, not the old
+  switch; this is what proves nothing Liatir needs lies outside the two folders.
+- [ ] The 1.2.1 MSIX built by `desktop-release-build.yml` (`targets=store`) at the tested revision.
+- [ ] The owner resubmits with the justification below in the restricted-capability field.
+- **If it is refused again:** make the Store package Windows 11 only (`MinVersion` 10.0.22000.0,
+  the old switch removed), so the capability covers the two folders on every machine. The last
+  resort is the Store's own suggestion, removing the capability, which means moving Liatir's data
+  out of AppData on Windows.
+
+The justification for Partner Center (written for Microsoft's reviewers):
+
+> Liatir (https://liatir.com) is a desktop app for bioinformatics. It runs scientific tools that
+> exist only as Linux programs through WSL2, runs the user's Python, R and Node.js plugins, and
+> connects to the user's own servers with the Windows OpenSSH client (ssh, ssh-keygen).
+>
+> Why Liatir needs this capability: these separate programs must read files Liatir writes for
+> them: tool files copied out of the install folder (WSL2 cannot read C:\Program
+> Files\WindowsApps), the key Liatir uses to sign in to a server, plugin environments, and the
+> user's data. With file system write virtualization, Windows keeps these writes in a private
+> per-package copy that WSL2 and ssh never see, so no tool runs and no server can be added. We
+> confirmed this by installing the Store package in our automated Windows tests. Our earlier
+> package kept virtualization on and ran tools from the install folder; both failed for these
+> reasons. Our previous submission turned virtualization off for the whole package; this one
+> narrows it to two folders.
+>
+> Least privilege: the package uses flexible virtualization (virtualization:ExcludedDirectories)
+> to exclude exactly two folders, both named after the app's identifier:
+> %APPDATA%\app.liatir.app and %LOCALAPPDATA%\app.liatir.app. Every other AppData location and
+> every registry write stays virtualized and is removed on uninstall. Windows versions that cannot
+> exclude single folders honour only the older package-wide setting, as Microsoft's flexible
+> virtualization documentation describes; Liatir itself writes to the same two folders there.
+> Liatir runs as the signed-in user at medium integrity and never asks for administrator rights.
+>
+> Safeguards: Liatir never writes into another app's folders through this capability. Tool files
+> copied for WSL2 are checked against their SHA-256 digest before every use, and a copy that does
+> not match is deleted.
+>
+> Support: contact@liatir.com, https://liatir.com
+>
+> Assurance: we confirm that Liatir uses unvirtualizedResources only for the purposes described
+> above, and writes only to %APPDATA%\app.liatir.app and %LOCALAPPDATA%\app.liatir.app.
 
 ## 1.1.0 release checkpoint (2026-12-05)
 
@@ -619,12 +707,9 @@ Three consequences have to be settled before this route is committed to:
    manifest turns write virtualization off (`desktop6:FileSystemWriteVirtualization`, which needs
    the restricted capability `unvirtualizedResources`), and the app hands WSL2 verified copies of
    its resources under its data folder. UI run 48439149246 and server run 48439151771 then passed
-   on the Store package. The justification for Partner Center's restricted-capability field:
-
-   > Liatir runs bioinformatics tools through WSL2, Python, Node and the user's SSH client. Those
-   > separate programs must read the files Liatir writes in the user's AppData folder (tool
-   > resources, SSH keys, plugin data). With write virtualization Windows hides those files from
-   > them and every tool fails, so Liatir keeps its data in the normal, visible AppData folders.
+   on the Store package. The Store refused that package-wide switch on 2026-12-21; the manifest now
+   excludes only Liatir's two folders, and the justification for Partner Center is in
+   [the refusal](#store-refusal-of-unvirtualizedresources-2026-12-21).
 
 Until those are settled, the Windows evidence in Gate 7 stands for what it is:
 a locally built, unsigned NSIS installer with a proven silent install and

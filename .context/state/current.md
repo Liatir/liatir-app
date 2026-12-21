@@ -1,6 +1,6 @@
 # Current project status
 
-Last updated 2026-12-15. This page says where Liatir stands and what comes next. How each piece got
+Last updated 2026-12-21. This page says where Liatir stands and what comes next. How each piece got
 here is in the [status log, July to September 2026](../history/status-log-2026-07-to-2026-09.md)
 and in the plans under `history/`; the readiness of each product area, with its evidence, is in
 [Beta 1 readiness](./roadmap/beta-readiness.md).
@@ -30,8 +30,11 @@ reached the sandboxed frames of a page, and on Linux the app could abort under X
 a signed test MSIX and drive that installed copy. Its first run showed 1.1.0's MSIX cannot work on
 Windows: WSL2 cannot reach the Store's install folder, and Windows hid the app's files from every
 other program. Fixed in `2879894a` and passed on the Store package (UI run 48439149246, server run
-48439151771). The owner pastes one justification in Partner Center at the next submission; see
-[the release ledger](./roadmap/release-signed-distribution.md#the-windows-decision-microsoft-store-2026-08-20).
+48439151771). **The Store refused 1.2.0's package on 2026-12-21** because it turned that hiding off
+for all of AppData (`unvirtualizedResources`, policy 10.6.3). The manifest now turns it off for
+Liatir's own two folders only; next come the Store test legs on GitHub, a rebuilt MSIX, and the
+owner's resubmission with the new justification. See
+[the refusal](./roadmap/release-signed-distribution.md#store-refusal-of-unvirtualizedresources-2026-12-21).
 
 **Liatir 1.2.0** — authorized on 2026-12-10 only once every test suite had run, which they did,
 green, at the release revision `b3efc521`; **published for macOS and Linux on 2026-12-10** (GitHub
