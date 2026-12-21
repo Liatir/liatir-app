@@ -2,7 +2,8 @@
 
 Status: **Open — 1.2.0 published for macOS/Linux on 2026-12-10, with its Linux package
 archive. The Store refused its MSIX on 2026-12-21 over `unvirtualizedResources`; the manifest now
-excludes only Liatir's two folders and waits for a rebuild and a resubmission (see
+excludes only Liatir's two folders, and the tested, verified 1.2.1 MSIX waits for the owner's
+resubmission (see
 [the refusal](#store-refusal-of-unvirtualizedresources-2026-12-21)). 1.1.0 is in the Microsoft Store.** The 0.3.0 MSIX must not be
 submitted (its WSL2 consumer fails the status check of every installed Runtime Box, fixed in
 `3eb5963c` — see [the OpenMM record](../../history/openmm-cuda-publication.md)). Store
@@ -248,10 +249,24 @@ calls "not a fine-grained tool".
   submit for the owner's confirmation.
 - [x] Version 1.2.1 in `package.json` and its tracked copies (`localdevconf`, `sdk:syncVersion`,
   `gen:sdk-types`), and a 1.2.1 entry in `docs/release-notes-v1.md`.
-- [ ] The Store legs of `ui.yml` and `command-line.yml` pass on the narrowed manifest. GitHub's
-  Windows runner is Windows Server 2025, so they exercise the per-folder exclusion, not the old
-  switch; this is what proves nothing Liatir needs lies outside the two folders.
-- [ ] The 1.2.1 MSIX built by `desktop-release-build.yml` (`targets=store`) at the tested revision.
+- [x] Pushed as `22155ca0` (fix and version) and `ee18ac6e` (the assistant's guide index, which the
+  frontend build regenerates anyway, so both revisions build the same app). Every suite green:
+  UI [50812364597](https://github.com/Liatir/liatir-app/actions/runs/50812364597) at `ee18ac6e`
+  with `heavy` (Linux, Windows, macOS and the Store package; MHCflurry installed for real inside
+  the Store package, 13:57 to 14:03 in its log), command line
+  [50812241621](https://github.com/Liatir/liatir-app/actions/runs/50812241621) at `22155ca0`
+  (the Store package and a server among its jobs), CI
+  [50812299563](https://github.com/Liatir/liatir-app/actions/runs/50812299563) at `ee18ac6e`.
+  GitHub's Windows runner is Windows Server 2025, so these exercise the per-folder exclusion, not
+  the old switch: nothing Liatir needs lies outside the two folders.
+- [x] The 1.2.1 MSIX: `desktop-release-build.yml` `targets=store`
+  [run 50812370081](https://github.com/Liatir/liatir-app/actions/runs/50812370081) at `ee18ac6e`,
+  artifact `liatir-1.2.1-microsoft-store` (ID `17443841104`, kept until 2027-01-04), its zip equal
+  to GitHub's digest `3e526471…`. Kept in the ignored `tests/.artifacts/release-1.2.1/microsoft-store/`
+  on the maintainer's Windows machine: `Liatir_1.2.1_x64.msix`, 273,135,080 bytes, SHA-256
+  `e73414add61456cd1c92737c4d7be1639ba0c421504c2659dcac65249509bcc1`, identity `Desktopr.Liatir`,
+  publisher `CN=B27DF8BD-5700-47C4-9719-CA85B3F0938A`, version `1.2.1.0`, x64, unsigned; its
+  manifest read back with the two `ExcludedDirectory` entries and `unvirtualizedResources`.
 - [ ] The owner resubmits with the justification below in the restricted-capability field.
 - **If it is refused again:** make the Store package Windows 11 only (`MinVersion` 10.0.22000.0,
   the old switch removed), so the capability covers the two folders on every machine. The last
