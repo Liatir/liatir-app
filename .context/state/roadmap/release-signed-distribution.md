@@ -2,8 +2,8 @@
 
 Status: **Open — 1.2.0 published for macOS/Linux on 2026-12-10, with its Linux package
 archive. The Store refused its MSIX on 2026-12-21 over `unvirtualizedResources`; the manifest now
-excludes only Liatir's two folders, and the tested, verified 1.2.1 MSIX waits for the owner's
-resubmission (see
+excludes only Liatir's two folders, and the tested, verified 1.2.1 MSIX was resubmitted the same
+day and is in certification (see
 [the refusal](#store-refusal-of-unvirtualizedresources-2026-12-21)). 1.1.0 is in the Microsoft Store.** The 0.3.0 MSIX must not be
 submitted (its WSL2 consumer fails the status check of every installed Runtime Box, fixed in
 `3eb5963c` — see [the OpenMM record](../../history/openmm-cuda-publication.md)). Store
@@ -267,7 +267,24 @@ calls "not a fine-grained tool".
   `e73414add61456cd1c92737c4d7be1639ba0c421504c2659dcac65249509bcc1`, identity `Desktopr.Liatir`,
   publisher `CN=B27DF8BD-5700-47C4-9719-CA85B3F0938A`, version `1.2.1.0`, x64, unsigned; its
   manifest read back with the two `ExcludedDirectory` entries and `unvirtualizedResources`.
-- [ ] The owner resubmits with the justification below in the restricted-capability field.
+- [x] **Resubmitted 2026-12-21** by Claude through Claude in Chrome in the owner's signed-in
+  browser, at the owner's request and after the owner's explicit "send": Submission 9, the
+  1.2.0 package replaced by `Liatir_1.2.1_x64.msix` (260.5 MB, v1.2.1.0, "Validated"), then
+  **Resubmit for certification**; the overview then read "Update in certification". Settings
+  carried over unchanged: publish as soon as it passes, and the update marked mandatory with a
+  past date, so it is mandatory at once. **Partner Center limits the restricted-capability field
+  to 500 characters**, so it holds a short version that points to the full justification below,
+  saved in the product's Notes for Certification (Additional Testing Information, 6,000
+  characters, numbered on the report's six points). Both read back intact after a reload. The
+  short version:
+
+  > Liatir runs Linux science tools through WSL2 and reaches servers with OpenSSH. Those programs
+  > must read files Liatir writes in AppData; write virtualization hides them, so every tool fails
+  > (verified on the installed Store package). The package now excludes only
+  > %APPDATA%\app.liatir.app and %LOCALAPPDATA%\app.liatir.app via flexible virtualization; Liatir
+  > writes only there. Full answers to all six points: Notes for Certification. Support:
+  > contact@liatir.com
+- [ ] Microsoft's decision (a few hours to 3 business days).
 - **If it is refused again:** make the Store package Windows 11 only (`MinVersion` 10.0.22000.0,
   the old switch removed), so the capability covers the two folders on every machine. The last
   resort is the Store's own suggestion, removing the capability, which means moving Liatir's data
