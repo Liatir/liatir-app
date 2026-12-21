@@ -3,7 +3,7 @@
 
 import type { LiatirQuentaContextDocument } from '@liatir/core';
 
-export const QUENTA_DOCS_SEED_HASH = "ab3ba3542deea4ae01fe7c4d671bdf68493851161826e67276559d0c67bb3333";
+export const QUENTA_DOCS_SEED_HASH = "55ebcab0696069f3c1da7a55d483997d2c79ebd4548f1cc711e926e8b77c68b0";
 
 export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
   {
@@ -2525,6 +2525,14 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "locator": "Docs / Plugins / Plugin Context / Runtime validation",
     "excerpt": "Runtime validation In **Python, R, Rust and C++**, the supplied SDK validates the input before the handler runs (defaults applied, required and typed fields checked) and the output after it returns (JSON, and no key outside the declared outputs). In **Node**,…",
     "content": "Runtime validation\nIn **Python, R, Rust and C++**, the supplied SDK validates the input before the handler runs\n(defaults applied, required and typed fields checked) and the output after it\nreturns (JSON, and no key outside the declared outputs). In **Node**, validation\nhappens at build time — `lia build` and `lia dev` inspect the exported\nplugin shape after bundling — not on each run.\n\n\nAll runtimes use the existing `.lia` contract; see\n[runtime preparation](./getting-started#runtime-preparation) for preparation and executable permissions."
+  },
+  {
+    "id": "docs:release-notes-v1#1-2-1",
+    "sourceKind": "documentation",
+    "title": "Liatir 1 release notes — 1.2.1",
+    "locator": "Docs / Release Notes V1 / 1.2.1",
+    "excerpt": "1.2.1 Only for Windows, from the Microsoft Store, which did not publish 1.2.0: this version brings everything in 1.2.0 below to Windows. Windows now shows the other programs Liatir works with, such as WSL2 and SSH, only Liatir's own two folders, and keeps the…",
+    "content": "1.2.1\nOnly for Windows, from the Microsoft Store, which did not publish 1.2.0: this\nversion brings everything in 1.2.0 below to Windows. Windows now shows the other\nprograms Liatir works with, such as WSL2 and SSH, only Liatir's own two folders,\nand keeps the rest of the data apps keep in your user folder private, as the\nMicrosoft Store asks."
   },
   {
     "id": "docs:release-notes-v1#1-2-0",
