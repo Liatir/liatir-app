@@ -1,0 +1,8 @@
+request_id,kind,verified_as
+s2,legacy workbook,Table S2 insertion locations and validation per author caption
+s3,legacy workbook,Table S3 validation genomes per author caption
+dup-s6,legacy workbook,Table S6 duplicated-processed calls per article text
+ceph,workbook,Supplementary Table 6 header
+shr,workbook,Supplement S3 header
+hgsvc,workbook,Supplementary Tables 31 to 33 archive pointers
+cic-supp,article supplement,Supplementary Figure S1 CICP12 row

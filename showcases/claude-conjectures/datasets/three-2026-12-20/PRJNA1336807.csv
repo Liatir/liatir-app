@@ -1,0 +1,5 @@
+run_accession,study_accession,sample_accession,scientific_name,library_strategy,instrument_model,first_public,base_count
+SRR38934483,PRJNA1336807,SAMN60548978,NA,WGS,PromethION,2026-06-04,1157780
+SRR35703878,PRJNA1336807,SAMN52183451,Homo sapiens,OTHER,PromethION,2025-10-02,7592
+SRR35703875,PRJNA1336807,SAMN52183454,Homo sapiens,WGS,PromethION,2025-10-02,400501
+SRR35703877,PRJNA1336807,SAMN52183452,Homo sapiens,Targeted-Capture,MinION,2025-10-02,213469

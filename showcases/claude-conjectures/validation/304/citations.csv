@@ -1,0 +1,152 @@
+parent,total,id,index,year,title
+39764018,8,42277396,MED,2026,"LINE-1 Deregulation in Ovarian Cancer: Implications for Diagnosis, Prognosis, and Therapeutic Targeting."
+39764018,8,41747018,MED,2026,Concurrent L1 retrotransposition events promote reciprocal translocations in human tumorigenesis.
+39764018,8,41459148,MED,2025,Transposons disrupt genomic stability and trigger cancers.
+39764018,8,PPR1086731,PPR,2025,L1 insertion intermediates recombine with one another or with DNA breaks to form genome rearrangements
+39764018,8,PPR1064893,PPR,2025,Genetic and Epigenetic Reprogramming of Transposable Elements Drives ecDNA-Mediated Metastatic Prostate Cancer
+39764018,8,PPR1059728,PPR,2025,"Integrative spatial and multi-omic profiling in bladder cancer links L1 retrotransposition to extrachromosomal DNA, genomic instability, and viral mimicry response"
+39764018,8,PPR990210,PPR,2025,Deciphering lung adenocarcinoma evolution and the role of LINE-1 retrotransposition
+39764018,8,PPR973727,PPR,2025,Comparative Genomics Reveals LINE-1 Recombination with Diverse RNAs
+23698293,33,PPR1333658,PPR,2026,"Comparative genomics of bat endogenous retroviruses: abundance and coding integrity are decoupled, and de novo detection can counterfeit a lineage-specific expansion"
+23698293,33,42244370,MED,2026,HIV-1 APOBEC-context Mutations Detected by Next-Generation Sequencing in Plasma: Implications for Drug Resistance Interpretation.
+23698293,33,41025794,MED,2025,Epigenetic motifs distinguishing endogenous from exogenous retroviral integrants.
+23698293,33,PPR1012726,PPR,2025,Epigenetic motifs distinguishing endogenous from exogenous retroviral integrants
+23698293,33,39887236,MED,2025,Viral influencers: deciphering the role of endogenous retroviral LTR12 repeats in cellular gene expression.
+23698293,33,40250954,MED,2025,An in vitro cytidine deaminase assay to monitor APOBEC activity on DNA.
+23698293,33,39475243,MED,2024,C→U transition biases in SARS-CoV-2: still rampant 4 years from the start of the COVID-19 pandemic.
+23698293,33,37031485,MED,2023,The roles of nucleic acid editing in adaptation of zoonotic viruses to humans.
+23698293,33,36598198,MED,2023,A Long-Running Arms Race between APOBEC1 Genes and Retroviruses in Tetrapods.
+23698293,33,34372572,MED,2021,Human APOBEC3 Variations and Viral Infection.
+23698293,33,33853956,MED,2021,"Infection of Bronchial Epithelial Cells by the Human Adenoviruses A12, B3, and C2 Differently Regulates the Innate Antiviral Effector APOBEC3B."
+23698293,33,34019642,MED,2021,Antibodies against human endogenous retrovirus K102 envelope activate neutrophils in systemic lupus erythematosus.
+23698293,33,34004371,MED,2021,The von Hippel-Lindau Cullin-RING E3 ubiquitin ligase regulates APOBEC3 cytidine deaminases.
+23698293,33,PPR280478,PPR,2021,Mutation bias implicates RNA editing in a wide range of mammalian RNA viruses
+23698293,33,33545556,MED,2021,Potential APOBEC-mediated RNA editing of the genomes of SARS-CoV-2 and other coronaviruses and its impact on their longer term evolution.
+23698293,33,32797103,MED,2020,Footprint of the host restriction factors APOBEC3 on the genome of human viruses.
+23698293,33,31843890,MED,2020,Retroviruses drive the rapid evolution of mammalian &lt;i&gt;APOBEC3&lt;/i&gt; genes.
+23698293,33,31341050,MED,2019,Human APOBEC3G Prevents Emergence of Infectious Endogenous Retrovirus in Mice.
+23698293,33,30149120,MED,2018,Transposable element dysregulation in systemic lupus erythematosus and regulation by histone conformation and Hsp90.
+23698293,33,29803538,MED,2018,Modeling the Embrace of a Mutator: APOBEC Selection of Nucleic Acid Ligands.
+23698293,33,29396793,MED,2018,Post-transcriptional regulation of LINE-1 retrotransposition by AID/APOBEC and ADAR deaminases.
+23698293,33,27682824,MED,2016,Source of CpG Depletion in the HIV-1 Genome.
+23698293,33,27585283,MED,2016,Functions and Malfunctions of Mammalian DNA-Cytosine Deaminases.
+23698293,33,27525044,MED,2016,Restricting retrotransposons: a review.
+23698293,33,27283515,MED,2016,"The APOBEC Protein Family: United by Structure, Divergent in Function."
+23698293,33,26818263,MED,2016,"HERV-K(HML-2), a seemingly silent subtenant - but still waters run deep."
+23698293,33,26608778,MED,2016,DNA Editing by APOBECs: A Genomic Preserver and Transformer.
+23698293,33,26541172,MED,2016,DNA Editing of LTR Retrotransposons Reveals the Impact of APOBECs on Vertebrate Genomes.
+23698293,33,26110583,MED,2015,APOBEC3 Interference during Replication of Viral Genomes.
+23698293,33,25818029,MED,2015,APOBECs and virus restriction.
+23698293,33,26631512,MED,2015,Clusters of Multiple Mutations: Incidence and Molecular Mechanisms.
+23698293,33,24004725,MED,2013,"Endogenous retroviruses: acquisition, amplification and taming of genome invaders."
+23698293,33,23686230,MED,2013,The APOBEC3 family of retroelement restriction factors.
+37323659,4,41874705,MED,2026,Transcriptome sequencing (RNA-Seq) reveals non-coding pseudogene CDC27P9 role in cervical cancer.
+37323659,4,39796219,MED,2025,Quantitative Analysis of Pseudogene-Associated Errors During Germline Variant Calling.
+37323659,4,39350025,MED,2024,"A large structural variant collection in Holstein cattle and associated database for variant discovery, characterization, and application."
+37323659,4,39057068,MED,2024,Isolation of a Virulent Clostridium perfringens Strain from Elaphurus davidianus and Characterization by Whole-Genome Sequence Analysis.
+40269156,106,43139034,MED,2026,Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.
+40269156,106,PPR1380283,PPR,2026,Population-scale measurement of human centromere array length variation from short-read sequencing
+40269156,106,42994213,MED,2026,"Recalibrating the human mutation rate: insights from trios, tissues, and new technologies."
+40269156,106,PPR1360939,PPR,2026,Structural Variant Aware Identity-by-Descent Detection on Pangenome Graphs
+40269156,106,42962358,MED,2026,The fragile centromere.
+40269156,106,42907903,MED,2026,The average individual genome: a survey of nearly 1 million whole-genome sequences.
+40269156,106,42880246,MED,2026,A pangenomic method for establishing a synthetic somatic variant resource in HapMap mixtures.
+40269156,106,42869020,MED,2026,Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations.
+40269156,106,42880233,MED,2026,A telomere-to-telomere map of somatic mutation burden and functional impact in a cancer.
+40269156,106,PPR1329294,PPR,2026,Structural variation in repeat elements is widespread in normal human tissues and in tumorigenesis
+40269156,106,42711518,MED,2026,Mechanisms underlying disease-causing variants in promoters and enhancers.
+40269156,106,42709186,MED,2026,"Maternal age as a driver of genome instability: mechanisms linking aneuploidy, mutagenesis and mitochondrial dysfunction."
+40269156,106,42838939,MED,2026,Telomere variant sequences encode the genetic blueprint for allele-specific telomere length.
+40269156,106,PPR1311905,PPR,2026,Sequence and epigenetic characterization of chromosome 21 centromeres in a family with recurrent Trisomy 21
+40269156,106,42409366,MED,2026,Mutation rate variation as the neutral byproduct of developmental and life-history diversification.
+40269156,106,PPR1303014,PPR,2026,Contrasting selective pressures shape human pepsinogen A gene copy-number variation across Eurasia
+40269156,106,42625059,MED,2026,Toward the clinical application of long-read sequencing in repeat-expansion disorders.
+40269156,106,42611956,MED,2026,Artificial Intelligence and Machine Learning Approaches for Cardiovascular Genomics: A State-of-the-Art Review.
+40269156,106,42589196,MED,2026,"The Evolution of Molecular Clocks: Concepts, Calibrations, and Challenges."
+40269156,106,42557492,MED,2026,Maps of chromosomal regions crucial for cell division reveal high diversity.
+40269156,106,42983859,MED,2026,A comprehensive assessment of tandem repeat genotyping methods for Nanopore long-read genomes.
+40269156,106,42561914,MED,2026,Human acrocentric chromosome short-arm de novo mutation and recombination.
+40269156,106,42483966,MED,2026,Sex-Specific Landscapes of Crossover and Noncrossover Recombination in Coppery Titi Monkeys (Plecturocebus cupreus).
+40269156,106,42536752,MED,2026,A &lt;i&gt;NHEJ1&lt;/i&gt; mutator allele influencing germline mutation rates sex-specifically in humans.
+40269156,106,42527608,MED,2026,A global view of human centromere variation and evolution.
+40269156,106,PPR1271766,PPR,2026,Higher-order Architecture Shapes Concerted Evolution in a Y-linked repeat array
+40269156,106,42340057,MED,2026,High Rate of Mutation and Efficient Removal by Selection of Structural Variants From Natural Populations of Caenorhabditis Elegans.
+40269156,106,42362790,MED,2026,Near-perfect genome sequencing in medical genetics.
+40269156,106,42321367,MED,2026,How precise are mutation rate estimates? Comparison of different approaches to estimate de novo mutation rates.
+40269156,106,42316291,MED,2026,Aardvark: sifting through differences in a mound of variants.
+40269156,106,42309056,MED,2026,Complete chromosome 21 centromere sequencing of families with Down syndrome.
+40269156,106,PPR1253427,PPR,2026,Genome-wide structural variant landscape following HDR-enhanced CRISPR editing in human hematopoietic stem and progenitor cells
+40269156,106,PPR1251615,PPR,2026,HOROSCOPE: Decoding human centromere architecture from short reads using  k  -mer signatures
+40269156,106,42275491,MED,2026,A global map for introgressed structural variation and selection in humans.
+40269156,106,42258572,MED,2026,What sets the mutation rate of a cell type in an animal species?
+40269156,106,42162957,MED,2026,"TriosCompass: a snakemake workflow for integrated detection of SNVs, indels, STRs, and structural de novo variants in parent-child trios."
+40269156,106,41947018,MED,2026,"Genes shielded, repeats exposed: mutation bias in the midge Chironomus riparius."
+40269156,106,42274578,MED,2026,Autism Spectrum Disorder: Integrating Genetic and Environmental Risk.
+40269156,106,PPR1209252,PPR,2026,A sibling study of variation in parental mutation rates
+40269156,106,42135508,MED,2026,Rare disease genomics in an era of human pangenomics and telomere-to-telomere genome references.
+40269156,106,42104479,MED,2026,AVITI sequencing of a four-generation CEPH/Utah pedigree confirms low mutation rates at homopolymer loci despite their low sequence complexity.
+40269156,106,PPR1265355,PPR,2026,Genome-wide detection and clinical prioritization of tandem repeat outliers using long-read sequencing
+40269156,106,42084460,MED,2026,Population epigenetics: Historical notes and applications in human health.
+40269156,106,41878771,MED,2026,The selective dynamics of interruptions at short tandem repeats.
+40269156,106,42055287,MED,2026,Tandem repeats in human brain evolution and disease susceptibility.
+40269156,106,PPR1182757,PPR,2026,Closing the diagnostic gap in developmental disorders through comprehensive long-read sequencing
+40269156,106,42032772,MED,2026,Sex-aware genome-wide assessment of de novo variants in autism across coding and noncoding regions.
+40269156,106,PPR1211942,PPR,2026,Linked origins but distinct roles for extreme length and sequence variation at a tandem repeat in  CACNA1C
+40269156,106,42025159,MED,2026,Defining a tandem repeat catalog and variation clusters for genome-wide analyses and population databases.
+40269156,106,42000714,MED,2026,Population differences of chromosome 22q11.2 duplication structure predispose differentially to microdeletion and inversion.
+40269156,106,41945446,MED,2026,Aging alters DNA structure-induced genetic instability in mice.
+40269156,106,41922767,MED,2026,The 1000 Chinese Pangenome empowers medical and population genetics.
+40269156,106,41882415,MED,2026,Strand-seq and the future of personalized genomics.
+40269156,106,41876466,MED,2026,Limitations of serial cloning in mammals.
+40269156,106,42022759,MED,2026,Biological Consequences of Declining Human Fertility.
+40269156,106,41850290,MED,2026,MASTR-seq enables multiplexed analysis of short tandem repeats with sequencing.
+40269156,106,41844150,MED,2026,Ultra-high-throughput IGH genotyping of 25 global populations reveals population-biased allelic diversity and homozygous V and D gene deletions.
+40269156,106,41814353,MED,2026,Case report: a rare BRCA1 de novo variant in a female with breast cancer.
+40269156,106,PPR1209730,PPR,2026,A family portrait of the genomic factors shaping tandem repeat mutagenesis
+40269156,106,41804064,MED,2026,Somatic mosaicism of a novel USH2A variant in Usher syndrome.
+40269156,106,41803180,MED,2026,Long-read sequencing of families reveals increased germline and postzygotic mutation rates in repetitive DNA.
+40269156,106,PPR1221279,PPR,2026,Distinct mechanisms of CNV formation at the human 15q13.3 locus
+40269156,106,PPR1223506,PPR,2026,Fully T2T pedigree assemblies reveal genetic stability and epigenetic plasticity of human centromeres across inheritance and cell-fate transitions
+40269156,106,41640100,MED,2026,Paternal age effect in autosomal dominant or X-linked de novo variants identified by genome-wide sequencing.
+40269156,106,41530943,MED,2026,Germline de novo mutation rate of the highly heterozygous amphioxus genome.
+40269156,106,41577710,MED,2026,Using the linear references from the pangenome to discover missing autism variants.
+40269156,106,PPR1228157,PPR,2026,Tandem repeat variation within and between species reveals signatures of selection in humans and chimpanzees
+40269156,106,41565805,MED,2026,Common variation in meiosis genes shapes human recombination and aneuploidy.
+40269156,106,PPR1228268,PPR,2026,Sex-specific landscapes of crossover and non-crossover recombination in coppery titi monkeys (  Plecturocebus cupreus  )
+40269156,106,41501457,MED,2026,"Insights into DNA repeat expansions among 900,000 biobank participants."
+40269156,106,42455435,MED,2026,Recent Progress in Characterizing Germline Mutations and Their Transmission Across Generations.
+40269156,106,41437782,MED,2026,Evolutionary Balancing of Genetic Consequence and Innovation in Mammals Through Variable Number Tandem Repeats.
+40269156,106,41024706,MED,2026,Gene4Denovo2: an updated platform for human de novo mutations discovery and interpretation.
+40269156,106,PPR1230731,PPR,2025,What sets the mutation rate of a cell type in an animal species?
+40269156,106,PPR1231236,PPR,2025,Complete genomes of a multi-generational pedigree to expand studies of genetic and epigenetic inheritance
+40269156,106,PPR1231999,PPR,2025,A global view of human centromere variation and evolution
+40269156,106,41361660,MED,2026,Role of common host genome variants in Childhood Acute Lymphoblastic Leukemia.
+40269156,106,41360792,MED,2025,CiFi: accurate long-read chromosome conformation capture with low-input requirements.
+40269156,106,41345251,MED,2026,Small nuclear RNA genes in Mendelian disorders.
+40269156,106,41399924,MED,2025,Recent Insights Into the Evolutionary Genomics of the Critically Endangered Aye-Aye (Daubentonia madagascariensis).
+40269156,106,41298323,MED,2025,A Telomere-to-telomere Diploid Reference Genome and Centromere Structure of the Chinese Quartet.
+40269156,106,40888037,MED,2025,Low mutation rate but high male-bias in the germline of a short-lived opossum.
+40269156,106,PPR1107927,PPR,2025,Complete and haplotype-resolved maps of genomic and epigenetic discordance in monozygotic twins
+40269156,106,PPR1100790,PPR,2025,A telomere-to-telomere map of somatic mutation burden and functional impact in cancer
+40269156,106,41062690,MED,2025,Sperm sequencing reveals extensive positive selection in the male germline.
+40269156,106,PPR1096301,PPR,2025,Clonal dynamics of monozygotic twinning in early human embryogenesis
+40269156,106,PPR1095929,PPR,2025,Protamine lacunae preserve the paternal chromatin landscape in sperm
+40269156,106,41126658,MED,2025,HJ Muller and the Relationship Between Sex Chromosome Degeneration and the Evolution of Dosage Compensation.
+40269156,106,PPR1091082,PPR,2025,AVITI sequencing of a four-generation CEPH/Utah pedigree confirms low mutation rates at homopolymer loci despite their low sequence complexity
+40269156,106,40993437,MED,2026,Advances in haplotype phasing and genotype imputation.
+40269156,106,40983129,MED,2025,"Bipedalism, childhood, and ritualisation of human sexual behaviour: A hominin model scenario of ontogenetic selection."
+40269156,106,40875864,MED,2025,The rise of rideable horses.
+40269156,106,40456605,MED,2025,Overcoming limitations to customize DeepVariant for domesticated animals with TrioTrain.
+40269156,106,PPR1055837,PPR,2025,Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations
+40269156,106,40702183,MED,2025,Complex genetic variation in nearly complete human genomes.
+40269156,106,PPR1053111,PPR,2025,Pangenome discovery of missing autism variants
+40269156,106,PPR1052274,PPR,2025,Germline  de novo  mutation rate of the highly heterozygous amphioxus genome
+40269156,106,PPR1046920,PPR,2025,Population differences of chromosome 22q11.2 duplication structure predispose differentially to microdeletion and inversion
+40269156,106,40389286,MED,2025,Highly accurate assembly polishing with DeepPolisher.
+40269156,106,40389285,MED,2025,"Verkko2 integrates proximity-ligation data with long-read De Bruijn graphs for efficient telomere-to-telomere genome assembly, phasing, and scaffolding."
+40269156,106,PPR1041913,PPR,2025,A global map for introgressed structural variation and selection in humans
+40269156,106,40203061,MED,2025,Sawfish: improving long-read structural variant discovery and genotyping with local haplotype modeling.
+40269156,106,PPR967376,PPR,2025,The evolution of mutation rates in the light of development and cell-lineage selection
+40269156,106,PPR963480,PPR,2025,Population-scale variability at short tandem repeat loci reveals pathogenicity signature
+40269156,106,PPR920461,PPR,2024,Defining a tandem repeat catalog and variation clusters for genome-wide analyses
+40269156,106,41134129,MED,2022,SVUPP: Pre-phasing long reads improves structural variant genotyping.

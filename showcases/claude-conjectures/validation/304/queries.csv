@@ -1,0 +1,9 @@
+key,query,total,returned
+P1,"(""retrocopies""[Title/Abstract] OR ""processed pseudogenes""[Title/Abstract] OR ""gene retroposition""[Title/Abstract]) AND (editing[Title/Abstract] OR ""A-to-G""[Title/Abstract] OR substitution[Title/Abstract] OR mutations[Title/Abstract])",55,55
+P2,"(RNA[Title/Abstract] AND editing[Title/Abstract]) AND (ADAR[Title/Abstract] OR inosine[Title/Abstract]) AND (mismapping[Title/Abstract] OR ""mapping errors""[Title/Abstract] OR ""false positives""[Title/Abstract] OR ""DNA carryover""[Title/Abstract])",15,15
+P3,"(""processed pseudogene""[Title/Abstract] OR ""retroduplication""[Title/Abstract] OR ""processed pseudogenes""[Title/Abstract]) AND (human[Title/Abstract] OR humans[Title/Abstract]) AND (polymorphic[Title/Abstract] OR population[Title/Abstract] OR ""long read""[Title/Abstract] OR trio[Title/Abstract])",30,30
+E1,"TITLE_ABS:""retrocopies"" AND (TITLE_ABS:""RNA editing"" OR TITLE_ABS:""ADAR"" OR TITLE_ABS:""A-to-G"")",0,0
+E2,"SRC:PPR AND (TITLE_ABS:""retrocopies"" OR TITLE_ABS:""processed pseudogenes"" OR TITLE_ABS:""retroduplications"") AND (mammals OR human OR primates)",23,23
+E3,"DOI:""10.64898/2026.06.26.734816"" OR DOI:""10.1038/s41586-025-09140-6"" OR DOI:""10.1038/s41586-025-08922-2""",3,3
+D1,"(""Claude Conjecture"" OR ""Genome Gazing"" OR ""Claude Conjectures"") AND (""retrocopies"" OR ""ADAR"" OR ""304"")",0,0
+D2,"(""retrocopy"" OR ""retrocopies"" OR ""processed pseudogene"") AND (""inherited"" OR ""genomic"" OR ""polymorphic"") AND (""editing"" OR ""ADAR"" OR ""long read"")",2,2

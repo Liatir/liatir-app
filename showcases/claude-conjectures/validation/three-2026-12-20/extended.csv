@@ -1,0 +1,37 @@
+key,title,ref,index,year,pmc,id
+doiNature,"Structural variation in 1,019 diverse humans based on long-read sequencing.",10.1038/s41586-025-09290-7,MED,2025,PMC12350158,40702182
+doiNatComm,LINE-1 insertion intermediates recombine with one another or with DNA breaks to form genome rearrangements.,10.1038/s41467-026-76308-7,MED,2026,PMC13526784,42669685
+doiApe,Higher Rates of Processed Pseudogene Acquisition in Humans and Three Great Apes Revealed by Long-Read Assemblies.,10.1093/molbev/msab062,MED,2021,PMC8661421,33681998
+pre304,Identification of cellular double-stranded RNAs in mammalian embryonic stem cells,10.64898/2026.04.13.718158,PPR,2026,NA,PPR1214870
+pre304,Enhancer lncRNA LOC730338 modulates BCR signaling and immune evasion in lymphoma by regulating RNA homeostasis,10.1101/2024.12.10.627805,PPR,2024,NA,PPR954416
+pre304,Post-transcriptional dysregulation precedes morphological transformation in chemically induced liver cancer,10.64898/2026.09.30.755803,PPR,2026,NA,PPR1333053
+pre304,Atypical plastid genome evolution: Cereus Mill. from distinct environments harbor one of the largest plastid genomes in Cactaceae,10.1101/2025.08.18.670840,PPR,2025,NA,PPR1071764
+pre304,Comparative genomic and phylogenetic analyses of mitochondrial genomes of Graptopetalum paraguayense (N. E. Br.) Walth.1938,10.21203/rs.3.rs-7592618/v1,PPR,2025,NA,PPR1103609
+pre304,Detection and editing of the updated plastid- and mitochondrial-encoded proteomes for  Arabidopsis  with PeptideAtlas,10.1101/2023.07.10.548362,PPR,2023,NA,PPR689292
+pre304,A-to-I RNA Editing Affects lncRNAs Expression after Heat Shock,10.20944/preprints201811.0177.v1,PPR,2018,NA,PPR61818
+pre304,RNA sequencing variants are enriched for eQTL in cattle tissues,10.1101/2024.04.29.591607,PPR,2024,NA,PPR846534
+pre304,Potential Mechanisms for Human Genome Integration of Genetic Code from SARS-CoV-2 mRNA Vaccination,10.22541/au.166203678.82079667/v1,PPR,2022,NA,PPR539081
+pre304,"The complete chloroplast genome sequence of wax gourd (Benincasa hispida), and comparative analyses with related species revealing evolutionary dynamics within Benincaseae",10.21203/rs.3.rs-1143844/v1,PPR,2022,NA,PPR463038
+pre304,"Annotation and visualisation of parasite, fungi and arthropod genomes with Companion",10.1101/2024.02.19.580948,PPR,2024,NA,PPR810906
+pre304,A pan-cancer atlas of therapeutic T cell targets,10.1101/2025.01.22.634237,PPR,2025,NA,PPR970087
+pre304,Genetic activation of canonical RNA interference in mice,10.1101/2023.12.29.573630,PPR,2023,NA,PPR780712
+pre304,Structural analysis of SARS-CoV-2 genome and predictions of the human interactome,10.1101/2020.03.28.013789,PPR,2020,NA,PPR138174
+pre304,Identification of a Non-Canonical Ciliate Nuclear Genetic Code Where UAA and UAG Code for Different Amino Acids,10.1101/2022.12.16.520718,PPR,2022,NA,PPR586126
+pre304,How much (ATP) does it cost to build a trypanosome? A theoretical study on the quantity of ATP needed to maintain and duplicate a bloodstream-form  Trypanosoma brucei  cell,10.1101/2023.03.07.531645,PPR,2023,NA,PPR627930
+pre304,Rampant C->U hypermutation in the genomes of SARS-CoV-2 and other coronaviruses – causes and consequences for their short and long evolutionary trajectories,10.1101/2020.05.01.072330,PPR,2020,NA,PPR157764
+pre304,Suramin action in African trypanosomes involves a RuvB-like DNA helicase,10.1101/2022.10.17.512644,PPR,2022,NA,PPR559931
+pre304,Clinical and molecular characterization of COVID-19 hospitalized patients,10.1101/2020.05.22.20108845,PPR,2020,NA,PPR166778
+pre279,Dynamin-related Irgm proteins modulate LPS-induced caspase-4 activation and septic shock,10.1101/2020.03.18.997460,PPR,2020,NA,PPR118266
+pre279,Human GBP1 differentially targets  Salmonella  and  Toxoplasma  to license recognition of microbial ligands and caspase-mediated death,10.1101/792804,PPR,2019,NA,PPR94925
+pre279,Natural killer cell cytotoxicity shapes the clonal evolution of B cell leukaemia,10.1101/2023.11.16.567430,PPR,2023,NA,PPR760778
+pre279,Type I IFN signaling in the absence of IRGM1 promotes  M. tuberculosis  replication in immune cells by suppressing T cell responses,10.1101/2023.10.03.560720,PPR,2023,NA,PPR736767
+pre279,p97/VCP targets  Toxoplasma gondii  vacuoles for parasite restriction in interferon-stimulated human cells,10.1101/2023.06.20.545566,PPR,2023,NA,PPR679970
+pre252,High Frequencies of PD-1  +  TIM3  +  TIGIT  +  CTLA4  +  Functionally Exhausted SARS-CoV-2-Specific CD4  +  and CD8  +  T Cells Associated with Severe Disease in Critically ill COVID-19 Patients,10.1101/2022.01.30.478343,PPR,2022,NA,PPR448834
+pre252,Host and Microbiome Features of Secondary Infections in Lethal COVID-19,10.2139/ssrn.4052015,PPR,2022,NA,PPR605623
+pre252,Host and microbiome features of secondary infections in lethal covid-19,10.1101/2022.02.18.22270995,PPR,2022,NA,PPR456646
+pre252,Molecular tracing of SARS-CoV-2 in Italy in the first three months of the epidemic,10.1101/2020.07.06.20147140,PPR,2020,NA,PPR184347
+pre252,Single shot dendritic cell targeting SARS-CoV-2 vaccine candidate induces broad and durable systemic and mucosal immune responses,10.1101/2023.02.21.529344,PPR,2023,NA,PPR620003
+pre252,"Functional antibody and T-cell immunity following SARS-CoV-2 infection, including by variants of concern, in patients with cancer: the CAPTURE study",10.21203/rs.3.rs-916427/v1,PPR,2021,NA,PPR397168
+pre252,"Biology and Behavior of SARS-COV-2 Contagion with Emphasis on Treatment Strategies, Risk Assessment, and Resilience",10.20944/preprints202305.1219.v1,PPR,2023,NA,PPR662027
+pre252,A Coadunation of Biological and Mathematical Perspectives on the Pandemic COVID-19: A Review,10.20944/preprints202004.0007.v1,PPR,2020,NA,PPR138544
+pre252,SARS-CoV-2 Portrayed Against HIV: Contrary Viral Strategies in Similar Disguise,10.20944/preprints202104.0193.v2,PPR,2021,NA,PPR309349

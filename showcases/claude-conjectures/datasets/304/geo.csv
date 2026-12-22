@@ -1,0 +1,9 @@
+geo,key,value
+GSE293278,!Series_title,ADAR1 regulates dsRNA formation in nuclear and mitochondrial transcripts  through editing-dependent and -independent mechanisms
+GSE293278,!Series_pubmed_id,41800619
+GSE293278,!Series_platform_id,GPL34284
+GSE293278,!Series_relation,BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1243474
+GSE99249,!Series_title,Determine the ADAR1 editome during IFN response.
+GSE99249,!Series_pubmed_id,29395325
+GSE99249,!Series_platform_id,GPL18573
+GSE99249,!Series_relation,SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP107094

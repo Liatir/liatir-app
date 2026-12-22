@@ -1,0 +1,5 @@
+assemblyaccession,assemblyname,organism,latestaccession,assemblystatus,biosampleaccn
+GCF_053574225.1,VMU_Caureus_v.1.0,Canis aureus (golden jackal),GCF_053574225.2,Chromosome,SAMN48380470
+GCA_949987585.1,mPipPyg2.1,Pipistrellus pygmaeus (soprano pipistrelle),GCA_949987585.2,Chromosome,SAMEA9921456
+GCF_000001635.26,GRCm38.p6,Mus musculus (house mouse),GCF_000001635.27,Chromosome,NA
+GCF_000003025.6,Sscrofa11.1,Sus scrofa (pig),GCA_000003025.7,Chromosome,SAMN02953785

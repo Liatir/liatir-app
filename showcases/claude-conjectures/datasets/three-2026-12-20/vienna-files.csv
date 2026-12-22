@@ -1,0 +1,9 @@
+directory,name,listed
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/svan-annotation/,final-vcf.unphased.SVAN_1.3.vcf.gz,2024-12-18 16:09   41M
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/svan-annotation/,final-vcf.unphased.SVAN_1.3.vcf.gz.tbi,2024-12-18 16:09  714K
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/chimpanzee-ancestral-annotations/,ancestral-allele-annotations.bed,2024-12-18 16:06  174M
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/chimpanzee-ancestral-annotations/,annotated-callset.phased.vcf,2024-12-18 16:06  769M
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/chimpanzee-ancestral-annotations/,annotated-callset.unphased.vcf,2024-12-18 16:06  1.4G
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/chimpanzee-ancestral-annotations/,chimpanzee-ancestral-annotations_README.md,2024-12-18 16:06  1.6K
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/shapeit5-phased-callset/,shapeit5-phased-callset_README.md,2024-12-18 16:09  380
+https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/shapeit5-phased-callset/,shapeit5-phased-callset_final-vcf.phased.vcf.gz,2024-12-18 16:09   70M

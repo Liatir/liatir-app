@@ -1,0 +1,3 @@
+record,project,sample,species,group,block,role,reason,matching_read_hash,rights_check,independent
+GCF_027358695.1,PRJNA838345,SAMN28408467,Spea bombifrons,America,SAMN28408467,source,named or expanded range,NA,public archive + VGP review + RefSeq,no
+GCA_036172795.1,PRJNA1008780,SAMN37110875,Pelodytes ibericus,comparison,SAMN37110875,source control,exposed comparator,NA,public archive + VGP review,no

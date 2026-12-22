@@ -1,0 +1,225 @@
+{
+  "mode": "fixture",
+  "files": {
+    "table": {
+      "bytes": 410,
+      "sha256": "235d513bf44ecb2d67127a10b92e1ecdbdd29f37a9b5e389664db0e6d56f24cd"
+    },
+    "index": {
+      "bytes": 48,
+      "sha256": "4a290083eeb03b75e1acdc06bffdd191d08fd69278c4e9ec7255e71d36130ff3"
+    }
+  },
+  "records": 8,
+  "columns": 10,
+  "indexedContigs": 1,
+  "checkedIndexCounts": 0,
+  "chm13ReferenceTag": false,
+  "grch38ReferenceTag": false,
+  "chm13Chr1Length": false,
+  "chr1LengthDeclared": false,
+  "declared": [
+    "ITYPE_N",
+    "DTYPE_N",
+    "SRC_GENE",
+    "NB_EXONS",
+    "SVTYPE"
+  ],
+  "observed": [
+    "ITYPE_N",
+    "DTYPE_N",
+    "SRC_GENE",
+    "NB_EXONS",
+    "SVTYPE"
+  ],
+  "dual": 0,
+  "complexPsd": 0,
+  "insertions": {
+    "records": 5,
+    "positions": 4,
+    "repeatedPositions": 1,
+    "conflictingPositions": 0,
+    "parentLabels": 2,
+    "siteParentPairs": 3,
+    "largestParent": 2,
+    "topFivePairs": 3,
+    "parentsByNumberOfSites": {
+      "1": 1,
+      "2": 1
+    },
+    "oneHit": 1,
+    "multiHit": 3,
+    "hitsUnavailable": 1,
+    "missingParent": 1,
+    "ambiguousParent": 0,
+    "pass": 4,
+    "unfiltered": 1,
+    "otherFilter": 0,
+    "multiAllelic": 1,
+    "literalAvailable": 3,
+    "typeConflict": 0,
+    "missingType": 0,
+    "multiHitNamed": {
+      "records": 3,
+      "positions": 2,
+      "repeatedPositions": 1,
+      "conflictingPositions": 0,
+      "parentLabels": 2,
+      "siteParentPairs": 2,
+      "largestParent": 1,
+      "topFivePairs": 2,
+      "parentsByNumberOfSites": {
+        "1": 2
+      }
+    },
+    "multiHitLiteral": {
+      "records": 2,
+      "positions": 1,
+      "repeatedPositions": 1,
+      "conflictingPositions": 0,
+      "parentLabels": 1,
+      "siteParentPairs": 1,
+      "largestParent": 1,
+      "topFivePairs": 1,
+      "parentsByNumberOfSites": {
+        "1": 1
+      }
+    },
+    "multiHitPass": {
+      "records": 2,
+      "positions": 1,
+      "repeatedPositions": 1,
+      "conflictingPositions": 0,
+      "parentLabels": 1,
+      "siteParentPairs": 1,
+      "largestParent": 1,
+      "topFivePairs": 1,
+      "parentsByNumberOfSites": {
+        "1": 1
+      }
+    }
+  },
+  "deletions": {
+    "records": 2,
+    "positions": 2,
+    "repeatedPositions": 0,
+    "conflictingPositions": 0,
+    "parentLabels": 1,
+    "siteParentPairs": 1,
+    "largestParent": 1,
+    "topFivePairs": 1,
+    "parentsByNumberOfSites": {
+      "1": 1
+    },
+    "oneHit": 1,
+    "multiHit": 1,
+    "hitsUnavailable": 0,
+    "missingParent": 0,
+    "ambiguousParent": 1,
+    "pass": 1,
+    "unfiltered": 0,
+    "otherFilter": 1,
+    "multiAllelic": 0,
+    "literalAvailable": 2,
+    "typeConflict": 0,
+    "missingType": 0,
+    "multiHitNamed": {
+      "records": 0,
+      "positions": 0,
+      "repeatedPositions": 0,
+      "conflictingPositions": 0,
+      "parentLabels": 0,
+      "siteParentPairs": 0,
+      "largestParent": 0,
+      "topFivePairs": 0,
+      "parentsByNumberOfSites": {}
+    },
+    "multiHitLiteral": {
+      "records": 0,
+      "positions": 0,
+      "repeatedPositions": 0,
+      "conflictingPositions": 0,
+      "parentLabels": 0,
+      "siteParentPairs": 0,
+      "largestParent": 0,
+      "topFivePairs": 0,
+      "parentsByNumberOfSites": {}
+    },
+    "multiHitPass": {
+      "records": 0,
+      "positions": 0,
+      "repeatedPositions": 0,
+      "conflictingPositions": 0,
+      "parentLabels": 0,
+      "siteParentPairs": 0,
+      "largestParent": 0,
+      "topFivePairs": 0,
+      "parentsByNumberOfSites": {}
+    }
+  },
+  "combined": {
+    "records": 7,
+    "positions": 6,
+    "repeatedPositions": 1,
+    "conflictingPositions": 0,
+    "parentLabels": 3,
+    "siteParentPairs": 4,
+    "largestParent": 2,
+    "topFivePairs": 4,
+    "parentsByNumberOfSites": {
+      "1": 2,
+      "2": 1
+    },
+    "oneHit": 2,
+    "multiHit": 4,
+    "hitsUnavailable": 1,
+    "missingParent": 1,
+    "ambiguousParent": 1,
+    "pass": 5,
+    "unfiltered": 1,
+    "otherFilter": 1,
+    "multiAllelic": 1,
+    "literalAvailable": 5,
+    "typeConflict": 0,
+    "missingType": 0,
+    "multiHitNamed": {
+      "records": 3,
+      "positions": 2,
+      "repeatedPositions": 1,
+      "conflictingPositions": 0,
+      "parentLabels": 2,
+      "siteParentPairs": 2,
+      "largestParent": 1,
+      "topFivePairs": 2,
+      "parentsByNumberOfSites": {
+        "1": 2
+      }
+    },
+    "multiHitLiteral": {
+      "records": 2,
+      "positions": 1,
+      "repeatedPositions": 1,
+      "conflictingPositions": 0,
+      "parentLabels": 1,
+      "siteParentPairs": 1,
+      "largestParent": 1,
+      "topFivePairs": 1,
+      "parentsByNumberOfSites": {
+        "1": 1
+      }
+    },
+    "multiHitPass": {
+      "records": 2,
+      "positions": 1,
+      "repeatedPositions": 1,
+      "conflictingPositions": 0,
+      "parentLabels": 1,
+      "siteParentPairs": 1,
+      "largestParent": 1,
+      "topFivePairs": 1,
+      "parentsByNumberOfSites": {
+        "1": 1
+      }
+    }
+  }
+}

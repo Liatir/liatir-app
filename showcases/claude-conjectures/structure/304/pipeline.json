@@ -1,0 +1,18 @@
+{
+  "name": "304 Structure",
+  "nodes": [
+    {
+      "id": "s304",
+      "type": "tool",
+      "position": {
+        "x": 80,
+        "y": 100
+      },
+      "data": {
+        "stepId": "plugin:61667ba5-b892-4ea7-a211-bf16bfb00ba5",
+        "inputs": {}
+      }
+    }
+  ],
+  "edges": []
+}

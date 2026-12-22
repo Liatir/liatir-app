@@ -1,0 +1,6 @@
+id,utc,method,url,status,bytes_received_or_header,response_sha256
+nyu,2026-12-21T15:21:34+00:00,GET,https://ben-tenoever.github.io/grants/conjectures.html,200,49121,035fd409865126c0f4d6e43f0c6a814c3d58aa3b950e74dbaa55b74ba34caa65
+reuse,2026-12-21T15:21:35+00:00,GET,https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/README_1KG_ONT_VIENNA_datareuse_statement.md,200,2673,c7625d393e872cf68bde6b306de57a874cbbea39647a7521b756b26c01ec9480
+manifest,2026-12-21T15:21:42+00:00,GET,https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1KG_ONT_VIENNA/release/v1.1/1KG_ONT_VIENNA_manifest_20241216.tsv,200,3637,55de63dc102f05f0530eb71f68ec3d74b81a30d220a521f0ab840e78e86385a2
+competition,2026-12-21T15:21:48+00:00,GET,https://api.github.com/repos/LBD-Literature-Based-Discovery/conjecture-lab/git/trees/HEAD?recursive=1,200,43646,4888fe0ce854ceb71273a945ddd405d3bfc62fe509658e2242103e027e945192
+nyu-catalog,2026-12-21T15:22:10+00:00,GET,https://ben-tenoever.github.io/grants/data/conjectures.json,200,175462,7bde29db2658304aea7c11e14f44a9582cbab2278910566d797fafbd9dcb3ee5

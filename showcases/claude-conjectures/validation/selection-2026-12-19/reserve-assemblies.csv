@@ -1,0 +1,193 @@
+case,taxon,assembly,sample,project,organism,level,release,technology,listed
+235,Acariformes,GCA_020844145.1,SAMN20424382,PRJNA749654,Sarcoptes scabiei,Chromosome,2021-11-12,Illumina HiSeq; PacBio Sequel,False
+235,Acariformes,GCA_028476895.1,SAMN15069385,PRJNA636216,Tetranychus truncatus,Chromosome,2023-02-06,Illumina HiSeq; PacBio,True
+235,Acariformes,GCA_982319595.1,SAMEA117118545,PRJEB110042,Psoroptes ovis,Chromosome,2026-03-21,"ONT, 10X Genomics",False
+235,Acariformes,GCA_050580425.1,SAMN48523277,PRJNA1263485,Cosmoglyphus oudemansi,Chromosome,2025-05-27,PacBio,True
+235,Acariformes,GCA_036759885.1,SAMN28004214,PRJNA833563,Tetranychus piercei,Chromosome,2024-02-22,PacBio; Illumina HiSeq,True
+235,Acariformes,GCA_057073485.1,SAMN27862000,PRJNA832423,Tetranychus turkestani,Chromosome,2026-04-30,PacBio; Illumina HiSeq,False
+235,Acariformes,GCA_048013815.1,SAMN45293056,PRJNA1196018,Setoptus koraiensis,Chromosome,2025-02-25,PacBio,True
+235,Acariformes,GCA_039701765.1,SAMN32338424,PRJNA914488,Tetranychus urticae,Chromosome,2024-05-21,PacBio Sequel,False
+235,Acariformes,GCF_039701765.1,SAMN32338424,PRJNA914488,Tetranychus urticae,Chromosome,2024-05-21,PacBio Sequel,False
+235,Acariformes,GCA_024713945.1,SAMN28555798,PRJNA756521,Dermatophagoides farinae,Chromosome,2022-08-25,PacBio; Illumina HiSeq; Hi-C,False
+235,Acariformes,GCF_024713945.1,SAMN28555798,PRJNA756521,Dermatophagoides farinae,Chromosome,2022-08-25,PacBio; Illumina HiSeq; Hi-C,False
+235,Acariformes,GCA_049115135.1,SAMN46977650,PRJNA1227279,Tetranychus cinnabarinus,Chromosome,2025-03-28,Oxford Nanopore PromethION,True
+235,Acariformes,GCA_023373905.3,SAMN25001174,PRJNA771500,Rhizoglyphus robini,Chromosome,2026-07-27,Oxford Nanopore PromethION; Illumina,True
+235,Acariformes,GCA_051106175.1,SAMN48388054,PRJNA1260190,Carpoglyphus lactis,Chromosome,2025-06-26,PacBio,True
+235,Acariformes,GCA_050580445.1,SAMN48288332,PRJNA1257969,Brevipalpus obovatus,Chromosome,2025-05-27,PacBio,True
+235,Acariformes,GCF_050580445.1,SAMN48288332,PRJNA1257969,Brevipalpus obovatus,Chromosome,2025-05-27,PacBio,True
+235,Acariformes,GCA_025170145.1,SAMN15423640,PRJNA643677,Pyemotes zhonghuajia,Chromosome,2022-09-14,PacBio Sequel,True
+235,Acariformes,GCA_029204025.1,SAMN32214153,PRJNA911905,Blomia tropicalis,Chromosome,2023-03-14,Oxford Nanopore PromethION,True
+235,Acariformes,GCA_050437165.1,SAMN39683874,PRJNA1071308,Amphitetranychus viennensis,Chromosome,2025-05-19,Illumina NovaSeq; PacBio Sequel,False
+235,Acariformes,GCA_051106155.1,SAMN48386573,PRJNA1260082,Oulenziella bakeri,Chromosome,2025-06-26,PacBio,True
+235,Acariformes,GCA_058386935.1,SAMN50765386,PRJNA1310066,Sancassania mycophaga,Chromosome,2026-06-24,PacBio Sequel,False
+235,Acariformes,GCA_060369935.1,SAMN61184029,PRJNA1483593,Petrobia harti,Chromosome,2026-08-24,PacBio,False
+235,Acariformes,GCA_022750525.2,SAMN20863738,PRJNA756307,Halotydeus destructor,Chromosome,2026-09-25,PacBio; Hi-C,True
+235,Acariformes,GCA_051820355.1,SAMN36982014,PRJNA1019947,Platynothrus peltifer,Scaffold,2025-08-05,PacBio,False
+235,Acariformes,GCA_014898815.1,SAMN13781239,PRJNA600043,Panonychus citri,Contig,2020-10-20,Oxford Nanopore PromethION; Illumina HiSeq,True
+235,Acariformes,GCF_014898815.1,SAMN13781239,PRJNA600043,Panonychus citri,Contig,2020-10-20,Oxford Nanopore PromethION; Illumina HiSeq,True
+235,Acariformes,GCA_027571235.1,SAMN28766748,PRJNA843460,Dermatophagoides pteronyssinus,Scaffold,2023-01-05,Oxford Nanopore MinION; Illumina MiSeq,False
+235,Acariformes,GCF_027571235.1,SAMN28766748,PRJNA843460,Dermatophagoides pteronyssinus,Scaffold,2023-01-05,Oxford Nanopore MinION; Illumina MiSeq,False
+235,Acariformes,GCA_024499935.1,SAMN22843392,PRJNA777351,Tyrophagus putrescentiae,Scaffold,2022-08-01,Illumina HiSeq+PacBio Sequel,False
+235,Acariformes,GCA_057930795.1,SAMN44706600,PRJNA1185618,Tetranychus evansi,Contig,2026-06-04,Oxford Nanopore MinION,False
+235,Acariformes,GCA_031001835.1,SAMN33824464,PRJNA946569,Lepidoglyphus destructor,Contig,2023-08-30,Oxford Nanopore MinION,True
+235,Acariformes,GCA_040055235.1,SAMN31858964,PRJNA904956,Polyphagotarsonemus latus,Contig,2024-06-04,PacBio Sequel II,True
+235,Acariformes,GCA_018873245.2,SAMN17050170,PRJNA683935,Archegozetes longisetosus,Scaffold,2022-07-12,Illumina NextSeq,False
+235,Acariformes,GCA_019968535.1,SAMN13972306,PRJNA604463,Fragariocoptes setiger,Contig,2021-09-14,Illumina HiSeq,True
+235,Acariformes,GCA_028296485.1,SAMN31865278,PRJNA905106,Oppia nitens,Scaffold,2023-01-30,Illumina HiSeq; Oxford Nanopore GridION,True
+235,Acariformes,GCF_028296485.1,SAMN31865278,PRJNA905106,Oppia nitens,Scaffold,2023-01-30,Illumina HiSeq; Oxford Nanopore GridION,True
+235,Acariformes,GCA_015350385.1,SAMN13242328,PRJNA588358,Aculops lycopersici,Scaffold,2020-11-10,454,True
+235,Acariformes,GCA_025882695.1,SAMN31063905,PRJNA884722,Amerodectes protonotaria,Scaffold,2022-10-27,Illumina NovaSeq,True
+235,Acariformes,GCA_003675905.2,SAMN06473100,PRJNA377801,Leptotrombidium deliense,Scaffold,2018-10-23,Illumina MiSeq,True
+235,Acariformes,GCA_062075706.1,SAMN61476557,PRJNA1492114,Floracarus perrepae,Contig,2026-11-04,PacBio,False
+235,Acariformes,GCA_988293445.1,SAMEA120643092,PRJEB104491,Oppiella nova,Scaffold,2026-10-01,PacBio HiFi,False
+235,Acariformes,GCA_988293765.1,SAMEA120643094,PRJEB104491,Hydrozetes lacustris,Scaffold,2026-10-01,PacBio HiFi,False
+235,Acariformes,GCA_988291575.1,SAMEA120643086,PRJEB104491,Nothrus palustris,Scaffold,2026-09-25,"PacBio HiFi, TELL-Seq",False
+235,Acariformes,GCA_988293125.1,SAMEA120643096,PRJEB104491,Hypochthonius rufulus,Scaffold,2026-10-01,PacBio HiFi,False
+235,Acariformes,GCA_988293725.1,SAMEA120643093,PRJEB104491,Medioppia subpectinata,Scaffold,2026-10-01,PacBio HiFi,False
+235,Acariformes,GCA_988291685.1,SAMEA120643095,PRJEB104491,Hydrozetes thienemanni,Scaffold,2026-09-25,PacBio HiFi,False
+235,Acariformes,GCA_988291565.1,SAMEA120643097,PRJEB104491,Achipteria coleoptrata,Scaffold,2026-09-25,PacBio HiFi,False
+235,Acariformes,GCA_003956705.1,SAMN10054291,PRJNA490612,Brevipalpus yothersi,Scaffold,2018-12-19,454; Illumina MiSeq,True
+235,Acariformes,GCA_034687845.1,SAMN25040868,PRJNA758215,Pantelozetes paolii,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_003675995.1,SAMN06473082,PRJNA377800,Dinothrombium tinctorium,Scaffold,2018-10-23,Illumina HiSeq,True
+235,Acariformes,GCA_034698165.1,SAMN25040893,PRJNA758215,Punctoribates punctum,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_023170135.1,SAMD00229386,PRJDB9883,Acarapis woodi,Scaffold,2022-04-06,Illumina Miseq pair-end reads,True
+235,Acariformes,GCA_034699985.1,SAMN25040850,PRJNA758215,Minunthozetes semirufus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034693305.1,SAMN24116340,PRJNA758215,Eueremaeus valkanovi,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695525.1,SAMN25040788,PRJNA758215,Euzetes globulus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034702105.1,SAMN25040792,PRJNA758215,Fuscozetes fuscipes,Contig,2023-12-27,Illumina NovaSeq,True
+235,Acariformes,GCA_034698025.1,SAMN25040873,PRJNA758215,Phthiracarus crinitus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034700185.1,SAMN25040874,PRJNA758215,Phthiracarus laevigatus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034693365.1,SAMN24116344,PRJNA758215,Liacarus xylariae,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_051403075.1,SAMN49531729,PRJNA1271306,Aculus huzhongsalixus,Scaffold,2025-07-18,Illumina HiSeq,True
+235,Acariformes,GCA_034695785.1,SAMN25040794,PRJNA758215,Galumna obvia,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034689365.1,SAMN25040833,PRJNA758215,Liebstadia similis,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034698365.1,SAMN25040904,PRJNA758215,Steganacarus magnus,Contig,2023-12-27,Illumina NovaSeq,True
+235,Acariformes,GCA_034699355.1,SAMN24116345,PRJNA758215,Microtritia minima,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034694965.1,SAMN25040759,PRJNA758215,Ceratozetes gracilis,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695265.1,SAMN25040778,PRJNA758215,Dissorhina ornata,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034700625.1,SAMN25040912,PRJNA758215,Tectocepheus velatus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034697245.1,SAMN25040842,PRJNA758215,Malaconothrus monodactylus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695685.1,SAMN25040793,PRJNA758215,Galumna lanceata,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_022876805.1,SAMN18449919,PRJNA716698,Osperalycus tenerphagus,Scaffold,2022-04-11,Illumina,True
+235,Acariformes,GCA_034698225.1,SAMN25040897,PRJNA758215,Scheloribates pallidulus latipes,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034698525.1,SAMN25040738,PRJNA758215,Achipteria nitens,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699485.1,SAMN24116348,PRJNA758215,Nanhermannia elegantula,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034697405.1,SAMN25040848,PRJNA758215,Mesoplophora pulchra,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699945.1,SAMN25040760,PRJNA758215,Chamobates pusillus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034693685.1,SAMN24116352,PRJNA758215,Belba bartosi,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034693445.1,SAMN24116330,PRJNA758215,Edwardzetes edwardsi,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034697605.1,SAMN25040849,PRJNA758215,Metabelba pulverosa,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699545.1,SAMN24116349,PRJNA758215,Porobelba spinosa,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034697665.1,SAMN25040852,PRJNA758215,Nanhermannia comitalis,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_033995675.1,SAMN25040858,PRJNA758215,Nothrus silvestris,Contig,2023-11-30,Illumina NovaSeq,False
+235,Acariformes,GCA_034699895.1,SAMN25040761,PRJNA758215,Chamobates voigtsi,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699165.1,SAMN24116329,PRJNA758215,Adoristes ovatus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695285.1,SAMN25040782,PRJNA758215,Eniochthonius minutissimus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_033995645.1,SAMN24116350,PRJNA758215,Hemileius initialis,Contig,2023-11-30,Illumina NovaSeq,False
+235,Acariformes,GCA_034699405.1,SAMN24116342,PRJNA758215,Hermanniella punctulata,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699285.1,SAMN24116343,PRJNA758215,Liacarus coracinus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034696065.1,SAMN25040800,PRJNA758215,Gustavia microcephala,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699185.1,SAMN24116341,PRJNA758215,Eupelops torulosus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695605.1,SAMN25040787,PRJNA758215,Eupelops occultus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034694945.1,SAMN25040756,PRJNA758215,Carabodes femoralis,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699525.1,SAMN24116347,PRJNA758215,Atropacarus striculus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695105.1,SAMN25040767,PRJNA758215,Ctenobelba pectinigera,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_002135145.1,SAMN05941925,PRJNA350546,Euroglyphus maynei,Scaffold,2017-05-12,Illumina,True
+235,Acariformes,GCA_034700505.1,SAMN25040911,PRJNA758215,Tectocepheus sarekensis,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034696165.1,SAMN25040801,PRJNA758215,Hafenrefferia gilvipes,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_033995805.1,SAMN25040806,PRJNA758215,Hermannia gibba,Contig,2023-11-30,Illumina NovaSeq,False
+235,Acariformes,GCA_034694065.1,SAMN24116359,PRJNA758215,Camisia spinifer,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034700085.1,SAMN25040807,PRJNA758215,Hermanniella dolosa,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034694805.1,SAMN25040746,PRJNA758215,Allosuctobelba grandis,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_033996565.1,SAMN25040854,PRJNA758215,Nanhermannia nana,Scaffold,2023-11-30,Illumina NovaSeq,False
+235,Acariformes,GCA_059052235.1,SAMN60878433,PRJNA1478318,Dermatophagoides pteronyssinus,Complete Genome,2026-07-07,Illumina; Oxford Nanopore; Hi-C,False
+235,Acariformes,GCA_062087863.1,SAMN61645745,PRJNA1495769,Balaustium sp. GZU-HX-2025-01,Chromosome,2026-11-16,Illumina NovaSeq; PacBio,False
+235,Acariformes,GCA_036877765.1,SAMN23969064,PRJNA788385,Tetranychus urticae,Chromosome,2024-02-26,Oxford Nanopore,False
+235,Acariformes,GCA_965642115.1,SAMEA115780083,PRJEB92394,Tetranychus urticae,Chromosome,2025-07-18,"PacBio,Arima2",False
+235,Acariformes,GCA_965642085.1,SAMEA115780083,PRJEB92395,Tetranychus urticae,Chromosome,2025-07-18,"PacBio,Arima2",False
+235,Acariformes,GCA_964342145.1,SAMEA117118546,PRJEB82894,Psoroptes ovis,Chromosome,2024-11-29,"ONT, 10X Genomics",True
+235,Acariformes,GCA_051820325.1,SAMN36982014,PRJNA1019950,Platynothrus peltifer,Scaffold,2025-08-05,PacBio,False
+235,Acariformes,GCA_035773135.1,SAMN21447334,PRJNA763995,Tetranychus urticae,Contig,2024-01-17,PacBio RSII;Illumina NovaSeq,False
+235,Acariformes,GCA_030522315.1,SAMN31950709,PRJNA907031,Tetranychus urticae,Contig,2023-07-24,PacBio,False
+235,Acariformes,GCA_030522305.1,SAMN31975276,PRJNA907360,Tetranychus urticae,Contig,2023-07-24,PacBio,False
+235,Acariformes,GCA_030522325.1,SAMN13693730,PRJNA597924,Tetranychus urticae,Scaffold,2023-07-24,Illumina HiSeq,False
+235,Acariformes,GCA_000767015.2,SAMN02383949,PRJNA174061,Dermatophagoides farinae,Scaffold,2022-02-04,Oxford Nanopore GridION; PacBio Sequel,False
+235,Acariformes,GCA_003076615.3,SAMN07175633,PRJNA388362,Dermatophagoides pteronyssinus,Contig,2022-02-01,Oxford Nanopore GridION; PacBio Sequel,True
+235,Acariformes,GCA_051988755.1,SAMN07374559,PRJNA395246,Dermatophagoides pteronyssinus,Scaffold,2025-08-13,PacBio,False
+235,Acariformes,GCA_014595675.1,SAMN13706430,PRJNA598457,Sarcoptes scabiei,Scaffold,2020-09-15,PacBio,False
+235,Acariformes,GCA_000828355.1,SAMN03218485,PRJNA268368,Sarcoptes scabiei,Scaffold,2015-02-10,Illumina,False
+235,Acariformes,GCA_022266195.1,SAMN13064821,PRJNA577865,Tetranychus cinnabarinus,Contig,2022-02-16,Illumina HiSeq; PacBio Sequel,False
+235,Acariformes,GCA_002943765.1,SAMN08451256,PRJNA432516,Psoroptes ovis,Contig,2018-02-26,PacBio,False
+235,Acariformes,GCA_021730765.1,SAMN18116705,PRJNA706095,Tyrophagus putrescentiae,Scaffold,2022-01-31,Illumina HiSeq; PacBio Sequel,True
+235,Acariformes,GCA_037975045.1,SAMN36085764,PRJNA656450,Tyrophagus putrescentiae,Contig,2024-04-05,Illumina; PacBio,False
+235,Acariformes,GCA_012066115.1,SAMN13712654,PRJNA598686,Tyrophagus putrescentiae,Scaffold,2020-04-09,Illumina HiSeq,False
+235,Acariformes,GCA_034688605.1,SAMN25040917,PRJNA758215,Tyrophagus putrescentiae,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_032467915.1,SAMN35816203,PRJNA625856,Lepidoglyphus destructor,Contig,2023-10-10,Illumina HiSeq,True
+235,Acariformes,GCA_056881665.1,SAMN22105468,PRJNA769198,Polyphagotarsonemus latus,Scaffold,2026-04-24,Illumina HiSeq; Oxford Nanopore GridION,False
+235,Acariformes,GCA_021650745.2,SAMN17935020,PRJNA702011,Blomia tropicalis,Scaffold,2022-04-22,IonTorrent; Illumina NovaSeq; PacBio Sequel,False
+235,Acariformes,GCA_032466075.1,SAMN35816201,PRJNA625856,Blomia tropicalis,Contig,2023-10-10,Illumina HiSeq; PacBio,False
+235,Acariformes,GCA_034698185.1,SAMN25040875,PRJNA758215,Platynothrus peltifer,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699045.1,SAMN25040843,PRJNA758215,Nanhermannia cf. coronata Gr-Ori-00579,Contig,2023-12-27,Illumina NovaSeq,True
+235,Acariformes,GCA_034700825.1,SAMN25040894,PRJNA758215,Quadroppia sp. Gr-Ori-00064,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_905368565.1,SAMEA7198733,PRJEB39968,Medioppia subpectinata,Scaffold,2021-09-27,Illumina,True
+235,Acariformes,GCA_905397405.1,SAMEA7198734,PRJEB39968,Oppiella nova,Scaffold,2021-09-27,Illumina,True
+235,Acariformes,GCA_034683705.1,SAMN25040737,PRJNA758215,Achipteria coleoptrata,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_000988765.1,SAMN03463190,PRJNA280488,Achipteria coleoptrata,Scaffold,2015-05-06,Illumina HiSeq,False
+235,Acariformes,GCA_000988845.1,SAMN03463187,PRJNA280488,Hypochthonius rufulus,Scaffold,2015-05-06,Illumina HiSeq,True
+235,Acariformes,GCA_034698965.1,SAMN25040923,PRJNA758215,Zygoribatula sp.,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034701045.1,SAMN25040853,PRJNA758215,Nanhermannia cf. coronata Gr-Ori-00579,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034697745.1,SAMN25040857,PRJNA758215,Nothrus palustris,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_000988885.1,SAMN03463192,PRJNA280488,Steganacarus magnus,Scaffold,2015-05-06,Illumina GAIIx,False
+235,Acariformes,GCA_022884545.1,SAMN18450143,PRJNA716728,Speleorchestes sp. AD1671,Scaffold,2022-04-11,Illumina,False
+235,Acariformes,GCA_034700025.1,SAMN25040811,PRJNA758215,Hypochthonius rufulus,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_045522265.1,SAMN41302097,PRJNA737568,Eriophyidae sp.,Complete Genome,2024-12-02,Oxford Nanopore MinION; 10x Genomics linked-reads,False
+235,Acariformes,GCA_051529885.1,SAMN33368700,PRJNA936794,Tetranychus urticae,Contig,2025-07-24,Oxford Nanopore MinION,False
+235,Acariformes,GCA_000239435.1,SAMEA2272276,PRJEA71041,Tetranychus urticae,Scaffold,2011-12-20,NA,True
+235,Acariformes,GCF_000239435.1,SAMEA2272276,PRJEA71041,Tetranychus urticae,Scaffold,2011-12-20,NA,True
+235,Acariformes,GCA_020809275.1,SAMN10743607,PRJNA512594,Dermatophagoides farinae,Contig,2021-11-10,Nanopore,False
+235,Acariformes,GCF_020809275.1,SAMN10743607,PRJNA512594,Dermatophagoides farinae,Contig,2021-11-09,Nanopore,False
+235,Acariformes,GCA_002085665.2,SAMN06624698,PRJNA379991,Dermatophagoides farinae,Scaffold,2017-04-10,PacBio; Illumina HiSeq,False
+235,Acariformes,GCA_001901225.2,SAMN06062376,PRJNA353927,Dermatophagoides pteronyssinus,Scaffold,2017-06-21,Illumina HiSeq,False
+235,Acariformes,GCF_001901225.1,SAMN06062376,PRJNA353927,Dermatophagoides pteronyssinus,Scaffold,2017-06-21,Illumina HiSeq,False
+235,Acariformes,GCA_013372475.1,SAMN11565490,PRJNA540779,Leptotrombidium pallidum,Contig,2020-06-24,Illumina MiSeq; Illumina HiSeq,True
+235,Acariformes,GCA_000988905.1,SAMN03463191,PRJNA280488,Platynothrus peltifer,Scaffold,2015-05-06,Illumina GAIIx,True
+235,Acariformes,GCA_034700165.1,SAMN25040871,PRJNA758215,Galumnidae sp. Gr-Ori-00277,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034697865.1,SAMN25040864,PRJNA758215,Oribatida sp.,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034699325.1,SAMN24116346,PRJNA758215,Oribatida sp. Gr-Ori-00743,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034696325.1,SAMN25040804,PRJNA758215,Camisiidae sp.,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034700865.1,SAMN25040765,PRJNA758215,Oribatida sp. Gr-Ori-00025,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034694645.1,SAMN24116381,PRJNA758215,Euphthiracaridae sp.,Contig,2023-12-27,Illumina NovaSeq,False
+235,Acariformes,GCA_034695145.1,SAMN25040768,PRJNA758215,Oribatida sp.,Scaffold,2023-12-27,Illumina NovaSeq,False
+235,Blomia,GCA_029204025.1,SAMN32214153,PRJNA911905,Blomia tropicalis,Chromosome,2023-03-14,Oxford Nanopore PromethION,True
+235,Blomia,GCA_021650745.2,SAMN17935020,PRJNA702011,Blomia tropicalis,Scaffold,2022-04-22,IonTorrent; Illumina NovaSeq; PacBio Sequel,False
+235,Blomia,GCA_032466075.1,SAMN35816201,PRJNA625856,Blomia tropicalis,Contig,2023-10-10,Illumina HiSeq; PacBio,False
+289,Myctophidae,GCA_964188405.1,SAMEA12815440,PRJEB76807,Protomyctophum parallelum,Chromosome,2024-06-21,"PacBio,Arima2",True
+289,Myctophidae,GCF_964188405.1,SAMEA12815440,PRJEB76807,Protomyctophum parallelum,Chromosome,2024-06-21,"PacBio,Arima2",True
+289,Myctophidae,GCA_963454915.1,SAMEA12815435,PRJEB65926,Gymnoscopelus microlampas,Chromosome,2023-09-13,"PacBio,Arima2",True
+289,Myctophidae,GCF_963454915.1,SAMEA12815435,PRJEB65926,Gymnoscopelus microlampas,Chromosome,2023-09-13,"PacBio,Arima2",True
+289,Myctophidae,GCA_963921795.1,SAMEA12815432,PRJEB71797,Nannobrachium achirus,Chromosome,2024-02-09,"PacBio,Arima2",True
+289,Myctophidae,GCF_963921795.1,SAMEA12815432,PRJEB71797,Nannobrachium achirus,Chromosome,2024-02-09,"PacBio,Arima2",True
+289,Myctophidae,GCA_963924005.1,SAMEA12815434,PRJEB71901,Protomyctophum bolini,Chromosome,2024-01-19,"PacBio,Arima2",True
+289,Myctophidae,GCF_963924005.1,SAMEA12815434,PRJEB71901,Protomyctophum bolini,Chromosome,2024-01-19,"PacBio,Arima2",True
+289,Myctophidae,GCA_951216825.1,SAMEA8748807,PRJEB61834,Electrona antarctica,Chromosome,2023-05-11,"PacBio,Arima2",True
+289,Myctophidae,GCF_951216825.1,SAMEA8748807,PRJEB61834,Electrona antarctica,Chromosome,2023-05-11,"PacBio,Arima2",True
+289,Myctophidae,GCA_963280865.1,SAMEA12815494,PRJEB65068,Gymnoscopelus braueri,Chromosome,2023-08-20,"PacBio,Arima2",True
+289,Myctophidae,GCF_963280865.1,SAMEA12815494,PRJEB65068,Gymnoscopelus braueri,Chromosome,2023-08-20,"PacBio,Arima2",True
+289,Myctophidae,GCA_039105355.1,SAMN40873817,PRJNA1097602,Benthosema pterotum,Chromosome,2024-05-09,PacBio; BGIseq,True
+289,Myctophidae,GCA_987459045.1,SAMEA123294227,PRJEB123572,Ceratoscopelus maderensis,Chromosome,2026-09-08,"PacBio,Arima",True
+289,Myctophidae,GCA_987222375.1,SAMEA122794929,PRJEB115431,Lampanyctus crocodilus,Chromosome,2026-09-08,"ONT,Arima",True
+289,Myctophidae,GCA_990211875.1,SAMEA120098339,PRJEB96930,Benthosema glaciale,Chromosome,2026-12-13,"PACBIO_SMART, ILLUMINA",False
+289,Myctophidae,GCA_049308485.2,SAMN41679872,PRJNA1137997,Notoscopelus elongatus kroyeri,Scaffold,2026-04-16,Revio; Illumina NovaSeq X Plus,True
+289,Myctophidae,GCA_964188415.1,SAMEA12815440,PRJEB76808,Protomyctophum parallelum,Chromosome,2024-06-21,"PacBio,Arima2",False
+289,Myctophidae,GCA_990211885.1,SAMEA120098339,PRJEB96939,Benthosema glaciale,Chromosome,2026-12-13,"PACBIO_SMART, ILLUMINA",False
+289,Myctophidae,GCA_963454925.1,SAMEA12815435,PRJEB65925,Gymnoscopelus microlampas,Scaffold,2023-09-13,"PacBio,Arima2",False
+289,Myctophidae,GCA_963921835.1,SAMEA12815432,PRJEB71798,Nannobrachium achirus,Scaffold,2024-01-12,"PacBio,Arima2",False
+289,Myctophidae,GCA_951214905.1,SAMEA8748807,PRJEB61833,Electrona antarctica,Contig,2023-05-08,"PacBio,Arima2",False
+289,Myctophidae,GCA_963923985.1,SAMEA12815434,PRJEB71900,Protomyctophum bolini,Contig,2024-01-19,"PacBio,Arima2",False
+289,Myctophidae,GCA_963281105.1,SAMEA12815494,PRJEB65069,Gymnoscopelus braueri,Scaffold,2023-08-20,"PacBio,Arima2",False
+289,Myctophidae,GCA_049308465.2,SAMN41679872,PRJNA1137998,Notoscopelus elongatus kroyeri,Scaffold,2026-04-16,Revio; Illumina NovaSeq X Plus,False
+289,Myctophidae,GCA_900323375.1,SAMEA4028768,PRJEB12469,Benthosema glaciale,Scaffold,2018-03-26,Illumina,False
+289,Regalecus,GCA_060712675.1,SAMN41562722,PRJNA1117221,Regalecus russelii,Chromosome,2026-09-01,PacBio Sequel,True
+289,Regalecus,GCA_900302585.1,SAMEA4028802,PRJEB12469,Regalecus glesne,Scaffold,2018-03-20,Illumina,True
+289,Muraenolepis,GCA_027704905.1,SAMN25602345,PRJNA802969,Muraenolepis orangiensis,Chromosome,2023-01-13,PacBio Sequel; Illumina NovaSeq,True
+289,Muraenolepis,GCA_900302325.1,SAMEA4028780,PRJEB12469,Muraenolepis marmorata,Scaffold,2018-03-19,Illumina,True

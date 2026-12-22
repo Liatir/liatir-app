@@ -1,0 +1,16 @@
+run,experiment,strategy,source,selection,taxon,title,has_protocol
+SRR33931178,SRX29133636,Targeted-Capture,GENOMIC,Hybrid Selection,Asteroscopus sphinx,Elaborating the phylogeny of Noctuidae by focusing on relationships between north European taxa,0
+SRR33931217,SRX29133597,Targeted-Capture,GENOMIC,Hybrid Selection,Cosmia trapezina,Elaborating the phylogeny of Noctuidae by focusing on relationships between north European taxa,0
+SRR33931227,SRX29133587,Targeted-Capture,GENOMIC,Hybrid Selection,Xestia castanea,Elaborating the phylogeny of Noctuidae by focusing on relationships between north European taxa,0
+SRR27777954,SRX23442927,Targeted-Capture,GENOMIC,Hybrid Selection,Angerona prunaria,"Molecular phylogeny of North European Geometridae (Lepidoptera, Geometroidea)",0
+SRR27778001,SRX23442880,Targeted-Capture,GENOMIC,Hybrid Selection,Falcaria lacertinaria,"Molecular phylogeny of North European Geometridae (Lepidoptera, Geometroidea)",0
+ERR12083122,ERX11465600,Hi-C,GENOMIC,Restriction Digest,Eupithecia subfuscata,Illumina NovaSeq 6000 paired end sequencing,1
+SRR25618724,SRX21345784,WGS,GENOMIC,PCR,Erebia sudetica,WGS data of: Erebiasudetica,0
+ERR10851534,ERX10296453,Hi-C,GENOMIC,Restriction Digest,Argyresthia goedartella,Illumina NovaSeq 6000 paired end sequencing,1
+ERR10297815,ERX9832453,Hi-C,GENOMIC,Restriction Digest,Thera obeliscata,Illumina NovaSeq 6000 paired end sequencing,1
+ERR10123720,ERX9660784,Hi-C,GENOMIC,Restriction Digest,Epinotia ramella,Illumina NovaSeq 6000 paired end sequencing,1
+ERR6688764,ERX6313533,WGS,GENOMIC,RANDOM,Erebia aethiops,HiSeq X Ten paired end sequencing,1
+SRR15257501,SRX11562557,WGS,GENOMIC,RANDOM,Erebia albergana,WGS of Erebia albergana,0
+ERR6054913,ERX5693799,Hi-C,GENOMIC,Restriction Digest,Ypsolopha scabrella,Illumina NovaSeq 6000 paired end sequencing,1
+SRR12057691,SRX8585970,WGS,GENOMIC,RANDOM,Muschampia baetica,WGS of Muschampia baetica,0
+SRR8954519,SRX5734356,WGS,GENOMIC,RANDOM,Teinopalpus imperialis,Illumina Shotgun Sequencing of Teinopalpus imperialis : Adult specimen,0

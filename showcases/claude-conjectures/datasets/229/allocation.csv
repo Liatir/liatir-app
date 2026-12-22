@@ -1,0 +1,803 @@
+record,project,sample,species,group,block,role,reason,matching_read_hash,rights_check,independent
+DRR1126033,PRJDB44417,SAMD02048836,Megophrys chuannanensis,Asia,SAMN56761987-mirror,technical,read hash mirror of PRJNA1444694,SRR37832999,public archive,no
+DRR1126034,PRJDB44417,SAMD02048837,Megophrys chuannanensis,Asia,SAMN56761987-mirror,technical,read hash mirror of PRJNA1444694,SRR37832998,public archive,no
+ERR3763493,PRJEB35099,SAMEA6126447,Bombina variegata variegata,comparison,SAMEA6126447,source control,exposed comparator,NA,public archive,no
+ERR7184422,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,technical,same source BioSample,NA,public archive,no
+ERR7184423,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,technical,same source BioSample,NA,public archive,no
+ERR7184424,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,technical,same source BioSample,NA,public archive,no
+ERR8266509,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,technical,same source BioSample,NA,public archive,no
+ERR8266510,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,technical,same source BioSample,NA,public archive,no
+ERR8527711,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527712,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527713,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527714,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527715,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527716,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527717,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527718,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527719,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527720,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527721,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527722,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527723,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527724,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+SRR10019502,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019503,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019504,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019505,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019506,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019507,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019508,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019509,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019510,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019511,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019512,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019513,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019514,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR10019515,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR11300587,PRJNA612348,SAMN14370944,Discoglossus galganoi,comparison,SAMN14370944,source control,exposed comparator,NA,public archive,no
+SRR11300588,PRJNA612348,SAMN14370943,Discoglossus galganoi,comparison,SAMN14370943,source control,exposed comparator,NA,public archive,no
+SRR12518579,PRJNA607895,SAMN14484924,Pelobates fuscus,Europe,SAMN14484924,candidate,short fragments only,NA,public archive,no
+SRR13345317,PRJNA636742,SAMN17205596,Leptobrachium liui,Asia,SAMN17205596,unresolved,"collection near source RNA, no voucher match",NA,public archive,no
+SRR13532239,PRJNA694940,SAMN17577689,Megophrys gigantica,Asia,SAMN17577689,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR13558088,PRJNA695083,SAMN17600862,Boulenophrys baishanzuensis,Asia,SAMN17600862,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR13590461,PRJNA695083,SAMN17711364,Boulenophrys boettgeri,Asia,SAMN17711364,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR13613240,PRJNA695083,SAMN17611877,Boulenophrys lishuiensis,Asia,SAMN17611877,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR13617447,PRJNA695083,SAMN17767422,Boulenophrys xianjuensis,Asia,SAMN17767422,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR13649975,PRJNA695083,SAMN17824679,Megophrys sp. LSU20200728JLS006,Asia,SAMN17824679,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR14688234,PRJNA733684,SAMN19433297,Megophrys gigantica,Asia,SAMN19433297,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR15178600,PRJNA695083,SAMN20286340,Boulenophrys kuatunensis,Asia,SAMN20286340,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR16201678,PRJNA768487,SAMN22047317,Spea multiplicata,America,SAMN22047317,source,named or expanded range,NA,public archive,no
+SRR16201679,PRJNA768487,SAMN22047316,Spea multiplicata,America,SAMN22047316,source,named or expanded range,NA,public archive,no
+SRR16201680,PRJNA768487,SAMN22047315,Spea multiplicata,America,SAMN22047315,source,named or expanded range,NA,public archive,no
+SRR16201681,PRJNA768487,SAMN22047314,Spea multiplicata,America,SAMN22047314,source,named or expanded range,NA,public archive,no
+SRR16201682,PRJNA768487,SAMN22047313,Spea multiplicata,America,SAMN22047313,source,named or expanded range,NA,public archive,no
+SRR16201684,PRJNA768487,SAMN22047311,Spea multiplicata,America,SAMN22047311,source,named or expanded range,NA,public archive,no
+SRR16201685,PRJNA768487,SAMN22047310,Spea multiplicata,America,SAMN22047310,source,named or expanded range,NA,public archive,no
+SRR16201686,PRJNA768487,SAMN22047321,Spea multiplicata,America,SAMN22047321,source,named or expanded range,NA,public archive,no
+SRR16201687,PRJNA768487,SAMN22047320,Spea multiplicata,America,SAMN22047320,source,named or expanded range,NA,public archive,no
+SRR16201688,PRJNA768487,SAMN22047319,Spea multiplicata,America,SAMN22047319,source,named or expanded range,NA,public archive,no
+SRR16201690,PRJNA768487,SAMN22047309,Spea multiplicata,America,SAMN22047309,source,named or expanded range,NA,public archive,no
+SRR16201691,PRJNA768487,SAMN22047308,Spea multiplicata,America,SAMN22047308,source,named or expanded range,NA,public archive,no
+SRR16889294,PRJNA778200,SAMN23007931,Leptobrachella tamdil,Asia,SAMN23007931,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR17654229,PRJNA796693,SAMN24906658,Leptobrachium ailaonicum,Asia,SAMN24906658,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654230,PRJNA796693,SAMN24906657,Leptobrachium ailaonicum,Asia,SAMN24906657,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654231,PRJNA796693,SAMN24906656,Leptobrachium ailaonicum,Asia,SAMN24906656,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654232,PRJNA796693,SAMN24906655,Leptobrachium ailaonicum,Asia,SAMN24906655,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654233,PRJNA796693,SAMN24906610,Leptobrachium huashen,Asia,SAMN24906610,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654234,PRJNA796693,SAMN24906654,Leptobrachium ailaonicum,Asia,SAMN24906654,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654235,PRJNA796693,SAMN24906653,Leptobrachium ailaonicum,Asia,SAMN24906653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654236,PRJNA796693,SAMN24906652,Leptobrachium ailaonicum,Asia,SAMN24906652,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654237,PRJNA796693,SAMN24906651,Leptobrachium ailaonicum,Asia,SAMN24906651,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654238,PRJNA796693,SAMN24906650,Leptobrachium ailaonicum,Asia,SAMN24906650,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654239,PRJNA796693,SAMN24906649,Leptobrachium ailaonicum,Asia,SAMN24906649,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654240,PRJNA796693,SAMN24906648,Leptobrachium ailaonicum,Asia,SAMN24906648,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654241,PRJNA796693,SAMN24906647,Leptobrachium ailaonicum,Asia,SAMN24906647,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654242,PRJNA796693,SAMN24906646,Leptobrachium ailaonicum,Asia,SAMN24906646,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654243,PRJNA796693,SAMN24906645,Leptobrachium ailaonicum,Asia,SAMN24906645,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654244,PRJNA796693,SAMN24906609,Leptobrachium ailaonicum,Asia,SAMN24906609,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654245,PRJNA796693,SAMN24906644,Leptobrachium ailaonicum,Asia,SAMN24906644,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654246,PRJNA796693,SAMN24906643,Leptobrachium ailaonicum,Asia,SAMN24906643,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654247,PRJNA796693,SAMN24906642,Leptobrachium ailaonicum,Asia,SAMN24906642,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654248,PRJNA796693,SAMN24906641,Leptobrachium ailaonicum,Asia,SAMN24906641,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654249,PRJNA796693,SAMN24906640,Leptobrachium ailaonicum,Asia,SAMN24906640,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654250,PRJNA796693,SAMN24906639,Leptobrachium ailaonicum,Asia,SAMN24906639,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654251,PRJNA796693,SAMN24906638,Leptobrachium ailaonicum,Asia,SAMN24906638,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654252,PRJNA796693,SAMN24906637,Leptobrachium ailaonicum,Asia,SAMN24906637,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654253,PRJNA796693,SAMN24906636,Leptobrachium ailaonicum,Asia,SAMN24906636,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654254,PRJNA796693,SAMN24906635,Leptobrachium ailaonicum,Asia,SAMN24906635,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654255,PRJNA796693,SAMN24906608,Leptobrachium huashen,Asia,SAMN24906608,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654256,PRJNA796693,SAMN24906634,Leptobrachium ailaonicum,Asia,SAMN24906634,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654257,PRJNA796693,SAMN24906633,Leptobrachium ailaonicum,Asia,SAMN24906633,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654258,PRJNA796693,SAMN24906632,Leptobrachium ailaonicum,Asia,SAMN24906632,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654259,PRJNA796693,SAMN24906631,Leptobrachium ailaonicum,Asia,SAMN24906631,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654260,PRJNA796693,SAMN24906630,Leptobrachium ailaonicum,Asia,SAMN24906630,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654261,PRJNA796693,SAMN24906629,Leptobrachium ailaonicum,Asia,SAMN24906629,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654262,PRJNA796693,SAMN24906628,Leptobrachium ailaonicum,Asia,SAMN24906628,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654263,PRJNA796693,SAMN24906627,Leptobrachium ailaonicum,Asia,SAMN24906627,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654264,PRJNA796693,SAMN24906626,Leptobrachium ailaonicum,Asia,SAMN24906626,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654265,PRJNA796693,SAMN24906807,Oreolalax schmidti,Asia,SAMN24906807,source,named or expanded range,NA,public archive,no
+SRR17654266,PRJNA796693,SAMN24906806,Oreolalax schmidti,Asia,SAMN24906806,source,named or expanded range,NA,public archive,no
+SRR17654267,PRJNA796693,SAMN24906805,Oreolalax schmidti,Asia,SAMN24906805,source,named or expanded range,NA,public archive,no
+SRR17654268,PRJNA796693,SAMN24906625,Leptobrachium ailaonicum,Asia,SAMN24906625,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654269,PRJNA796693,SAMN24906607,Leptobrachium huashen,Asia,SAMN24906607,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654270,PRJNA796693,SAMN24906804,Leptobrachium tengchongense,Asia,SAMN24906804,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654271,PRJNA796693,SAMN24906803,Leptobrachium tengchongense,Asia,SAMN24906803,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654272,PRJNA796693,SAMN24906802,Leptobrachium tengchongense,Asia,SAMN24906802,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654273,PRJNA796693,SAMN24906801,Leptobrachium promustache,Asia,SAMN24906801,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654274,PRJNA796693,SAMN24906800,Leptobrachium promustache,Asia,SAMN24906800,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654275,PRJNA796693,SAMN24906799,Leptobrachium promustache,Asia,SAMN24906799,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654276,PRJNA796693,SAMN24906798,Leptobrachium promustache,Asia,SAMN24906798,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654277,PRJNA796693,SAMN24906797,Leptobrachium promustache,Asia,SAMN24906797,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654278,PRJNA796693,SAMN24906796,Leptobrachium promustache,Asia,SAMN24906796,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654279,PRJNA796693,SAMN24906795,Leptobrachium promustache,Asia,SAMN24906795,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654280,PRJNA796693,SAMN24906624,Leptobrachium ailaonicum,Asia,SAMN24906624,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654281,PRJNA796693,SAMN24906794,Leptobrachium promustache,Asia,SAMN24906794,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654282,PRJNA796693,SAMN24906793,Leptobrachium promustache,Asia,SAMN24906793,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654283,PRJNA796693,SAMN24906792,Leptobrachium promustache,Asia,SAMN24906792,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654284,PRJNA796693,SAMN24906791,Leptobrachium liui,Asia,SAMN24906791,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654285,PRJNA796693,SAMN24906790,Leptobrachium liui,Asia,SAMN24906790,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654286,PRJNA796693,SAMN24906789,Leptobrachium liui,Asia,SAMN24906789,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654287,PRJNA796693,SAMN24906788,Leptobrachium liui,Asia,SAMN24906788,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654288,PRJNA796693,SAMN24906787,Leptobrachium liui,Asia,SAMN24906787,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654289,PRJNA796693,SAMN24906786,Leptobrachium liui,Asia,SAMN24906786,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654290,PRJNA796693,SAMN24906687,Leptobrachium boringii,Asia,SAMN24906687,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654291,PRJNA796693,SAMN24906686,Leptobrachium boringii,Asia,SAMN24906686,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654292,PRJNA796693,SAMN24906685,Leptobrachium boringii,Asia,SAMN24906685,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654293,PRJNA796693,SAMN24906613,Leptobrachium huashen,Asia,SAMN24906613,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654294,PRJNA796693,SAMN24906684,Leptobrachium boringii,Asia,SAMN24906684,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654295,PRJNA796693,SAMN24906683,Leptobrachium boringii,Asia,SAMN24906683,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654296,PRJNA796693,SAMN24906682,Leptobrachium boringii,Asia,SAMN24906682,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654297,PRJNA796693,SAMN24906681,Leptobrachium boringii,Asia,SAMN24906681,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654298,PRJNA796693,SAMN24906680,Leptobrachium boringii,Asia,SAMN24906680,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654299,PRJNA796693,SAMN24906679,Leptobrachium boringii,Asia,SAMN24906679,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654300,PRJNA796693,SAMN24906678,Leptobrachium boringii,Asia,SAMN24906678,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654301,PRJNA796693,SAMN24906677,Leptobrachium boringii,Asia,SAMN24906677,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654302,PRJNA796693,SAMN24906676,Leptobrachium boringii,Asia,SAMN24906676,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654303,PRJNA796693,SAMN24906675,Leptobrachium boringii,Asia,SAMN24906675,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654304,PRJNA796693,SAMN24906612,Leptobrachium ailaonicum,Asia,SAMN24906612,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654305,PRJNA796693,SAMN24906674,Leptobrachium boringii,Asia,SAMN24906674,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654306,PRJNA796693,SAMN24906673,Leptobrachium boringii,Asia,SAMN24906673,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654307,PRJNA796693,SAMN24906672,Leptobrachium boringii,Asia,SAMN24906672,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654308,PRJNA796693,SAMN24906671,Leptobrachium boringii,Asia,SAMN24906671,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654309,PRJNA796693,SAMN24906670,Leptobrachium boringii,Asia,SAMN24906670,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654310,PRJNA796693,SAMN24906669,Leptobrachium boringii,Asia,SAMN24906669,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654311,PRJNA796693,SAMN24906668,Leptobrachium boringii,Asia,SAMN24906668,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654312,PRJNA796693,SAMN24906667,Leptobrachium boringii,Asia,SAMN24906667,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654313,PRJNA796693,SAMN24906666,Leptobrachium boringii,Asia,SAMN24906666,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654314,PRJNA796693,SAMN24906665,Leptobrachium boringii,Asia,SAMN24906665,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654315,PRJNA796693,SAMN24906611,Leptobrachium ailaonicum,Asia,SAMN24906611,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654316,PRJNA796693,SAMN24906664,Leptobrachium boringii,Asia,SAMN24906664,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654317,PRJNA796693,SAMN24906663,Leptobrachium ailaonicum,Asia,SAMN24906663,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654318,PRJNA796693,SAMN24906662,Leptobrachium ailaonicum,Asia,SAMN24906662,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654319,PRJNA796693,SAMN24906661,Leptobrachium ailaonicum,Asia,SAMN24906661,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654320,PRJNA796693,SAMN24906660,Leptobrachium ailaonicum,Asia,SAMN24906660,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654321,PRJNA796693,SAMN24906785,Leptobrachium liui,Asia,SAMN24906785,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654322,PRJNA796693,SAMN24906659,Leptobrachium ailaonicum,Asia,SAMN24906659,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654323,PRJNA796693,SAMN24906623,Leptobrachium ailaonicum,Asia,SAMN24906623,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654324,PRJNA796693,SAMN24906784,Leptobrachium liui,Asia,SAMN24906784,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654325,PRJNA796693,SAMN24906783,Leptobrachium liui,Asia,SAMN24906783,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654326,PRJNA796693,SAMN24906782,Leptobrachium liui,Asia,SAMN24906782,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654327,PRJNA796693,SAMN24906781,Leptobrachium liui,Asia,SAMN24906781,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654328,PRJNA796693,SAMN24906780,Leptobrachium liui,Asia,SAMN24906780,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654329,PRJNA796693,SAMN24906779,Leptobrachium liui,Asia,SAMN24906779,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654330,PRJNA796693,SAMN24906778,Leptobrachium liui,Asia,SAMN24906778,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654331,PRJNA796693,SAMN24906777,Leptobrachium liui,Asia,SAMN24906777,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654332,PRJNA796693,SAMN24906776,Leptobrachium liui,Asia,SAMN24906776,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654333,PRJNA796693,SAMN24906775,Leptobrachium liui,Asia,SAMN24906775,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654334,PRJNA796693,SAMN24906622,Leptobrachium ailaonicum,Asia,SAMN24906622,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654335,PRJNA796693,SAMN24906774,Leptobrachium liui,Asia,SAMN24906774,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654336,PRJNA796693,SAMN24906773,Leptobrachium liui,Asia,SAMN24906773,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654337,PRJNA796693,SAMN24906772,Leptobrachium liui,Asia,SAMN24906772,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654338,PRJNA796693,SAMN24906771,Leptobrachium liui,Asia,SAMN24906771,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654339,PRJNA796693,SAMN24906770,Leptobrachium liui,Asia,SAMN24906770,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654340,PRJNA796693,SAMN24906769,Leptobrachium liui,Asia,SAMN24906769,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654341,PRJNA796693,SAMN24906768,Leptobrachium liui,Asia,SAMN24906768,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654342,PRJNA796693,SAMN24906767,Leptobrachium liui,Asia,SAMN24906767,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654343,PRJNA796693,SAMN24906766,Leptobrachium leishanense,Asia,SAMN24906766,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654344,PRJNA796693,SAMN24906765,Leptobrachium leishanense,Asia,SAMN24906765,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654345,PRJNA796693,SAMN24906621,Leptobrachium ailaonicum,Asia,SAMN24906621,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654346,PRJNA796693,SAMN24906764,Leptobrachium leishanense,Asia,SAMN24906764,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654347,PRJNA796693,SAMN24906763,Leptobrachium leishanense,Asia,SAMN24906763,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654348,PRJNA796693,SAMN24906762,Leptobrachium leishanense,Asia,SAMN24906762,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654349,PRJNA796693,SAMN24906761,Leptobrachium leishanense,Asia,SAMN24906761,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654350,PRJNA796693,SAMN24906760,Leptobrachium leishanense,Asia,SAMN24906760,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654351,PRJNA796693,SAMN24906704,Leptobrachium boringii,Asia,SAMN24906704,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654352,PRJNA796693,SAMN24906703,Leptobrachium boringii,Asia,SAMN24906703,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654353,PRJNA796693,SAMN24906702,Leptobrachium boringii,Asia,SAMN24906702,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654354,PRJNA796693,SAMN24906701,Leptobrachium boringii,Asia,SAMN24906701,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654355,PRJNA796693,SAMN24906700,Leptobrachium boringii,Asia,SAMN24906700,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654356,PRJNA796693,SAMN24906699,Leptobrachium boringii,Asia,SAMN24906699,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654357,PRJNA796693,SAMN24906698,Leptobrachium boringii,Asia,SAMN24906698,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654358,PRJNA796693,SAMN24906697,Leptobrachium boringii,Asia,SAMN24906697,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654359,PRJNA796693,SAMN24906696,Leptobrachium boringii,Asia,SAMN24906696,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654360,PRJNA796693,SAMN24906695,Leptobrachium boringii,Asia,SAMN24906695,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654361,PRJNA796693,SAMN24906614,Leptobrachium ailaonicum,Asia,SAMN24906614,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654362,PRJNA796693,SAMN24906694,Leptobrachium boringii,Asia,SAMN24906694,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654363,PRJNA796693,SAMN24906693,Leptobrachium boringii,Asia,SAMN24906693,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654364,PRJNA796693,SAMN24906692,Leptobrachium boringii,Asia,SAMN24906692,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654365,PRJNA796693,SAMN24906691,Leptobrachium boringii,Asia,SAMN24906691,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654366,PRJNA796693,SAMN24906690,Leptobrachium boringii,Asia,SAMN24906690,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654367,PRJNA796693,SAMN24906689,Leptobrachium boringii,Asia,SAMN24906689,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654368,PRJNA796693,SAMN24906759,Leptobrachium leishanense,Asia,SAMN24906759,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654369,PRJNA796693,SAMN24906688,Leptobrachium boringii,Asia,SAMN24906688,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654370,PRJNA796693,SAMN24906758,Leptobrachium leishanense,Asia,SAMN24906758,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654371,PRJNA796693,SAMN24906757,Leptobrachium leishanense,Asia,SAMN24906757,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654372,PRJNA796693,SAMN24906756,Leptobrachium leishanense,Asia,SAMN24906756,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654373,PRJNA796693,SAMN24906755,Leptobrachium leishanense,Asia,SAMN24906755,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654374,PRJNA796693,SAMN24906620,Leptobrachium ailaonicum,Asia,SAMN24906620,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654375,PRJNA796693,SAMN24906754,Leptobrachium leishanense,Asia,SAMN24906754,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654376,PRJNA796693,SAMN24906753,Leptobrachium leishanense,Asia,SAMN24906753,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654377,PRJNA796693,SAMN24906752,Leptobrachium huashen,Asia,SAMN24906752,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654378,PRJNA796693,SAMN24906751,Leptobrachium huashen,Asia,SAMN24906751,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654379,PRJNA796693,SAMN24906750,Leptobrachium huashen,Asia,SAMN24906750,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654380,PRJNA796693,SAMN24906749,Leptobrachium huashen,Asia,SAMN24906749,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654381,PRJNA796693,SAMN24906748,Leptobrachium huashen,Asia,SAMN24906748,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654382,PRJNA796693,SAMN24906747,Leptobrachium huashen,Asia,SAMN24906747,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654383,PRJNA796693,SAMN24906746,Leptobrachium huashen,Asia,SAMN24906746,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654384,PRJNA796693,SAMN24906745,Leptobrachium huashen,Asia,SAMN24906745,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654385,PRJNA796693,SAMN24906619,Leptobrachium ailaonicum,Asia,SAMN24906619,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654386,PRJNA796693,SAMN24906744,Leptobrachium huashen,Asia,SAMN24906744,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654387,PRJNA796693,SAMN24906743,Leptobrachium huashen,Asia,SAMN24906743,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654388,PRJNA796693,SAMN24906742,Leptobrachium huashen,Asia,SAMN24906742,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654389,PRJNA796693,SAMN24906741,Leptobrachium huashen,Asia,SAMN24906741,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654390,PRJNA796693,SAMN24906740,Leptobrachium huashen,Asia,SAMN24906740,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654391,PRJNA796693,SAMN24906739,Leptobrachium huashen,Asia,SAMN24906739,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654392,PRJNA796693,SAMN24906738,Leptobrachium huashen,Asia,SAMN24906738,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654393,PRJNA796693,SAMN24906737,Leptobrachium huashen,Asia,SAMN24906737,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654394,PRJNA796693,SAMN24906736,Leptobrachium huashen,Asia,SAMN24906736,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654395,PRJNA796693,SAMN24906735,Leptobrachium huashen,Asia,SAMN24906735,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654396,PRJNA796693,SAMN24906618,Leptobrachium ailaonicum,Asia,SAMN24906618,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654397,PRJNA796693,SAMN24906734,Leptobrachium huashen,Asia,SAMN24906734,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654398,PRJNA796693,SAMN24906733,Leptobrachium huashen,Asia,SAMN24906733,source,named or expanded range,NA,public archive,no
+SRR17654399,PRJNA796693,SAMN24906732,Leptobrachium hainanense,Asia,SAMN24906732,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654400,PRJNA796693,SAMN24906731,Leptobrachium hainanense,Asia,SAMN24906731,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654401,PRJNA796693,SAMN24906730,Leptobrachium hainanense,Asia,SAMN24906730,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654402,PRJNA796693,SAMN24906729,Leptobrachium hainanense,Asia,SAMN24906729,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654403,PRJNA796693,SAMN24906728,Leptobrachium hainanense,Asia,SAMN24906728,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654404,PRJNA796693,SAMN24906727,Leptobrachium hainanense,Asia,SAMN24906727,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654405,PRJNA796693,SAMN24906726,Leptobrachium hainanense,Asia,SAMN24906726,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654406,PRJNA796693,SAMN24906725,Leptobrachium hainanense,Asia,SAMN24906725,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654407,PRJNA796693,SAMN24906617,Leptobrachium ailaonicum,Asia,SAMN24906617,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654408,PRJNA796693,SAMN24906724,Leptobrachium hainanense,Asia,SAMN24906724,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654409,PRJNA796693,SAMN24906723,Leptobrachium hainanense,Asia,SAMN24906723,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654410,PRJNA796693,SAMN24906722,Leptobrachium guangxiense,Asia,SAMN24906722,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654411,PRJNA796693,SAMN24906721,Leptobrachium guangxiense,Asia,SAMN24906721,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654412,PRJNA796693,SAMN24906720,Leptobrachium guangxiense,Asia,SAMN24906720,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654413,PRJNA796693,SAMN24906719,Leptobrachium guangxiense,Asia,SAMN24906719,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654414,PRJNA796693,SAMN24906718,Leptobrachium guangxiense,Asia,SAMN24906718,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654415,PRJNA796693,SAMN24906717,Leptobrachium guangxiense,Asia,SAMN24906717,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654416,PRJNA796693,SAMN24906716,Leptobrachium guangxiense,Asia,SAMN24906716,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654417,PRJNA796693,SAMN24906715,Leptobrachium guangxiense,Asia,SAMN24906715,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654418,PRJNA796693,SAMN24906616,Leptobrachium ailaonicum,Asia,SAMN24906616,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654419,PRJNA796693,SAMN24906714,Leptobrachium guangxiense,Asia,SAMN24906714,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654420,PRJNA796693,SAMN24906713,Leptobrachium guangxiense,Asia,SAMN24906713,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654421,PRJNA796693,SAMN24906712,Leptobrachium boringii,Asia,SAMN24906712,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654422,PRJNA796693,SAMN24906711,Leptobrachium boringii,Asia,SAMN24906711,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654423,PRJNA796693,SAMN24906710,Leptobrachium boringii,Asia,SAMN24906710,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654424,PRJNA796693,SAMN24906709,Leptobrachium boringii,Asia,SAMN24906709,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654425,PRJNA796693,SAMN24906708,Leptobrachium boringii,Asia,SAMN24906708,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654426,PRJNA796693,SAMN24906707,Leptobrachium boringii,Asia,SAMN24906707,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654427,PRJNA796693,SAMN24906706,Leptobrachium boringii,Asia,SAMN24906706,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654428,PRJNA796693,SAMN24906705,Leptobrachium boringii,Asia,SAMN24906705,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654429,PRJNA796693,SAMN24906615,Leptobrachium huashen,Asia,SAMN24906615,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654430,PRJNA796693,SAMN24906606,Leptobrachium ailaonicum,Asia,SAMN24906606,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR17654431,PRJNA796693,SAMN24906605,Leptobrachium ailaonicum,Asia,SAMN24906605,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR23238843,PRJNA928231,SAMN32925276,Leptobrachium liui,Asia,SAMN32925276,source,named or expanded range,NA,public archive,no
+SRR25482845,PRJNA998855,SAMN33386125,Spea hammondii,America,HBS135690,technical,same source BioSample,NA,public archive,no
+SRR25482846,PRJNA998855,SAMN33386125,Spea hammondii,America,HBS135690,technical,same source BioSample,NA,public archive,no
+SRR25482847,PRJNA998855,SAMN33386125,Spea hammondii,America,HBS135690,technical,same source BioSample,NA,public archive,no
+SRR25745630,PRJNA1008640,SAMN32227109,Discoglossus pictus,comparison,SAMN32227109,source control,exposed comparator,NA,public archive + VGP review,no
+SRR28603121,PRJNA1098238,SAMN40904869,Spea multiplicata,America,SAMN40904869,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR28842281,PRJNA1106242,SAMN41129424,Leptobrachium tengchongense,Asia,possible-59206043,unresolved,block with same-species long library,NA,public archive,no
+SRR28842282,PRJNA1106242,SAMN41129423,Leptobrachium tengchongense,Asia,possible-59206043,unresolved,assembly link and cohort overlap,NA,public archive,no
+SRR28842283,PRJNA1106242,SAMN41129422,Leptobrachium tengchongense,Asia,possible-59206043,unresolved,block with same-species long library,NA,public archive,no
+SRR28842285,PRJNA1106242,SAMN41129420,Leptobrachium promustache,Asia,possible-59205506,unresolved,block with same-species long library,NA,public archive,no
+SRR28842286,PRJNA1106242,SAMN41129420,Leptobrachium promustache,Asia,possible-59205506,unresolved,block with same-species long library,NA,public archive,no
+SRR28842287,PRJNA1106242,SAMN41129420,Leptobrachium promustache,Asia,possible-59205506,unresolved,block with same-species long library,NA,public archive,no
+SRR28842288,PRJNA1106242,SAMN41129420,Leptobrachium promustache,Asia,possible-59205506,unresolved,block with same-species long library,NA,public archive,no
+SRR28842290,PRJNA1106242,SAMN41129428,Leptobrachium guangxiense,Asia,possible-59205476,unresolved,block with same-species long library,NA,public archive,no
+SRR28842291,PRJNA1106242,SAMN41129428,Leptobrachium guangxiense,Asia,possible-59205476,unresolved,block with same-species long library,NA,public archive,no
+SRR28842292,PRJNA1106242,SAMN41129427,Leptobrachium guangxiense,Asia,possible-59205476,unresolved,assembly link and cohort overlap,NA,public archive,no
+SRR28842293,PRJNA1106242,SAMN41129426,Leptobrachium guangxiense,Asia,possible-59205476,unresolved,block with same-species long library,NA,public archive,no
+SRR28842295,PRJNA1106242,SAMN41129424,Leptobrachium tengchongense,Asia,possible-59206043,unresolved,block with same-species long library,NA,public archive,no
+SRR28842296,PRJNA1106242,SAMN41129419,Leptobrachium promustache,Asia,possible-59205506,unresolved,assembly link and cohort overlap,NA,public archive,no
+SRR28842297,PRJNA1106242,SAMN41129418,Leptobrachium promustache,Asia,possible-59205506,unresolved,block with same-species long library,NA,public archive,no
+SRR29004374,PRJNA1108069,SAMN41222766,Leptobrachium boringii,Asia,SAMN41222766,source,named or expanded range,NA,public archive,no
+SRR29004379,PRJNA1108069,SAMN41222708,Leptobrachium boringii,Asia,SAMN41222708,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004389,PRJNA1108069,SAMN41222752,Leptobrachium boringii,Asia,SAMN41222752,source,named or expanded range,NA,public archive,no
+SRR29004390,PRJNA1108069,SAMN41222707,Leptobrachium boringii,Asia,SAMN41222707,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004396,PRJNA1108069,SAMN41222746,Leptobrachium boringii,Asia,SAMN41222746,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004397,PRJNA1108069,SAMN41222745,Leptobrachium boringii,Asia,SAMN41222745,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004398,PRJNA1108069,SAMN41222744,Leptobrachium boringii,Asia,SAMN41222744,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004399,PRJNA1108069,SAMN41222743,Leptobrachium boringii,Asia,SAMN41222743,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004400,PRJNA1108069,SAMN41222742,Leptobrachium boringii,Asia,SAMN41222742,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004401,PRJNA1108069,SAMN41222706,Leptobrachium boringii,Asia,SAMN41222706,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004402,PRJNA1108069,SAMN41222741,Leptobrachium boringii,Asia,SAMN41222741,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004403,PRJNA1108069,SAMN41222740,Leptobrachium boringii,Asia,SAMN41222740,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004404,PRJNA1108069,SAMN41222739,Leptobrachium boringii,Asia,SAMN41222739,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004405,PRJNA1108069,SAMN41222738,Leptobrachium boringii,Asia,SAMN41222738,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004406,PRJNA1108069,SAMN41222737,Leptobrachium boringii,Asia,SAMN41222737,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004407,PRJNA1108069,SAMN41222736,Leptobrachium boringii,Asia,SAMN41222736,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004408,PRJNA1108069,SAMN41222735,Leptobrachium boringii,Asia,SAMN41222735,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004409,PRJNA1108069,SAMN41222734,Leptobrachium boringii,Asia,SAMN41222734,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004410,PRJNA1108069,SAMN41222733,Leptobrachium boringii,Asia,SAMN41222733,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004411,PRJNA1108069,SAMN41222732,Leptobrachium boringii,Asia,SAMN41222732,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004412,PRJNA1108069,SAMN41222706,Leptobrachium boringii,Asia,SAMN41222706,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004413,PRJNA1108069,SAMN41222731,Leptobrachium boringii,Asia,SAMN41222731,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004414,PRJNA1108069,SAMN41222730,Leptobrachium boringii,Asia,SAMN41222730,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004415,PRJNA1108069,SAMN41222729,Leptobrachium boringii,Asia,SAMN41222729,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004416,PRJNA1108069,SAMN41222728,Leptobrachium boringii,Asia,SAMN41222728,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004417,PRJNA1108069,SAMN41222727,Leptobrachium boringii,Asia,SAMN41222727,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004418,PRJNA1108069,SAMN41222726,Leptobrachium boringii,Asia,SAMN41222726,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004419,PRJNA1108069,SAMN41222725,Leptobrachium boringii,Asia,SAMN41222725,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004420,PRJNA1108069,SAMN41222724,Leptobrachium boringii,Asia,SAMN41222724,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004421,PRJNA1108069,SAMN41222723,Leptobrachium boringii,Asia,SAMN41222723,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004422,PRJNA1108069,SAMN41222722,Leptobrachium boringii,Asia,SAMN41222722,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004424,PRJNA1108069,SAMN41222721,Leptobrachium boringii,Asia,SAMN41222721,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004425,PRJNA1108069,SAMN41222720,Leptobrachium boringii,Asia,SAMN41222720,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004426,PRJNA1108069,SAMN41222719,Leptobrachium boringii,Asia,SAMN41222719,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004427,PRJNA1108069,SAMN41222718,Leptobrachium boringii,Asia,SAMN41222718,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004428,PRJNA1108069,SAMN41222717,Leptobrachium boringii,Asia,SAMN41222717,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004429,PRJNA1108069,SAMN41222716,Leptobrachium boringii,Asia,SAMN41222716,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004430,PRJNA1108069,SAMN41222715,Leptobrachium boringii,Asia,SAMN41222715,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004431,PRJNA1108069,SAMN41222714,Leptobrachium boringii,Asia,SAMN41222714,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004432,PRJNA1108069,SAMN41222711,Leptobrachium boringii,Asia,SAMN41222711,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004433,PRJNA1108069,SAMN41222713,Leptobrachium boringii,Asia,SAMN41222713,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004434,PRJNA1108069,SAMN41222710,Leptobrachium boringii,Asia,SAMN41222710,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004440,PRJNA1108069,SAMN41222709,Leptobrachium boringii,Asia,SAMN41222709,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004441,PRJNA1108069,SAMN41222771,Leptobrachium boringii,Asia,SAMN41222771,source,named or expanded range,NA,public archive,no
+SRR29004446,PRJNA1108069,SAMN41222712,Leptobrachium boringii,Asia,SAMN41222712,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29004447,PRJNA1108069,SAMN41222704,Leptobrachium boringii,Asia,SAMN41222704,technical,same source BioSample,NA,public archive,no
+SRR29004448,PRJNA1108069,SAMN41222703,Leptobrachium boringii,Asia,SAMN41222703,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29346342,PRJNA1013362,SAMN40863797,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+SRR29346343,PRJNA1013362,SAMN40863796,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+SRR29346344,PRJNA1013362,SAMN40863795,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+SRR29411104,PRJNA1108069,SAMN41832009,Leptobrachium boringii,Asia,SAMN41832009,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR29938721,PRJNA1128884,SAMN42111614,Pelobates cultripes,Europe,SAMN42111614,source,named or expanded range,NA,public archive,no
+SRR29938736,PRJNA1128884,SAMN42111607,Pelobates cultripes,Europe,SAMN42111607,source,named or expanded range,NA,public archive,no
+SRR29938737,PRJNA1128884,SAMN42111606,Pelobates cultripes,Europe,SAMN42111606,source,named or expanded range,NA,public archive,no
+SRR32545977,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545978,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545979,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545980,PRJNA1229466,SAMN47139976,Boulenophrys sangzhiensis,Asia,SAMN47139976,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545981,PRJNA1229466,SAMN47139975,Boulenophrys sangzhiensis,Asia,SAMN47139975,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545982,PRJNA1229466,SAMN47139974,Boulenophrys sangzhiensis,Asia,SAMN47139974,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545983,PRJNA1229466,SAMN47139973,Boulenophrys sangzhiensis,Asia,SAMN47139973,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545984,PRJNA1229466,SAMN47139972,Boulenophrys sangzhiensis,Asia,SAMN47139972,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545985,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545986,PRJNA1229466,SAMN47139971,Boulenophrys sangzhiensis,Asia,SAMN47139971,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545987,PRJNA1229466,SAMN47139970,Boulenophrys sangzhiensis,Asia,SAMN47139970,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545988,PRJNA1229466,SAMN47139969,Boulenophrys sangzhiensis,Asia,SAMN47139969,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545989,PRJNA1229466,SAMN47139968,Boulenophrys sangzhiensis,Asia,SAMN47139968,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545990,PRJNA1229466,SAMN47139967,Boulenophrys sangzhiensis,Asia,SAMN47139967,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545991,PRJNA1229466,SAMN47139966,Boulenophrys sangzhiensis,Asia,SAMN47139966,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545992,PRJNA1229466,SAMN47139965,Boulenophrys sangzhiensis,Asia,SAMN47139965,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545993,PRJNA1229466,SAMN47139964,Boulenophrys sangzhiensis,Asia,SAMN47139964,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545994,PRJNA1229466,SAMN47139963,Boulenophrys sangzhiensis,Asia,SAMN47139963,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545995,PRJNA1229466,SAMN47139962,Boulenophrys sangzhiensis,Asia,SAMN47139962,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545996,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545997,PRJNA1229466,SAMN47139961,Boulenophrys sangzhiensis,Asia,SAMN47139961,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545998,PRJNA1229466,SAMN47139960,Boulenophrys sangzhiensis,Asia,SAMN47139960,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32545999,PRJNA1229466,SAMN47139959,Boulenophrys sangzhiensis,Asia,SAMN47139959,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546000,PRJNA1229466,SAMN47139958,Boulenophrys sangzhiensis,Asia,SAMN47139958,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546001,PRJNA1229466,SAMN47139957,Boulenophrys sangzhiensis,Asia,SAMN47139957,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546002,PRJNA1229466,SAMN47139956,Boulenophrys sangzhiensis,Asia,SAMN47139956,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546003,PRJNA1229466,SAMN47139955,Boulenophrys sangzhiensis,Asia,SAMN47139955,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546004,PRJNA1229466,SAMN47139954,Boulenophrys sangzhiensis,Asia,SAMN47139954,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546005,PRJNA1229466,SAMN47139953,Boulenophrys sangzhiensis,Asia,SAMN47139953,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546006,PRJNA1229466,SAMN47139952,Boulenophrys sangzhiensis,Asia,SAMN47139952,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546007,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546008,PRJNA1229466,SAMN47139951,Boulenophrys sangzhiensis,Asia,SAMN47139951,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546009,PRJNA1229466,SAMN47139950,Boulenophrys sangzhiensis,Asia,SAMN47139950,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546010,PRJNA1229466,SAMN47139949,Boulenophrys sangzhiensis,Asia,SAMN47139949,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546011,PRJNA1229466,SAMN47139948,Boulenophrys sangzhiensis,Asia,SAMN47139948,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546012,PRJNA1229466,SAMN47139947,Boulenophrys sangzhiensis,Asia,SAMN47139947,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546013,PRJNA1229466,SAMN47139946,Boulenophrys sangzhiensis,Asia,SAMN47139946,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546014,PRJNA1229466,SAMN47139945,Boulenophrys sangzhiensis,Asia,SAMN47139945,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546015,PRJNA1229466,SAMN47139944,Boulenophrys sangzhiensis,Asia,SAMN47139944,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546016,PRJNA1229466,SAMN47139943,Boulenophrys sangzhiensis,Asia,SAMN47139943,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546017,PRJNA1229466,SAMN47139942,Boulenophrys sangzhiensis,Asia,SAMN47139942,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546018,PRJNA1229466,SAMN47139924,Boulenophrys sangzhiensis,Asia,SAMN47139924,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546019,PRJNA1229466,SAMN47139941,Boulenophrys sangzhiensis,Asia,SAMN47139941,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546020,PRJNA1229466,SAMN47139940,Boulenophrys sangzhiensis,Asia,SAMN47139940,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546021,PRJNA1229466,SAMN47139939,Boulenophrys sangzhiensis,Asia,SAMN47139939,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546022,PRJNA1229466,SAMN47139938,Boulenophrys sangzhiensis,Asia,SAMN47139938,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546023,PRJNA1229466,SAMN47139937,Boulenophrys sangzhiensis,Asia,SAMN47139937,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546024,PRJNA1229466,SAMN47139936,Boulenophrys sangzhiensis,Asia,SAMN47139936,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546025,PRJNA1229466,SAMN47139935,Boulenophrys sangzhiensis,Asia,SAMN47139935,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546026,PRJNA1229466,SAMN47139934,Boulenophrys sangzhiensis,Asia,SAMN47139934,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546027,PRJNA1229466,SAMN47139933,Boulenophrys sangzhiensis,Asia,SAMN47139933,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546028,PRJNA1229466,SAMN47139932,Boulenophrys sangzhiensis,Asia,SAMN47139932,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546029,PRJNA1229466,SAMN47139923,Boulenophrys sangzhiensis,Asia,SAMN47139923,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546030,PRJNA1229466,SAMN47139931,Boulenophrys sangzhiensis,Asia,SAMN47139931,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546031,PRJNA1229466,SAMN47139930,Boulenophrys sangzhiensis,Asia,SAMN47139930,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546032,PRJNA1229466,SAMN47139929,Boulenophrys sangzhiensis,Asia,SAMN47139929,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546033,PRJNA1229466,SAMN47139928,Boulenophrys sangzhiensis,Asia,SAMN47139928,source,named or expanded range,NA,public archive,no
+SRR32546034,PRJNA1229466,SAMN47139927,Boulenophrys sangzhiensis,Asia,SAMN47139927,source,named or expanded range,NA,public archive,no
+SRR32546035,PRJNA1229466,SAMN47139926,Boulenophrys sangzhiensis,Asia,SAMN47139926,source,named or expanded range,NA,public archive,no
+SRR32546036,PRJNA1229466,SAMN47139925,Boulenophrys sangzhiensis,Asia,SAMN47139925,source,named or expanded range,NA,public archive,no
+SRR32546040,PRJNA1229466,SAMN47139922,Boulenophrys sangzhiensis,Asia,SAMN47139922,source project,"expanded project, exact use uncertain",NA,public archive,no
+SRR32546041,PRJNA1229466,SAMN47139921,Boulenophrys sangzhiensis,Asia,SAMN47139921,source,named or expanded range,NA,public archive,no
+SRR33739015,PRJNA1269105,SAMN48711169,Ascaphus truei,comparison,SAMN48711169,source control,exposed comparator,NA,public archive + VGP review,no
+SRR33739017,PRJNA1269105,SAMN48711167,Ascaphus truei,comparison,SAMN48711167,source control,exposed comparator,NA,public archive + VGP review,no
+SRR3418420,PRJNA299518,SAMN04209391,Leptobrachium boringii,Asia,SAMN04209391,source,named or expanded range,NA,public archive,no
+SRR3418421,PRJNA299518,SAMN04209392,Boulenophrys sangzhiensis,Asia,SAMN04209392,source,named or expanded range,NA,public archive,no
+SRR36744732,PRJNA1400169,SAMN53833624,Spea multiplicata,America,SAMN53833624,candidate,source overlap and data-use review,SRR36744733,public archive + VGP review,no
+SRR36744733,PRJNA1400169,SAMN53833624,Spea multiplicata,America,SAMN53833624,technical,same as SRR36744732,SRR36744732,public archive + VGP review,no
+SRR36744734,PRJNA1400169,SAMN53833624,Spea multiplicata,America,SAMN53833624,technical,same as SRR36744732,NA,public archive + VGP review,no
+SRR37154745,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,NA,public archive + VGP review,no
+SRR37154746,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154753,public archive + VGP review,no
+SRR37154747,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154748,public archive + VGP review,no
+SRR37154748,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154747,public archive + VGP review,no
+SRR37154749,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154751,public archive + VGP review,no
+SRR37154750,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,NA,public archive + VGP review,no
+SRR37154751,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154749,public archive + VGP review,no
+SRR37154752,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154754,public archive + VGP review,no
+SRR37154753,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154746,public archive + VGP review,no
+SRR37154754,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,SRR37154752,public archive + VGP review,no
+SRR37154755,PRJNA1420191,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,NA,public archive + VGP review,no
+SRR37579350,PRJNA695083,SAMN56407955,Boulenophrys sanmingensis,Asia,SAMN56407955,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR37832998,PRJNA1444694,SAMN56761987,Megophrys chuannanensis,Asia,SAMN56761987,source,named or expanded range,DRR1126034,public archive,no
+SRR37832999,PRJNA1444694,SAMN56761986,Megophrys chuannanensis,Asia,SAMN56761986,technical,"source project, donor overlap unverified",DRR1126033,public archive,no
+SRR37915514,PRJNA1447749,SAMN57085662,Megophrys maosonensis,Asia,SAMN57085662,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR39402847,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,source,named or expanded range,SRR39402848,public archive + VGP review,no
+SRR39402848,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,technical,same source BioSample,SRR39402847,public archive + VGP review,no
+SRR39402849,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,source,named or expanded range,SRR39402850,public archive + VGP review,no
+SRR39402850,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,technical,same source BioSample,SRR39402849,public archive + VGP review,no
+SRR39402851,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,technical,same source BioSample,NA,public archive + VGP review,no
+SRR4019204,PRJNA338607,SAMN05559939,Spea bombifrons,America,SAMN05559939,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR40531540,PRJNA1523941,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,SRR40531541,public archive + VGP review,no
+SRR40531541,PRJNA1523941,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,SRR40531540,public archive + VGP review,no
+SRR40531542,PRJNA1523941,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,SRR40531543,public archive + VGP review,no
+SRR40531543,PRJNA1523941,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,SRR40531542,public archive + VGP review,no
+SRR40531544,PRJNA1523941,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,NA,public archive + VGP review,no
+SRR41376945,PRJNA1550507,SAMN64435320,Boulenophrys wushanensis,Asia,SAMN64435320,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR42072529,PRJNA1570421,SAMN65856025,Megophrys montana,Asia,aMegMon1,source project,"expanded project, exact use uncertain",NA,public archive + VGP review,no
+SRR42072530,PRJNA1570421,SAMN65856024,Megophrys montana,Asia,aMegMon1,source project,"expanded project, exact use uncertain",NA,public archive + VGP review,no
+SRR42072531,PRJNA1570421,SAMN65856023,Megophrys montana,Asia,aMegMon1,source project,"expanded project, exact use uncertain",NA,public archive + VGP review,no
+SRR42072532,PRJNA1570421,SAMN65856022,Megophrys montana,Asia,aMegMon1,source project,"expanded project, exact use uncertain",NA,public archive + VGP review,no
+SRR42072533,PRJNA1570421,SAMN65856021,Megophrys montana,Asia,aMegMon1,source project,"expanded project, exact use uncertain",NA,public archive + VGP review,no
+SRR42072534,PRJNA1570421,SAMN61130615,Megophrys montana,Asia,aMegMon1,source project,"expanded project, exact use uncertain",NA,public archive + VGP review,no
+SRR4332641,PRJNA342792,SAMN05768380,Leptobrachium smithi,Asia,SAMN05768380,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4332645,PRJNA342792,SAMN05768384,Oreolalax nanjiangensis,Asia,SAMN05768384,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4332646,PRJNA342792,SAMN05768385,Leptobrachium ailaonicum,Asia,SAMN05768385,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4332647,PRJNA342792,SAMN05768386,Leptobrachella liui,Asia,SAMN05768386,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4332648,PRJNA342792,SAMN05768387,Megophrys carinense,Asia,SAMN05768387,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4332670,PRJNA342792,SAMN05768389,Megophrys omeimontis,Asia,SAMN05768389,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4332671,PRJNA342792,SAMN05768390,Megophrys microstoma,Asia,SAMN05768390,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR4436788,PRJNA349799,SAMN05933054,Leptobrachium boringii,Asia,SAMN05933054,source,named or expanded range,NA,public archive,no
+SRR5062015,PRJNA355364,SAMN06075440,Hymenochirus curtipes,comparison,SAMN06075440,source control,exposed comparator,NA,public archive,no
+SRR5119615,PRJNA357879,SAMN06161625,Pelobates fuscus,Europe,SAMN06161625,source,named or expanded range,NA,public archive,no
+SRR5119616,PRJNA357879,SAMN06161624,Pelobates fuscus,Europe,SAMN06161624,source,named or expanded range,NA,public archive,no
+SRR5127391,PRJNA357944,SAMN06162616,Oreolalax popei,Asia,SAMN06162616,source,named or expanded range,NA,public archive,no
+SRR5749792,PRJNA391693,SAMN07271246,Scaphiopus holbrookii,America,SAMN07271246,unresolved,"no validated donor, exposure or nuclear depth",NA,public archive,no
+SRR6265740,PRJNA417470,SAMN07988767,Oreolalax rhodostigmatus,Asia,SAMN07988767,source,named or expanded range,SRR8991300,public archive,no
+SRR6265741,PRJNA417470,SAMN07988766,Oreolalax rhodostigmatus,Asia,SAMN07988766,source,named or expanded range,NA,public archive,no
+SRR6265742,PRJNA417470,SAMN07988765,Oreolalax rhodostigmatus,Asia,SAMN07988765,source,named or expanded range,NA,public archive,no
+SRR6265743,PRJNA417470,SAMN07988764,Oreolalax rhodostigmatus,Asia,SAMN07988764,source,named or expanded range,NA,public archive,no
+SRR6265744,PRJNA417470,SAMN07988763,Oreolalax rhodostigmatus,Asia,SAMN07988763,source,named or expanded range,NA,public archive,no
+SRR6265745,PRJNA417470,SAMN07988762,Oreolalax rhodostigmatus,Asia,SAMN07988762,source,named or expanded range,NA,public archive,no
+SRR6265746,PRJNA417470,SAMN07988761,Oreolalax rhodostigmatus,Asia,SAMN07988761,source,named or expanded range,NA,public archive,no
+SRR6265747,PRJNA417470,SAMN07988760,Oreolalax rhodostigmatus,Asia,SAMN07988760,source,named or expanded range,NA,public archive,no
+SRR6265748,PRJNA417470,SAMN07988759,Oreolalax rhodostigmatus,Asia,SAMN07988759,source,named or expanded range,NA,public archive,no
+SRR6265749,PRJNA417470,SAMN07988758,Oreolalax rhodostigmatus,Asia,SAMN07988758,source,named or expanded range,NA,public archive,no
+SRR6265750,PRJNA417470,SAMN07988757,Oreolalax rhodostigmatus,Asia,SAMN07988757,source,named or expanded range,NA,public archive,no
+SRR6265751,PRJNA417470,SAMN07988756,Oreolalax rhodostigmatus,Asia,SAMN07988756,source,named or expanded range,NA,public archive,no
+SRR6265752,PRJNA417470,SAMN07988755,Oreolalax rhodostigmatus,Asia,SAMN07988755,source,named or expanded range,NA,public archive,no
+SRR7817202,PRJNA490256,SAMN10031498,Scaphiopus couchii,America,SAMN10031498,source,named or expanded range,NA,public archive,no
+SRR7817203,PRJNA490256,SAMN10031495,Scaphiopus couchii,America,SAMN10031495,source,named or expanded range,NA,public archive,no
+SRR7817204,PRJNA490256,SAMN10031496,Scaphiopus couchii,America,SAMN10031496,source,named or expanded range,NA,public archive,no
+SRR7817205,PRJNA490256,SAMN10031497,Scaphiopus couchii,America,SAMN10031497,source,named or expanded range,NA,public archive,no
+SRR7817206,PRJNA490256,SAMN10031476,Pelobates cultripes,Europe,SAMN10031476,source,named or expanded range,NA,public archive,no
+SRR7817207,PRJNA490256,SAMN10031475,Pelobates cultripes,Europe,SAMN10031475,source,named or expanded range,NA,public archive,no
+SRR7817208,PRJNA490256,SAMN10031478,Pelobates cultripes,Europe,SAMN10031478,source,named or expanded range,NA,public archive,no
+SRR7817209,PRJNA490256,SAMN10031477,Pelobates cultripes,Europe,SAMN10031477,source,named or expanded range,NA,public archive,no
+SRR7817210,PRJNA490256,SAMN10031479,Pelobates cultripes,Europe,SAMN10031479,source,named or expanded range,NA,public archive,no
+SRR7817211,PRJNA490256,SAMN10031482,Pelobates cultripes,Europe,SAMN10031482,source,named or expanded range,NA,public archive,no
+SRR7817212,PRJNA490256,SAMN10031481,Pelobates cultripes,Europe,SAMN10031481,source,named or expanded range,NA,public archive,no
+SRR7817213,PRJNA490256,SAMN10031480,Pelobates cultripes,Europe,SAMN10031480,source,named or expanded range,NA,public archive,no
+SRR7817214,PRJNA490256,SAMN10031484,Pelobates cultripes,Europe,SAMN10031484,source,named or expanded range,NA,public archive,no
+SRR7817215,PRJNA490256,SAMN10031483,Pelobates cultripes,Europe,SAMN10031483,source,named or expanded range,NA,public archive,no
+SRR7817216,PRJNA490256,SAMN10031494,Scaphiopus couchii,America,SAMN10031494,source,named or expanded range,NA,public archive,no
+SRR7817217,PRJNA490256,SAMN10031493,Scaphiopus couchii,America,SAMN10031493,source,named or expanded range,NA,public archive,no
+SRR7817218,PRJNA490256,SAMN10031487,Scaphiopus couchii,America,SAMN10031487,source,named or expanded range,NA,public archive,no
+SRR7817219,PRJNA490256,SAMN10031486,Pelobates cultripes,Europe,SAMN10031486,source,named or expanded range,NA,public archive,no
+SRR7817220,PRJNA490256,SAMN10031485,Pelobates cultripes,Europe,SAMN10031485,source,named or expanded range,NA,public archive,no
+SRR7817221,PRJNA490256,SAMN10031488,Scaphiopus couchii,America,SAMN10031488,source,named or expanded range,NA,public archive,no
+SRR7817222,PRJNA490256,SAMN10031492,Scaphiopus couchii,America,SAMN10031492,source,named or expanded range,NA,public archive,no
+SRR7817223,PRJNA490256,SAMN10031491,Scaphiopus couchii,America,SAMN10031491,source,named or expanded range,NA,public archive,no
+SRR7817224,PRJNA490256,SAMN10031490,Scaphiopus couchii,America,SAMN10031490,source,named or expanded range,NA,public archive,no
+SRR7817225,PRJNA490256,SAMN10031489,Scaphiopus couchii,America,SAMN10031489,source,named or expanded range,NA,public archive,no
+SRR834804,NA,SAMN00849636,Scaphiopus hurterii,America,SAMN00849636,unresolved,no eligible untargeted genome established,NA,public archive,no
+SRR8648148,PRJNA524747,SAMN11032476,Scutiger boulengeri,Asia,SAMN11032476,source,named or expanded range,NA,public archive,no
+SRR8720651,PRJNA523649,SAMN10985488,Leptobrachium ailaonicum,Asia,SAMN10985488,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8720652,PRJNA523649,SAMN10985488,Leptobrachium ailaonicum,Asia,SAMN10985488,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8720653,PRJNA523649,SAMN12163464,Leptobrachium ailaonicum,Asia,SAMN12163464,technical,same source BioSample,NA,public archive,no
+SRR8720654,PRJNA523649,SAMN12163467,Leptobrachium ailaonicum,Asia,SAMN12163467,source,named or expanded range,NA,public archive,no
+SRR8736153,PRJNA505224,SAMN11152710,Leptobrachium leishanense,Asia,SAMN11152710,source,named or expanded range,NA,public archive,no
+SRR8736160,PRJNA505224,SAMN11152713,Leptobrachium leishanense,Asia,SAMN11152713,source,named or expanded range,NA,public archive,no
+SRR8736175,PRJNA505224,SAMN11152727,Leptobrachium leishanense,Asia,SAMN11152727,source,named or expanded range,NA,public archive,no
+SRR8736177,PRJNA505224,SAMN11152697,Leptobrachium leishanense,Asia,SAMN11152697,source,named or expanded range,NA,public archive,no
+SRR8736195,PRJNA505224,SAMN11152716,Leptobrachium leishanense,Asia,SAMN11152716,source,named or expanded range,NA,public archive,no
+SRR8784800,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784801,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784802,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784803,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784804,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784805,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784806,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8784807,PRJNA505224,SAMN11253085,Leptobrachium leishanense,Asia,SAMN11253085,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8788204,PRJNA505224,SAMN11259658,Leptobrachium leishanense,Asia,SAMN11259658,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8788205,PRJNA505224,SAMN11259657,Leptobrachium leishanense,Asia,SAMN11259657,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8788206,PRJNA505224,SAMN11259656,Leptobrachium leishanense,Asia,SAMN11259656,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8788207,PRJNA505224,SAMN11259655,Leptobrachium leishanense,Asia,SAMN11259655,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8788208,PRJNA505224,SAMN11259654,Leptobrachium leishanense,Asia,SAMN11259654,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8788209,PRJNA505224,SAMN11259653,Leptobrachium leishanense,Asia,SAMN11259653,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897348,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897349,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897350,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897351,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897352,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897353,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897354,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897355,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897356,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897357,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897358,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897359,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897360,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897361,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897362,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897363,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897364,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897365,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897366,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897367,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897368,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897369,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897370,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897371,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897372,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897373,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897374,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897375,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897376,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897377,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897378,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897379,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897380,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897381,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897382,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897383,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897384,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897385,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897386,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897387,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897388,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897389,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897390,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897391,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897392,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897393,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897394,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897395,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897396,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897397,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897398,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897399,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897400,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897401,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897402,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897403,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897404,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897405,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897406,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897407,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897408,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897409,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897410,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897411,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897412,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897413,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897414,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897415,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897416,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897417,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897418,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897419,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897420,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897421,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897422,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897423,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897424,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897425,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897426,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897427,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897428,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897429,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897430,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897431,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897432,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897433,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897434,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897435,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897436,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897437,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897438,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897439,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897440,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897441,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897442,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897443,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897444,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897445,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897446,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897447,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897448,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897449,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897450,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897451,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897452,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897453,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897454,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897455,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897456,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897457,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897458,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897459,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897460,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897461,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897462,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897463,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897464,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897465,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897466,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897467,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897468,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897469,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897470,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897471,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897472,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897473,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897474,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897475,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897476,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897477,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897478,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897479,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897480,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897481,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897482,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897483,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897484,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897485,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897486,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897487,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897488,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897489,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897490,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897491,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897492,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897493,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897494,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897495,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897496,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897497,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897498,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897499,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897500,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897501,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897502,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897503,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897504,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897505,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897506,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897507,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897508,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897509,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897510,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897511,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897512,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897513,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897514,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897515,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897516,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897517,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897518,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897519,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897520,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897521,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897522,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897523,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897524,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897525,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897526,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897527,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897528,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897529,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897530,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897531,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897532,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897533,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897534,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897535,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897536,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897537,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897538,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897539,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897540,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897541,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897542,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8897543,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR8954556,PRJNA534223,SAMN11479951,Hymenochirus boettgeri,comparison,SAMN11479951,source control,exposed comparator,NA,public archive,no
+SRR8991298,PRJNA540463,SAMN11536814,Oreolalax omeimontis,Asia,SAMN11536814,source,named or expanded range,NA,public archive,no
+SRR8991299,PRJNA540463,SAMN11536813,Oreolalax major,Asia,SAMN11536813,source,named or expanded range,NA,public archive,no
+SRR8991300,PRJNA540463,SAMN11536816,Oreolalax rhodostigmatus,Asia,SAMN11536816,source,named or expanded range,SRR6265740,public archive,no
+SRR8991301,PRJNA540463,SAMN11536815,Oreolalax popei,Asia,SAMN11536815,source,named or expanded range,NA,public archive,no
+SRR8991302,PRJNA540463,SAMN11536818,Megophrys omeimontis,Asia,SAMN11536818,source,named or expanded range,NA,public archive,no
+SRR8991303,PRJNA540463,SAMN11536817,Scutiger boulengeri,Asia,SAMN11536817,source,named or expanded range,NA,public archive,no
+SRR9140155,PRJNA529692,SAMN10605271,Spea multiplicata,America,SAMN10605271,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9140156,PRJNA529692,SAMN10605271,Spea multiplicata,America,SAMN10605271,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9140157,PRJNA529692,SAMN11282360,Spea bombifrons,America,SAMN11282360,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9140158,PRJNA529692,SAMN10605271,Spea multiplicata,America,SAMN10605271,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9140159,PRJNA529692,SAMN11282362,Scaphiopus holbrookii,America,SAMN11282362,technical,same source BioSample,NA,public archive,no
+SRR9140160,PRJNA529692,SAMN11282385,Scaphiopus couchii,America,SAMN11282385,source,named or expanded range,NA,public archive,no
+SRR9309203,PRJNA549161,SAMN12075865,Pipa parva,comparison,SAMN12075865,source control,exposed comparator,NA,public archive,no
+SRR9590998,PRJNA550271,SAMN12123230,Ascaphus truei,comparison,SAMN12123230,source control,exposed comparator,NA,public archive,no
+SRR9591008,PRJNA550271,SAMN12123231,Ascaphus montanus,comparison,SAMN12123231,source control,exposed comparator,NA,public archive,no
+SRR9591017,PRJNA550271,SAMN12123231,Ascaphus montanus,comparison,SAMN12123231,source control,exposed comparator,NA,public archive,no
+SRR9670029,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670030,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670031,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670032,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670033,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670034,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670035,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670036,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670037,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670038,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670039,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670040,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670041,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670042,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670043,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670044,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670045,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670046,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670047,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670048,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670049,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670050,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670051,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670052,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670053,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670054,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670055,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670056,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670057,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670058,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670059,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670060,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670061,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670062,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670063,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670064,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670065,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670066,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9670067,PRJNA505224,SAMN11417860,Leptobrachium leishanense,Asia,SAMN11417860,technical,"source project, donor overlap unverified",NA,public archive,no
+SRR9953599,PRJNA532534,SAMN11403597,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953600,PRJNA532534,SAMN11403598,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953601,PRJNA532534,SAMN11403593,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953602,PRJNA532534,SAMN11403594,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953603,PRJNA532534,SAMN11403595,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953604,PRJNA532534,SAMN11403596,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+GCA_036172605.1,PRJNA1060730,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,technical,same source BioSample,NA,public archive + VGP review,no
+GCF_036172605.1,PRJNA1060730,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,source,named or expanded range,NA,public archive + VGP review + RefSeq,no
+GCA_933207985.1,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+GCA_036172585.1,PRJNA1060731,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,technical,same source BioSample,NA,public archive + VGP review,no
+GCA_036172575.1,PRJNA1060732,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,technical,same source BioSample,NA,public archive + VGP review,no
+GCA_027358695.2,PRJNA838345,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,NA,public archive + VGP review,no
+GCF_027358695.1,PRJNA838345,SAMN28408467,Spea bombifrons,America,SAMN28408467,source,named or expanded range,NA,public archive + VGP review + RefSeq,no
+GCA_054668525.1,PRJNA1378360,SAMN53833624,Spea multiplicata,America,SAMN53833624,technical,same as SRR36744732,NA,public archive + VGP review,no
+GCA_029215755.1,PRJNA938520,SAMN33386125,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+GCA_054668515.1,PRJNA1378361,SAMN53833624,Spea multiplicata,America,SAMN53833624,technical,same as SRR36744732,NA,public archive + VGP review,no
+GCA_027382365.2,PRJNA838346,SAMN28408467,Spea bombifrons,America,SAMN28408467,technical,same source BioSample,NA,public archive + VGP review,no
+GCA_009364415.1,PRJNA529692,SAMN10605271,Spea multiplicata,America,SAMN10605271,technical,"source project, donor overlap unverified",NA,public archive,no
+GCA_009364475.1,PRJNA529692,SAMN11282360,Spea bombifrons,America,SAMN11282360,technical,"source project, donor overlap unverified",NA,public archive,no
+GCA_029215705.1,PRJNA938521,SAMN33386125,Spea hammondii,America,HBS135690,technical,same source BioSample,NA,public archive,no
+GCA_054954225.1,PRJNA1334394,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,source,named or expanded range,NA,public archive + VGP review,no
+GCA_009364455.1,PRJNA529692,SAMN11282362,Scaphiopus holbrookii,America,SAMN11282362,source,named or expanded range,NA,public archive,no
+GCA_054954145.1,PRJNA1334395,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,technical,same source BioSample,NA,public archive + VGP review,no
+GCA_009364435.1,PRJNA529692,SAMN11282385,Scaphiopus couchii,America,SAMN11282385,source,named or expanded range,NA,public archive,no
+GCA_054131545.1,PRJNA1108069,SAMN41222704,Leptobrachium boringii,Asia,SAMN41222704,source,named or expanded range,NA,public archive,no
+GCA_018994145.1,PRJNA523649,SAMN10985488,Leptobrachium ailaonicum,Asia,SAMN10985488,technical,"source project, donor overlap unverified",NA,public archive,no
+GCA_009667805.1,PRJNA505224,SAMN10412277,Leptobrachium leishanense,Asia,SAMN10412277,source,named or expanded range,NA,public archive,no
+GCA_056363575.1,PRJNA1229466,SAMN47139922,Boulenophrys sangzhiensis,Asia,SAMN47139922,source project,"expanded project, exact use uncertain",NA,public archive,no
+GCA_056747305.1,PRJNA1444694,SAMN56761987,Megophrys chuannanensis,Asia,SAMN56761987,source,named or expanded range,NA,public archive,no
+GCA_060175755.1,PRJNA1482649,SAMN61130615,Megophrys montana,Asia,aMegMon1,source,named or expanded range,NA,public archive + VGP review,no
+GCA_032062155.1,PRJNA578588,SAMN12163464,Leptobrachium ailaonicum,Asia,SAMN12163464,source,named or expanded range,NA,public archive,no
+GCA_060175745.1,PRJNA1482648,SAMN61130615,Megophrys montana,Asia,aMegMon1,technical,same source BioSample,NA,public archive + VGP review,no
+GCF_040206685.1,PRJNA1106995,SAMN41155128,Ascaphus truei,comparison,SAMN41155128,source control,exposed comparator,NA,public archive + VGP review + RefSeq,no
+GCA_036172795.1,PRJNA1008780,SAMN37110875,Pelodytes ibericus,comparison,SAMN37110875,source control,exposed comparator,NA,public archive + VGP review,no
+GCA_027410455.1,PRJNA912128,SAMN32227109,Discoglossus pictus,comparison,SAMN32227109,source control,exposed comparator,NA,public archive + VGP review,no

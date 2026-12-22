@@ -1,0 +1,135 @@
+[
+  {
+    "case": "smoke",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Development Controls",
+    "workspaceId": "834a0e44-190f-47e8-b902-d1a189981683",
+    "pipelineId": "58e42177-525b-47a9-a01d-5f6a5bf244ac",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "67ae68e1-91c6-4261-ae96-a29e02d74e43",
+    "resultId": "49e7a74b-07bb-4a71-ba59-c3fa69a384cb",
+    "startedAt": "2026-12-22T02:34:21.953+00:00",
+    "durationMs": 36985,
+    "exit": 0,
+    "status": "done",
+    "parentLogEntries": 0,
+    "stepLogEntries": 0,
+    "cliStderrBytes": 0,
+    "node": "v22.14.0",
+    "pluginMs": 6703,
+    "peakPluginRssKiB": 163936,
+    "countsSha256": "ba5403678340356b41c882a0b0885f75a3196bcdea52d70cab635e8ea1650006",
+    "stepEntityId": "plugin:076eb09a-41bb-4142-8f90-1fc1510de19c",
+    "outputLabels": [
+      "Local measurement",
+      "Masked counts"
+    ],
+    "commandSeconds": 38.44
+  },
+  {
+    "case": "broken-key",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Development Controls",
+    "workspaceId": "834a0e44-190f-47e8-b902-d1a189981683",
+    "pipelineId": "58e42177-525b-47a9-a01d-5f6a5bf244ac",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "64cf8dbb-d3d3-4b4d-b15c-f872d1735df9",
+    "resultId": "a7e5f2fd-1ba4-4233-ae13-a6d566204b97",
+    "startedAt": "2026-12-22T02:34:59.728+00:00",
+    "durationMs": 374,
+    "exit": 1,
+    "status": "error",
+    "parentLogEntries": 1,
+    "stepLogEntries": 1,
+    "cliStderrBytes": 64,
+    "message": "[liatir] Artificial panel rejected",
+    "stepEntityId": "plugin:076eb09a-41bb-4142-8f90-1fc1510de19c",
+    "outputLabels": [],
+    "commandSeconds": 1.1
+  },
+  {
+    "case": "broken-input",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Development Controls",
+    "workspaceId": "834a0e44-190f-47e8-b902-d1a189981683",
+    "pipelineId": "58e42177-525b-47a9-a01d-5f6a5bf244ac",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "b4d3d74f-57fc-41f6-bff0-1fe416af83d8",
+    "resultId": "3ffeb18c-6f6a-4c25-afbf-7948f045a878",
+    "startedAt": "2026-12-22T02:35:00.819+00:00",
+    "durationMs": 377,
+    "exit": 1,
+    "status": "error",
+    "parentLogEntries": 1,
+    "stepLogEntries": 1,
+    "cliStderrBytes": 64,
+    "message": "[liatir] Artificial panel rejected",
+    "stepEntityId": "plugin:076eb09a-41bb-4142-8f90-1fc1510de19c",
+    "outputLabels": [],
+    "commandSeconds": 1.1
+  },
+  {
+    "case": "panel",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Development panel",
+    "workspaceId": "304f4367-f43d-4f0d-91e8-ad84a88bae64",
+    "pipelineId": "5018e317-4d57-4e9d-bf73-a1e5f18451d6",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "5382585b-0ac8-4977-a65c-7824c520fe98",
+    "resultId": "6080dcd5-4678-4be8-a37b-48350eb20d74",
+    "startedAt": "2026-12-22T02:35:07.082+00:00",
+    "durationMs": 66843,
+    "exit": 0,
+    "status": "done",
+    "parentLogEntries": 0,
+    "stepLogEntries": 0,
+    "cliStderrBytes": 0,
+    "node": "v22.14.0",
+    "pluginMs": 36592,
+    "peakPluginRssKiB": 164140,
+    "countsSha256": "cf0213d9742b6591fd27a8f76ed202f86130d6ed1f7be2ea8f8165869add7d47",
+    "commandSeconds": 67.59,
+    "stepEntityId": "plugin:076eb09a-41bb-4142-8f90-1fc1510de19c",
+    "outputLabels": [
+      "Local measurement",
+      "Masked counts"
+    ]
+  },
+  {
+    "case": "replay",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Development replay",
+    "workspaceId": "e9f9806d-71e8-402f-bdc9-9b5a2d0912e5",
+    "pipelineId": "df4fec87-86e4-4ffe-9b49-c037db2c8f59",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "f3c2b949-94c1-4f5f-9758-7901840fc6d4",
+    "resultId": "164e6680-1b9b-4059-b4b8-2f1ef8643be1",
+    "startedAt": "2026-12-22T02:36:20.970+00:00",
+    "durationMs": 64329,
+    "exit": 0,
+    "status": "done",
+    "parentLogEntries": 0,
+    "stepLogEntries": 0,
+    "cliStderrBytes": 0,
+    "node": "v22.14.0",
+    "pluginMs": 34029,
+    "peakPluginRssKiB": 169588,
+    "countsSha256": "cf0213d9742b6591fd27a8f76ed202f86130d6ed1f7be2ea8f8165869add7d47",
+    "commandSeconds": 65.1,
+    "stepEntityId": "plugin:076eb09a-41bb-4142-8f90-1fc1510de19c",
+    "outputLabels": [
+      "Local measurement",
+      "Masked counts"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+id,query,records,release
+uni-count0,(taxonomy_id:2) AND (xref:pfam-PF05049),54,2026_04
+uni-count1,(taxonomy_id:2) AND (xref:pfam-PF05049) AND (reviewed:true),0,2026_04
+uni-count2,(taxonomy_id:2) AND (xref:interpro-IPR051515),531,2026_04
+uni-count3,(taxonomy_id:2) AND (xref:interpro-IPR051515) AND (reviewed:true),0,2026_04

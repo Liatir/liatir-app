@@ -1,0 +1,68 @@
+id,source,title,year,doi
+12045112,MED,RNA editing by adenosine deaminases that act on RNA.,2001,NA
+24165678,MED,Deciphering the functions and regulation of brain-enriched A-to-I RNA editing.,2013,NA
+23273215,MED,The ADAR protein family.,2012,NA
+20192758,MED,Functions and regulation of RNA editing by ADAR deaminases.,2010,NA
+15534692,MED,Widespread A-to-I RNA editing of Alu-containing mRNAs in the human transcriptome.,2004,NA
+15258596,MED,Systematic identification of abundant A-to-I editing sites in the human transcriptome.,2004,NA
+15342557,MED,Widespread RNA editing of embedded alu elements in the human transcriptome.,2004,NA
+15545495,MED,A survey of RNA editing in human brain.,2004,NA
+24347612,MED,"A-to-I RNA editing occurs at over a hundred million genomic sites, located in a majority of human genes.",2013,NA
+24289319,MED,Adenosine-to-inosine RNA editing and human disease.,2013,NA
+17114938,MED,A-to-I RNA editing and human disease.,2006,NA
+22787438,MED,Transcript diversification in the nervous system: a to I RNA editing in CNS function and disease development.,2012,NA
+19478186,MED,Genome-wide identification of human RNA editing sites by parallel DNA capturing and sequencing.,2009,NA
+21960545,MED,Accurate identification of A-to-I RNA editing in human by transcriptome sequencing.,2011,NA
+22955975,MED,RNA editing in the human ENCODE RNA-seq data.,2012,NA
+22484847,MED,Accurate identification of human Alu and non-Alu RNA editing sites.,2012,NA
+23291724,MED,Identifying RNA editing sites using RNA sequencing data alone.,2013,NA
+22327324,MED,Comprehensive analysis of RNA-Seq data reveals extensive RNA editing in a human transcriptome.,2012,NA
+22028664,MED,Identification of widespread ultra-edited human RNAs.,2011,NA
+15342557,MED,Widespread RNA editing of embedded alu elements in the human transcriptome.,2004,NA
+19740767,MED,Evidence for large diversity in the human transcriptome created by Alu RNA editing.,2009,NA
+16940548,MED,RNA editing level in the mouse is determined by the genomic repeat repertoire.,2006,NA
+24077224,MED,Genome-wide analysis of A-to-I RNA editing by single-molecule sequencing in Drosophila.,2013,NA
+21909095,MED,Competition between ADAR and RNAi pathways for an extensive class of RNA targets.,2011,NA
+22422964,MED,"Comment on ""Widespread RNA and DNA sequence differences in the human transcriptome"".",2012,NA
+22422963,MED,"Comment on ""Widespread RNA and DNA sequence differences in the human transcriptome"".",2012,NA
+22422962,MED,"Comment on ""Widespread RNA and DNA sequence differences in the human transcriptome"".",2012,NA
+21258325,MED,Transcriptome-wide sequencing reveals numerous APOBEC1 mRNA-editing targets in transcript 3' UTRs.,2011,NA
+22044998,MED,Large-scale DNA editing of retrotransposons accelerates mammalian genome evolution.,2011,NA
+23389445,MED,APOBEC3B is an enzymatic source of mutation in breast cancer.,2013,NA
+16100382,MED,Identification of RNA editing sites in the SNP database.,2005,NA
+16141073,MED,Antisense transcription in the mammalian transcriptome.,2005,NA
+12640466,MED,Widespread occurrence of antisense transcription in the human genome.,2003,NA
+23074185,MED,Darned in 2013: inclusion of model organisms and linking with Wikipedia.,2012,NA
+24163250,MED,RADAR: a rigorously annotated database of A-to-I RNA editing.,2013,NA
+21587236,MED,Predicting sites of ADAR editing in double-stranded RNA.,2011,NA
+20547637,MED,DARNED: a DAtabase of RNa EDiting in humans.,2010,NA
+9463389,MED,Inosine exists in mRNA at tissue-specific levels and is most abundant in brain mRNA.,1998,NA
+20601685,MED,ANNOVAR: functional annotation of genetic variants from high-throughput sequencing data.,2010,NA
+16369484,MED,Modulation of microRNA processing and expression through RNA editing by ADAR deaminases.,2005,NA
+24275495,MED,miRBase: annotating high confidence microRNAs using deep sequencing data.,2013,NA
+15652477,MED,"Conserved seed pairing, often flanked by adenosines, indicates that thousands of human genes are microRNA targets.",2005,NA
+24393560,MED,Mammalian conserved ADAR targets comprise only a small fragment of the human editosome.,2014,NA
+24485196,MED,Alu elements shape the primate transcriptome by cis-regulation of RNA editing.,2014,NA
+10339815,MED,"BLAST 2 Sequences, a new tool for comparing protein and nucleotide sequences.",1999,NA
+22524474,MED,High levels of RNA-editing site conservation amongst 15 laboratory mouse strains.,2012,NA
+23258891,MED,Evolutionary dynamics of gene and isoform regulation in Mammalian tissues.,2012,NA
+22012392,MED,The evolution of gene expression levels in mammalian organs.,2011,NA
+22658416,MED,Nascent-seq indicates widespread cotranscriptional RNA editing in Drosophila.,2012,NA
+15661352,MED,Is abundant A-to-I RNA editing primate-specific?,2005,NA
+12048240,MED,RNA hairpins in noncoding regions of human brain and Caenorhabditis elegans mRNA are edited by adenosine deaminases that act on RNA.,2002,NA
+11483527,MED,Specific cleavage of hyper-edited dsRNAs.,2001,NA
+19716791,MED,Altered nuclear retention of mRNAs containing inverted repeats in human embryonic stem cells: functional role of a nuclear noncoding RNA.,2009,NA
+18719245,MED,C. elegans and H. sapiens mRNAs with edited 3' UTRs are present on polysomes.,2008,NA
+15895094,MED,The RISC subunit Tudor-SN binds to hyper-edited double-stranded RNA and promotes its cleavage.,2005,NA
+17996712,MED,Inosine-containing dsRNA binds a stress-granule-like complex and downregulates gene expression in trans.,2007,NA
+16239143,MED,Regulating gene expression through RNA nuclear retention.,2005,NA
+22240577,MED,Tudor-SN and ADAR1 are components of cytoplasmic stress granules.,2012,NA
+19461665,MED,RNA granules: post-transcriptional and epigenetic modulators of gene expression.,2009,NA
+20694008,MED,Double-stranded RNAs containing multiple IU pairs are sufficient to suppress interferon induction and apoptosis.,2010,NA
+23742983,MED,REDItools: high-throughput RNA editing detection made easy.,2013,NA
+20959295,MED,The UCSC Genome Browser database: update 2011.,2010,NA
+20110278,MED,BEDTools: a flexible suite of utilities for comparing genomic features.,2010,NA
+21816040,MED,RSEM: accurate transcript quantification from RNA-Seq data with or without a reference genome.,2011,NA
+10547847,MED,Primer3 on the WWW for general users and for biologist programmers.,2000,NA
+11932250,MED,BLAT--the BLAST-like alignment tool.,2002,NA
+12824337,MED,Mfold web server for nucleic acid folding and hybridization prediction.,2003,NA

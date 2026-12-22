@@ -1,0 +1,20 @@
+query,accession,paired,species,level,sample,name,date,project,taxid,classification
+Jaculus jaculus,GCA_020740685.1,GCF_020740685.1,Jaculus jaculus,Chromosome,SAMN20391724,mJacJac1.mat.Y.cur,2021-11-04,PRJNA773797,51337,haploid
+Jaculus jaculus,GCF_020740685.1,GCA_020740685.1,Jaculus jaculus,Chromosome,SAMN20391724,mJacJac1.mat.Y.cur,2021-11-04,PRJNA773797,51337,haploid
+Jaculus jaculus,GCA_020740715.1,NA,Jaculus jaculus,Scaffold,SAMN20391724,mJacJac1.pat.decon,2021-11-03,PRJNA773798,51337,alternate-pseudohaplotype
+Jaculus jaculus,GCA_000280705.1,GCF_000280705.1,Jaculus jaculus,Scaffold,SAMN00728442,JacJac1.0,2012-07-30,PRJNA72445,51337,haploid
+Jaculus jaculus,GCF_000280705.1,GCA_000280705.1,Jaculus jaculus,Scaffold,SAMN00728442,JacJac1.0,2012-07-30,PRJNA72445,51337,haploid
+Dipus,GCA_036346955.1,NA,Dipus sagitta,Chromosome,SAMN16987129,IOZCAS_Dsag_1.1,2024-02-05,PRJNA682294,73863,haploid
+Manis javanica,GCA_040802235.1,GCF_040802235.1,Manis javanica,Chromosome,SAMN41491306,MJ_LKY,2024-07-22,PRJNA1114675,9974,haploid
+Manis javanica,GCF_040802235.1,GCA_040802235.1,Manis javanica,Chromosome,SAMN41491306,MJ_LKY,2024-07-22,PRJNA1114675,9974,haploid
+Manis javanica,GCA_024605085.1,NA,Manis javanica,Contig,SAMN26517681,ASM2460508v1,2022-08-09,PRJNA813723,9974,haploid
+Manis javanica,GCA_014570535.1,GCF_014570535.1,Manis javanica,Scaffold,SAMN11464811,YNU_ManJav_2.0,2020-09-15,PRJNA529512,9974,haploid
+Manis javanica,GCF_014570535.1,GCA_014570535.1,Manis javanica,Scaffold,SAMN11464811,YNU_ManJav_2.0,2020-09-15,PRJNA529512,9974,haploid
+Manis javanica,GCA_001685135.1,GCF_001685135.1,Manis javanica,Scaffold,SAMN02935387,ManJav1.0,2016-07-14,PRJNA256023,9974,haploid
+Manis javanica,GCF_001685135.1,GCA_001685135.1,Manis javanica,Scaffold,SAMN02935387,ManJav1.0,2016-07-14,PRJNA256023,9974,haploid
+Smutsia,GCA_032201145.1,NA,Smutsia temminckii,Scaffold,SAMN25146319,ASM3220114v1,2023-09-29,PRJNA795390,302418,haploid
+Smutsia,GCA_032199065.1,NA,Smutsia gigantea,Scaffold,SAMN25146320,SGIG_CAM011_5_02_2020,2023-09-29,PRJNA795390,1559511,haploid
+Caldimonas tepidiphila,GCA_003569765.1,GCF_003569765.1,Caldimonas tepidiphila,Scaffold,SAMN09948047,ASM356976v1,2018-09-11,PRJNA489008,2315841,haploid
+Caldimonas tepidiphila,GCF_003569765.1,GCA_003569765.1,Caldimonas tepidiphila,Scaffold,SAMN09948047,ASM356976v1,2018-09-11,PRJNA489008,2315841,haploid
+Flavobacterium saccharophilum,GCA_900142735.1,GCF_900142735.1,Flavobacterium saccharophilum,Contig,SAMN05444366,IMG-taxon 2698536752 annotated assembly,2016-12-03,PRJEB18383,29534,haploid
+Flavobacterium saccharophilum,GCF_900142735.1,GCA_900142735.1,Flavobacterium saccharophilum,Contig,SAMN05444366,IMG-taxon 2698536752 annotated assembly,2016-12-03,PRJEB18383,29534,haploid

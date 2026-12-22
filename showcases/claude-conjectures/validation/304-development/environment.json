@@ -1,0 +1,41 @@
+{
+  "utc_date": "2026-12-22",
+  "repository_base": "e8cb1d0268d9b9fbe6b42618fca93c2e833f4907",
+  "system": "WSL2 Ubuntu 26.04 amd64, WSLg X11",
+  "cpu_affinity": "0-3",
+  "gpu": "software rendering",
+  "app": "Liatir 1.2.0",
+  "apt": "https://updates.liatir.com/apt",
+  "signer": "494373C1CD556CC3E75F7DECF623466111B5288A",
+  "package_url": "https://updates.liatir.com/apt/pool/liatir_1.2.0_amd64.deb",
+  "package_sha256": "ecedce8b20d9f624c88d3c8ba953414241a6e8e32d514b6b4cd2752836dffed6",
+  "binary_sha256": "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a",
+  "node": "22.14.0",
+  "cli": "2.0.1",
+  "api": "2.0.1",
+  "plugin_version": "1.0.0",
+  "plugin_bundle_sha256": "0e65d6554eed1b186fad3e694898dab8356c18163de309b9727ec5e3915adb4e",
+  "external_compute_eur": 0,
+  "liatir-cli_entry_sha256": "cb2b9e27386c460acc88619ad378ae183d934524d7ce3f431f0a02aee80be405",
+  "liatir-api_entry_sha256": "6089307c8be6a198b2635a2862dab5133bb60727743cb23c280b677e37bebe0c",
+  "payload_sha256": {
+    "manifest.json": "3f44cfd7b664596175f615454b696ba59cf9c9376f7e21e1e94ffe3336e51862",
+    "index.js": "d2888d12c76c77e02c7d06fe305b9d6ccc1ed5700f68dbf6b22546661d8cc3a5"
+  },
+  "sources_sha256": {
+    "pipeline.json": "4ef86bd5aab1b99bd7e5a5e9b7d0fcedd5a1368268f50909a0c71526bf8919a2",
+    "plugin/package.json": "bcdc470214835401da570144a373c172ec74cb5dd3a9e99be2c4b47df0bec07c",
+    "plugin/src/families.js": "0b5779fe549fc6efcf672ab4ddc88f254092ca289d5d6616c241b17dd2170410",
+    "plugin/src/public.js": "5dabbb23a0141a4b49281bafe00f0a768d1fa69ee4ac2cfbd2697390c2b49486",
+    "plugin/src/score.js": "d687f4a55cfa5191caa6cfe5bbfc73fa5632cc579f42826fdfd4784a22e3ddf4",
+    "plugin/src/verify.js": "dc8737181047408c145ca22e25384c3905d71741bcd276c01cd6e30e3195d5db",
+    "stage.mjs": "9f8bc6becd50fb226b2b435c06a967c65491408dc3825a69e9d084246c886733"
+  },
+  "plugin_id": "076eb09a-41bb-4142-8f90-1fc1510de19c",
+  "lock_sha256": "10687d8e07fa63ac664cab1665a34c3f20ae7e8729f8fc1df88639b3177c9c12",
+  "inherited_sources": {
+    "stage.mjs": "6cee47da45b0e2ac2b4944e64af36411a1c171813b4cb84c7811a21f390c4a1e",
+    "plugin/src/index.js": "3f23d051d68cce9c4ff81300970d7ab1e6b304d81c4a407a3cc1d4398b511d74",
+    "plugin/src/detect.js": "1582474023af0e220bf3cb157677aac0998787d5aef158aa1e57cdc93f993790"
+  }
+}

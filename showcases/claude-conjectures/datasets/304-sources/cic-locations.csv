@@ -1,0 +1,7 @@
+request_id,locator,assembly,coordinate_system,sequence,start,end,interpretation
+cic-supp,Figure S1 CICP12,GRCh38,printed coordinates,chr7,55794034,55798876,Published figure interval. Do not treat as verified breakpoints.
+cic-supp,Figure S1 CICP12,T2T-CHM13,printed coordinates,chr7,55958254,55959097,Published figure interval. Do not treat as verified breakpoints.
+gene-cic,Gene 100420224 RS_2026_11,GCF_000001405.40,one-based inclusive,NC_000007.14,55797996,55798826,NCBI Gene annotation. ESummary zero-based ends both incremented.
+gene-cic,Gene 100420224 RS_2026_11,GCF_009914755.1,one-based inclusive,NC_060931.1,55958217,55959047,NCBI Gene annotation. ESummary zero-based ends both incremented.
+linux-track1,ENST00000455801.1,hg38,one-based inclusive,chr7,55798034,55798876,GENCODE v44 pseudogene transcript via UCSC. Only txStart incremented.
+cic-script,TARGET_TSTART and TARGET_TEND,hs1,as coded,chr7,55953761,55959097,Larger projection window. Keep separate from gene interval.

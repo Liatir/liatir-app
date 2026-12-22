@@ -1,0 +1,25 @@
+key,id,source,pmc,doi,title,year,author
+details0,41800619,MED,PMC13171160,10.1016/j.celrep.2026.117026,ADAR1 regulates dsRNA formation in nuclear and mitochondrial transcripts through editing-dependent and -independent mechanisms.,2026,Shin H
+details0,37827987,MED,NA,10.1021/acs.accounts.3c00462,"Identification of Bona Fide RNA Editing Sites: History, Challenges, and Opportunities.",2023,Tan MH.
+details0,37468903,MED,PMC10357658,10.1186/s12915-023-01651-w,Lessons from discovery of true ADAR RNA editing sites in a human cell line.,2023,Wang F
+details0,31455402,MED,PMC6712803,10.1186/s13287-019-1381-z,Frequent retrotransposition of endogenous genes in ERCC2-deficient cells derived from a patient with xeroderma pigmentosum.,2019,Aoto S
+details0,29395325,MED,PMC5831367,10.1016/j.cell.2017.12.038,Human ADAR1 Prevents Endogenous RNA from Triggering Translational Shutdown.,2018,Chung H
+details1,PPR1261080,PPR,NA,10.64898/2026.06.26.734816,Processed pseudogenes as dynamic substrates of vertebrate genome evolution,2026,Mercuri RLV
+details1,40702183,MED,PMC12350169,10.1038/s41586-025-09140-6,Complex genetic variation in nearly complete human genomes.,2025,Logsdon GA
+details1,40269156,MED,PMC12240836,10.1038/s41586-025-08922-2,Human de novo mutation rates from a four-generation pedigree reference.,2025,Porubsky D
+details2,33905683,MED,NA,10.1016/j.molcel.2021.03.024,Deciphering the principles of the RNA editing code via large-scale systematic probing.,2021,Uzonyi A
+details2,23698293,MED,PMC3700199,10.1128/jvi.00298-13,Footprint of APOBEC3 on the genome of human retroelements.,2013,Anwar F
+details2,20531933,MED,PMC2873906,10.1371/journal.pgen.1000954,"A survey of genomic traces reveals a common sequencing error, RNA editing, and DNA editing.",2010,Zaranek AW
+details2,22044998,MED,NA,10.1038/ncomms1525,Large-scale DNA editing of retrotransposons accelerates mammalian genome evolution.,2011,Carmi S
+details3,PPR1226184,PPR,NA,10.64898/2026.01.15.699685,Systematic analysis of insertions signature in gnomAD revealed large set of novel processed pseudogenes,2026,Podvalnyi A
+details3,PPR1117549,PPR,NA,10.21203/rs.3.rs-7991770/v1,The Chromosomal-Boundary Paradox of Processed Pseudogene Annotation in the T2T Era,2025,Lee M.
+details3,24026178,MED,PMC3847774,10.1101/gr.154625.113,Analysis of variable retroduplications in human populations suggests coupling of retrotransposition to cell division.,2013,Abyzov A
+antecedents,28482199,MED,NA,10.1016/j.dnarep.2017.04.004,ADAR deaminase A-to-I editing of DNA and RNA moieties of RNA:DNA hybrids has implications for the mechanism of Ig somatic hypermutation.,2017,Steele EJ
+antecedents,15534692,MED,PMC526178,10.1371/journal.pbio.0020391,Widespread A-to-I RNA editing of Alu-containing mRNAs in the human transcriptome.,2004,Athanasiadis A
+antecedents,7543593,MED,PMC189466,10.1128/jvi.69.9.5878-5882.1995,Modification of retroviral RNA by double-stranded RNA adenosine deaminase.,1995,Hajjar AM
+antecedents,10080177,MED,NA,10.1038/6780,RNA processing and the evolution of eukaryotes.,1999,Herbert A
+antecedents,1714355,MED,NA,10.1016/0092-8674(81)90011-8,RNA-mediated transfer of the gene coxII from the mitochondrion to the nucleus during flowering plant evolution.,1991,Nugent JM
+citation-check,41747018,MED,PMC13776621,10.1126/science.aee4513,Concurrent L1 retrotransposition events promote reciprocal translocations in human tumorigenesis.,2026,Zumalave S
+citation-check,PPR973727,PPR,NA,10.1101/2025.02.02.635956,Comparative Genomics Reveals LINE-1 Recombination with Diverse RNAs,2025,Law C
+citation-check,39796219,MED,PMC11719938,10.3390/ijms26010363,Quantitative Analysis of Pseudogene-Associated Errors During Germline Variant Calling.,2025,Podvalnyi A
+citation-check,29396793,MED,NA,10.1007/s10577-018-9572-5,Post-transcriptional regulation of LINE-1 retrotransposition by AID/APOBEC and ADAR deaminases.,2018,Orecchini E

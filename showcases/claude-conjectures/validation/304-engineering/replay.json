@@ -1,0 +1,2694 @@
+{
+  "mode": "full",
+  "presentations": 768,
+  "templates": 48,
+  "orientationPairs": 384,
+  "assignedCountChecks": 224,
+  "callDigest": "03d7667499828afce8a6375b4727f8494f014843b6c0aef606644f57b0fabe86",
+  "overall": {
+    "templates": 384,
+    "rawExact": 304,
+    "assigned": 192,
+    "exactJunction": 176,
+    "gappedJunction": 192,
+    "multiGenomic": 64,
+    "carriedBlock": 64,
+    "ties": 64,
+    "divergent": 0,
+    "incorrectAssignment": 0,
+    "exact": {
+      "accepted": 176,
+      "correct": 368,
+      "falseOrigin": 0,
+      "missedSpliced": 16,
+      "incorrectStructure": 0
+    },
+    "strictWithMappedArms": {
+      "accepted": 176,
+      "correct": 368,
+      "falseOrigin": 0,
+      "missedSpliced": 16,
+      "incorrectStructure": 0
+    },
+    "gapped": {
+      "accepted": 192,
+      "correct": 384,
+      "falseOrigin": 0,
+      "missedSpliced": 0,
+      "incorrectStructure": 0
+    }
+  },
+  "conditions": {
+    "unchanged": {
+      "all": {
+        "templates": 48,
+        "rawExact": 40,
+        "assigned": 24,
+        "exactJunction": 24,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 16,
+        "assigned": 16,
+        "exactJunction": 16,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 0,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 0,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        }
+      }
+    },
+    "dispersed": {
+      "all": {
+        "templates": 48,
+        "rawExact": 40,
+        "assigned": 24,
+        "exactJunction": 24,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 16,
+        "assigned": 16,
+        "exactJunction": 16,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 3.75,
+          "subset": 3.75,
+          "measured": 3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 1.875,
+          "subset": 1.875,
+          "measured": 1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 3.75,
+          "subset": 3.75,
+          "measured": 3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 1.875,
+          "subset": 1.875,
+          "measured": 1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      }
+    },
+    "central": {
+      "all": {
+        "templates": 48,
+        "rawExact": 40,
+        "assigned": 24,
+        "exactJunction": 24,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 16,
+        "assigned": 16,
+        "exactJunction": 16,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 3.75,
+          "subset": 3.75,
+          "measured": 3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 1.875,
+          "subset": 1.875,
+          "measured": 1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 3.75,
+          "subset": 3.75,
+          "measured": 3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 1.875,
+          "subset": 1.875,
+          "measured": 1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      }
+    },
+    "boundary": {
+      "all": {
+        "templates": 48,
+        "rawExact": 32,
+        "assigned": 24,
+        "exactJunction": 16,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 40,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 40,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 8,
+        "assigned": 16,
+        "exactJunction": 8,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 8,
+          "correct": 8,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 8,
+          "correct": 8,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 8,
+          "exactJunction": 0,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 0,
+            "falseOrigin": 0,
+            "missedSpliced": 8,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 0,
+            "falseOrigin": 0,
+            "missedSpliced": 8,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 8,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 8,
+          "truth": 3.75,
+          "subset": 2.5,
+          "measured": 2.5,
+          "selection": -1.25,
+          "scoring": 0,
+          "opportunities": {
+            "a": 640,
+            "ag": 16,
+            "t": 640,
+            "tc": 0,
+            "unpairedA": 320,
+            "unpairedT": 320
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 24,
+          "truth": 1.875,
+          "subset": 0.833333333,
+          "measured": 0.833333333,
+          "selection": -1.041666667,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1600,
+            "ag": 16,
+            "t": 1600,
+            "tc": 0,
+            "unpairedA": 960,
+            "unpairedT": 960
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 3.75,
+          "subset": 3.75,
+          "measured": 3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 1.875,
+          "subset": 1.875,
+          "measured": 1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      }
+    },
+    "mirrored": {
+      "all": {
+        "templates": 48,
+        "rawExact": 40,
+        "assigned": 24,
+        "exactJunction": 24,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 16,
+        "assigned": 16,
+        "exactJunction": 16,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": -3.75,
+          "subset": -3.75,
+          "measured": -3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 0,
+            "t": 960,
+            "tc": 32,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": -1.875,
+          "subset": -1.875,
+          "measured": -1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 0,
+            "t": 1920,
+            "tc": 32,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": -3.75,
+          "subset": -3.75,
+          "measured": -3.75,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 0,
+            "t": 960,
+            "tc": 32,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": -1.875,
+          "subset": -1.875,
+          "measured": -1.875,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 0,
+            "t": 1920,
+            "tc": 32,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      }
+    },
+    "balanced": {
+      "all": {
+        "templates": 48,
+        "rawExact": 40,
+        "assigned": 24,
+        "exactJunction": 24,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 16,
+        "assigned": 16,
+        "exactJunction": 16,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 32,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 32,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 32,
+            "t": 960,
+            "tc": 32,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 32,
+            "t": 1920,
+            "tc": 32,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      }
+    },
+    "other": {
+      "all": {
+        "templates": 48,
+        "rawExact": 40,
+        "assigned": 24,
+        "exactJunction": 24,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 16,
+        "assigned": 16,
+        "exactJunction": 16,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 0,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 0,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0,
+        "stress": {
+          "presentations": 16,
+          "retained": 16,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 960,
+            "ag": 0,
+            "t": 960,
+            "tc": 0,
+            "unpairedA": 640,
+            "unpairedT": 640
+          }
+        },
+        "mixture": {
+          "presentations": 32,
+          "retained": 32,
+          "truth": 0,
+          "subset": 0,
+          "measured": 0,
+          "selection": 0,
+          "scoring": 0,
+          "opportunities": {
+            "a": 1920,
+            "ag": 0,
+            "t": 1920,
+            "tc": 0,
+            "unpairedA": 1280,
+            "unpairedT": 1280
+          }
+        }
+      }
+    },
+    "gap": {
+      "all": {
+        "templates": 48,
+        "rawExact": 32,
+        "assigned": 24,
+        "exactJunction": 16,
+        "gappedJunction": 24,
+        "multiGenomic": 8,
+        "carriedBlock": 8,
+        "ties": 8,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 16,
+          "correct": 40,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 16,
+          "correct": 40,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 24,
+          "correct": 48,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "paired": {
+        "templates": 16,
+        "rawExact": 8,
+        "assigned": 16,
+        "exactJunction": 8,
+        "gappedJunction": 16,
+        "multiGenomic": 0,
+        "carriedBlock": 0,
+        "ties": 0,
+        "divergent": 0,
+        "incorrectAssignment": 0,
+        "exact": {
+          "accepted": 8,
+          "correct": 8,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "strictWithMappedArms": {
+          "accepted": 8,
+          "correct": 8,
+          "falseOrigin": 0,
+          "missedSpliced": 8,
+          "incorrectStructure": 0
+        },
+        "gapped": {
+          "accepted": 16,
+          "correct": 16,
+          "falseOrigin": 0,
+          "missedSpliced": 0,
+          "incorrectStructure": 0
+        }
+      },
+      "byClass": {
+        "full": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "partial": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 8,
+          "exactJunction": 0,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 0,
+            "falseOrigin": 0,
+            "missedSpliced": 8,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 0,
+            "falseOrigin": 0,
+            "missedSpliced": 8,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "isolated": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 8,
+          "exactJunction": 8,
+          "gappedJunction": 8,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 8,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "genomic": {
+          "templates": 8,
+          "rawExact": 0,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 8,
+          "carriedBlock": 0,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "block": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 8,
+          "ties": 0,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        },
+        "tie": {
+          "templates": 8,
+          "rawExact": 8,
+          "assigned": 0,
+          "exactJunction": 0,
+          "gappedJunction": 0,
+          "multiGenomic": 0,
+          "carriedBlock": 0,
+          "ties": 8,
+          "divergent": 0,
+          "incorrectAssignment": 0,
+          "exact": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "strictWithMappedArms": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          },
+          "gapped": {
+            "accepted": 0,
+            "correct": 8,
+            "falseOrigin": 0,
+            "missedSpliced": 0,
+            "incorrectStructure": 0
+          }
+        }
+      },
+      "exact": {
+        "lost": 8,
+        "gained": 0
+      },
+      "gapped": {
+        "lost": 0,
+        "gained": 0
+      }
+    }
+  },
+  "frozenControl": true
+}

@@ -1,0 +1,29 @@
+assembly,species,taxon,sample,name,project,method,release,sex,isolate,alias,voucher,date,place
+GCA_018467065.1,Ephestia elutella,1373157,SAMN17108528,Eelu-V1,PRJNA686192,Oxford Nanopore PromethION,2021-05-25,male,not applicable,NA,NA,2019-06-12,"China: Zunyi, Guizhou"
+GCA_905163495.3,Cosmia trapezina,116126,SAMEA7519851,ilCosTrap1.3,PRJEB42026,"PacBio,Illumina,Arima",2022-10-25,not collected,NA,not provided,NA,2019-07-17,United Kingdom
+GCA_923060345.2,Erebia aethiops,447833,SAMEA7523289,ilEreAeth2.2,PRJEB49394,"PacBio,Illumina,Arima",2022-06-10,female,NA,not provided,not provided,2019-08-24,United Kingdom
+GCA_949825045.1,Argyresthia goedartella,572725,SAMEA7520176,ilArgGoed1.1,PRJEB61398,"PacBio,Arima2",2023-04-19,not collected,NA,not provided,NA,2019-08-24,United Kingdom
+GCA_949699075.1,Asteroscopus sphinx,988069,SAMEA110451502,ilAstSphi1.1,PRJEB60678,"PacBio,Arima2",2023-03-24,not collected,NA,not provided,NA,2021-11-03,United Kingdom
+GCA_963564075.1,Eupithecia subfuscata,216862,SAMEA112221806,ilEupSubf1.1,PRJEB67672,"PacBio,Arima2",2023-10-24,not provided,NA,not provided,NA,2021-06-10,United Kingdom
+GCA_963662185.1,Eilema griseolum,987420,SAMEA112139641,ilEilGris10.1,PRJEB68343,"PacBio,Arima2",2023-12-07,male,NA,not provided,not collected,2016-07-26,United Kingdom
+GCA_964277285.1,Cupido argiades,596724,SAMEA115768736,ilCupArgi2.hap1.1,PRJEB81331,"PacBio,Arima2",2024-10-28,female,NA,not provided,RVcoll18C364,2018-08-19,Spain
+GCA_947578465.1,Thera obeliscata,934896,SAMEA14448147,ilTheObel3.1,PRJEB58285,"PacBio,Arima2",2022-12-18,not collected,NA,not provided,NA,2021-09-09,United Kingdom
+GCA_951449985.1,Falcaria lacertinaria,505411,SAMEA112198536,ilFalLace1.1,PRJEB62107,"PacBio,Arima2",2023-06-27,not collected,NA,not provided,NOT_PROVIDED,2022-06-27,United Kingdom
+GCA_977019765.1,Tinagma dryadis,1195453,SAMEA117574380,ilTinDrya1.hap1.1,PRJEB102354,"PacBio,Arima2",2025-11-07,female,NA,NOT PROVIDED,NOT PROVIDED,2024-07-07,Finland
+GCA_976988725.1,Bryotropha similis,572820,SAMEA117574681,ilBrySimi1.hap1.1,PRJEB98807,"PacBio,Arima2",2025-11-07,female,NA,NOT PROVIDED,NOT PROVIDED,2024-07-09,Finland
+GCA_977993555.1,Idaea filicata,190352,SAMEA118260844,ilIdaFili5.hap1.1,PRJEB105928,"PacBio,Arima2",2026-01-19,female,NA,NOT PROVIDED,MEPC1124A034,2024-05-27,Hungary
+GCA_975706045.1,Caloptilia suberinella,1666478,SAMEA117574264,ilCalSube1.hap1.1,PRJEB97691,"PacBio,Arima2",2025-10-26,female,NA,NOT PROVIDED,NOT PROVIDED,2024-05-14,Finland
+GCA_975146305.1,Ochsenheimeria urella,753385,SAMEA117574655,ilOchUrel1.hap1.1,PRJEB96821,"PacBio,Arima2",2025-10-13,female,NA,NOT PROVIDED,NOT PROVIDED,2024-07-10,Finland
+GCA_964188065.1,Erebia albergana,2599362,SAMEA114286223,ilEreAlbe1.1,PRJEB76715,"PacBio,Arima2",2024-06-21,female,NA,not provided,not applicable,2022-06-06,Switzerland
+GCA_964235345.1,Rheumaptera undulata,572890,SAMEA112963108,ilRheUndu1.hap1.1,PRJEB79079,"PacBio,Arima2",2024-08-31,not provided,NA,not provided,NA,2022-06-28,United Kingdom
+GCA_965113115.1,Xestia castanea,988045,SAMEA115574579,ilXesCast1.hap1.1,PRJEB84940,"PacBio,Arima2",2025-01-24,not collected,NA,not provided,NOT_APPLICABLE,2022-08-23,United Kingdom
+GCA_965637145.1,Erebia sudetica,876060,SAMEA114286230,ilEreSude1.hap1.1,PRJEB91516,"PacBio,Arima2",2025-07-09,female,NA,not provided,not applicable,2022-08-10,Switzerland
+GCA_965641975.1,Bryotropha affinis,1857973,SAMEA115574481,ilBryAffi1.hap1.1,PRJEB92163,"PacBio,Arima2",2025-07-18,male,NA,not provided,NOT_APPLICABLE,2022-04-07,United Kingdom
+GCA_029286865.1,Teinopalpus imperialis,157461,SAMN18644338,kiz_Tim_v1,PRJNA714807,Oxford Nanopore,2023-03-20,NA,KIZ-Oct-17a,NA,NA,2017-10,"China: Lushan County, Ya'an City, Sichuan Province"
+GCA_977018485.1,Donacaula mucronella,1594281,SAMEA116117313,ilDonMucr1.hap2.1,PRJEB102036,"PacBio,Arima2",2025-11-08,NOT COLLECTED,NA,NOT PROVIDED,NOT_APPLICABLE,2022-06-28,United Kingdom
+GCA_965612305.1,Angerona prunaria,722656,SAMEA117479497,ilAngPrun1.hap1.1,PRJEB90798,"PacBio,Arima2",2025-07-08,male,NA,NOT PROVIDED,FVED23B262,2024-06-07,Romania
+GCA_965378795.1,Epinotia trigonella,989771,SAMEA116129922,ilEpiTrig1.hap1.1,PRJEB90321,"PacBio,Arima2",2025-07-07,male,NA,NOT PROVIDED,NOT COLLECTED,2024-09-04,Sweden
+GCA_910591985.1,Ypsolopha scabrella,1870435,SAMEA7701504,ilYpsScab1.1 alternate haplotype,PRJEB45690,"PacBio,Illumina,Arima",2021-07-07,not collected,NA,not provided,NA,2020-07-20,United Kingdom
+GCA_947580245.1,Epinotia ramella,1594296,SAMEA7746614,ilEpiRame1.1 alternate haplotype,PRJEB58282,"PacBio,Illumina,Arima2",2022-12-16,not collected,NA,not provided,NA,2020-08-01,United Kingdom
+GCA_963662095.1,Eilema griseolum,987420,SAMEA112139641,ilEilGris10.1 alternate haplotype,PRJEB68344,"PacBio,Arima2",2023-12-11,male,NA,not provided,not collected,2016-07-26,United Kingdom
+GCA_965200735.1,Muschampia baetica,2705571,SAMEA115768746,ilMusBaet1.hap2.1,PRJEB86873,"PacBio,Arima2",2025-03-14,male,NA,not provided,RVcoll18C693,2019-06-11,Spain

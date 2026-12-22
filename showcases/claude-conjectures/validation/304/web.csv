@@ -1,0 +1,21 @@
+id,query,blocks,first_headings
+201,"""Claude Conjectures"" ""304"" ADAR retrocopies validation preprint analysis replication 2026",1,1
+202,"""RNA edits"" ""retrocopies"" Claude ADAR validation OR investigation OR falsification site:github.com OR site:zenodo.org OR site:biorxiv.org OR site:osf.io",0,0
+203,"""mRNA"" ""RNA editing"" human ""processed pseudogenes"" A to I RNA editing fixations DNA ADAR copies transcriptome-to-genome heritable",12,4
+204,"""RNA editing"" ADAR ""retrocopies"" ancestral new LINE1 copying sequence footprints retroposed retroposition inheritance",9,4
+205,"""processed pseudogenes"" ""HPRC"" human pangenome resolved assemblies human polymorphic retrocopies 2026 insertions processed pseudogene data SVAN",6,4
+206,"""processed pseudogenes"" long read human non-reference pseudogenes retrocopies polymorphic retrotransposition long reads genomic data 2026 2025 nonreference resolved sequence human pangenome HGSVC",10,4
+207,human heritable de novo insertions processed pseudogenes trios families spontaneous retrocopy parent germline retrotransposition rates long reads 2025,12,4
+208,structural variation 1019 ONT Vienna 203 processed pseudogenes monoexonic nonreference accurate detection 1000 genomes reference SVAN,14,4
+209,HPRC year 2 freeze phased assemblies 2026 Human Pangenome reference consortium data availability assembly github HPRC year2,18,4
+210,ADAR sequence editing biases hyperedited genomic DNA sequencing artefacts mismapping RNA DNA A-to-G clusters Alu ADAR controls false positives human RNA editing,14,4
+211,"""LINE-1"" ""ADAR"" formation retrocopies mechanistic transcription human cancer cell de novo processed pseudogene incorporation A to G inherited systematic errors 2026",11,4
+F1,"""Processed pseudogenes as dynamic substrates of vertebrate genome evolution"" ""editing"" ADAR retrocopies database",NA,NA
+F2,"gnomAD ""Systematic analysis"" ""processed"" pseudogenes insertion signature PPR1226184 parent genes novel 2026",NA,NA
+F3,"""The Chromosomal-Boundary Paradox"" processed pseudogenes T2T annotation CHM13",NA,NA
+F4,Human pangenome consortium HPRC data policy release 2 publication policy reuse human genomes public domain,NA,NA
+F5,"""gnomAD"" ""1498"" processed pseudogenes 699685 data supplementary github",NA,NA
+F6,"""ADAR"" ""235"" retrocopies RPE-1 2024.12.14.628481 S8 LINE-1 RNA editing",NA,NA
+R1,"""Claude Conjectures"" ""304"" ADAR retrocopies DNA editing independent replication December 2026 verification",NA,NA
+R2,"""RNA edits"" ""retrocopies"" Claude ADAR validation OR investigation OR falsification",NA,NA
+R3,"""ADAR"" ""retrocopies"" A-to-G retrocopy RNA editing inherited DNA 2026 preprint site:biorxiv.org OR site:zenodo.org OR site:github.com",NA,NA

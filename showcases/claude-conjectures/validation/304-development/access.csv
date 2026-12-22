@@ -1,0 +1,4 @@
+display_name,installed,description,query,callable
+Life Sciences Literature,False,"Biomedical literature discovery across PubMed, PMC Open Access, bioRxiv, and medRxiv.",Life Sciences,no
+Life Sciences NGS Analysis,False,"Guided NGS intake, local execution, and public-pipeline routing for BCL, FASTQ, DNA variant, RNA-seq, single-cell, epigenomics, amplicon, and metagenomics analyses, with deeper decision skills for high-risk assay branches.",Life Sciences,no
+Life Sciences Databases,False,"Structured public life-science database research across genetics, omics, biology, chemistry, structure, and clinical evidence.",Life Sciences,no

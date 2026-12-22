@@ -1,0 +1,54 @@
+id,source,title,year,doi
+15297981,MED,Ancestral maximum likelihood of evolutionary trees is hard.,2004,NA
+9254694,MED,Gapped BLAST and PSI-BLAST: a new generation of protein database search programs.,1997,NA
+14616058,MED,"Pseudogenes: are they ""junk"" or functional DNA?",2003,NA
+10631615,MED,Mitochondrial cytochromes c: a comparative analysis.,1999,NA
+15060014,MED,Aligning multiple genomic sequences with the threaded blockset aligner.,2004,NA
+11752196,MED,A maximum likelihood method for analyzing pseudogene evolution: implications for silent site evolution in humans and rodents.,2002,NA
+NA,NA,NA,0,NA
+2849112,MED,The human somatic cytochrome c gene: two classes of processed pseudogenes demarcate a period of rapid molecular evolution.,1988,NA
+8583911,MED,A Hidden Markov Model approach to variation among sites in rate of evolution.,1996,NA
+12885960,MED,pANT: a method for the pairwise assessment of nonfunctionalization times of processed pseudogenes.,2003,NA
+NA,NA,NA,0,NA
+9915940,MED,The genomic record of Humankind's evolutionary roots.,1999,NA
+9668008,MED,Toward a phylogenetic classification of Primates based on DNA evidence complemented by fossil evidence.,1998,NA
+10869012,MED,Homology-based gene structure prediction: simplified matching algorithm using a translated codon (tron) and improved accuracy by allowing for long gaps.,2000,NA
+4843792,MED,Amino acid difference formula to help explain protein evolution.,1974,NA
+NA,NA,NA,0,NA
+11161739,MED,Molecular evolution of aerobic energy metabolism in primates.,2001,NA
+11160906,MED,Digging for dead genes: an analysis of the characteristics of the pseudogene population in the Caenorhabditis elegans genome.,2001,NA
+11827946,MED,Molecular fossils in the human genome: identification and analysis of the pseudogenes in chromosomes 21 and 22.,2002,NA
+3934395,MED,Dating of the human-ape splitting by a molecular clock of mitochondrial DNA.,1985,NA
+NA,NA,NA,0,NA
+14657378,MED,Recursions for statistical multiple alignment.,2003,NA
+10964574,MED,"Statistical alignment: computational properties, homology testing and goodness-of-fit.",2000,NA
+11590097,MED,Evolutionary HMMs: a Bayesian approach to multiple alignment.,2001,NA
+11955022,MED,An expectation maximization algorithm for training hidden substitution models.,2002,NA
+NA,NA,NA,0,NA
+8576965,MED,The age of Alu subfamilies.,1996,NA
+12519945,MED,The UCSC Genome Browser Database.,2003,NA
+7463489,MED,A simple method for estimating evolutionary rates of base substitutions through comparative studies of nucleotide sequences.,1980,NA
+NA,NA,NA,0,NA
+7254315,MED,Pseudogenes as a paradigm of neutral evolution.,1981,NA
+NA,NA,NA,0,10.1007/0-387-27733-1_14
+NA,NA,NA,0,10.1007/978-3-540-39763-2_18
+14980015,MED,An efficient algorithm for statistical multiple alignment on arbitrary phylogenetic trees.,2003,NA
+10692568,MED,Vertebrate pseudogenes.,2000,NA
+12216420,MED,An improved algorithm for statistical alignment of sequences related by a star tree.,2002,NA
+NA,NA,NA,0,NA
+NA,NA,NA,0,10.1093/bioinformatics/4.1.11
+3162770,MED,Improved tools for biological sequence comparison.,1988,NA
+NA,NA,NA,0,NA
+10833195,MED,A fast algorithm for joint reconstruction of ancestral amino acid sequences.,2000,NA
+12200481,MED,Codon and rate variation models in molecular phylogeny.,2002,NA
+NA,NA,NA,0,10.1016/S0893-9659(01)80026-4
+1920447,MED,An evolutionary model for maximum likelihood alignment of DNA sequences.,1991,NA
+14656963,MED,A genome-wide survey of human pseudogenes.,2003,NA
+3909943,MED,Processed pseudogenes: characteristics and evolution.,1985,NA
+9541535,MED,Synonymous and nonsynonymous rate variation in nuclear genes of mammals.,1998,NA
+10666704,MED,Estimating synonymous and nonsynonymous substitution rates under realistic evolutionary models.,2000,NA
+14746985,MED,Comparative analysis of processed pseudogenes in the mouse and human genomes.,2004,NA
+NA,NA,NA,0,NA
+12954770,MED,"Patterns of nucleotide substitution, insertion and deletion in the human genome inferred from pseudogenes.",2003,NA
+14656962,MED,Millions of years of evolution preserved: a comprehensive catalog of the processed pseudogenes in the human genome.,2003,NA
+NA,NA,NA,0,10.1145/267521.267893

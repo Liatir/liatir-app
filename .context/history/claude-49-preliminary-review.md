@@ -1,0 +1,25 @@
+# Conjecture 49 · preliminary decision record
+
+20 December 2026 UTC · research/claude-conjectures only. The owner selected #49 for deeper review after requiring credible original publication potential, low visible competition and every scientific step inside Liatir. [Roadmap](../state/roadmap/claude-conjectures.md) · [Decision rule](../decisions/conjecture-evidence.md) · [Earlier review preserved](claude-conjectures-2026-12-19/README.md).
+
+**Narrow the study.** The opportunity is to determine when evidence for adjacent DNA fragments survives a change of measurement, then seek ordered recurrence in separate collections. Simply rechecking the headline would add little. No independent panel has qualified. No evidence yet warrants a claim about inheritance, mechanism, prevalence or a specific journal. No further work is authorized.
+
+## Review completed
+
+- [x] **Competition first.** Extended the [seven-case screen](../../showcases/claude-conjectures/report/competition-2026-12-19.md) through 20 December with [searches, repositories, papers and deposits](../../showcases/claude-conjectures/validation/49/README.md). No direct #49 reproduction found. Private and unindexed work remains possible. Retire #235 as reserve after a [case-specific manuscript](https://doi.org/10.5281/zenodo.25456450) appeared. No new reserve selected.
+- [x] **Source audit.** The [claim review](../../showcases/claude-conjectures/report/49-feasibility.md#what-is-already-public) distinguishes reports from measurements and documents the overlap between the blind and selected groups. Corrected the live draft to four junctions per qualifying window. No complete source program, coordinates or per-library outcome key identified. No biological computation performed.
+- [x] **Trace specimens.** [Register](../../showcases/claude-conjectures/datasets/49/README.md) reconciles 117 genomic runs and 81 matching NCBI whole-genome records. Only ERR18253411 remains a conditional long-read challenge among 37. The Chinese reference has a documented pooling and sex discrepancy. Italian sex, amplification, chromosome presence and prior exposure remain unresolved. The 59 later runs span 52 other species. Zero qualified independent carriers.
+- [x] **Check alternative explanations.** The [15 named non-footman runs](../../showcases/claude-conjectures/datasets/49/second-animal.csv) split evenly between contact, capture and whole-genome libraries. A library caveat cannot overturn the source fraction. [Specimen links](../../showcases/claude-conjectures/datasets/49/screen.csv) yield 19 paired donors, 18 for possible technical calibration after reserving the Italian donor. Only *Cosmia trapezina* has all three of long, linked short and contact data in this screen.
+- [x] **Feasibility and stop.** [Liatir requirements and cost envelope](../../showcases/claude-conjectures/report/49-feasibility.md#can-everything-run-in-liatir) identify a gap. A versioned study-specific Native .lia Plugin is a proposal. A future study must perform retrieval, verification, processing, controls, inference, figures and export in the app, with reproducible offline replay from unchanged inputs. Outside command-line preprocessing would violate the goal. The [metadata checker](../../showcases/claude-conjectures/validation/49/check.py) only verifies the documentation.
+
+## Pending owner decision
+
+Do not start engineering, retrieve sequences or open any scientific outcomes without explicit authorization. If approved, recheck competition and confirm the in-app path first. The smallest proposed pilot uses only GCA_963662185.1 and GCA_018467065.1, approximately 434 MB compressed, with a four-thread, 16 GB memory, 20 GB temporary space, one-day planning cap and zero external spending. No benchmark has established those limits. Stop early if the source positive control fails, or stop the recurrence arm if the draft minimum of 20 eligible joins in three separated neighborhoods fails. That minimum does not establish statistical power. No outcome-dependent replacement species.
+
+The study would be worth expanding only with independent calibration, gains over existing methods, interpretable coverage and additional evidence across animals. Keep both Italian libraries sealed. No pilot, software change, charge, infrastructure, external contact, publication or push occurred.
+
+## Verification on 20 December
+
+The offline metadata checker reproduced the disposition table, library counts and file budgets. Both `syngraphe check` and `syngraphe check --strict` passed. A separate local link scan checked 264 references across 19 documents, including untracked files. `git diff --check` passed. Eight archived files matched their hashes before and after the documentation edits.
+
+The separate application check `npm run test:verify -- --report-dir tests/.artifacts/reports/claude-49` stopped before unit tests. This worktree lacks installed dependencies and the TypeScript compiler `tsc`. No dependency installation, generated binding change or application verification is claimed.

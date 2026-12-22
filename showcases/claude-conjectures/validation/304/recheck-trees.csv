@@ -1,0 +1,9 @@
+repository,revision,truncated,entries,hits,first_paths,readme_hits
+alexcritschristoph/claude_conjecture_checking,81e844bbb5f08a076410902dcad540ef92212ce4,False,25,0,NA,0
+rpinho/claude-conjectures-1,95a9080450e1b885ab4165dd2fb1e75124591b23,False,106,0,NA,0
+rpinho/claude-conjectures,e302ed4cb6d541a875e48a03566b145020ad3b7c,False,71,0,NA,0
+merolaagi/ddd,195b291164c59dee413e84fd25f493cae4303285,False,87,0,NA,2
+cheungngo/enter-conjectures,0b9fee3cbcc89cfa1a326457eaa2da288bbbf156,False,3115,0,NA,2
+xubocheng/claude-conjectures,13d0d47d0bbdc3dcfc80fb4a7dfc1949cfb0f364,False,2754,11,conjectures/03-splicing/c304|conjectures/03-splicing/c304/README.md|conjectures/03-splicing/c304/README.zh.md|conjectures/03-splicing/c304/figure.svg|conjectures/03-splicing/c304/figures,2
+007xf/OpenMolLab,fd44a2aa4ad64d9e7698e03475e016195ec1ef9b,False,366,0,NA,1
+andrewrobinson8-blip/claude-conjectures-verifications,fa6143ddffbaf03f49bb941a6792e970c30cf329,False,167,0,NA,2

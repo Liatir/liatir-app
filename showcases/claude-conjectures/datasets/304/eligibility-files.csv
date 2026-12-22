@@ -1,0 +1,3 @@
+path,bytes,md5,header_size,status
+release/v1.1/svan-annotation/final-vcf.unphased.SVAN_1.3.vcf.gz,42548475,82d9ef66d9c03111a76761efbb05583b,42548475,200
+release/v1.1/svan-annotation/final-vcf.unphased.SVAN_1.3.vcf.gz.tbi,730899,c8b2ac0986340e0c93ed2d76af179fac,730899,200

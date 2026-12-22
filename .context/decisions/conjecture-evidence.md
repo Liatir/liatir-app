@@ -1,0 +1,47 @@
+# Evidence for independent conjecture studies
+
+19 December 2026. Scope is the owner's research brief on the research/claude-conjectures worktree. Candidate priority, thresholds and budgets remain proposals for review.
+
+- Distinguish a prediction, a replay of published evidence, a robustness check using the same samples and a test in independent observations. Use the strongest description actually justified. A different implementation or machine can establish computational agreement only.
+- State the claim that could be contradicted before testing it. A measured sequence association does not establish a biological mechanism. Preserve contradictory, negative, inconclusive, failed and unavailable outcomes separately. Measure precision and sensitivity before interpreting absence.
+- Resolve projects, duplicate releases, sample aliases, individual organisms, stock lineages and shared evolutionary branches before splitting data. A later archive date alone is insufficient. Unknown overlap disqualifies a confirmatory claim. Freeze selection and control rules before opening new outcomes.
+- Store the review and scientific evidence in the [technical package](../../showcases/claude-conjectures/README.md) and operational state in the [roadmap](../state/roadmap/claude-conjectures.md). Follow the measured Showcase convention for any later public release.
+- Prefer existing Liatir capabilities. Model predictions are not independent observations. No required AI Model, core change, cloud resource or CellGemma modification follows from this planning phase.
+
+This rules out treating a reproduced chart, a model consensus, a renamed archive or an unpowered absence as validation. The rationale is that all four can agree even if the original scientific interpretation is wrong.
+
+## 19 December 2026 · competition before feasibility ranking
+
+The owner deferred #229 after a competing investigation surfaced and requested a focused review of the most relevant alternatives. Screen public projects before commissioning deeper work. Deprioritize a named investigation, active effort, statistical audit or direct replication of the same question even when it has no final biological result. A catalog mirror or general background paper alone does not count. Search for case numbers, scientific terms, species, archive records and multi-case projects. Inspect their actual scope and record negative searches, time limits and uncertainty. Recheck before committing resources. Public silence cannot rule out private competition.
+
+The [replacement review](../../showcases/claude-conjectures/report/competition-2026-12-19.md) recommends #49 for a feasibility review. This recommendation does not authorize a study. Preserve earlier rankings as historical evidence rather than silently changing scores.
+
+## 21 December 2026 · robustness on shared cases
+
+The owner clarified that the goal for 304 is to challenge the finding, including on material used by Anthropic. Keep shared and unresolved cases in explicitly labeled robustness analyses. A separate measurement of the same event can corroborate it. A copy remains one event across donors, assemblies and analyses. Claim independent generalization only for verified new units appropriate to that question. Keep the estimates separate. This refines the earlier rule about unknown exposure for confirmatory claims.
+
+The two-arm Vienna screen addressed a narrower question than the source comparison of one or both arms. Its stopping rule remains in force for the proposed independent Vienna panel. Extending it to all validation would discard useful tests of selection and alignment bias. The [methods plan](../state/roadmap/claude-304-methods.md) is awaiting review. No execution is authorized.
+
+## 21 December 2026 · interpreting the artificial diagnostic
+
+After the [methods review](../state/roadmap/claude-304-methods.md), the owner approved the first [artificial diagnostic](../state/roadmap/claude-304-engineering.md). A known-answer construction showed that strict junction selection can distort the measured contrast with zero scoring error among retained copies. Treat this as a reason to challenge the filter on matched events. Do not extrapolate a correction to public findings, adopt the tolerant branch on this evidence alone, or treat repeated orientations and workspace replays as independent observations. A larger test would require new controls that vary position, direction and effect separately. Stop before further execution.
+
+## 22 December 2026 · no transferable correction for 304
+
+The [development study](../state/roadmap/claude-304-development.md) showed that identical losses can produce different distortions even when all retained positions are counted correctly. Do not apply a scalar correction derived from the first panel. Keep copy-level and pooled site estimates separate. Reject the two existing detectors for human outcome inference until changed flanks and misleading parent assignments are addressed with independent evidence or explicit abstention. The reported within-class rates constrain a composition-only explanation. Attributing the actual discrepancy still requires matched events and eligible site counts.
+
+## 22 December 2026 · scientific value and external costs
+
+The owner clarified that scientific value and a credible publication take priority over keeping external costs at zero. Keep the specific limits of completed runs as historical facts. For future proposals, compare the evidence gained, uncertainty removed, feasibility in Liatir, cost ceiling and stopping rule. Do not discard a scientifically stronger approach solely because it requires funding. No particular purchase, rental, publication or external contact has been approved.
+
+For 304, access to verifiable event identities and independently supported origins is more likely to change the decision than additional repetitions of the same artificial cases. A different project can be preferable if those inputs remain unavailable and the alternative offers a decisive test. Continue to accept shared cases for robustness and reserve claims of generalization for separately verified origins.
+
+Maintain the [living research report](../state/roadmap/claude-conjectures.md) alongside each substantive change. Record what was reported, measured, inferred, contradicted or left open and which evidence changed the recommendation. Earlier stage approvals and stop decisions remain part of the dated record.
+
+## 22 December 2026 · competition and evidence of origin for 304
+
+The [new public status and control evidence](../../showcases/claude-conjectures/report/304-sources.md) reduce the case for a general replication given the owner's preference for low competition. The grant notice establishes interest. The proposed scope, any award and any active investigation remain unknown. The earlier v1 check predates v2. Preserve both records. The public audit already considered duplication, and a published study links CIC copies to duplicated regions. Flagging this family alone offers little novelty.
+
+Keep the human comparison paused. Direct attribution requires both event lists and the counted sites. Shared cases are valuable when testing changes in measurement. A separate methods paper would need evidence that grouping repeated copies by origin materially changes inference across families. That question could be studied without the source lists, but the result could not explain the original difference directly.
+
+If a narrowly scoped Liatir study is justified, first check whether both insertion boundaries agree across the SKA3 reports and whether independent evidence distinguishes an original insertion from a later block duplication. Keep unresolved histories explicit. A copy found in a father and daughter can support inheritance of that insertion without showing that a particular edit arose in RNA. Do not count carriers as separate origin events or certify performance on examples used for development. Set #304 aside if neither matched evidence nor independently established origins are attainable. No spending, external contact or new biological analysis followed this review.

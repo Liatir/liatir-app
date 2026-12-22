@@ -1,0 +1,6 @@
+request_id,sheet,header,archive
+hgsvc,31,Supplementary Table 31. Mobile element insertions called against the T2T-CHM13 reference genome.,https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/release/Mobile_Elements/1.0/MEI_Callset_T2T-CHM13.ALL.20241211.csv.gz
+hgsvc,32,Supplementary Table 32. Mobile element insertions called against the GRCh38 reference genome.,https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/release/Mobile_Elements/1.0/MEI_Callset_GRCh38.ALL.20241211.csv.gz
+hgsvc,33,Supplementary Table 33. Orthogonal mobile element insertion callset produced from MELT-LRA against T2T-CHM13 and compared to the merged MEI callset.,https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC3/release/Mobile_Elements/1.0/Ortho_MEI_T2T-CHM13.ALL.20241211.csv.gz
+ceph,Supplementary_Table6,Chromosome | Start | End | MEI | TSD from xTEA | Orientation | Sequence,https://pmc-oa-opendata.s3.amazonaws.com/PMC12240836.1/41586_2025_8922_MOESM8_ESM.xlsx
+shr,Sheet1,chr | start | end | geneName | geneID | geneChr | geneStart | geneEnd | populations | totalReadSupport | orientation(respect to parents),https://pmc-oa-opendata.s3.amazonaws.com/PMC5510864.1/pcbi.1005567.s003.xlsx

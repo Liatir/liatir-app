@@ -1,0 +1,8 @@
+id,query,total,retained
+E1,"(TITLE_ABS:""Lepidoptera"" OR TITLE_ABS:""butterflies"" OR TITLE_ABS:""moths"") AND (TITLE_ABS:""nucleosome-sized"" OR TITLE_ABS:""stitched"" OR TITLE_ABS:""chromosome shattering"" OR TITLE_ABS:""nucleosome ladder"" OR TITLE_ABS:""chromothripsis"" OR TITLE_ABS:""fragment stitching"")",2,2
+E2,"(""Eilema griseolum"" OR ""ilEilGris10"" OR ""Ephestia elutella"" OR ""ilEphElut1"" OR ""Erebia albergana"") AND (""B chromosome"" OR ""mosaic"" OR ""chromosome fragments"" OR ""junctions"")",6,6
+E3,"(""Claude Conjectures"" OR ""Genome Gazing"") AND (moths OR butterflies OR Lepidoptera OR ""conjecture 49"")",0,0
+E4,"DOI:""10.12688/wellcomeopenres.23966.1"" OR DOI:""10.64898/2026.07.21.739781"" OR TITLE:""A Chromosome-Level Genome Assembly of Ephestia elutella"" OR TITLE:""Accurate long-read de novo assembly evaluation with Inspector"" OR TITLE:""CRAQ"" AND TITLE:""assembly""",0,0
+D1,"(""Claude Conjectures"" OR ""genome gazing"") AND (moths OR butterflies OR Lepidoptera OR ""conjecture 49"" OR ""CC049"" OR ""CC49"")",0,0
+D2,"""ilEilGris10"" OR ""ilEphElut1"" OR ""ERR18253411"" OR ""SRR27778001"" OR ""ERR11867197"" OR ""GCA_018467065.1""",0,0
+D3,"(""nucleosome ladder"" OR ""chromosome stitching"" OR ""chromosome shattering"" OR ""stitched DNA"") AND (moths OR butterflies OR Lepidoptera)",0,0

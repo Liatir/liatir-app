@@ -1,0 +1,9 @@
+{
+  "name": "liatir-304-structure",
+  "description": "Review junctions, inverted repeats and reference overlap with outcomes masked.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "304 Masked structure", "category": "Quality control" }
+}

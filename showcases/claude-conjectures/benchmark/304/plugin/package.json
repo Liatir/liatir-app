@@ -1,0 +1,9 @@
+{
+  "name": "liatir-304-engineering",
+  "description": "Evaluate masked structural selection on artificial records only.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "304 Artificial diagnostic", "category": "Quality control" }
+}

@@ -1,0 +1,25 @@
+pmc,file,term,textPages,matchingTextPages
+11702581,NIHPP2024.12.14.628481v1-supplement-2.pdf,ADAR,23,1|11
+11702581,NIHPP2024.12.14.628481v1-supplement-2.pdf,processed pseudogenes,23,none
+11702581,NIHPP2024.12.14.628481v1-supplement-2.pdf,exon,23,8
+11702581,NIHPP2024.12.14.628481v1-supplement-2.pdf,sensitivity,23,none
+11702581,NIHPP2024.12.14.628481v1-supplement-2.pdf,mapping,23,none
+11702581,NIHPP2024.12.14.628481v1-supplement-2.pdf,retrocopies,23,none
+4558860,supp_evv142_Supplemental-NavGal.pdf,ADAR,14,none
+4558860,supp_evv142_Supplemental-NavGal.pdf,processed pseudogenes,14,13
+4558860,supp_evv142_Supplemental-NavGal.pdf,exon,14,7|8|12|13|14
+4558860,supp_evv142_Supplemental-NavGal.pdf,sensitivity,14,none
+4558860,supp_evv142_Supplemental-NavGal.pdf,mapping,14,none
+4558860,supp_evv142_Supplemental-NavGal.pdf,retrocopies,14,1|2|3|4|5|6|7|9|10|11|12|13|14
+4365171,ncomms5726-s1.pdf,ADAR,10,8
+4365171,ncomms5726-s1.pdf,processed pseudogenes,10,none
+4365171,ncomms5726-s1.pdf,exon,10,none
+4365171,ncomms5726-s1.pdf,sensitivity,10,none
+4365171,ncomms5726-s1.pdf,mapping,10,none
+4365171,ncomms5726-s1.pdf,retrocopies,10,none
+12350158,41586_2025_9290_MOESM1_ESM.pdf,ADAR,78,none
+12350158,41586_2025_9290_MOESM1_ESM.pdf,processed pseudogenes,78,5|7
+12350158,41586_2025_9290_MOESM1_ESM.pdf,exon,78,none
+12350158,41586_2025_9290_MOESM1_ESM.pdf,sensitivity,78,5|57
+12350158,41586_2025_9290_MOESM1_ESM.pdf,mapping,78,2|8|40
+12350158,41586_2025_9290_MOESM1_ESM.pdf,retrocopies,78,none

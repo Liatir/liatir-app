@@ -1,0 +1,7 @@
+name,v1,v2,same_resource_path_after_version_change
+figures/ev-human-chart.svg,c/304/v1/files/05cb1ca29f36816dc61bb2d9511064f1a424ed3246b5e8f1f5735ee48aee660d-20810/figures/ev-human-chart.svg,c/304/v2/files/05cb1ca29f36816dc61bb2d9511064f1a424ed3246b5e8f1f5735ee48aee660d-20810/figures/ev-human-chart.svg,True
+figures/ev-adarloss-chart.svg,c/304/v1/files/0ff1d442541af3494987328feda90c1683184bc862fb82c9ad678973ca116d61-32604/figures/ev-adarloss-chart.svg,c/304/v2/files/0ff1d442541af3494987328feda90c1683184bc862fb82c9ad678973ca116d61-32604/figures/ev-adarloss-chart.svg,True
+share.png,c/304/v1/files/38c4bb6c0f8870b8e52ed99049ef4e2c4f6546f261ba6d20925a19441ddd6782-48254/share.png,c/304/v2/files/38c4bb6c0f8870b8e52ed99049ef4e2c4f6546f261ba6d20925a19441ddd6782-48254/share.png,True
+figures/ev-rhesus-chart.svg,c/304/v1/files/6afc8938fbcd62fe5d68a7bf23feb7456c14b28204f8c788dc577ad5a0ea897a-39356/figures/ev-rhesus-chart.svg,c/304/v2/files/6afc8938fbcd62fe5d68a7bf23feb7456c14b28204f8c788dc577ad5a0ea897a-39356/figures/ev-rhesus-chart.svg,True
+figure.svg,c/304/v1/files/9b8091c1bca3b547bc51792fba3e25ba20c5486b59948a3e4362ca4f2f1684dd-66854/figure.svg,c/304/v2/files/9b8091c1bca3b547bc51792fba3e25ba20c5486b59948a3e4362ca4f2f1684dd-66854/figure.svg,True
+figures/ev-census-chart.svg,c/304/v1/files/b7e1fd307f39d3b80158f9f35f7c556c6e12a1917dac8abe4b78e2fb00ca6d2d-33863/figures/ev-census-chart.svg,c/304/v2/files/b7e1fd307f39d3b80158f9f35f7c556c6e12a1917dac8abe4b78e2fb00ca6d2d-33863/figures/ev-census-chart.svg,True

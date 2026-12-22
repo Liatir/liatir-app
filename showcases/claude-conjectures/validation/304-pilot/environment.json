@@ -1,0 +1,32 @@
+{
+  "utc_date": "2026-12-21",
+  "repository_base": "e8cb1d0268d9b9fbe6b42618fca93c2e833f4907",
+  "system": "WSL2 Ubuntu 26.04 amd64, WSLg X11",
+  "cpu_affinity": "0-3",
+  "gpu": "software rendering",
+  "app": "Liatir 1.2.0",
+  "apt": "https://updates.liatir.com/apt",
+  "signer": "494373C1CD556CC3E75F7DECF623466111B5288A",
+  "package_url": "https://updates.liatir.com/apt/pool/liatir_1.2.0_amd64.deb",
+  "package_sha256": "ecedce8b20d9f624c88d3c8ba953414241a6e8e32d514b6b4cd2752836dffed6",
+  "binary_sha256": "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a",
+  "node": "22.14.0",
+  "cli": "2.0.1",
+  "api": "2.0.1",
+  "plugin_version": "1.0.1",
+  "plugin_bundle_sha256": "54923e77bd91dae4e15dc211ea8d6a33ae8dfc483476e76715cc6302e5971544",
+  "external_compute_eur": 0,
+  "liatir-cli_entry_sha256": "cb2b9e27386c460acc88619ad378ae183d934524d7ce3f431f0a02aee80be405",
+  "liatir-api_entry_sha256": "6089307c8be6a198b2635a2862dab5133bb60727743cb23c280b677e37bebe0c",
+  "payload_sha256": {
+    "manifest.json": "ceea2fa504af27929716725f0d54e15025eefa0167fcb6082b1e96ca656cb5ef",
+    "index.js": "7e5554ccff44b5642de35bd770b04a68a57e95b5db3e0159f5a5584bc4a00960"
+  },
+  "sources_sha256": {
+    "fixture.mjs": "fa729f485e118943cef850ba0e45ac56e3fd4694e28a62728280aee8adf19f82",
+    "pipeline.json": "045b9c221a9efb16f4ac837b599bc91f25091308d4eeb8c3b0f74a6d4e655a60",
+    "plugin/package.json": "aede0201f8d2395d3cad129c7d7dfa64974016fdc6831069a5b41fabb4940bd7",
+    "plugin/src/index.js": "323f031fadefb961dbe830f30950b5f80c9cd687cca9daf6ee971dda06e05ecd",
+    "plugin/src/inventory.js": "0d17ba5e99cee9df6fcb77cdb6cf2ec7febc52cf41bfd2dcd69c3eb19c39a2aa"
+  }
+}

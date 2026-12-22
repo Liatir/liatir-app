@@ -1,0 +1,5 @@
+query,count,repositories
+"""Claude Conjectures"" ""retrocopies"" in:readme",2,andrewrobinson8-blip/claude-conjectures-verifications|007xf/OpenMolLab
+"""Claude Conjectures"" created:>=2026-12-20",13,alexcritschristoph/claude_conjecture_checking|rpinho/claude-conjectures-1|kamenlevi/claude-conjecture-199|kamenlevi/claude-conjecture-158|rpinho/claude-conjectures|jedhubbsBCH/claude-conjectures-audit|rpinho/MC38-Check|kamenlevi/claude-conjecture-235|KitaKen1/note-claude-conjectures-24-figure-5b|rpinho/cc233-replication|kamenlevi/claude-conjecture-152|shaheerKhanTai/conjecture-lab|bhandarimanish1-art/conjecture-lab
+"""Claude Conjectures"" ""ADAR"" in:readme",1,merolaagi/ddd
+"""Claude Conjectures"" ""304"" in:readme",9,LBD-Literature-Based-Discovery/conjecture-lab|shaheerKhanTai/conjecture-lab|bhandarimanish1-art/conjecture-lab|xubocheng/claude-conjectures|zhaoolee/garss|007xf/OpenMolLab|cheungngo/enter-conjectures|tianping/ai-news-kb|akcsss/garss

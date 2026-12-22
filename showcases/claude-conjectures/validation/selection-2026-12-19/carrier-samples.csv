@@ -1,0 +1,55 @@
+sample,name,parent,tolid,sex,alias,date,species,owner
+SAMEA115768746,SAN28000272,NA,ilMusBaet1,male,not provided,2019-06-11,Muschampia baetica,EBI
+SAMEA115768736,SAN28000284,NA,ilCupArgi2,female,not provided,2018-08-19,Cupido argiades,EBI
+SAMEA115574579,NHMUK015060365,NA,ilXesCast1,not collected,not provided,2022-08-23,Xestia castanea,EBI
+SAMEA115574481,NHMUK013697067,NA,ilBryAffi1,male,not provided,2022-04-07,Bryotropha affinis,EBI
+SAMEA114286291,SAN20001745,NA,ilEreSude1,female,SAN20001745,2022-08-10,Erebia sudetica,EBI
+SAMEA114286284,SAN20001738,NA,ilEreAlbe1,female,SAN20001738,2022-06-06,Erebia albergana,EBI
+SAMEA114286230,SAN20001745,NA,ilEreSude1,female,not provided,2022-08-10,Erebia sudetica,EBI
+SAMEA114286223,SAN20001738,NA,ilEreAlbe1,female,not provided,2022-06-06,Erebia albergana,EBI
+SAMEA112975140,NHMUK015054461,SAMEA112963108,ilRheUndu1,not provided,NHMUK015054461,2022-06-28,Rheumaptera undulata,EBI
+SAMEA112963108,NHMUK015054461,NA,ilRheUndu1,not provided,not provided,2022-06-28,Rheumaptera undulata,EBI
+SAMEA112221887,NHMUK014536916,SAMEA112221806,ilEupSubf1,not provided,NHMUK014536916,2021-06-10,Eupithecia subfuscata,EBI
+SAMEA112221806,NHMUK014536916,NA,ilEupSubf1,not provided,not provided,2021-06-10,Eupithecia subfuscata,EBI
+SAMEA112198578,SAN00002615,SAMEA112198536,ilFalLace1,not collected,SAN00002615,2022-06-27,Falcaria lacertinaria,EBI
+SAMEA112198536,SAN00002615,NA,ilFalLace1,not collected,not provided,2022-06-27,Falcaria lacertinaria,EBI
+SAMEA112139652,SAN00002654,NA,ilEilGris10,male,SAN00002654,2016-07-26,Eilema griseolum,EBI
+SAMEA112139641,SAN00002654,NA,ilEilGris10,male,not provided,2016-07-26,Eilema griseolum,EBI
+SAMEA110451677,Ox001963,SAMEA110451502,ilAstSphi1,not collected,Ox001963b,2021-11-03,Asteroscopus sphinx,EBI
+SAMEA110451502,Ox001963,NA,ilAstSphi1,not collected,not provided,2021-11-03,Asteroscopus sphinx,EBI
+SAMEA117574264,OULUPSY000376,NA,ilCalSube1,female,NOT PROVIDED,2024-05-14,Caloptilia suberinella,EBI
+SAMEA117574361,OULUPSY000376,NA,ilCalSube1,female,ZMUO.086734,2024-05-14,Caloptilia suberinella,EBI
+SAMEA117479507,GRIGPSY000002,SAMEA117479497,ilAngPrun1,male,FVED23B262,2024-06-07,Angerona prunaria,EBI
+SAMEA117479497,GRIGPSY000002,NA,ilAngPrun1,male,NOT PROVIDED,2024-06-07,Angerona prunaria,EBI
+SAMEA116129922,LUNDPSY000108,NA,ilEpiTrig1,male,NOT PROVIDED,2024-09-04,Epinotia trigonella,EBI
+SAMEA116130331,LUNDPSY000108,NA,ilEpiTrig1,male,LUNDPSY000108,2024-09-04,Epinotia trigonella,EBI
+SAMEA115768853,SAN28000284,NA,ilCupArgi2,female,SAN28000284,2018-08-19,Cupido argiades,EBI
+SAMEA115768835,SAN28000272,NA,ilMusBaet1,male,SAN28000272,2019-06-11,Muschampia baetica,EBI
+SAMEA116131566,NHMUK015054468,NA,ilDonMucr1,NOT COLLECTED,NHMUK015054468,2022-06-28,Donacaula mucronella,EBI
+SAMEA116117313,NHMUK015054468,NA,ilDonMucr1,NOT COLLECTED,NOT PROVIDED,2022-06-28,Donacaula mucronella,EBI
+SAMEA115599454,NHMUK013697067,NA,ilBryAffi1,male,NHMUK013697067,2022-04-07,Bryotropha affinis,European Bioinformatics Institute
+SAMEA115599601,NHMUK015060365,SAMEA115574579,ilXesCast1,NOT COLLECTED,NHMUK015060365,2022-08-23,Xestia castanea,European Bioinformatics Institute
+SAMEA14448233,NA,SAMEA14448147,ilTheObel3,not collected,NHMUK014543806,2021-09-09,Thera obeliscata,EBI
+SAMEA14448147,NA,NA,ilTheObel3,not collected,not provided,2021-09-09,Thera obeliscata,EBI
+SAMEA7746701,NA,NA,ilEpiRame1,not collected,Ox000807,2020-08-01,Epinotia ramella,EBI
+SAMEA7746614,NA,NA,ilEpiRame1,not collected,not provided,2020-08-01,Epinotia ramella,EBI
+SAMN17108528,NA,NA,NA,male,NA,2019-06-12,Ephestia elutella,Guizhou University
+SAMEA7701686,NA,NA,ilYpsScab1,not collected,Ox000642,2020-07-20,Ypsolopha scabrella,EBI
+SAMEA7701504,NA,NA,ilYpsScab1,not collected,not provided,2020-07-20,Ypsolopha scabrella,EBI
+SAMEA7523385,NA,NA,ilEreAeth2,female,SC EA 1391,2019-08-24,Erebia aethiops,EBI
+SAMEA7523384,NA,NA,ilEreAeth1,female,SC EA 1389,2019-08-24,Erebia aethiops,EBI
+SAMEA7523289,NA,NA,ilEreAeth2,female,not provided,2019-08-24,Erebia aethiops,EBI
+SAMEA7519851,NA,NA,ilCosTrap1,not collected,not provided,2019-07-17,Cosmia trapezina,EBI
+SAMEA7520176,NA,NA,ilArgGoed1,not collected,not provided,2019-08-24,Argyresthia goedartella,EBI
+SAMEA7519898,NA,SAMEA7519851,ilCosTrap1,not collected,Ox000054,2019-07-17,Cosmia trapezina,EBI
+SAMEA7520256,NA,NA,ilArgGoed1,not collected,Ox000216,2019-08-24,Argyresthia goedartella,EBI
+SAMEA121329210,SAN28001715,NA,ilEphElut1,NOT COLLECTED,SAN28001715,2025-07-15,Ephestia elutella,EBI
+SAMEA118260844,BCCASPSY000138,NA,ilIdaFili5,female,NOT PROVIDED,2024-05-27,Idaea filicata,EBI
+SAMEA118260896,BCCASPSY000138,NA,ilIdaFili5,female,BCCASPSY000138,2024-05-27,Idaea filicata,EBI
+SAMEA117574681,OULUPSY000493,NA,ilBrySimi1,female,NOT PROVIDED,2024-07-09,Bryotropha similis,EBI
+SAMEA117574711,OULUPSY000467,NA,ilOchUrel1,female,ZMUO.086860,2024-07-10,Ochsenheimeria urella,EBI
+SAMEA117574434,OULUPSY000392,NA,ilTinDrya1,female,ZMUO.086755,2024-07-07,Tinagma dryadis,EBI
+SAMEA117574380,OULUPSY000392,NA,ilTinDrya1,female,NOT PROVIDED,2024-07-07,Tinagma dryadis,EBI
+SAMEA117574655,OULUPSY000467,NA,ilOchUrel1,female,NOT PROVIDED,2024-07-10,Ochsenheimeria urella,EBI
+SAMEA117574754,OULUPSY000493,NA,ilBrySimi1,female,ZMUO.086903,2024-07-09,Bryotropha similis,EBI
+SAMN18644338,NA,NA,NA,NA,NA,2017-10,Teinopalpus imperialis,"Kunming Institute of Zoology (KIZ), Chinese Academy of Science (CAS)"

@@ -1,0 +1,39 @@
+{
+  "utc_date": "2026-12-21",
+  "repository_base": "e8cb1d0268d9b9fbe6b42618fca93c2e833f4907",
+  "system": "WSL2 Ubuntu 26.04 amd64, WSLg X11",
+  "cpu_affinity": "0-3",
+  "gpu": "software rendering",
+  "app": "Liatir 1.2.0",
+  "apt": "https://updates.liatir.com/apt",
+  "signer": "494373C1CD556CC3E75F7DECF623466111B5288A",
+  "package_url": "https://updates.liatir.com/apt/pool/liatir_1.2.0_amd64.deb",
+  "package_sha256": "ecedce8b20d9f624c88d3c8ba953414241a6e8e32d514b6b4cd2752836dffed6",
+  "binary_sha256": "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a",
+  "node": "22.14.0",
+  "cli": "2.0.1",
+  "api": "2.0.1",
+  "plugin_version": "1.0.0",
+  "plugin_bundle_sha256": "672eb32bd13d383c866db67345c266497bcf3195af00e15e3435dbf7545000f3",
+  "external_compute_eur": 0,
+  "liatir-cli_entry_sha256": "cb2b9e27386c460acc88619ad378ae183d934524d7ce3f431f0a02aee80be405",
+  "liatir-api_entry_sha256": "6089307c8be6a198b2635a2862dab5133bb60727743cb23c280b677e37bebe0c",
+  "payload_sha256": {
+    "manifest.json": "ca68268ebbdbc5f70f93f26317af2882bba898552c99ed2058ffeacdfcbbc238",
+    "index.js": "b2ecc293e77915afb1ba50193bf4a1ebdf4111a5b0401efe194537d15a3180b3"
+  },
+  "sources_sha256": {
+    "fixture.mjs": "5b882b629a5f0cad5a05b9a9fab6d0ee301bf7c25343374cd6125da2cd1cd694",
+    "pipeline.json": "e38fa9430179d3f918e6d285429ff9bb330ee39d31dae428080aca5e72a9ec90",
+    "plugin/package.json": "6c7b0075c418945878553e872a4ddcdc10db6bffc125fab88ad2a1fff44e4621",
+    "plugin/src/index.js": "3a0a6550103b1ad1c19a5427b16f49246f2921f309dcaccb9e2823848758ab20",
+    "plugin/src/maps.js": "b4dd121c4762396cc7efb4688042e1c144086b3ea87c023114e3bc049f526d12",
+    "plugin/src/models.js": "f65cf70c2ffb8533741072886f506e786427b65b3b52fdbf5512f7d79dcf9ae3",
+    "plugin/src/pairing.js": "accd82065e46d1b7ec0c9c699b7f25d5d67f0b4b96302a8f208915a3a33ef0a0",
+    "plugin/src/pins.js": "c187c98e8ddad590701417cdd45808f4ef60912c0eb9cbcc2decce0d1367ddb0",
+    "plugin/src/read.js": "59a2fa6a0f74ff7d2d091709367ab1d4b724b321a35d7a0f2ed011ed04672ae3",
+    "plugin/src/review.js": "243841169304ebe2a9127ef5a8c9952ad5487ec402dba0bca2e16b465a833cc4"
+  },
+  "plugin_id": "61667ba5-b892-4ea7-a211-bf16bfb00ba5",
+  "lock_sha256": "952018f8a7c14b0dad2d78fa7706d9c75866dd58e7cb5cff2a7ce8516980167d"
+}

@@ -1,0 +1,9 @@
+key,url,md5
+models,https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.annotation.gtf.gz,ee330cfe6d0654ba9b9cf434d5c1bfb1
+transcripts,https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.transcripts.fa.gz,a30369535731a2fdaa6add9b3530756a
+sizes,https://hgdownload.soe.ucsc.edu/goldenPath/hs1/bigZips/hs1.chrom.sizes.txt,12669b911f5cf251c2e83f8240c1c74a
+forward,https://hgdownload.soe.ucsc.edu/goldenPath/hs1/liftOver/hs1ToHg38.over.chain.gz,6652082a3d77877507e69425ce5dfe13
+reverse,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToHs1.over.chain.gz,578ede17f56d43f595f23d174acfe592
+blocks,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/genomicSuperDups.txt.gz,NA
+groups,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt,c4e32e3ba2c6a3b8f82c681d1c4a7247
+repeats,https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.out.gz,820796b72974d077281b3386c4fb8295

@@ -1,0 +1,9 @@
+{
+  "name": "liatir-304-inventory",
+  "description": "Count annotation classes and provisional parent groups without displaying variants.",
+  "private": true,
+  "version": "1.0.1",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "304 Masked inventory", "category": "Quality control" }
+}

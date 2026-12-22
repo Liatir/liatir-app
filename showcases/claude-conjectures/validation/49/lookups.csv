@@ -1,0 +1,8 @@
+id,query,total,pmc,doi
+F0,"DOI:""10.12688/wellcomeopenres.23966.1""",1,NA,10.12688/wellcomeopenres.23966.1
+F1,"DOI:""10.64898/2026.07.21.739781""",1,NA,10.64898/2026.07.21.739781
+F2,"TITLE:""A Chromosome-Level Genome Assembly of Ephestia elutella""",1,PMC8364986,10.1093/gbe/evab114
+F3,"TITLE:""Accurate long-read de novo assembly evaluation with Inspector""",1,PMC8590762,10.1186/s13059-021-02527-4
+F4,"TITLE:""Cosmia trapezina""",2,PMC10517310,10.12688/wellcomeopenres.17925.1|10.12688/wellcomeopenres.17925.1
+F5,"TITLE:""CRAQ"" AND TITLE:""assembly""",0,NA,NA
+F6,"TITLE:""HiCUP"" AND TITLE:""pipeline""",3,PMC4706059,10.1101/2022.05.18.492393|10.12688/f1000research.7334.1|10.12688/f1000research.7334.1

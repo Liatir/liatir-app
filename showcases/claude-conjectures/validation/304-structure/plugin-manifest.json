@@ -1,0 +1,102 @@
+{
+  "name": "304 Masked structure",
+  "version": "1.0.0",
+  "description": "Review junctions, inverted repeats and reference overlap with outcomes masked.",
+  "runtime": "node",
+  "category": "Quality control",
+  "inputSchema": {
+    "annotations": {
+      "type": "file",
+      "label": "Compressed annotations",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "models": {
+      "type": "file",
+      "label": "Exon models",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "transcripts": {
+      "type": "file",
+      "label": "Mature reference transcripts",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "repeats": {
+      "type": "file",
+      "label": "Repeat annotations",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "sizes": {
+      "type": "file",
+      "label": "Reference sizes",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "forward": {
+      "type": "file",
+      "label": "Forward map",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "reverse": {
+      "type": "file",
+      "label": "Return map",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "blocks": {
+      "type": "file",
+      "label": "Duplicated blocks",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "groups": {
+      "type": "file",
+      "label": "Gene groups",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "label": "Input set (fixture or vienna)",
+      "required": true
+    }
+  },
+  "outputSchema": {
+    "summary": {
+      "type": "file",
+      "label": "Masked counts",
+      "ext": [
+        "json"
+      ]
+    },
+    "resources": {
+      "type": "file",
+      "label": "Local measurement",
+      "ext": [
+        "json"
+      ]
+    }
+  }
+}

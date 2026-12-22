@@ -1,0 +1,147 @@
+original,material,original_role,record,project,sample,species,group,block,role,reason,matching_read_hash,rights_check,independent
+SRR8720654,target RNA,source,SRR8720654,PRJNA523649,SAMN12163467,Leptobrachium ailaonicum,Asia,SAMN12163467,source,named or expanded range,NA,public archive,no
+SRR3418420,target RNA,source,SRR3418420,PRJNA299518,SAMN04209391,Leptobrachium boringii,Asia,SAMN04209391,source,named or expanded range,NA,public archive,no
+SRR4436788,target RNA,source,SRR4436788,PRJNA349799,SAMN05933054,Leptobrachium boringii,Asia,SAMN05933054,source,named or expanded range,NA,public archive,no
+SRR29004389,target RNA,source,SRR29004389,PRJNA1108069,SAMN41222752,Leptobrachium boringii,Asia,SAMN41222752,source,named or expanded range,NA,public archive,no
+SRR29004374,target RNA,source,SRR29004374,PRJNA1108069,SAMN41222766,Leptobrachium boringii,Asia,SAMN41222766,source,named or expanded range,NA,public archive,no
+SRR29004441,target RNA,source,SRR29004441,PRJNA1108069,SAMN41222771,Leptobrachium boringii,Asia,SAMN41222771,source,named or expanded range,NA,public archive,no
+SRR8736160,target RNA,source,SRR8736160,PRJNA505224,SAMN11152713,Leptobrachium leishanense,Asia,SAMN11152713,source,named or expanded range,NA,public archive,no
+SRR8736175,target RNA,source,SRR8736175,PRJNA505224,SAMN11152727,Leptobrachium leishanense,Asia,SAMN11152727,source,named or expanded range,NA,public archive,no
+SRR8736177,target RNA,source,SRR8736177,PRJNA505224,SAMN11152697,Leptobrachium leishanense,Asia,SAMN11152697,source,named or expanded range,NA,public archive,no
+SRR8736153,target RNA,source,SRR8736153,PRJNA505224,SAMN11152710,Leptobrachium leishanense,Asia,SAMN11152710,source,named or expanded range,NA,public archive,no
+SRR8736195,target RNA,source,SRR8736195,PRJNA505224,SAMN11152716,Leptobrachium leishanense,Asia,SAMN11152716,source,named or expanded range,NA,public archive,no
+SRR23238843,target RNA,source,SRR23238843,PRJNA928231,SAMN32925276,Leptobrachium liui,Asia,SAMN32925276,source,named or expanded range,NA,public archive,no
+SRR3418421,target RNA,source,SRR3418421,PRJNA299518,SAMN04209392,Boulenophrys sangzhiensis,Asia,SAMN04209392,source,named or expanded range,NA,public archive,no
+SRR8991302,target RNA,source,SRR8991302,PRJNA540463,SAMN11536818,Megophrys omeimontis,Asia,SAMN11536818,source,named or expanded range,NA,public archive,no
+SRR8991299,target RNA,source,SRR8991299,PRJNA540463,SAMN11536813,Oreolalax major,Asia,SAMN11536813,source,named or expanded range,NA,public archive,no
+SRR8991298,target RNA,source,SRR8991298,PRJNA540463,SAMN11536814,Oreolalax omeimontis,Asia,SAMN11536814,source,named or expanded range,NA,public archive,no
+SRR5127391,target RNA,source,SRR5127391,PRJNA357944,SAMN06162616,Oreolalax popei,Asia,SAMN06162616,source,named or expanded range,NA,public archive,no
+SRR8991301,target RNA,source,SRR8991301,PRJNA540463,SAMN11536815,Oreolalax popei,Asia,SAMN11536815,source,named or expanded range,NA,public archive,no
+SRR6265740,target RNA,source,SRR6265740,PRJNA417470,SAMN07988767,Oreolalax rhodostigmatus,Asia,SAMN07988767,source,named or expanded range,SRR8991300,public archive,no
+SRR8991300,target RNA,source,SRR8991300,PRJNA540463,SAMN11536816,Oreolalax rhodostigmatus,Asia,SAMN11536816,source,named or expanded range,SRR6265740,public archive,no
+SRR6265743,target RNA,source,SRR6265743,PRJNA417470,SAMN07988764,Oreolalax rhodostigmatus,Asia,SAMN07988764,source,named or expanded range,NA,public archive,no
+SRR6265747,target RNA,source,SRR6265747,PRJNA417470,SAMN07988760,Oreolalax rhodostigmatus,Asia,SAMN07988760,source,named or expanded range,NA,public archive,no
+SRR6265741,target RNA,source,SRR6265741,PRJNA417470,SAMN07988766,Oreolalax rhodostigmatus,Asia,SAMN07988766,source,named or expanded range,NA,public archive,no
+SRR8648148,target RNA,source,SRR8648148,PRJNA524747,SAMN11032476,Scutiger boulengeri,Asia,SAMN11032476,source,named or expanded range,NA,public archive,no
+SRR8991303,target RNA,source,SRR8991303,PRJNA540463,SAMN11536817,Scutiger boulengeri,Asia,SAMN11536817,source,named or expanded range,NA,public archive,no
+SRR9953604,target RNA,source,SRR9953604,PRJNA532534,SAMN11403596,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953600,target RNA,source,SRR9953600,PRJNA532534,SAMN11403598,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953599,target RNA,source,SRR9953599,PRJNA532534,SAMN11403597,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953602,target RNA,source,SRR9953602,PRJNA532534,SAMN11403594,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR9953601,target RNA,source,SRR9953601,PRJNA532534,SAMN11403593,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR7817216,target RNA,source,SRR7817216,PRJNA490256,SAMN10031494,Scaphiopus couchii,America,SAMN10031494,source,named or expanded range,NA,public archive,no
+SRR7817221,target RNA,source,SRR7817221,PRJNA490256,SAMN10031488,Scaphiopus couchii,America,SAMN10031488,source,named or expanded range,NA,public archive,no
+SRR7817222,target RNA,source,SRR7817222,PRJNA490256,SAMN10031492,Scaphiopus couchii,America,SAMN10031492,source,named or expanded range,NA,public archive,no
+SRR7817224,target RNA,source,SRR7817224,PRJNA490256,SAMN10031490,Scaphiopus couchii,America,SAMN10031490,source,named or expanded range,NA,public archive,no
+SRR7817218,target RNA,source,SRR7817218,PRJNA490256,SAMN10031487,Scaphiopus couchii,America,SAMN10031487,source,named or expanded range,NA,public archive,no
+SRR29346343,target RNA,source,SRR29346343,PRJNA1013362,SAMN40863796,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+SRR29346344,target RNA,source,SRR29346344,PRJNA1013362,SAMN40863795,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+SRR29346342,target RNA,source,SRR29346342,PRJNA1013362,SAMN40863797,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+SRR16201686,target RNA,source,SRR16201686,PRJNA768487,SAMN22047321,Spea multiplicata,America,SAMN22047321,source,named or expanded range,NA,public archive,no
+SRR16201690,target RNA,source,SRR16201690,PRJNA768487,SAMN22047309,Spea multiplicata,America,SAMN22047309,source,named or expanded range,NA,public archive,no
+SRR16201688,target RNA,source,SRR16201688,PRJNA768487,SAMN22047319,Spea multiplicata,America,SAMN22047319,source,named or expanded range,NA,public archive,no
+SRR16201682,target RNA,source,SRR16201682,PRJNA768487,SAMN22047313,Spea multiplicata,America,SAMN22047313,source,named or expanded range,NA,public archive,no
+SRR7817212,target RNA,source,SRR7817212,PRJNA490256,SAMN10031481,Pelobates cultripes,Europe,SAMN10031481,source,named or expanded range,NA,public archive,no
+SRR29938737,target RNA,source,SRR29938737,PRJNA1128884,SAMN42111606,Pelobates cultripes,Europe,SAMN42111606,source,named or expanded range,NA,public archive,no
+SRR5119616,target RNA,source,SRR5119616,PRJNA357879,SAMN06161624,Pelobates fuscus,Europe,SAMN06161624,source,named or expanded range,NA,public archive,no
+SRR7817210,target RNA,source,SRR7817210,PRJNA490256,SAMN10031479,Pelobates cultripes,Europe,SAMN10031479,source,named or expanded range,NA,public archive,no
+SRR29938721,target RNA,source,SRR29938721,PRJNA1128884,SAMN42111614,Pelobates cultripes,Europe,SAMN42111614,source,named or expanded range,NA,public archive,no
+SRR5119615,target RNA,source,SRR5119615,PRJNA357879,SAMN06161625,Pelobates fuscus,Europe,SAMN06161625,source,named or expanded range,NA,public archive,no
+SRR7817223,target RNA,source,SRR7817223,PRJNA490256,SAMN10031491,Scaphiopus couchii,America,SAMN10031491,source,named or expanded range,NA,public archive,no
+SRR7817203,target RNA,source,SRR7817203,PRJNA490256,SAMN10031495,Scaphiopus couchii,America,SAMN10031495,source,named or expanded range,NA,public archive,no
+SRR7817202,target RNA,source,SRR7817202,PRJNA490256,SAMN10031498,Scaphiopus couchii,America,SAMN10031498,source,named or expanded range,NA,public archive,no
+SRR7817205,target RNA,source,SRR7817205,PRJNA490256,SAMN10031497,Scaphiopus couchii,America,SAMN10031497,source,named or expanded range,NA,public archive,no
+SRR7817225,target RNA,source,SRR7817225,PRJNA490256,SAMN10031489,Scaphiopus couchii,America,SAMN10031489,source,named or expanded range,NA,public archive,no
+SRR7817217,target RNA,source,SRR7817217,PRJNA490256,SAMN10031493,Scaphiopus couchii,America,SAMN10031493,source,named or expanded range,NA,public archive,no
+SRR7817204,target RNA,source,SRR7817204,PRJNA490256,SAMN10031496,Scaphiopus couchii,America,SAMN10031496,source,named or expanded range,NA,public archive,no
+SRR6265750,target RNA,source,SRR6265750,PRJNA417470,SAMN07988757,Oreolalax rhodostigmatus,Asia,SAMN07988757,source,named or expanded range,NA,public archive,no
+SRR6265752,target RNA,source,SRR6265752,PRJNA417470,SAMN07988755,Oreolalax rhodostigmatus,Asia,SAMN07988755,source,named or expanded range,NA,public archive,no
+SRR6265751,target RNA,source,SRR6265751,PRJNA417470,SAMN07988756,Oreolalax rhodostigmatus,Asia,SAMN07988756,source,named or expanded range,NA,public archive,no
+SRR6265744,target RNA,source,SRR6265744,PRJNA417470,SAMN07988763,Oreolalax rhodostigmatus,Asia,SAMN07988763,source,named or expanded range,NA,public archive,no
+SRR6265742,target RNA,source,SRR6265742,PRJNA417470,SAMN07988765,Oreolalax rhodostigmatus,Asia,SAMN07988765,source,named or expanded range,NA,public archive,no
+SRR6265748,target RNA,source,SRR6265748,PRJNA417470,SAMN07988759,Oreolalax rhodostigmatus,Asia,SAMN07988759,source,named or expanded range,NA,public archive,no
+SRR6265746,target RNA,source,SRR6265746,PRJNA417470,SAMN07988761,Oreolalax rhodostigmatus,Asia,SAMN07988761,source,named or expanded range,NA,public archive,no
+SRR6265749,target RNA,source,SRR6265749,PRJNA417470,SAMN07988758,Oreolalax rhodostigmatus,Asia,SAMN07988758,source,named or expanded range,NA,public archive,no
+SRR6265745,target RNA,source,SRR6265745,PRJNA417470,SAMN07988762,Oreolalax rhodostigmatus,Asia,SAMN07988762,source,named or expanded range,NA,public archive,no
+SRR7817220,target RNA,source,SRR7817220,PRJNA490256,SAMN10031485,Pelobates cultripes,Europe,SAMN10031485,source,named or expanded range,NA,public archive,no
+SRR7817211,target RNA,source,SRR7817211,PRJNA490256,SAMN10031482,Pelobates cultripes,Europe,SAMN10031482,source,named or expanded range,NA,public archive,no
+SRR7817219,target RNA,source,SRR7817219,PRJNA490256,SAMN10031486,Pelobates cultripes,Europe,SAMN10031486,source,named or expanded range,NA,public archive,no
+SRR7817215,target RNA,source,SRR7817215,PRJNA490256,SAMN10031483,Pelobates cultripes,Europe,SAMN10031483,source,named or expanded range,NA,public archive,no
+SRR7817214,target RNA,source,SRR7817214,PRJNA490256,SAMN10031484,Pelobates cultripes,Europe,SAMN10031484,source,named or expanded range,NA,public archive,no
+SRR7817209,target RNA,source,SRR7817209,PRJNA490256,SAMN10031477,Pelobates cultripes,Europe,SAMN10031477,source,named or expanded range,NA,public archive,no
+SRR7817207,target RNA,source,SRR7817207,PRJNA490256,SAMN10031475,Pelobates cultripes,Europe,SAMN10031475,source,named or expanded range,NA,public archive,no
+SRR7817206,target RNA,source,SRR7817206,PRJNA490256,SAMN10031476,Pelobates cultripes,Europe,SAMN10031476,source,named or expanded range,NA,public archive,no
+SRR7817213,target RNA,source,SRR7817213,PRJNA490256,SAMN10031480,Pelobates cultripes,Europe,SAMN10031480,source,named or expanded range,NA,public archive,no
+SRR7817208,target RNA,source,SRR7817208,PRJNA490256,SAMN10031478,Pelobates cultripes,Europe,SAMN10031478,source,named or expanded range,NA,public archive,no
+SRR16201691,target RNA,source,SRR16201691,PRJNA768487,SAMN22047308,Spea multiplicata,America,SAMN22047308,source,named or expanded range,NA,public archive,no
+SRR16201680,target RNA,source,SRR16201680,PRJNA768487,SAMN22047315,Spea multiplicata,America,SAMN22047315,source,named or expanded range,NA,public archive,no
+SRR16201679,target RNA,source,SRR16201679,PRJNA768487,SAMN22047316,Spea multiplicata,America,SAMN22047316,source,named or expanded range,NA,public archive,no
+SRR16201685,target RNA,source,SRR16201685,PRJNA768487,SAMN22047310,Spea multiplicata,America,SAMN22047310,source,named or expanded range,NA,public archive,no
+SRR16201678,target RNA,source,SRR16201678,PRJNA768487,SAMN22047317,Spea multiplicata,America,SAMN22047317,source,named or expanded range,NA,public archive,no
+SRR16201687,target RNA,source,SRR16201687,PRJNA768487,SAMN22047320,Spea multiplicata,America,SAMN22047320,source,named or expanded range,NA,public archive,no
+SRR16201681,target RNA,source,SRR16201681,PRJNA768487,SAMN22047314,Spea multiplicata,America,SAMN22047314,source,named or expanded range,NA,public archive,no
+SRR16201684,target RNA,source,SRR16201684,PRJNA768487,SAMN22047311,Spea multiplicata,America,SAMN22047311,source,named or expanded range,NA,public archive,no
+SRR9953603,target RNA,source,SRR9953603,PRJNA532534,SAMN11403595,Scutiger cf. sikimmensis SH-2019,Asia,SH120505_0517,source,named or expanded range,NA,public archive,no
+SRR29938736,target RNA,source,SRR29938736,PRJNA1128884,SAMN42111607,Pelobates cultripes,Europe,SAMN42111607,source,named or expanded range,NA,public archive,no
+PRJNA1229466,project,source,PRJNA1229466,PRJNA1229466,NA,NA,Asia,NA,source project,see project-runs.csv,NA,per run,no
+PRJNA1570421,project,source,PRJNA1570421,PRJNA1570421,NA,NA,Asia,NA,source project,see project-runs.csv,NA,per run,no
+SRR9591017,control RNA,source,SRR9591017,PRJNA550271,SAMN12123231,Ascaphus montanus,comparison,SAMN12123231,source control,exposed comparator,NA,public archive,no
+SRR9590998,control RNA,source,SRR9590998,PRJNA550271,SAMN12123230,Ascaphus truei,comparison,SAMN12123230,source control,exposed comparator,NA,public archive,no
+SRR33739017,control RNA,source,SRR33739017,PRJNA1269105,SAMN48711167,Ascaphus truei,comparison,SAMN48711167,source control,exposed comparator,NA,public archive + VGP review,no
+SRR33739015,control RNA,source,SRR33739015,PRJNA1269105,SAMN48711169,Ascaphus truei,comparison,SAMN48711169,source control,exposed comparator,NA,public archive + VGP review,no
+SRR9591008,control RNA,source,SRR9591008,PRJNA550271,SAMN12123231,Ascaphus montanus,comparison,SAMN12123231,source control,exposed comparator,NA,public archive,no
+SRR11300587,control RNA,source,SRR11300587,PRJNA612348,SAMN14370944,Discoglossus galganoi,comparison,SAMN14370944,source control,exposed comparator,NA,public archive,no
+SRR11300588,control RNA,source,SRR11300588,PRJNA612348,SAMN14370943,Discoglossus galganoi,comparison,SAMN14370943,source control,exposed comparator,NA,public archive,no
+SRR8954556,control RNA,source,SRR8954556,PRJNA534223,SAMN11479951,Hymenochirus boettgeri,comparison,SAMN11479951,source control,exposed comparator,NA,public archive,no
+SRR5062015,control RNA,source,SRR5062015,PRJNA355364,SAMN06075440,Hymenochirus curtipes,comparison,SAMN06075440,source control,exposed comparator,NA,public archive,no
+GCA_009364435.1,target assembly,source,GCA_009364435.1,PRJNA529692,SAMN11282385,Scaphiopus couchii,America,SAMN11282385,source,named or expanded range,NA,public archive,no
+GCA_009364455.1,target assembly,source,GCA_009364455.1,PRJNA529692,SAMN11282362,Scaphiopus holbrookii,America,SAMN11282362,source,named or expanded range,NA,public archive,no
+GCF_027358695.1,target assembly,source,GCF_027358695.1,PRJNA838345,SAMN28408467,Spea bombifrons,America,SAMN28408467,source,named or expanded range,NA,public archive + VGP review + RefSeq,no
+GCA_933207985.1,target assembly,source,GCA_933207985.1,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+GCA_032062155.1,target assembly,source,GCA_032062155.1,PRJNA578588,SAMN12163464,Leptobrachium ailaonicum,Asia,SAMN12163464,source,named or expanded range,NA,public archive,no
+GCA_029215755.1,target assembly,source,GCA_029215755.1,PRJNA938520,SAMN33386125,Spea hammondii,America,HBS135690,source,named or expanded range,NA,public archive,no
+GCA_054131545.1,target assembly,source,GCA_054131545.1,PRJNA1108069,SAMN41222704,Leptobrachium boringii,Asia,SAMN41222704,source,named or expanded range,NA,public archive,no
+GCA_009667805.1,target assembly,source,GCA_009667805.1,PRJNA505224,SAMN10412277,Leptobrachium leishanense,Asia,SAMN10412277,source,named or expanded range,NA,public archive,no
+GCA_056747305.1,target assembly,source,GCA_056747305.1,PRJNA1444694,SAMN56761987,Megophrys chuannanensis,Asia,SAMN56761987,source,named or expanded range,NA,public archive,no
+GCA_060175755.1,target assembly,source,GCA_060175755.1,PRJNA1482649,SAMN61130615,Megophrys montana,Asia,aMegMon1,source,named or expanded range,NA,public archive + VGP review,no
+GCA_036172795.1,control assembly,source,GCA_036172795.1,PRJNA1008780,SAMN37110875,Pelodytes ibericus,comparison,SAMN37110875,source control,exposed comparator,NA,public archive + VGP review,no
+GCA_027410455.1,control assembly,source,GCA_027410455.1,PRJNA912128,SAMN32227109,Discoglossus pictus,comparison,SAMN32227109,source control,exposed comparator,NA,public archive + VGP review,no
+GCF_036172605.1,reference proteins,source,GCF_036172605.1,PRJNA1060730,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,source,named or expanded range,NA,public archive + VGP review + RefSeq,no
+GCF_040206685.1,reference proteins,source,GCF_040206685.1,PRJNA1106995,SAMN41155128,Ascaphus truei,comparison,SAMN41155128,source control,exposed comparator,NA,public archive + VGP review + RefSeq,no
+SRR17654266,genomic DNA,source,SRR17654266,PRJNA796693,SAMN24906806,Oreolalax schmidti,Asia,SAMN24906806,source,named or expanded range,NA,public archive,no
+SRR9140160,genomic DNA,source,SRR9140160,PRJNA529692,SAMN11282385,Scaphiopus couchii,America,SAMN11282385,source,named or expanded range,NA,public archive,no
+SRR17654398,genomic DNA,source,SRR17654398,PRJNA796693,SAMN24906733,Leptobrachium huashen,Asia,SAMN24906733,source,named or expanded range,NA,public archive,no
+SRR9309203,genomic DNA,source,SRR9309203,PRJNA549161,SAMN12075865,Pipa parva,comparison,SAMN12075865,source control,exposed comparator,NA,public archive,no
+ERR3763493,genomic DNA,source,ERR3763493,PRJEB35099,SAMEA6126447,Bombina variegata variegata,comparison,SAMEA6126447,source control,exposed comparator,NA,public archive,no
+SRR25745630,genomic DNA,source,SRR25745630,PRJNA1008640,SAMN32227109,Discoglossus pictus,comparison,SAMN32227109,source control,exposed comparator,NA,public archive + VGP review,no
+ERR8527711,genomic DNA,source,ERR8527711,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527712,genomic DNA,source,ERR8527712,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527713,genomic DNA,source,ERR8527713,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527714,genomic DNA,source,ERR8527714,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527715,genomic DNA,source,ERR8527715,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527716,genomic DNA,source,ERR8527716,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527717,genomic DNA,source,ERR8527717,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527718,genomic DNA,source,ERR8527718,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527719,genomic DNA,source,ERR8527719,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527720,genomic DNA,source,ERR8527720,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527721,genomic DNA,source,ERR8527721,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527722,genomic DNA,source,ERR8527722,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527723,genomic DNA,source,ERR8527723,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+ERR8527724,genomic DNA,source,ERR8527724,PRJEB48197,SAMEA10021128,Pelobates cultripes,Europe,SAMEA10021128,source,named or expanded range,NA,public archive,no
+SRR17654265,genomic DNA,source,SRR17654265,PRJNA796693,SAMN24906807,Oreolalax schmidti,Asia,SAMN24906807,source,named or expanded range,NA,public archive,no
+SRR17654267,genomic DNA,source,SRR17654267,PRJNA796693,SAMN24906805,Oreolalax schmidti,Asia,SAMN24906805,source,named or expanded range,NA,public archive,no
+SRR32546033,genomic DNA,source,SRR32546033,PRJNA1229466,SAMN47139928,Boulenophrys sangzhiensis,Asia,SAMN47139928,source,named or expanded range,NA,public archive,no
+SRR32546041,genomic DNA,source,SRR32546041,PRJNA1229466,SAMN47139921,Boulenophrys sangzhiensis,Asia,SAMN47139921,source,named or expanded range,NA,public archive,no
+SRR37832998,genomic DNA,source,SRR37832998,PRJNA1444694,SAMN56761987,Megophrys chuannanensis,Asia,SAMN56761987,source,named or expanded range,DRR1126034,public archive,no
+SRR39402847,genomic DNA,source,SRR39402847,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,source,named or expanded range,SRR39402848,public archive + VGP review,no
+SRR39402849,genomic DNA,source,SRR39402849,PRJNA1482643,SAMN61130615,Megophrys montana,Asia,aMegMon1,source,named or expanded range,SRR39402850,public archive + VGP review,no
+GCA_054954225.1,target assembly,source,GCA_054954225.1,PRJNA1334394,SAMN51863615,Scaphiopus couchii,America,SAMN51863615,source,named or expanded range,NA,public archive + VGP review,no
+SRR32546034,genomic DNA,source,SRR32546034,PRJNA1229466,SAMN47139927,Boulenophrys sangzhiensis,Asia,SAMN47139927,source,named or expanded range,NA,public archive,no
+SRR32546035,genomic DNA,source,SRR32546035,PRJNA1229466,SAMN47139926,Boulenophrys sangzhiensis,Asia,SAMN47139926,source,named or expanded range,NA,public archive,no
+SRR32546036,genomic DNA,source,SRR32546036,PRJNA1229466,SAMN47139925,Boulenophrys sangzhiensis,Asia,SAMN47139925,source,named or expanded range,NA,public archive,no
+SRR36744732,genomic DNA,candidate,SRR36744732,PRJNA1400169,SAMN53833624,Spea multiplicata,America,SAMN53833624,candidate,source overlap and data-use review,SRR36744733,public archive + VGP review,no
+SRR36744733,genomic DNA,candidate,SRR36744733,PRJNA1400169,SAMN53833624,Spea multiplicata,America,SAMN53833624,technical,same as SRR36744732,SRR36744732,public archive + VGP review,no
+SRR13345317,genomic DNA,candidate,SRR13345317,PRJNA636742,SAMN17205596,Leptobrachium liui,Asia,SAMN17205596,unresolved,"collection near source RNA, no voucher match",NA,public archive,no
+GCA_018994145.1,target assembly,technical,GCA_018994145.1,PRJNA523649,SAMN10985488,Leptobrachium ailaonicum,Asia,SAMN10985488,technical,"source project, donor overlap unverified",NA,public archive,no
+GCA_036172575,target assembly,technical,GCA_036172575.1,PRJNA1060732,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,technical,same source BioSample,NA,public archive + VGP review,no
+GCA_036172585,target assembly,technical,GCA_036172585.1,PRJNA1060731,SAMN39244120,Pelobates fuscus,Europe,SAMN39244120,technical,same source BioSample,NA,public archive + VGP review,no

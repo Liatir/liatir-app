@@ -1,0 +1,24 @@
+query,accession,species,level,sample,name,date,project
+Coenonympha tullia,GCA_990211484.1,Coenonympha tullia,Chromosome,SAMEA118559786,ilCoeTull5.hap1.1,2026-12-10,PRJEB131754
+Coenonympha tullia,GCA_990211476.1,Coenonympha tullia,Scaffold,SAMEA118559786,ilCoeTull5.hap2.1,2026-12-10,PRJEB131755
+Hypercallia citrinalis,GCA_990209674.1,Hypercallia citrinalis,Scaffold,SAMEA117491952,ilHypCitr2.hap2.1,2026-12-03,PRJEB131119
+Clepsis spectrana,GCA_990211479.1,Clepsis spectrana,Chromosome,SAMEA117573419,ilCleSpec2.hap1.1,2026-12-10,PRJEB131751
+Papilio xuthus,GCA_000836235.2,Papilio xuthus,Scaffold,SAMD00018698,Pxut_1.1,2015-02-02,PRJDB2956
+Papilio xuthus,GCF_000836235.2,Papilio xuthus,Scaffold,SAMD00018698,Pxut_1.1,2015-02-02,PRJDB2956
+Papilio xuthus,GCA_036365505.1,Papilio xuthus,Chromosome,SAMN38340432,KIZ_Pxu_2.1,2024-02-06,PRJNA1043105
+Papilio xuthus,GCA_001298345.1,Papilio xuthus,Scaffold,SAMN03290671,Pap_xu_1.0,2015-09-28,PRJNA270384
+Scopula imitaria,GCA_990208471.1,Scopula imitaria,Chromosome,SAMEA116117407,ilScoImit2.hap1.1,2026-11-27,PRJEB130797
+Scopula imitaria,GCA_990208470.1,Scopula imitaria,Scaffold,SAMEA116117407,ilScoImit2.hap2.1,2026-11-27,PRJEB130796
+Cydia pomonella,GCA_033807575.1,Cydia pomonella,Chromosome,SAMN30839292,ilCydPomo1,2023-11-21,PRJNA880355
+Cydia pomonella,GCF_033807575.1,Cydia pomonella,Chromosome,SAMN30839292,ilCydPomo1,2023-11-21,PRJNA880355
+Cydia pomonella,GCA_038396475.1,Cydia pomonella,Chromosome,SAMN37989544,ASM3839647v1,2024-04-19,PRJNA1032306
+Cydia pomonella,GCA_988322675.1,Cydia pomonella,Chromosome,SAMEA120504272,ilCydPomo4.hap1.1,2026-10-03,PRJEB127739
+Cydia pomonella,GCA_988322795.1,Cydia pomonella,Scaffold,SAMEA120504272,ilCydPomo4.hap2.1,2026-10-03,PRJEB127738
+Cydia pomonella,GCA_003425675.2,Cydia pomonella,Scaffold,SAMN09205828,Cpom.V2,2019-03-29,PRJNA464426
+Cydia pomonella,GCA_054121815.1,Cydia pomonella,Contig,SAMN52904060,ASM5412181v1,2025-12-22,PRJNA1348520
+Cydia pomonella,GCA_033807565.1,Cydia pomonella,Contig,SAMN30839292,ilCydPomo1 alternate,2023-11-20,PRJNA881449
+Hedya atropunctana,GCA_990135696.1,Hedya atropunctana,Chromosome,SAMEA120558464,ilMetAtro3.hap1.1,2026-11-15,PRJEB129550
+Hedya atropunctana,GCA_990135692.1,Hedya atropunctana,Chromosome,SAMEA120558464,ilMetAtro3.hap2.1,2026-11-15,PRJEB129637
+Agonopterix ocellana,GCA_990209417.1,Agonopterix ocellana,Chromosome,SAMEA117574257,ilAgoOcel2.hap1.1,2026-11-29,PRJEB130956
+Agonopterix ocellana,GCA_990209424.1,Agonopterix ocellana,Scaffold,SAMEA117574257,ilAgoOcel2.hap2.1,2026-11-29,PRJEB130955
+Ithomia salapia,GCA_028829205.1,Ithomia salapia aquinia,Scaffold,SAMN31898125,ASM2882920v1,2023-02-23,PRJNA906156

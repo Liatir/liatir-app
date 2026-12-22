@@ -1,0 +1,16 @@
+query,count,repos
+"""Claude Conjectures"" ""retrocopies"" in:readme",2,andrewrobinson8-blip/claude-conjectures-verifications|007xf/OpenMolLab
+"""Claude Conjectures"" ""ADAR"" in:readme",1,merolaagi/ddd
+"""Claude Conjectures"" ""PD-1"" in:readme",2,007xf/OpenMolLab|cheungngo/enter-conjectures
+"""Claude Conjectures"" ""pangolin"" in:readme",1,his-slowlife/thale-srl-conjecture-281
+"""Claude Conjectures"" ""immunity-related GTPases"" in:readme",0,NA
+"""WP_072976126"" in:readme",0,NA
+"""claude-conjecture-304""",0,NA
+"""claude-conjecture-252""",0,NA
+"""claude-conjecture-279""",0,NA
+"""ADAR"" ""retrocopies"" in:readme",0,NA
+"""GTPases"" ""bacterial"" ""IRGs"" in:readme",0,NA
+"""Claude Conjectures""",31,kybercore/claude-conjectures|LBD-Literature-Based-Discovery/conjecture-lab|vanshjain-88/Conjecture_audit|StephenGoldstein/claude-conjectures|Rahul-Gonal/MC38-Check|GodSpeed313/cc233-replication|adit-chandra/claude-conjectures|xubocheng/claude-conjectures|jedhubbsBCH/claude-conjectures-audit|papipablito7/claude-conjectures-auditor|andrewrobinson8-blip/claude-conjectures-verifications|StephJones87/claude-conjectures-pharmacogenomics|floa745/biology-conjectures-zh|his-slowlife/thale-srl-conjecture-281|Adrianolima01/sleep-phase-233|sirxcott/mc38-conjecture-290-audit|cheneyyu/Genome-Gazing|KitaKen1/note-claude-conjectures-99-g-skip|KitaKen1/note-claude-conjectures-60-figure-4|kamenlevi/claude-conjecture-235|KitaKen1/note-claude-conjectures-23-alignment-selection|jhammant/model7|KitaKen1/note-claude-conjectures-24-figure-5b|CrimsonZC/conjectures-audit|akatsukiwork0320/claude-conjecture-188-v3-repro|RMac-triadicIntelligence/six-adams-conjecture-103|kamenlevi/claude-conjecture-152|shaheerKhanTai/conjecture-lab|bhandarimanish1-art/conjecture-lab|saluca-labs/conjectures-audit|ww20hust/genome-gazing-companion
+"""genome gazing"" biology",0,NA
+"""claude-conjecture"" audit",12,papipablito7/claude-conjectures-auditor|jedhubbsBCH/claude-conjectures-audit|vanshjain-88/Conjecture_audit|LBD-Literature-Based-Discovery/conjecture-lab|andrewrobinson8-blip/claude-conjectures-verifications|akatsukiwork0320/claude-conjecture-188-v3-repro|Rahul-Gonal/MC38-Check|CrimsonZC/conjectures-audit|sirxcott/mc38-conjecture-290-audit|saluca-labs/conjectures-audit|shaheerKhanTai/conjecture-lab|bhandarimanish1-art/conjecture-lab
+SVAN user:REPBIO-LAB,1,REPBIO-LAB/SVAN

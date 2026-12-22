@@ -1,0 +1,200 @@
+topic,uid,doi,year,title
+direct,MED:42423042,10.1093/molbev/msag168,2026,Kingdom-wide evolutionary characterization of RNA editing factors in Archaeplastida.
+direct,PPR:PPR1099485,10.1101/2025.10.09.681329,2025,Kingdom-wide evolutionary characterization of RNA editing factors across Archaeplastida
+direct,MED:37030003,10.1093/molbev/msad081,2023,Hydrophobicity-Driven Increases in Editing in Mitochondrial mRNAs during the Evolution of Kinetoplastids.
+direct,MED:10860961,10.1073/pnas.97.13.6986,2000,Evolution of RNA editing in trypanosome mitochondria.
+catalog,PPR:PPR1362925,10.21203/rs.3.rs-11314390/v1,2026,"Cell-Level Auditing of an Orthology-Database-Derived Gene Presence/Absence Matrix Reveals Lineage-Specific Gene Gain, Duplication, and Pseudogenization"
+catalog,MED:41199327,10.1186/s13100-025-00373-w,2025,Structural and transduction patterns of human-specific polymorphic SVA insertions.
+catalog,MED:35077588,10.1111/age.13174,2022,Identification of processed pseudogenes in the genome of Thoroughbred horses: Possibility of gene-doping detection considering the presence of pseudogenes.
+catalog,MED:31230393,10.1002/humu.23845,2019,Identification of mobile retrocopies during genetic testing: Consequences for routine diagnosis.
+catalog,MED:36300619,10.1093/nar/gkac947,2023,CellMarker 2.0: an updated database of manually curated cell markers in human/mouse and web tools based on scRNA-seq data.
+catalog,MED:23457042,10.1093/bioinformatics/btt104,2013,RCPedia: a database of retrocopied genes.
+catalog,MED:33481830,10.1371/journal.pone.0243093,2021,Methylation of the PTENP1 pseudogene as potential epigenetic marker of age-related changes in human endometrium.
+catalog,MED:12601245,10.1159/000068540,2002,"Detection of a processed pseudogene of the human MBL-associated serine protease, MASP1."
+catalog,MED:18261224,10.1186/1471-2164-9-72,2008,"Human glycolipid transfer protein (GLTP) genes: organization, transcriptional status and evolution."
+catalog,MED:15474306,10.1016/j.gene.2004.06.055,2004,"Human transcription factor Sp3: genomic structure, identification of a processed pseudogene, and transcript analysis."
+catalog,MED:12202248,10.1016/s0003-2697(02)00058-1,2002,mRNA-specific reverse transcription-polymerase chain reaction from human tissue extracts.
+catalog,MED:8557053,10.1002/j.1460-2075.1995.tb00324.x,1995,mRNA retroposition in human cells: processed pseudogene formation.
+catalog,MED:9375793,10.1016/s0167-4781(97)00124-3,1997,"Primary sequence of the human, lysine-rich, ribosomal protein RPL38 and detection of an unusual RPL38 processed pseudogene in the promoter region of the type-1 angiotensin II receptor gene."
+catalog,MED:12706105,10.1016/s0888-7543(03)00004-1,2003,Identification and characterization of over 100 mitochondrial ribosomal protein pseudogenes in the human genome.
+catalog,MED:15526289,10.1002/bdra.20083,2004,"Further characterization of the genetic defect of the Bent tail mouse, a mouse model for human neural tube defects."
+catalog,MED:11024286,10.1016/s0378-1119(00)00331-0,2000,Organization of the human gene encoding heterogeneous nuclear ribonucleoprotein type I (hnRNP I) and characterization of hnRNP I related pseudogene.
+catalog,MED:12504858,10.1006/geno.2002.7013,2002,The protein kinase ERK3 is encoded by a single functional gene: genomic analysis of the ERK3 gene family.
+catalog,ETH:406521,NA,2003,Haemochromatosis : genetic and functional studies
+catalog,MED:19737427,10.1186/1477-7827-7-96,2009,Rapidly evolving marmoset MSMB genes are differently expressed in the male genital tract.
+catalog,MED:7831772,10.1016/s0042-6822(95)80031-x,1995,Spliced HERV-H endogenous retroviral sequences in human genomic DNA: evidence for amplification via retrotransposition.
+catalog,MED:12039048,10.1016/s0378-1119(02)00405-5,2002,"Identification, characterization and cytogenetic mapping of a yeast Vps54 homolog in rat and mouse."
+catalog,MED:9461426,10.1016/s0378-1119(97)00586-6,1998,Molecular cloning and characterization of a highly conserved human 67-kDa laminin receptor pseudogene mapping to Xq21.3.
+catalog,MED:15860774,10.1093/nar/gki531,2005,Transcribed processed pseudogenes in the human genome: an intermediate form of expressed retrosequence lacking protein-coding ability.
+catalog,MED:9034012,10.1002/(sici)1096-8628(19970221)74:1<82::aid-ajmg17>3.0.co;2-n,1997,Novel transcribed sequences neighbouring a translocation breakpoint associated with schizophrenia.
+catalog,MED:11220620,10.1007/s002510000270,2001,"Haplotype-specific sequence encoding the protein kinase, interferon-inducible double-stranded RNA-dependent activator in the human leukocyte antigen class II region."
+catalog,MED:1477659,10.1101/gr.1.4.251,1992,The rat genome contains a p53 pseudogene: detection of a processed pseudogene using PCR.
+catalog,MED:7875583,10.1016/0378-1119(94)00751-d,1995,Detection of a functional promoter/enhancer in an intron-less human gene encoding a glutamine synthetase-like enzyme.
+catalog,MED:7628307,10.1016/s0090-9556(25)06551-1,1995,Thiopurine methyltransferase pharmacogenetics. Cloning of human liver cDNA and a processed pseudogene on human chromosome 18q21.1.
+catalog,MED:8093911,NA,1993,Possible new genetic marker for human lymphoid leukemias as detected by ribosomal protein S14 cDNA.
+catalog,MED:10103062,10.1046/j.1432-1327.1999.00272.x,1999,Organization and alternate splice products of the gene encoding nuclear inhibitor of protein phosphatase-1 (NIPP-1).
+catalog,MED:1639383,10.1016/0888-7543(92)90122-9,1992,Characterization of human adenylate kinase 3 (AK3) cDNA and mapping of the AK3 pseudogene to an intron of the NF1 gene.
+catalog,MED:7505766,10.1007/bf00218910,1994,Expression of (cac)n/(gtg)n simple repetitive sequences in mRNA of human lymphocytes.
+catalog,MED:8666383,10.1006/geno.1995.9993,1995,Toward a cDNA map of the human genome.
+catalog,MED:9314945,NA,1997,Detection of cytokeratin-19 transcripts by reverse transcriptase-polymerase chain reaction in lung cancer cell lines and blood of lung cancer patients.
+catalog,MED:8349596,10.1016/s0021-9258(19)85304-8,1993,"The regulatory gene, hXBP-1, and its target, HLA-DRA, utilize both common and distinct regulatory elements and protein complexes."
+catalog,MED:3909943,10.1146/annurev.ge.19.120185.001345,1985,Processed pseudogenes: characteristics and evolution.
+catalog,MED:2117481,NA,1990,A deletion linked to a poly(ADP-ribose) polymerase gene on chromosome 13q33-qter occurs frequently in the normal black population as well as in multiple tumor DNA.
+confounding,MED:42360281,10.1093/brain/awag218,2026,RBMX functional retrocopy safeguards brain development in a species-dependent context.
+confounding,PPR:PPR1117549,10.21203/rs.3.rs-7991770/v1,2025,The Chromosomal-Boundary Paradox of Processed Pseudogene Annotation in the T2T Era
+confounding,MED:41699652,10.1186/s13100-026-00394-z,2026,Boundary-associated propagation of a processed pseudogene dissects pre-existing limitations of genome annotation in the T2T era.
+confounding,PPR:PPR1250459,10.64898/2026.06.11.731520,2026,Gene duplication and retrotransposition diversify the antiviral repertoire of macaque IFITM proteins
+confounding,MED:41818480,10.1093/gbe/evag047,2026,Retrotransposition Events Shape the Evolution of the Ataxin-3 Gene Family in Primates.
+confounding,PPR:PPR1362925,10.21203/rs.3.rs-11314390/v1,2026,"Cell-Level Auditing of an Orthology-Database-Derived Gene Presence/Absence Matrix Reveals Lineage-Specific Gene Gain, Duplication, and Pseudogenization"
+confounding,MED:37055747,10.1186/s12915-023-01590-6,2023,Promoter evolution of mammalian gene duplicates.
+confounding,MED:36781728,10.1007/978-1-0716-2996-3_12,2023,Finding Rearrangements in Nanopore DNA Reads with LAST and dnarrange.
+confounding,PPR:PPR499696,10.1101/2022.05.30.494079,2022,Finding rearrangements in nanopore DNA reads with last and dnarrange
+confounding,MED:21551137,10.1093/bioinformatics/btr280,2011,A cautionary note for retrocopy identification: DNA-based duplication of intron-containing genes significantly contributes to the origination of single exon genes.
+confounding,MED:16107591,10.1093/molbev/msi238,2005,Statistical alignment of retropseudogenes and their functional paralogs.
+confounding,MED:24855141,10.1093/molbev/msu168,2014,Relocation facilitates the acquisition of short cis-regulatory regions that drive the expression of retrogenes during spermatogenesis in Drosophila.
+confounding,MED:10331251,10.1093/oxfordjournals.molbev.a026037,1999,A simple method for estimating the intensity of purifying selection in protein-coding genes.
+calling,PPR:PPR1221327,10.64898/2026.01.14.699349,2026,Primate lineage specification requires suppression of Alu hyperediting
+calling,MED:37712701,10.1128/jvi.00730-23,2023,HSV-1 miRNAs are post-transcriptionally edited in latently infected human ganglia.
+calling,PPR:PPR667550,10.1101/2023.05.26.542484,2023,HSV-1 miRNAs are posttranscriptionaly edited in latently infected human ganglia
+calling,MED:36611869,10.3390/cells12010075,2022,Characterizing Relevant MicroRNA Editing Sites in Parkinson's Disease.
+calling,MED:39602251,10.1073/pnas.2416982121,2024,&lt;i&gt;Caenorhabditis elegans&lt;/i&gt; inositol hexaphosphate pathways couple to RNA interference and pathogen defense.
+calling,MED:37827987,10.1021/acs.accounts.3c00462,2023,"Identification of Bona Fide RNA Editing Sites: History, Challenges, and Opportunities."
+calling,MED:37468903,10.1186/s12915-023-01651-w,2023,Lessons from discovery of true ADAR RNA editing sites in a human cell line.
+calling,PPR:PPR193009,10.1101/2020.07.27.223172,2020,A-to-I RNA editing in SARS-COV-2: real or artifact?
+calling,MED:27655063,10.1099/jgv.0.000606,2016,Hyperediting by ADAR1 of a new herpesvirus lncRNA during the lytic phase of the oncogenic Marek's disease virus.
+calling,MED:25558066,10.1016/j.celrep.2014.12.019,2015,Analysis of intron sequences reveals hallmarks of circular RNA biogenesis in animals.
+calling,MED:24302582,10.1158/0008-5472.can-13-2545,2014,Adenosine-to-inosine RNA editing mediated by ADARs in esophageal squamous cell carcinoma.
+calling,MED:21490091,10.1128/jvi.00240-11,2011,Enhancement of replication of RNA viruses by ADAR1 via RNA editing and inhibition of RNA-activated protein kinase.
+calling,MED:19622679,10.1261/rna.1581809,2009,Widespread cleavage of A-to-I hyperediting substrates.
+calling,MED:24227841,10.1128/jvi.01571-13,2014,Inosine-mediated modulation of RNA sensing by Toll-like receptor 7 (TLR7) and TLR8.
+calling,MED:30061158,10.1182/blood-2018-02-832576,2018,Aberrant hyperediting of the myeloma transcriptome by ADAR1 confers oncogenicity and is a marker of poor prognosis.
+calling,MED:22993189,10.1099/vir.0.045146-0,2012,Hyperediting of human T-cell leukemia virus type 2 and simian T-cell leukemia virus type 3 by the dsRNA adenosine deaminase ADAR-1.
+calling,MED:23148664,10.1186/1471-2164-13-616,2012,Systematic investigation of insertional and deletional RNA-DNA differences in the human transcriptome.
+calling,MED:26043858,10.1186/1755-8794-8-s2-s8,2015,RCARE: RNA Sequence Comparison and Annotation for RNA Editing.
+calling,MED:26817607,10.1186/s12864-015-2301-y,2016,RDDpred: a condition-specific RNA-editing prediction model from RNA-seq data.
+calling,MED:27197207,10.1101/gr.203992.116,2016,"Identification of the long, edited dsRNAome of LPS-stimulated immune cells."
+calling,MED:22327324,10.1038/nbt.2122,2012,Comprehensive analysis of RNA-Seq data reveals extensive RNA editing in a human transcriptome.
+calling,MED:18497743,10.1038/emboj.2008.94,2008,Alu element-mediated gene silencing.
+calling,MED:25396741,10.1371/journal.pone.0112040,2014,Detection theory in identification of RNA-DNA sequence differences using RNA-sequencing.
+calling,MED:21632763,10.1128/jvi.00290-11,2011,Genetic editing of herpes simplex virus 1 and Epstein-Barr herpesvirus genomes by human APOBEC3 cytidine deaminases in culture and in vivo.
+calling,MED:11451992,10.1091/mbc.12.7.1911,2001,The human but not the Xenopus RNA-editing enzyme ADAR1 has an atypical nuclear localization signal and displays the characteristics of a shuttling protein.
+calling,MED:11907222,10.1128/jvi.76.8.3819-3827.2002,2002,Increased RNA editing and inhibition of hepatitis delta virus replication by high-level expression of ADAR1 and ADAR2.
+calling,MED:18983852,10.1016/j.jmb.2008.10.043,2009,Murine APOBEC1 is a powerful mutator of retroviral and cellular RNA in vitro and in vivo.
+calling,MED:10597235,10.1038/sj.onc.1203039,1999,Absence of APOBEC-1 mediated mRNA editing in human carcinomas.
+calling,MED:9633945,10.1161/01.atv.18.6.1013,1998,Low expression of the apolipoprotein B mRNA-editing transgene in mice reduces LDL levels but does not cause liver dysplasia or tumors.
+calling,MED:16628248,10.1371/journal.pcbi.0020033,2006,Identification and classification of conserved RNA secondary structures in the human genome.
+structure,MED:43179134,10.1093/nar/gkag1368,2026,Structural features of Alu RNA. Éminences grise behind ADAR-mediated Alu editing.
+structure,PPR:PPR1167779,10.21203/rs.3.rs-8793265/v1,2026,Structure-aware graph learning predicts RNA editability across tissues and species
+structure,PPR:PPR1225227,10.64898/2026.02.02.703375,2026,Structure-aware Graph Learning Predicts RNA Editability Across Tissues and Species
+structure,MED:42310695,10.1186/s13059-026-04154-3,2026,A cytoplasmic index for quantifying immune-related A-to-I RNA editing.
+structure,PPR:PPR1233091,10.64898/2025.12.03.692070,2025,A Cytoplasmic Index for Quantifying Immune-Related A-to-I RNA Editing
+structure,PPR:PPR1368285,10.21203/rs.3.rs-11123752/v1,2026,Complete chloroplast genome of Ethiopian endemic Aloe weloensis: comparative genomics and phylogenetic placement
+structure,MED:42897449,10.1186/s12870-026-09352-6,2026,Large mitogenome of Gunnera prorepens reveals extensive structural expansion alongside ancestral gene retention.
+structure,MED:41574122,10.1002/ece3.72972,2026,"The First Complete Chloroplast Genome of &lt;i&gt;Lycium shawii&lt;/i&gt;: Genomic Architecture, Molecular Phylogenetics and Evolutionary Insights."
+structure,MED:39571828,10.1016/j.ygeno.2024.110966,2025,Unveiling the intricate structural variability induced by repeat-mediated recombination in the complete mitochondrial genome of Cuscuta gronovii Willd.
+structure,MED:35859175,10.1038/s41586-022-04974-w,2022,ADAR1 prevents autoinflammation by suppressing spontaneous ZBP1 activation.
+structure,MED:38397228,10.3390/genes15020239,2024,The Complete Mitochondrial Genome of <i>Paeonia lactiflora</i> Pall. (Saxifragales: Paeoniaceae): Evidence of Gene Transfer from Chloroplast to Mitochondrial Genome.
+structure,MED:36818825,10.3389/fpls.2023.1111968,2023,The complete chloroplast genome of <i>Hibiscus syriacus</i> using long-read sequencing: Comparative analysis to examine the evolution of the tribe Hibisceae.
+structure,PPR:PPR801232,10.21203/rs.3.rs-3896731/v1,2024,The chloroplast genome sequence and phylogenetic analysis of Rubia alata Wall and Rubia ovatifolia Z. Ying Zhang.(Rubiaceae)
+structure,MED:34817767,10.1007/s11103-021-01214-z,2021,"The complete plastid genome sequence of the enigmatic moss, Takakia lepidozioides (Takakiopsida, Bryophyta): evolutionary perspectives on the largest collection of genes in mosses and the intensive RNA editing."
+structure,MED:37761969,10.3390/genes14091829,2023,The Chloroplast Genome of Endive (<i>Cichorium endivia</i> L.): Cultivar Structural Variants and Transcriptome Responses to Stress Due to Rain Extreme Events.
+structure,MED:33458014,10.1080/23802359.2020.1791001,2020,High level of intraspecific divergence and low frequency of RNA editing in the chloroplast genome sequence of <i>Tagetes erecta</i>.
+structure,MED:27595325,10.1038/nm.4172,2016,Adenosine-to-inosine RNA editing controls cathepsin S expression in atherosclerosis by enabling HuR-mediated post-transcriptional regulation.
+structure,MED:35338406,10.1007/s10265-022-01385-w,2022,"The complete chloroplast genome sequence of the medicinal plant Abrus pulchellus subsp. cantoniensis: genome structure, comparative and phylogenetic relationship analysis."
+structure,MED:33326831,10.1016/j.ygeno.2020.12.016,2021,"Chloroplast genome evolution in the Dracunculus clade (Aroideae, Araceae)."
+structure,MED:35328015,10.3390/genes13030461,2022,"Comparative Chloroplast Genome Analysis of Wax Gourd <i>(Benincasa hispida</i>) with Three Benincaseae Species, Revealing Evolutionary Dynamic Patterns and Phylogenetic Implications."
+structure,PPR:PPR463038,10.21203/rs.3.rs-1143844/v1,2022,"The complete chloroplast genome sequence of wax gourd (Benincasa hispida), and comparative analyses with related species revealing evolutionary dynamics within Benincaseae"
+structure,MED:33976830,10.1002/ece3.7350,2021,Integrated analysis of three newly sequenced fern chloroplast genomes: Genome structure and comparative analysis.
+structure,PPR:PPR147080,10.1101/2020.04.07.029389,2020,"Comparison among the first representative chloroplast genomes of  <i>Orontium, Lasia, Zamioculcas</i>  , and  <i>Stylochaeton</i>  of the plant family Araceae: inverted repeat dynamics are not linked to phylogenetic signaling"
+structure,MED:31470082,10.1016/j.ygeno.2019.08.024,2020,Characterization of Withania somnifera chloroplast genome and its comparison with other selected species of Solanaceae.
+structure,MED:31222493,10.1007/s00425-019-03217-z,2019,The plastomes of Astrocaryum aculeatum G. Mey. and A. murumuru Mart. show a flip-flop recombination between two short inverted repeats.
+structure,MED:31450007,10.1016/j.ygeno.2019.08.016,2020,"Chloroplast genome sequences of Artemisia maritima and Artemisia absinthium: Comparative analyses, mutational hotspots in genus Artemisia and phylogeny in family Asteraceae."
+structure,MED:33540810,10.3390/plants10020283,2021,Chloroplast Genome of Rambutan and Comparative Analyses in Sapindaceae.
+structure,MED:30413776,10.1038/s41598-018-35061-8,2018,Complete chloroplast genome sequence of Dryopteris fragrans (L.) Schott and the repeat structures against the thermal environment.
+structure,MED:35918648,10.1186/s12870-022-03750-2,2022,"The chloroplast genome of Farsetia hamiltonii Royle, phylogenetic analysis, and comparative study with other members of Clade C of Brassicaceae."
+structure,MED:30634385,10.3390/molecules24020216,2019,The Plastid Genome of Deschampsia cespitosa (Poaceae).
+structure,PPR:PPR258501,10.21203/rs.3.rs-128918/v1,2020,Chloroplast Genome of Rambutan and Comparative Analyses in Sapindaceae
+structure,MED:32735595,10.1371/journal.pone.0236590,2020,"Complete chloroplast genomes of Zingiber montanum and Zingiber zerumbet: Genome structure, comparative and phylogenetic analyses."
+structure,MED:30849538,10.1016/j.gene.2019.02.075,2019,"The complete chloroplast genome sequence of watercress (Nasturtium officinale R. Br.): Genome organization, adaptive evolution and phylogenetic relationships in Cardamineae."
+structure,MED:26076132,10.1371/journal.pone.0129396,2015,Transcriptional Slippage and RNA Editing Increase the Diversity of Transcripts in Chloroplasts: Insight from Deep Sequencing of Vigna radiata Genome and Transcriptome.
+structure,PPR:PPR108807,10.1101/2020.01.13.905158,2020,"Plastid genomics of  <i>Nicotiana</i>  (Solanaceae): insights into molecular evolution, positive selection and the origin of the maternal genome of Aztec tobacco (  <i>Nicotiana rustica</i>  )"
+structure,MED:19622679,10.1261/rna.1581809,2009,Widespread cleavage of A-to-I hyperediting substrates.
+structure,MED:25874767,10.1371/journal.pone.0124083,2015,Analyses of the complete genome and gene expression of chloroplast of sweet potato [Ipomoea batata].
+structure,MED:15534692,10.1371/journal.pbio.0020391,2004,Widespread A-to-I RNA editing of Alu-containing mRNAs in the human transcriptome.
+structure,MED:22848101,10.1093/nar/gks691,2012,A distant cis acting intronic element induces site-selective RNA editing.
+structure,MED:24647560,10.1371/journal.pone.0092501,2014,Combined analysis of the chloroplast genome and transcriptome of the Antarctic vascular plant Deschampsia antarctica Desv.
+structure,MED:24911363,10.1371/journal.pone.0099016,2014,Comparative chloroplast genomes of photosynthetic orchids: insights into evolution of the Orchidaceae and development of molecular markers for phylogenetic applications.
+ancestry,PPR:PPR1313064,10.64898/2026.09.01.748675,2026,Genomic Epidemiology of Canine Distemper Virus (CDV) in Neotropical Primates in Brazil Reveals Multiple Spillover Events and Convergent Evolution at Hemagglutinin Residue 519
+ancestry,PPR:PPR1020214,10.1101/2025.05.14.654031,2025,DCHS1 Modulates Forebrain Proportions in Modern Humans via a Glycosylation Change
+ancestry,MED:43018554,10.1021/acs.jmedchem.6c02184,2026,Discovery and Optimization of Anticancer Dibenzothiazepinones That Target the Ribosome Biogenesis Factor NVL.
+ancestry,MED:43216701,10.1016/j.phrs.2026.109847,2026,SUMOylation-primed ubiquitination of HSP70 triggered by GK-induced TFEB activation suppresses M2 macrophage mediated NSCLC progression.
+ancestry,PPR:PPR973521,10.1101/2025.01.31.635919,2025,Polarizing SNPs without outgroup
+ancestry,MED:42334726,10.1007/s12264-026-01656-9,2026,A Humanized Knock-in Mouse Model of the PSEN1 V97L Mutation from a Major Chinese Alzheimer's Disease Pedigree Reveals Early Neuroinflammation.
+ancestry,MED:42444562,10.1002/advs.76518,2026,TRAF6 Lactylation in Glycolytic Macrophages Drives NF-κB Signaling and M1 Polarization During Orthodontic Tooth Movement.
+ancestry,MED:42693236,10.1038/s12276-026-01821-0,2026,Generation of the functionally enhanced proximal tubular cells from human iPSC-derived kidney organoids.
+ancestry,MED:41974050,10.1021/acs.inorgchem.6c00982,2026,Symmetry Breaking Induced by H/F Substitution in Molecular Ferroelectrics for Flexible Wearable Sensors.
+ancestry,MED:41645964,10.1111/1755-0998.70105,2026,Polarising SNPs Without Outgroup.
+ancestry,AGR:IND609454062,NA,2026,Polarising SNPs Without Outgroup
+ancestry,MED:42318632,10.1002/advs.202521235,2026,A Pollen-Enhanced Bionic Mechanoreceptor Induced by Asymmetric Ionic Convection in Hydrogel for Sensory-Augmented Prostheses.
+ancestry,AGR:IND609198681,NA,2025,CACNA1A loss-of-function affects neurogenesis in human iPSC-derived neural models
+ancestry,MED:41630042,10.1186/s13048-026-02002-3,2026,Mechanistic insights into EOC-PMCs-Induced macrophage polarization via the Galnt15-PPARγ pathway.
+ancestry,MED:43024031,10.1007/s10856-026-07142-y,2026,Development of sol-gel derived fluoridated hydroxyapatite/CaTiO&lt;sub&gt;3&lt;/sub&gt; composite coating on titanium implant.
+ancestry,PPR:PPR1214660,10.64898/2026.04.14.718449,2026,The pangenome of  <i>Aspergillus fumigatus</i>  highlights the dynamics of gene gain-loss over evolutionary timescales in a human fungal pathogen
+ancestry,PPR:PPR1042631,10.1101/2025.06.23.661120,2025,Sensitizing Immune-Refractory Ovarian Tumors via p53 Mutation-Tailored Immunotherapy
+ancestry,MED:42162079,10.1038/s41598-026-52313-0,2026,Bulky pcDNA plasmid encoding Leishmania- and Sandfly-derived antigens resulted in transient Th1 response post Leishmania major infection in BALB/c mice.
+ancestry,MED:41639170,10.1038/s41598-026-37460-8,2026,Spatiotemporal evolution and configurational pathways of synergistic green development in the Yangtze river economic belt.
+ancestry,MED:41966512,10.1016/j.canlet.2026.218495,2026,Cross-species single-cell and spatial transcriptomic mapping reveals EFNA1-EPHA4-mediated stem-like epithelial-macrophage crosstalk driving colorectal cancer progression.
+ancestry,MED:40514452,10.1007/s00018-025-05740-7,2025,CACNA1A loss-of-function affects neurogenesis in human iPSC-derived neural models.
+ancestry,MED:42663461,10.1128/jvi.00599-26,2026,Nanobodies targeting SARS-CoV-2 papain-like protease exert dual antiviral and anti-inflammatory effects.
+ancestry,AGR:IND609223002,NA,2025,A multivalent 9-O-acetylated sialic acid-conjugated bacteriophage platform for antiviral and immunomodulatory therapy for human coronavirus OC43
+ancestry,MED:39670220,10.2147/itt.s493217,2024,The Potential Value of RPS27A in Prognosis and Immunotherapy: From Pan-Cancer Analysis to Hepatocellular Carcinoma Validation.
+ancestry,MED:42511476,10.3390/ijms27146130,2026,"Xylitol, Mitochondrial Plasticity, the Warburg Effect, and Oral Pathobiont-Associated Immune Evasion in Cancer Hypothesis."
+ancestry,MED:39847008,10.1039/d4lc00824c,2025,Microfluidic vessel-on-chip platform for investigation of cellular defects in venous malformations and responses to various shear stress and flow conditions.
+ancestry,MED:40602433,10.1016/j.jconrel.2025.113996,2025,A multivalent 9-O-acetylated sialic acid-conjugated bacteriophage platform for antiviral and immunomodulatory therapy for human coronavirus OC43.
+ancestry,PPR:PPR1073003,10.1101/2025.08.20.671340,2025,Tunable nucleofugality in carbamoyl-bearing covalent cholinesterase inhibitors
+ancestry,PPR:PPR1203491,10.22541/au.175998449.97254540/v1,2025,WE ARE OUR RECEPTORS: RETHINKING CORTEX AND COGNITION FROM THE SENSORY PERIPHERY
+ancestry,PPR:PPR1099722,10.20944/preprints202510.0588.v1,2025,We Are Our Receptors: Rethinking Cortex and Cognition from The Sensory Periphery
+ancestry,MED:42460472,10.1161/atvbaha.125.323908,2026,Gene-Specific Endothelial Programs Drive AVM Pathogenesis in &lt;i&gt;SMAD4&lt;/i&gt; and &lt;i&gt;ALK1&lt;/i&gt; Loss-of-Function.
+ancestry,PPR:PPR981726,10.1101/2025.02.23.639776,2025,Quinpirole ameliorates the dysfunction of microglia in human LRRK2-R1441G transgenic mice
+ancestry,MED:38531016,10.1165/rcmb.2023-0408oc,2024,Akt-driven TGF-β and DKK1 Secretion Impairs F508del Cystic Fibrosis Airway Epithelium Polarity.
+ancestry,MED:39665388,10.1080/19420862.2024.2436102,2024,Antibody-mediated degradation of 4R-tau restores mitochondrial membrane polarization in human induced pluripotent stem cell-derived neurons with the &lt;i&gt;MAPT&lt;/i&gt; 10+16 mutation.
+ancestry,MED:41458319,10.1016/j.ese.2025.100639,2025,Oxygen doping enhances piezo-photocatalytic degradation of carbamazepine by molybdenum disulfide.
+ancestry,PPR:PPR887218,10.1101/2024.07.26.605193,2024,PLK-1 regulates MEX-1 polarization in the  <i>C. elegans</i>  zygote
+ancestry,AGR:IND609220351,NA,2025,Human Plastins are Novel Cytoskeletal pH Sensors with a Reduced F-actin Bundling Capacity at Basic pH
+ancestry,MED:36190591,10.1007/s10875-022-01373-8,2023,A Novel RAC2 Mutation Causing Combined Immunodeficiency.
+ancestry,MED:40578670,10.1016/j.jmb.2025.169306,2025,Human Plastins are Novel Cytoskeletal pH Sensors with a Reduced F-actin Bundling Capacity at Basic pH.
+ancestry,PPR:PPR664517,10.1101/2023.05.22.541703,2023,Akt Drives TGF-β-induced Over-secretion of DKK1 and Impairment of Cystic Fibrosis Airway Epithelium Polarity
+ancestry,MED:36357830,10.1186/s12862-022-02088-5,2022,Positive selection-driven fixation of a hominin-specific amino acid mutation related to dephosphorylation in IRF9.
+ancestry,MED:33618020,10.1016/j.mito.2021.02.004,2021,Impact of modular mitochondrial epistatic interactions on the evolution of human subpopulations.
+ancestry,MED:39413197,10.1126/sciadv.adp0684,2024,Semaphorin 3D promotes pancreatic ductal adenocarcinoma progression and metastasis through macrophage reprogramming.
+ancestry,MED:37747823,10.1093/carcin/bgad067,2023,Copine 1 predicts poor clinical outcomes by promoting M2 macrophage activation in ovarian cancer.
+ancestry,PPR:PPR864757,10.1101/2024.06.08.598088,2024,Missense Mutant Gain-of-Function Causes Inverted Formin 2 (INF2)-Related Focal Segmental Glomerulosclerosis (FSGS)
+ancestry,MED:35061070,10.1007/s00438-021-01852-4,2022,An evolutionarily conserved mechanism that amplifies the effect of deleterious mutations in osteosarcoma.
+ancestry,MED:39626209,10.1097/hep.0000000000001185,2025,Tumor-derived CCL2 drives tumor growth and immunosuppression in IDH1- mutant cholangiocarcinoma.
+ancestry,MED:40599607,10.2147/dddt.s513792,2025,S&lt;sub&gt;N&lt;/sub&gt;Ar Reactive Pyrazine Derivatives as p53-Y220C Cleft Binders with Diverse Binding Modes.
+ancestry,PPR:PPR996685,10.1101/2025.03.26.645573,2025,Human plastins are novel cytoskeletal pH sensors with a reduced F-actin bundling capacity at basic pH
+ancestry,MED:34244762,10.1093/hmg/ddab189,2021,New insights into the evolution of human Y chromosome palindromes through mutation and gene conversion.
+ancestry,MED:30712515,10.1186/s13059-019-1638-y,2019,Evolutionarily significant A-to-I RNA editing events originated through G-to-A mutations in primates.
+ancestry,MED:39331414,10.1073/pnas.2318098121,2024,Poly ADP-ribose signaling is dysregulated in Huntington disease.
+ancestry,MED:38879684,10.1038/s41598-024-64690-5,2024,Immunogenicity and protection efficacy of a COVID-19 DNA vaccine encoding spike protein with D614G mutation and optimization of large-scale DNA vaccine production.
+ancestry,MED:39842270,10.1016/j.biopha.2025.117819,2025,New formulation of ibuprofen-arginate reduces oxidative stress and prevents macrophage polarization toward M1 phenotype.
+ancestry,PPR:PPR832522,10.1101/2024.04.03.24303866,2024,A TALS-like<i>RTTN</i>mutation impedes neural rosette formation in human cortical organoids
+ancestry,PPR:PPR271447,10.1101/2021.01.21.427635,2021,"Decomposing the admixture statistic, D, suggests a negligible contribution due to archaic introgression into humans"
+ancestry,PPR:PPR65929,10.1101/505818,2018,Impact of modular mitochondrial epistatic interactions on the evolution of human subpopulations
+ancestry,MED:35015844,10.1093/rheumatology/keac009,2022,IL-37 blocks gouty inflammation by shaping macrophages into a non-inflammatory phagocytic phenotype.
+ancestry,MED:39242614,10.1038/s41598-024-71663-1,2024,A nonadjuvanted HLA-restricted peptide vaccine induced both T and B cell immunity against SARS-CoV-2 spike protein.
+ancestry,MED:38978716,10.3389/fbioe.2024.1407797,2024,Assessment of inflammatory suppression and fibroblast infiltration in tissue remodelling by supercritical CO&lt;sub&gt;2&lt;/sub&gt; acellular dermal matrix (scADM) utilizing Sprague Dawley models.
+error,MED:41857646,10.1186/s13100-026-00397-w,2026,A phylogenetic estimate of canine retrotransposition rates based on genome assembly comparisons.
+error,MED:38942481,10.1261/rna.080002.124,2024,Discrete measurements of RNA polymerase and reverse transcriptase fidelity reveal evolutionary tuning.
+error,PPR:PPR1084999,10.1101/2025.09.10.675418,2025,A phylogenetic estimate of canine retrotransposition rates based on genome assembly comparisons
+error,MED:16107723,10.1128/mcb.25.17.7780-7795.2005,2005,Multiple fates of L1 retrotransposition intermediates in cultured human cells.
+orthogonal,PPR:PPR1348532,10.64898/2026.10.20.760397,2026,T2G: fast and accurate transcriptome to genome BAM liftover for short and long read RNA sequencing
+orthogonal,MED:36895025,10.1186/s40246-023-00467-7,2023,Localized assembly for long reads enables genome-wide analysis of repetitive regions at single-base resolution in human genomes.
+orthogonal,MED:33681998,10.1093/molbev/msab062,2021,Higher Rates of Processed Pseudogene Acquisition in Humans and Three Great Apes Revealed by Long-Read Assemblies.
+orthogonal,PPR:PPR580722,10.21203/rs.3.rs-2327629/v1,2022,Localized assembly for long reads enables genome-wide analysis of repetitive regions at single-base resolution in human genomes
+orthogonal,PPR:PPR579549,10.1101/2022.12.02.518938,2022,Localized assembly for long reads enables genome-wide analysis of repetitive regions at single-base resolution in human genomes
+orthogonal,MED:33910608,10.1186/s13073-021-00883-1,2021,Whole-genome sequencing with long reads reveals complex structure and origin of structural variation in human genetic variations and somatic mutations in cancer.
+orthogonal,PPR:PPR173445,10.1101/2020.06.07.139212,2020,Higher rates of processed pseudogene acquisition in humans and three great apes revealed by long read assemblies
+orthogonal,MED:39350025,10.1186/s12864-024-10812-2,2024,"A large structural variant collection in Holstein cattle and associated database for variant discovery, characterization, and application."
+orthogonal,MED:31624302,10.1038/s41598-019-51470-9,2019,Transcriptome profiling of mouse samples using nanopore sequencing of cDNA and RNA molecules.
+orthogonal,PPR:PPR72790,10.1101/575142,2019,Transcriptome profiling of mouse samples using nanopore sequencing of cDNA and RNA molecules

@@ -1,0 +1,6 @@
+accession,name,short,type,url
+PF05049,Interferon-inducible GTPase (IIGP),IIGP,family,https://www.ebi.ac.uk/interpro/api/entry/pfam/PF05049/
+IPR030385,IRG-type guanine nucleotide-binding (G) domain,G_IRG_dom,domain,https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR030385/
+IPR007743,Immunity-related GTPases-like,Immunity-related_GTPase-like,family,https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR007743/
+IPR051515,Immunity-related GTPase,IRG,family,https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR051515/
+IPR027417,P-loop containing nucleoside triphosphate hydrolase,P-loop_NTPase,homologous_superfamily,https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR027417/

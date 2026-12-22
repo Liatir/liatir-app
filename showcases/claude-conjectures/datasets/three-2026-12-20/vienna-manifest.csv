@@ -1,0 +1,12 @@
+path,bytes,md5
+release/v1.1/chimpanzee-ancestral-annotations/annotated-callset.unphased.vcf,1517439897,57328cea1e59e263b93c3c89ecbda239
+release/v1.1/chimpanzee-ancestral-annotations/annotated-callset.phased.vcf,805972439,e0d517979924aa6f8c2feb216d2534de
+release/v1.1/chimpanzee-ancestral-annotations/ancestral-allele-annotations.bed,182252481,5dee739cf2dc20c425332c06e86b528a
+release/v1.1/chimpanzee-ancestral-annotations/chimpanzee-ancestral-annotations_README.md,1595,ac3973459064f088e1c54618485ab57b
+release/v1.1/giggles-genotyping/giggles-genotyping_final-vcf.unphased.vcf.gz,353044926,2148a3c9d2bbd0758d11c213b820ce8d
+release/v1.1/svim-asm-hg38/svim.asm.hg38.noGt.SVAN_1.3.bcf,42420006,fe816142d21ef48960fd9f6ecb82ec6e
+release/v1.1/svim-asm-hg38/svim.asm.hg38.noGt.SVAN_1.3.bcf.csi,607407,cd3d858a64d3443020c8fb969faf49f8
+release/v1.1/svan-annotation/final-vcf.unphased.SVAN_1.3.vcf.gz,42548475,82d9ef66d9c03111a76761efbb05583b
+release/v1.1/svan-annotation/final-vcf.unphased.SVAN_1.3.vcf.gz.tbi,730899,c8b2ac0986340e0c93ed2d76af179fac
+release/v1.1/shapeit5-phased-callset/shapeit5-phased-callset_final-vcf.phased.vcf.gz,73830605,4a2139a8313060fb5e30bfe15d4d12bc
+release/v1.1/shapeit5-phased-callset/shapeit5-phased-callset_README.md,380,6e9b52b7aafbc687e115b8db32b66c13

@@ -1,0 +1,5 @@
+hprc_source,index_rows,reference_labels,paired_sample_labels,exact_vienna_matches,without_exact_match,vienna_labels,unique_genbank_ids
+extramural,6,2,2,0,2,1019,6
+hpp,28,0,14,5,9,1019,28
+hprc,432,0,216,37,179,1019,432
+all,466,2,232,42,190,1019,466

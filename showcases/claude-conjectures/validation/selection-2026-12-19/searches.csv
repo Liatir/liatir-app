@@ -1,0 +1,79 @@
+id,date,archive,query,reported,screened,interpretation
+GH0,2026-12-19,api.github.com,"""Claude Conjectures"" in:name,description,readme",87,87,"repository, issue or commit discovery"
+GH1,2026-12-19,api.github.com,"""genome gazing"" in:name,description,readme",29,29,"repository, issue or commit discovery"
+GH2,2026-12-19,api.github.com,"""conjectures.claude.com"" in:readme",9,9,"repository, issue or commit discovery"
+GH3,2026-12-19,api.github.com,"""LINC03112"" in:readme",1,1,"repository, issue or commit discovery"
+GH4,2026-12-19,api.github.com,"""POLE1"" ""mites"" in:readme",0,0,no matching result in this query
+DCgeneral,2026-12-19,api.datacite.org,"(""Claude Conjecture"" OR ""Claude Conjectures"" OR ""Genome Gazing"") AND publicationYear:2026",33,33,"title screen, retain direct investigation or provenance"
+DC49,2026-12-19,api.datacite.org,"(""dingy footman"" OR ""Eilema griseola"" OR ""Ephestia elutella"" OR ""lepidopteran"" OR ""moths"") AND (""mosaics"" OR ""B chromosome"" OR ""mosaic chromosome"" OR ""conjecture"")",27,27,"title screen, retain direct investigation or provenance"
+DC273,2026-12-19,api.datacite.org,"(""KIF28"" AND ""OFCC1"") OR ""E230025N22Rik"" OR ""Gm32742""",0,0,no matching result in this query
+DC152,2026-12-19,api.datacite.org,"(""maternal"" OR ""oocyte"") AND (""3-4-bp"" OR ""3–4-bp"" OR ""duplication hotspots"" OR ""short duplications"")",0,0,no matching result in this query
+GH5,2026-12-19,api.github.com,"""Ephestia"" ""mosaics"" in:readme",0,0,no matching result in this query
+DC25,2026-12-19,api.datacite.org,"""LINC03112""",0,0,no matching result in this query
+DC235,2026-12-19,api.datacite.org,"(""POLE1"" OR ""DNA polymerase epsilon"" OR ""polymerase ε"") AND (""acariform"" OR ""mites"" OR ""Blomia"")",0,0,no matching result in this query
+DC289,2026-12-19,api.datacite.org,"(""LHB"" OR ""luteinizing hormone"" OR ""lhbeta"") AND (""lanternfish"" OR ""Myctophidae"" OR ""moray cods"" OR ""oarfish"")",0,0,no matching result in this query
+DC63,2026-12-19,api.datacite.org,"""giant tRNAs"" OR ""giant tRNA"" OR (""D loop"" AND ""long"" AND ""tRNA"" AND ""synthetase"")",0,0,no matching result in this query
+GH6,2026-12-19,api.github.com,"""KIF28"" ""OFCC1"" in:readme",0,0,no matching result in this query
+GH7,2026-12-19,api.github.com,"""giant tRNAs"" in:readme",1,1,"repository, issue or commit discovery"
+GH8,2026-12-19,api.github.com,"""LHB"" ""lanternfish"" in:readme",0,0,no matching result in this query
+GH9,2026-12-19,api.github.com,"""maternal"" ""duplications"" ""gnomad"" in:readme",31,31,"repository, issue or commit discovery"
+E49main,2026-12-19,www.ebi.ac.uk,"(Eilema OR Collita OR ""dingy footman"" OR ""Ephestia elutella"" OR Lepidoptera OR moths) AND ((""B chromosome"" OR ""W chromosome"") AND (fragment* OR mosaic* OR nucleosome*) OR ""chromosome mosaics"" OR ""nucleosome-sized"")",591,100,"title screen, retain direct investigation or provenance"
+E49pre,2026-12-19,www.ebi.ac.uk,"SRC:PPR AND ((Eilema OR Collita OR ""dingy footman"" OR ""Ephestia elutella"" OR Lepidoptera OR moths) AND ((""B chromosome"" OR ""W chromosome"") AND (fragment* OR mosaic* OR nucleosome*) OR ""chromosome mosaics"" OR ""nucleosome-sized""))",40,40,"title screen, retain direct investigation or provenance"
+E273main,2026-12-19,www.ebi.ac.uk,(KIF28 AND OFCC1) OR (LRRC77 AND OFCC1) OR E230025N22Rik OR (Gm32742 AND hair),5,5,"title screen, retain direct investigation or provenance"
+E273pre,2026-12-19,www.ebi.ac.uk,SRC:PPR AND ((KIF28 AND OFCC1) OR (LRRC77 AND OFCC1) OR E230025N22Rik OR (Gm32742 AND hair)),0,0,no matching result in this query
+E152main,2026-12-19,www.ebi.ac.uk,"(maternal OR oocyte OR ""parent of origin"") AND ((""short duplications"" OR ""tandem duplications"" OR ""3-4 bp duplications"") AND (gnomAD OR ""de novo"" OR Icelandic) AND (hotspot* OR transcription))",269,100,"title screen, retain direct investigation or provenance"
+E152pre,2026-12-19,www.ebi.ac.uk,"SRC:PPR AND ((maternal OR oocyte OR ""parent of origin"") AND ((""short duplications"" OR ""tandem duplications"" OR ""3-4 bp duplications"") AND (gnomAD OR ""de novo"" OR Icelandic) AND (hotspot* OR transcription)))",4,4,"title screen, retain direct investigation or provenance"
+E25main,2026-12-19,www.ebi.ac.uk,"LINC03112 OR ENSG00000289007 OR (DHRSX AND (micropeptide OR ""short ORF"" OR sORF OR microprotein OR ""conserved peptide""))",0,0,no matching result in this query
+E25pre,2026-12-19,www.ebi.ac.uk,"SRC:PPR AND (LINC03112 OR ENSG00000289007 OR (DHRSX AND (micropeptide OR ""short ORF"" OR sORF OR microprotein OR ""conserved peptide"")))",0,0,no matching result in this query
+E235main,2026-12-19,www.ebi.ac.uk,"(Acariformes OR ""acariform mites"" OR ""spider mites"" OR Blomia) AND (""polymerase epsilon"" OR ""DNA polymerase ε"" OR POLE1 OR ""Pol ε"")",0,0,no matching result in this query
+E235pre,2026-12-19,www.ebi.ac.uk,"SRC:PPR AND ((Acariformes OR ""acariform mites"" OR ""spider mites"" OR Blomia) AND (""polymerase epsilon"" OR ""DNA polymerase ε"" OR POLE1 OR ""Pol ε""))",0,0,no matching result in this query
+E289main,2026-12-19,www.ebi.ac.uk,"(""lanternfish"" OR Myctophidae OR ""moray cod"" OR ""giant oarfish"" OR Myctophiformes OR Aulopiformes) AND (""luteinizing hormone"" OR LHB OR ""lh beta"" OR ""lhβ"")",2,2,"title screen, retain direct investigation or provenance"
+E289pre,2026-12-19,www.ebi.ac.uk,"SRC:PPR AND ((""lanternfish"" OR Myctophidae OR ""moray cod"" OR ""giant oarfish"" OR Myctophiformes OR Aulopiformes) AND (""luteinizing hormone"" OR LHB OR ""lh beta"" OR ""lhβ""))",0,0,no matching result in this query
+E63main,2026-12-19,www.ebi.ac.uk,"""giant tRNAs"" OR ""giant tRNA"" OR (""expanded D loop"" AND synthetase AND bacteria)",1,1,"title screen, retain direct investigation or provenance"
+E63pre,2026-12-19,www.ebi.ac.uk,"SRC:PPR AND (""giant tRNAs"" OR ""giant tRNA"" OR (""expanded D loop"" AND synthetase AND bacteria))",0,0,no matching result in this query
+Eallmain,2026-12-19,www.ebi.ac.uk,"(""Claude Conjectures"" OR ""Genome Gazing"") AND (moth OR ""oocyte"" OR ""inner ear"" OR ""tRNA"" OR ""mites"" OR ""lanternfish"" OR LINC03112)",0,0,no matching result in this query
+moth-0,2026-12-19,www.ebi.ac.uk,"TITLE_ABS:(""Eilema griseolum"" OR ""Eilema griseola"" OR ""Collita griseola"" OR ""dingy footman"" OR ""Ephestia elutella"") AND TITLE_ABS:(assembly OR genome OR chromosome OR mosaic OR nucleosome)",5,5,"title screen, retain direct investigation or provenance"
+moth-1,2026-12-19,www.ebi.ac.uk,"TITLE_ABS:(moths OR moth OR Lepidoptera OR lepidopteran OR butterfly OR butterflies) AND TITLE_ABS:(""nucleosome-sized"" OR ""chromosome mosaics"" OR ""mosaic chromosomes"" OR ""fragment joining"" OR ""mosaic B chromosome"" OR ""nucleosome length"" OR ""nucleosomal fragments"")",0,0,no matching result in this query
+moth-2,2026-12-19,www.ebi.ac.uk,"TITLE_ABS:(""Lepidoptera"" OR moth OR butterfly) AND TITLE_ABS:(""B chromosome"" OR ""B chromosomes"")",18,18,"title screen, retain direct investigation or provenance"
+moth-3,2026-12-19,www.ebi.ac.uk,"""GCA_963662185.1"" OR ""ERR18253411"" OR ""SAN28001715""",1,1,"title screen, retain direct investigation or provenance"
+D2-extra,2026-12-19,api.datacite.org,(conjectures OR conjecture) AND (Anthropic OR Claude) AND (biology OR biological OR genomics OR genome OR bioinformatics) AND publicationYear:2026,237,100,"title screen, retain direct investigation or provenance"
+D2-49,2026-12-19,api.datacite.org,"""Eilema griseolum"" OR ""GCA_963662185.1"" OR ""ERR18253411"" OR ""Eilema griseola"" OR ""SAN28001715""",200,100,"title screen, retain direct investigation or provenance"
+D2-49b,2026-12-19,api.datacite.org,"(""B chromosomes"" OR ""B chromosome"" OR ""nucleosome-sized fragments"" OR ""nucleosomal fragments"") AND (moths OR Lepidoptera OR ""butterfly"")",23,23,"title screen, retain direct investigation or provenance"
+D2-topic,2026-12-19,api.datacite.org,"(""Claude"" OR ""Anthropic"") AND (KIF28 OR ""hair-cell genes"" OR POLE1 OR ""acariform"" OR ""lanternfishes"" OR ""Eilema"" OR ""moth and butterfly"" OR ""butterfly chromosomes"") AND publicationYear:2026",0,0,no matching result in this query
+D2-cl,2026-12-19,api.datacite.org,"""Conjecture #49"" OR ""Conjecture #273"" OR ""Conjecture #235"" OR ""Conjecture #289""",11,11,"title screen, retain direct investigation or provenance"
+Issues0,2026-12-19,api.github.com,"""Eilema griseolum"" OR ""ERR18253411"" OR ""GCA_963662185""",0,0,no matching result in this query
+Issues1,2026-12-19,api.github.com,"""Claude Conjectures"" ""moth""",0,0,no matching result in this query
+Issues2,2026-12-19,api.github.com,"""Claude Conjecture"" ""49"" ""chromosomes""",2357852,0,"invalid expansion, excluded"
+Issues3,2026-12-19,api.github.com,"""POLE1"" ""mites""",0,0,no matching result in this query
+Issues4,2026-12-19,api.github.com,"""lanternfish"" ""LHB""",0,0,no matching result in this query
+Issues5,2026-12-19,api.github.com,"""conjectures.claude.com/genome-gazing/49""",0,0,no matching result in this query
+Issues6,2026-12-19,api.github.com,"""moth"" ""nucleosomes"" ""conjecture""",0,0,no matching result in this query
+commits0,2026-12-19,api.github.com,"""Eilema griseolum""",0,0,no matching result in this query
+commits1,2026-12-19,api.github.com,"""GCA_963662185""",0,0,no matching result in this query
+commits2,2026-12-19,api.github.com,"""moth"" ""Claude Conjecture""",0,0,no matching result in this query
+commits3,2026-12-19,api.github.com,"""POLE1"" ""acariform""",0,0,no matching result in this query
+commits4,2026-12-19,api.github.com,"""lanternfish"" ""conjecture""",0,0,no matching result in this query
+commits5,2026-12-19,api.github.com,"""conjecture 49"" ""moth""",0,0,no matching result in this query
+citations-34014321,2026-12-19,www.ebi.ac.uk,/europepmc/webservices/rest/MED/34014321/citations,3,3,"title screen, retain direct investigation or provenance"
+citations-37153218,2026-12-19,www.ebi.ac.uk,/europepmc/webservices/rest/MED/37153218/citations,0,0,no matching result in this query
+citations-PPR1000936,2026-12-19,www.ebi.ac.uk,/europepmc/webservices/rest/PPR/PPR1000936/citations,0,0,no matching result in this query
+citations-10.64898/2026.07.21.739781,2026-12-19,www.ebi.ac.uk,/europepmc/webservices/rest/PPR/PPR1285718/citations,0,0,no matching result in this query
+repoQ0,2026-12-19,api.github.com,"""Eilema griseolum"" in:readme",1,1,"repository, issue or commit discovery"
+repoQ1,2026-12-19,api.github.com,"""GCA_963662185"" in:readme",0,0,no matching result in this query
+repoQ2,2026-12-19,api.github.com,"""Ephestia elutella"" in:readme",0,0,no matching result in this query
+repoQ3,2026-12-19,api.github.com,"""Claude Conjectures"" ""moth"" in:readme",1,1,"repository, issue or commit discovery"
+repoQ4,2026-12-19,api.github.com,"""Claude Conjectures"" ""mites"" in:readme",1,1,"repository, issue or commit discovery"
+repoQ5,2026-12-19,api.github.com,"""chromosome"" ""stitching"" ""moth"" in:readme",15,15,"repository, issue or commit discovery"
+repoQ6,2026-12-19,api.github.com,"""B chromosome"" ""footman"" in:readme",0,0,no matching result in this query
+repoQ7,2026-12-19,api.github.com,"""POLE1"" ""Acariformes"" in:readme",0,0,no matching result in this query
+repoQ8,2026-12-19,api.github.com,"""conjectures.claude.com/genome-gazing/49"" in:readme",NA,0,"rate limited, repeated through GitHub connector"
+repoQ9,2026-12-19,api.github.com,"""conjectures.claude.com/genome-gazing/235"" in:readme",NA,0,"rate limited, repeated through GitHub connector"
+OSF-0,2026-12-19,api.osf.io,Eilema,0,0,no matching result in this query
+OSF-1,2026-12-19,api.osf.io,Claude Conjectures,0,0,no matching result in this query
+OSF-2,2026-12-19,api.osf.io,Ephestia elutella,0,0,no matching result in this query
+OSF-3,2026-12-19,api.osf.io,acariform mites,0,0,no matching result in this query
+PM0,2026-12-19,eutils.ncbi.nlm.nih.gov,"""Eilema griseolum"" OR ""Ephestia elutella"" OR ""Eilema griseola""",13,13,"title screen, retain direct investigation or provenance / unsupported quoted names"
+PM1,2026-12-19,eutils.ncbi.nlm.nih.gov,"(""POLE1"" OR ""polymerase epsilon"") AND (Acariformes OR Acariform OR Blomia OR mite)",0,0,no matching result in this query
+PM2,2026-12-19,eutils.ncbi.nlm.nih.gov,"(""Eilema griseolum"" OR Lepidoptera OR ""dingy footman"") AND (""B chromosome"" OR ""B chromosomes"" OR ""chromosome mosaics"" OR ""nucleosome-sized fragments"")",11,11,"title screen, retain direct investigation or provenance / unsupported quoted names"
+PM3,2026-12-19,eutils.ncbi.nlm.nih.gov,LINC03112 OR (KIF28 AND OFCC1),0,0,no matching result in this query
+PM4,2026-12-19,eutils.ncbi.nlm.nih.gov,"""Claude Conjectures"" OR ""Genome Gazing""",55,0,"invalid expansion, excluded"

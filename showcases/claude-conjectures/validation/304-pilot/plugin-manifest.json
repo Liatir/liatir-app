@@ -1,0 +1,46 @@
+{
+  "name": "304 Masked inventory",
+  "version": "1.0.1",
+  "description": "Count annotation classes and provisional parent groups without displaying variants.",
+  "runtime": "node",
+  "category": "Quality control",
+  "inputSchema": {
+    "annotations": {
+      "type": "file",
+      "label": "Compressed annotations",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "index": {
+      "type": "file",
+      "label": "Compressed position index",
+      "required": true,
+      "accept": [
+        "bin"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "label": "Input set (fixture or vienna)",
+      "required": true
+    }
+  },
+  "outputSchema": {
+    "summary": {
+      "type": "file",
+      "label": "Masked counts",
+      "ext": [
+        "json"
+      ]
+    },
+    "resources": {
+      "type": "file",
+      "label": "Local measurement",
+      "ext": [
+        "json"
+      ]
+    }
+  }
+}

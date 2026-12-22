@@ -1,0 +1,14 @@
+id,query,total,retained
+E304a,"(retrocopy OR retrocopies OR retroposition OR retrogenes OR ""processed pseudogenes"") AND (ADAR OR ""A-to-I editing"" OR ""A-to-G"") AND (""RNA editing"" OR ""ADAR1"")",117,117
+E304b,"TITLE_ABS:(""RNA editing"" OR ADAR OR ""A-to-I"") AND TITLE_ABS:(""retrotransposition"" OR ""LINE-1"" OR ""Alu retrotransposition"" OR ""heritable"" OR ""retrocopy"")",NA,0
+E304c,"TITLE_ABS:(""retrocopy"" OR ""retrocopies"" OR ""processed pseudogene"" OR ""mRNA retrotransposition"") AND TITLE_ABS:(polymorphic OR pangenome OR variation OR ""long-read"" OR ""de novo"") AND (human OR primate)",41,41
+E252a,"(""PDCD1"" OR ""PD-1"" OR ""PD1"") AND (pangolin OR pangolins OR jerboa OR jerboas OR ""Manis javanica"" OR ""Dipus sagitta"" OR ""Jaculus jaculus"")",141,141
+E279a,"(""immunity-related GTPases"" OR ""immunity-related GTPase"" OR ""IRG GTPase"" OR ""Irga6"" OR ""p47 GTPase"") AND (bacterial OR bacteria OR prokaryotic) AND (ancestor OR phylogeny OR ""horizontal transfer"" OR phylogenetic OR ""gene transfer"")",185,185
+E279b,"(""WP_072976126"" OR ""A0A1M7MKD6"" OR (""DUF697"" AND GTPase) OR ""bacterial IRGs"")",2,2
+E279c,"TITLE_ABS:(""immunity-related GTPases"" OR ""immunity-related GTPase"") AND TITLE_ABS:(evolution OR phylogenetic OR origin OR family)",123,123
+Eall,"(""Claude Conjectures"" OR ""Genome Gazing"") AND (ADAR OR retrocopies OR pangolins OR jerboa OR ""immunity-related GTPases"")",0,0
+D304,"(""retrocopy"" OR ""retrocopies"" OR ""processed pseudogenes"") AND (ADAR OR ""A-to-G"" OR ""RNA editing"")",0,0
+D252,"(""PDCD1"" OR ""PD-1"") AND (""Manis javanica"" OR pangolin OR jerboa OR ""Jaculus jaculus"")",0,0
+D279,"""WP_072976126"" OR ""A0A1M7MKD6"" OR ""bacterial IRGs"" OR (""immunity-related GTPases"" AND (""gene transfer"" OR ""bacterial origin""))",0,0
+Dall,"(""Claude Conjectures"" OR ""Claude Conjecture"" OR ""Genome Gazing"") AND (ADAR OR retrocopies OR pangolins OR jerboa OR ""immunity-related GTPases"" OR ""304"" OR ""279"" OR ""252"")",0,0
+Dbroad,"""Claude Conjectures"" OR ""Claude Conjecture"" OR ""Genome Gazing""",49,49

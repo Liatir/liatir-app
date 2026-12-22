@@ -1,0 +1,41 @@
+key,query,blocks,inspected_headings
+110,"""Claude Conjectures"" ""ADAR"" ""retrocopies"" independent verification RNA editing #304",3,3
+111,"""Claude Conjectures"" ""PD-1"" ""pangolin"" ""jerboas"" independent verification #252",1,1
+112,"""Claude Conjectures"" ""immunity-related GTPases"" independent validation #279",4,4
+113,"site:zenodo.org OR site:osf.io OR site:github.com ""ADAR"" ""retrocopies"" conjecture 304",0,0
+114,"site:zenodo.org OR site:osf.io OR site:github.com ""PDCD1"" pangolin Dipus loss Claude conjecture 252",8,5
+115,"site:zenodo.org OR site:osf.io OR site:github.com ""immunity-related GTPases"" bacteria Claude conjecture 279",1,1
+116,"""Claude Conjectures"" independent replications biology genome gazing validations status scoreboard Dec 2026",19,5
+117,ADAR editing inherited human retrocopies Alu reverse transcription RNA-to-DNA processed pseudogenes hyperediting inherited mutations DNA human experimental evidence,15,5
+118,"""PDCD1"" ""loss"" ""pangolins"" pseudogene PD1 checkpoint gene immune pangolin bat jerboa",3,3
+119,"""immunity-related GTPases"" bacteria bacterial IRG evolution structural homologs immunity GTPase gene transfer origin",14,5
+120,"""retrocopy"" ""pangenome"" polymorphic retrocopies human long reads retrocopy dataset coordinates supplementary 2025 2026 pseudogenes",10,4
+121,"""processed pseudogenes"" ""long-read"" 2026 human retrotransposition long reads de novo retrocopy polymorphic Genome project",13,4
+122,"human polymorphic retroduplications ""1000 Genomes"" coordinates dataset retrocopy insertion RCPedia polymorphic processed pseudogenes supplementary",15,4
+123,"""Chromosomal rearrangements"" ""Mendez-Dorantes"" A-to-G ADAR LINE1 2026 RNA DNA RNA-mediated",15,4
+124,"""RNA editing"" human retrocopies ""ADAR"" ""LINE-1"" cultured cells transfer A-to-G 2026 ADAR1 HAP1 insertion genome fossil",12,4
+125,"""retrocopy"" ""RNA editing"" RNA editing sites detected in human processed pseudogenes A to G mutations ADAR mediated new retrocopies human genome editing watermark",10,4
+126,immunity related GTPases bacteria origins Hunn Bekpen bacterial IRG prokaryotes dynamin immunity-related GTPase family horizontal transfer ancestral invertebrate 2007,13,4
+127,"""IRG"" bacterial ""GTPases"" homologs Irga6 ""bacteria"" 2026 Flavobacterium IRGs evolutionary evidence ancestors invertebrates protists",12,4
+128,"""WP_072976126.1"" ""GTPase"" immunity IRG bacterial caldimonas Flavobacterium",0,0
+129,site:gtdb.ecogenomic.org r232 release 2026 GTDB bacterial genome date,12,4
+130,"""Manis"" ""PDCD1"" loss gene pangolins immune checkpoint loss 2026 mammals evolutionary genes loss PD1 evag216",11,4
+131,"site:kups.ub.uni-koeln.de ""IRG"" bacterial GTPases ""horizontal"" Hunn genes bacterial origin Bekpen 2007 cyanobacteria",6,3
+132,"site:kups.ub.uni-koeln.de bekpen ""cyanobacteria""  IRG GTPase horizontal transfer origins thesis",9,3
+133,"site:pmc.ncbi.nlm.nih.gov ""Structural variation in 1,019"" ""pseudogenes"" RNA mobile elements insertions polymorphisms",4,3
+134,"site:pmc.ncbi.nlm.nih.gov ""LINE-1 insertion intermediates"" coding transcript edits ADAR Mendez-Dorantes 2026",3,3
+135,"""Higher Rates of Processed Pseudogene"" long read apes human data nonreference full length sample coordinates RetroSom",7,3
+136,"site:pmc.ncbi.nlm.nih.gov ""PDCD1"" ""Manis javanica"" lost or functional PD-1 exon 1 gene annotation human pangolin immune",1,1
+137,"site:ebi.ac.uk ""PF05049"" Irg IIGP",0,0
+138,"""retrocopy insertions"" long read human non-reference polymorphic SV assemblies catalog coordinates orangutans processed pseudogene presence absence dataset nonreference 2026",11,3
+F1,"""PDCD1"" ""pangolin"" ""sergeilkp"" Claude Conjectures PD-1 jerboas",NA,NA
+F2,"""PD-1"" ""jerboas"" ""Claude Conjectures"" testing site:x.com OR site:bsky.app OR site:nitter.gq",NA,NA
+F3,"""203 non-reference processed pseudogenes"" Vienna CHM13 structural variation 1019 ONT 2025 monoexonic",NA,NA
+F4,"""Discovery of non-reference processed pseudogenes"" Swedish population number location database",NA,NA
+F5,"""IRG"" ""Horizontal gene transfer"" prokaryotes Hunn immunity related horizontal kups 3334",NA,NA
+F6,"""retrocopies"" ""ADAR"" 2026 ""RNA edits"" human genome conjecture 304 verification site:x.com OR site:bsky.app OR site:github.io OR site:substack.com",NA,NA
+F7,"""The immunity-related GTPases of animals"" ""279"" origin test verification site:github.io OR site:github.com OR site:zenodo.org",NA,NA
+F8,"""RNA edits made by ADAR"" ""Claude"" testing study validation #304 genome copies genomic inheritance",NA,NA
+F9,"""Higher Rates of Processed Pseudogene"" ape humans long read chimpanzee number polymorphic genomes genes 2021 population long read assemblies 2019 new 2021",NA,NA
+F10,REDIportal 2024 version 3 RNA editing human GTEx REDIportal human A-to-I sites database tissue specific publication,NA,NA
+F11,human ADAR editing sites independent RNA hairpins human Alu REDIportal 2024 reproducibility site:nar.oxfordjournals.org OR site:academic.oup.com,NA,NA

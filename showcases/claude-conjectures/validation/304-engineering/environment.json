@@ -1,0 +1,37 @@
+{
+  "utc_date": "2026-12-21",
+  "repository_base": "e8cb1d0268d9b9fbe6b42618fca93c2e833f4907",
+  "system": "WSL2 Ubuntu 26.04 amd64, WSLg X11",
+  "cpu_affinity": "0-3",
+  "gpu": "software rendering",
+  "app": "Liatir 1.2.0",
+  "apt": "https://updates.liatir.com/apt",
+  "signer": "494373C1CD556CC3E75F7DECF623466111B5288A",
+  "package_url": "https://updates.liatir.com/apt/pool/liatir_1.2.0_amd64.deb",
+  "package_sha256": "ecedce8b20d9f624c88d3c8ba953414241a6e8e32d514b6b4cd2752836dffed6",
+  "binary_sha256": "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a",
+  "node": "22.14.0",
+  "cli": "2.0.1",
+  "api": "2.0.1",
+  "plugin_version": "1.0.0",
+  "plugin_bundle_sha256": "85d80e9f5bbc1b142a2f477f24b1cfcfc6ee57c0e9d067984fbcf53d7959d32b",
+  "external_compute_eur": 0,
+  "liatir-cli_entry_sha256": "cb2b9e27386c460acc88619ad378ae183d934524d7ce3f431f0a02aee80be405",
+  "liatir-api_entry_sha256": "6089307c8be6a198b2635a2862dab5133bb60727743cb23c280b677e37bebe0c",
+  "payload_sha256": {
+    "manifest.json": "6f8e21a15e2e3881b0fd1b7cf63dd1287cd840b723379ea6f2e955659af8ba25",
+    "index.js": "97e274a36820b5c20c4b56ce65d372ed459612dd3aee7c790ab3e4b77c0059fe"
+  },
+  "sources_sha256": {
+    "pipeline.json": "f0630cb0b581a1315b7cd1c212f07f58e4ff5cbd6979e711579a689df87ee38c",
+    "plugin/package.json": "22ca77804ae09bec4c232859b04613ca4de27c272e97f726635d4a1b2c68eb65",
+    "plugin/src/detect.js": "1582474023af0e220bf3cb157677aac0998787d5aef158aa1e57cdc93f993790",
+    "plugin/src/generate.js": "9686286fbc7653742ffff15e485596f66203c8f63613db63f2240ea1b6d9cbef",
+    "plugin/src/index.js": "3f23d051d68cce9c4ff81300970d7ab1e6b304d81c4a407a3cc1d4398b511d74",
+    "plugin/src/score.js": "1858dcb6b8901bffb8ed21b0ddaad6d9454a30f87479f012ac6a34acdd8a3a50",
+    "plugin/src/verify.js": "2739116773f0c95ac29c00109bd56241e00c1ea5de96595f15ef7b414166df09",
+    "stage.mjs": "6cee47da45b0e2ac2b4944e64af36411a1c171813b4cb84c7811a21f390c4a1e"
+  },
+  "plugin_id": "92cd2c12-e367-4cab-a2ed-3008623f7c94",
+  "lock_sha256": "35ed577828f25dc6774fbcb107256972f4bcd7b294fc8d40cf4e157a05f08e37"
+}

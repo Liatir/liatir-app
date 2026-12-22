@@ -1,0 +1,7 @@
+query,count,repositories
+"""Claude Conjecture 304"" in:readme",0,NA
+"""Claude Conjectures"" ""retrocopies"" in:readme",2,andrewrobinson8-blip/claude-conjectures-verifications|007xf/OpenMolLab
+"""ADAR"" ""retrocopy"" in:readme",0,NA
+"""conj_304"" ""ADAR"" in:readme",0,NA
+"""genome gazing"" ""retrocopies"" in:readme",2,andrewrobinson8-blip/claude-conjectures-verifications|007xf/OpenMolLab
+"""Claude Conjectures"" created:>=2026-12-20",6,jedhubbsBCH/claude-conjectures-audit|kamenlevi/claude-conjecture-235|KitaKen1/note-claude-conjectures-24-figure-5b|kamenlevi/claude-conjecture-152|shaheerKhanTai/conjecture-lab|bhandarimanish1-art/conjecture-lab

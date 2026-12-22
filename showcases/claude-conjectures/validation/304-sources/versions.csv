@@ -1,0 +1,3 @@
+index_revision,id,version,released,status,change,blocks,added_outcome,assets,request_id,sha256,canonical_old_blocks_sha256
+1797908293,304,1,2026-12-17T16:22:03Z,conjecture,first,13,none,6,anthropic,abb83f94c422dd34a3e3d05034e0395e9ce9dc8221d8a0d5df99c88639f31a51,beedba322e06636cb119727d6b3fc4f3a17a99983a8865f92868ca7553b741ac
+1797908293,304,2,2026-12-22T02:57:11Z,conjecture,minor,14,Grant in review,6,anthropic-v2,4d44f5a21a92036b6c765694572d1ff17b0ab7fdfe349e9fd33795a42d343cc1,beedba322e06636cb119727d6b3fc4f3a17a99983a8865f92868ca7553b741ac

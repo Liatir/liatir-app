@@ -1,0 +1,113 @@
+[
+  {
+    "case": "reject-row",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Structure Controls",
+    "workspaceId": "15f106e2-7b91-4e35-9f0d-6dda02726083",
+    "pipelineId": "e55d526a-e212-41b3-b268-79f28726559f",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "8002da2c-7c19-47b1-8c4e-c0e828c069bc",
+    "resultId": "e9039eed-ef5f-4f22-8a12-4dc6f1fd9036",
+    "startedAt": "2026-12-21T15:51:04.522+00:00",
+    "durationMs": 165,
+    "exit": 1,
+    "status": "error",
+    "parentLogEntries": 1,
+    "stepLogEntries": 1,
+    "cliStderrBytes": 60,
+    "message": "[liatir] Masked input rejected"
+  },
+  {
+    "case": "reject-pin",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Structure Controls",
+    "workspaceId": "15f106e2-7b91-4e35-9f0d-6dda02726083",
+    "pipelineId": "e55d526a-e212-41b3-b268-79f28726559f",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "cd117967-a798-4b22-89c6-451220618e07",
+    "resultId": "efad95a2-e858-4f89-9dc8-b6a08fa53f8d",
+    "startedAt": "2026-12-21T15:51:05.486+00:00",
+    "durationMs": 174,
+    "exit": 1,
+    "status": "error",
+    "parentLogEntries": 1,
+    "stepLogEntries": 1,
+    "cliStderrBytes": 62,
+    "message": "[liatir] Input identity mismatch"
+  },
+  {
+    "case": "positive",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Structure Controls",
+    "workspaceId": "15f106e2-7b91-4e35-9f0d-6dda02726083",
+    "pipelineId": "e55d526a-e212-41b3-b268-79f28726559f",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "ba3561d6-9490-46f6-a6ce-c83c841bf1ef",
+    "resultId": "a615690e-2642-4684-9665-f0e35e5e628e",
+    "startedAt": "2026-12-21T15:50:32.900+00:00",
+    "durationMs": 30831,
+    "exit": 0,
+    "status": "done",
+    "parentLogEntries": 0,
+    "stepLogEntries": 0,
+    "cliStderrBytes": 0,
+    "node": "v22.14.0",
+    "pluginMs": 136,
+    "peakPluginRssKiB": 163628,
+    "countsSha256": "6b428bf007084d63e77d2fc179c65647fb01ea92ae7ad3b2cdd6c5e65d4b2cb8"
+  },
+  {
+    "case": "structure",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Structure Survey",
+    "workspaceId": "0bebeddf-9cc7-4643-b992-482a18caab74",
+    "pipelineId": "dc5a805c-699e-44ab-9091-d056ade4b90f",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "063da58d-58a9-4939-90b6-89b6b69167b9",
+    "resultId": "999053d3-e325-4f30-b5fe-d29f65953855",
+    "startedAt": "2026-12-21T15:51:37.611+00:00",
+    "durationMs": 32621,
+    "exit": 0,
+    "status": "done",
+    "parentLogEntries": 0,
+    "stepLogEntries": 0,
+    "cliStderrBytes": 0,
+    "node": "v22.14.0",
+    "pluginMs": 27129,
+    "peakPluginRssKiB": 310084,
+    "countsSha256": "d4e21e582187d16cc48fca29ed84e9e6e5ceb2cef97f347f628315b0c12039fc",
+    "commandSeconds": 33.43
+  },
+  {
+    "case": "replay",
+    "pluginVersion": "1.0.0",
+    "workspace": "304 Structure Replay",
+    "workspaceId": "91d426e6-0261-4076-9129-41f104994fba",
+    "pipelineId": "bb9596e0-8276-487b-a8f8-01ffe747690c",
+    "jobIds": [
+      "job_1"
+    ],
+    "stepRunId": "399b87ad-962d-4cce-9505-b77047a85144",
+    "resultId": "88f91e7d-f193-4289-bf87-4ff564f6b478",
+    "startedAt": "2026-12-21T15:52:44.240+00:00",
+    "durationMs": 32649,
+    "exit": 0,
+    "status": "done",
+    "parentLogEntries": 0,
+    "stepLogEntries": 0,
+    "cliStderrBytes": 0,
+    "node": "v22.14.0",
+    "pluginMs": 27647,
+    "peakPluginRssKiB": 306680,
+    "countsSha256": "d4e21e582187d16cc48fca29ed84e9e6e5ceb2cef97f347f628315b0c12039fc",
+    "commandSeconds": 33.43
+  }
+]

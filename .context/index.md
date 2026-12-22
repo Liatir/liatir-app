@@ -27,6 +27,8 @@ Markdown and stays complete and meaningful without the tool.
 
 ## When relevant
 
+- [Claude Conjectures living research report](./state/roadmap/claude-conjectures.md) · [#304 source update](./state/roadmap/claude-304-sources.md) · [#304 selection tests](./state/roadmap/claude-304-development.md) · [#304 artificial diagnostic](./state/roadmap/claude-304-engineering.md) · [#304 methods review](./state/roadmap/claude-304-methods.md) · [#304 structural decision](./state/roadmap/claude-304-structure.md) · [#304 pilot and decision](./state/roadmap/claude-304-pilot.md) · [#304 preliminary decision](./history/claude-304-preliminary-review.md) · [#304 checklist](./state/roadmap/claude-304-preliminaries.md) · [304, 252 and 279 decision](./history/claude-three-candidates-2026-12-20.md) · [#49 preliminary decision](./history/claude-49-preliminary-review.md) · [seven-case selection](../showcases/claude-conjectures/report/competition-2026-12-19.md) · [evidence standards](./decisions/conjecture-evidence.md) · [#229 preliminary findings](./history/claude-229-preliminary-review.md) · [archived review](./history/claude-conjectures-2026-12-19/README.md). Research worktree only. Keep the report updated with each decision. Human outcomes remain masked. External costs may be justified by scientific value.
+
 - [CellGemma integration plan](./state/roadmap/cellgemma/PLAN.md) — research, architecture, validation and implementation handoff for local cellular perturbation prediction.
 
 - [MedGemma research roadmap](./state/roadmap/medgemma.md) — deferred evaluation of local data extraction from example lab reports.

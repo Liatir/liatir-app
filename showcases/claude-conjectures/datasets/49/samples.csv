@@ -1,0 +1,32 @@
+sample,name,parent,tolid,sex,alias,date,species,owner,tissue
+SAMN48968817,E.Ounap 2013,NA,NA,NA,NA,2011-11-02/2011-11-05,Asteroscopus sphinx,University of Tartu,Six legs
+SAMN48968696,E.Ounap 1889,NA,NA,NA,NA,2020-08-02/2020-08-08,Cosmia trapezina,University of Tartu,Six legs
+SAMN48968639,E.Ounap 1797,NA,NA,NA,NA,2020-08-03,Xestia castanea,University of Tartu,Six legs
+SAMEA112963207,NHMUK015054461,SAMEA112963108,ilRheUndu1,not provided,NHMUK015054461,2022-06-28,Rheumaptera undulata,EBI,HEAD|THORAX
+SAMEA112232900,Ox002233,NA,ilEupSubf2,not collected,Ox002233,2022-06-20,Eupithecia subfuscata,EBI,WHOLE ORGANISM
+SAMEA111458080,NHMUK013805888,SAMEA111457905,ilEilGris5,not provided,NHMUK013805888,2021-07-29,Eilema griseolum,EBI,ABDOMEN
+SAMEA14448226,NA,SAMEA110026476,ilTheObel2,not collected,NHMUK014543809,2021-09-10,Thera obeliscata,EBI,HEAD|THORAX
+SAMEA14448220,NA,SAMEA14448144,ilEpiRame4,not collected,NHMUK014543811,2021-09-10,Epinotia ramella,EBI,HEAD|THORAX
+SAMEA10979539,NA,NA,ilArgGoed2,not collected,Ox001867,2021-08-12,Argyresthia goedartella,EBI,WHOLE ORGANISM
+SAMEA7701687,NA,NA,ilYpsScab2,not collected,Ox000643,2020-07-20,Ypsolopha scabrella,EBI,WHOLE ORGANISM
+SAMEA7701597,NA,SAMEA7701437,ilXesTria1,not collected,Ox0573b,2020-07-05,Xestia triangulum,EBI,ABDOMEN
+SAMEA7523386,not provided,NA,ilEreAeth3,male,SC EA 1392,2019-08-24,Erebia aethiops,EBI,WHOLE ORGANISM
+SAMEA7519904,NA,SAMEA7519854,ilEilGris1,not collected,Ox000067,2019-07-17,Eilema griseolum,EBI,HEAD
+SAMEA7519899,NA,SAMEA7519851,ilCosTrap1,not collected,Ox000054,2019-07-17,Cosmia trapezina,EBI,HEAD
+SAMEA7519903,NA,SAMEA7519854,ilEilGris1,not collected,Ox000067,2019-07-17,Eilema griseolum,EBI,THORAX | ABDOMEN
+SAMEA123192520,NA,NA,NA,NA,c46d8757-d016-444f-ae3c-68a4442aec66,not provided,Drosophila melanogaster,EBI,NA
+SAMEA123192519,NA,NA,NA,NA,4e77e422-1690-4943-a97f-59b245956754,not provided,Drosophila melanogaster,EBI,NA
+SAMEA123192517,NA,NA,NA,NA,868bd0ed-0649-436e-8fb8-03ccc79468fc,not provided,Drosophila melanogaster,EBI,NA
+SAMEA121971139,NHMUK016610496,NA,NA,missing: not provided,UK014-C12,1951-07-07,Ochsenheimeria urella,EBI,legs
+SAMEA117479506,GRIGPSY000002,SAMEA117479497,ilAngPrun1,male,FVED23B262,2024-06-07,Angerona prunaria,EBI,HEAD
+SAMN39666567,E. Ounap 1749,NA,NA,NA,NA,2020-08-02/2020-08-08,Falcaria lacertinaria,University of Tartu,Six legs
+SAMN39666558,E. Ounap 1740,NA,NA,NA,NA,2020-07-05/2020-07-11,Eilema griseolum,University of Tartu,Six legs
+SAMN39666472,E. Ounap 1560,NA,NA,NA,NA,2019-06-24/2019-06-30,Angerona prunaria,University of Tartu,Six legs
+SAMN36776434,NA,NA,NA,NA,NA,2017-07-07,Erebia aethiops,University of Neuchatel,thorax
+SAMN36776428,NA,NA,NA,NA,NA,2017-06-25,Erebia sudetica,University of Neuchatel,thorax
+SAMN36776358,NA,NA,NA,NA,NA,2015-07-16,Erebia albergana,University of Neuchatel,thorax
+SAMN19208152,NA,NA,NA,NA,NA,2018-07-24,Erebia aethiops,University of Basel,thorax
+SAMN19303157,USNM:NVG-19099C12,NA,NA,NA,NA,1978-08-20,Erebia aethiops,UTSW,not collected
+SAMN19303154,USNM:NVG-19099C05,NA,NA,NA,NA,1981-06-26,Erebia albergana,UTSW,not collected
+SAMN13920755,NA,NA,NA,NA,NA,1995-07-08,Muschampia baetica,UTSW,missing
+SAMN11490398,1566,NA,NA,NA,NA,2000,Teinopalpus imperialis,CNRS,legs

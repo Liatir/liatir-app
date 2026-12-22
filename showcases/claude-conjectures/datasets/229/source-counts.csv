@@ -1,0 +1,13 @@
+group,material,source_records,sample_ids,species_labels,known_read_hashes,listed_fastq_bytes,unpriced_fastq
+America,RNA,27,27,3,27,128344887819,0
+America,DNA,1,1,1,1,8206629640,0
+America,assembly or proteins,5,5,4,NA,NA,NA
+Europe,RNA,17,17,2,17,92794962550,0
+Europe,DNA,14,1,1,14,373836947616,0
+Europe,assembly or proteins,2,2,2,NA,NA,NA
+Asia,RNA,40,40,12,39,181682076289,0
+Asia,DNA,12,11,5,12,426608834396,0
+Asia,assembly or proteins,5,5,5,NA,NA,NA
+comparison,RNA,9,8,5,9,49794607078,0
+comparison,DNA,3,3,3,3,53755160185,0
+comparison,assembly or proteins,3,3,3,NA,NA,NA

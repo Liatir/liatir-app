@@ -1,0 +1,2 @@
+assembly_accession,chr_name,ucsc_style_name,sort_order,assigned_molecule_location_type,refseq_accession,assembly_unit,length,genbank_accession,gc_count,gc_percent,unlocalized_count,role,sequence_name
+GCF_003339765.1,1,chr1,1,Chromosome,NC_041754.1,Primary Assembly,223616942,CM014336.1,92933356,42,21,assembled-molecule,chr1

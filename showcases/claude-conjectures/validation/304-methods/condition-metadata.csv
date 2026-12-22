@@ -1,0 +1,13 @@
+run_accession,study_accession,sample_accession,experiment_title,sample_title,library_name
+SRR31904704,PRJNA1197453,SAMN46113905,Revio sequencing: GFP (+) progeny clone F4.pb-CCS derived from p53-/- RPE-1 cells transfected MT527 (L1 GFP reporter),NA,L1_CL_GFPOrf_pos_F4.pb-CCS
+SRR31904711,PRJNA1197453,SAMN46113899,Revio sequencing: GFP (+) progeny clone E2.pb-CCS derived from p53-/- RPE-1 cells transfected MT527 (L1 GFP reporter),NA,L1_CL_GFPOrf_pos_E2.pb-CCS
+SRR31904765,PRJNA1197453,SAMN46113886,Revio sequencing: progeny clone E9.pb-CCS derived from Tet-On L1 p53-/- RPE-1 cells treated with DMSO as control,NA,L1_CL_DoxOrf_DMSO_E9.pb-CCS
+SRR32907290,PRJNA1243474,SAMN47624172,Illumina NovaSeq X Plus sequencing: GSM8879613: Hap1_WT_total RNA-seq_biological replicate 4 Homo sapiens RNA-Seq,NA,GSM8879613
+SRR32907303,PRJNA1243474,SAMN47624185,Illumina NovaSeq X Plus sequencing: GSM8879600: Hap1_WT_dsRNA-seq_biological replicate 3 Homo sapiens RNA-Seq,NA,GSM8879600
+SRR13187478,PRJNA682225,SAMN16984611,Illumina HiSeq 4000 sequencing: GSM4954718: hESC ZNF91 wt5 RNA seq rep 1 Homo sapiens RNA-Seq,hESC ZNF91 wt5 RNA seq rep 1,NA
+SRR14362698,PRJNA726243,SAMN18926466,HiSeq X Ten sequencing: GSM5271599: Human oocyte <30 -GV-Rep1 Homo sapiens RNA-Seq,Human oocyte <30 -GV-Rep1,NA
+SRR32907282,PRJNA1243474,SAMN47624164,Illumina NovaSeq X Plus sequencing: GSM8879621: Hap1_ADAR1 KO_total RNA-seq_biological replicate 4 Homo sapiens RNA-Seq,NA,GSM8879621
+SRR32907294,PRJNA1243474,SAMN47624176,Illumina NovaSeq X Plus sequencing: GSM8879609: Hap1_ADAR1 KO_dsRNA-seq_biological replicate 4 Homo sapiens RNA-Seq,NA,GSM8879609
+SRR5564260,PRJNA386593,SAMN07108778,NextSeq 500 sequencing: RNA-seq of ADAR1KO HEK293T cells cultured from clone Interferon beta treated biological replicate clone 2,Human sample from Homo sapiens,ADAR1KO Interferon beta biological replicate 2
+SRR5564270,PRJNA386593,SAMN07108772,NextSeq 500 sequencing: RNA-seq of Wildtype HEK293T cells cultured from clone Interferon beta treated biological replicate clone 2,Human sample from Homo sapiens,Wildtype Interferon beta biological replicate 2
+SRR32907286,PRJNA1243474,SAMN47624168,Illumina NovaSeq X Plus sequencing: GSM8879617: Hap1_ADAR1-E912A KI_total RNA-seq_biological replicate 4 Homo sapiens RNA-Seq,NA,GSM8879617

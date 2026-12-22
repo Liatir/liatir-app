@@ -1,0 +1,14 @@
+{
+  "name": "liatir-304-development",
+  "description": "Compare published aggregate constraints and artificial selection controls.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@liatir/api": "2.0.1"
+  },
+  "liatir": {
+    "displayName": "304 Selection development",
+    "category": "Quality control"
+  }
+}

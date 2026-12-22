@@ -1,0 +1,7 @@
+record,project,sample,species,group,block,role,reason,matching_read_hash,rights_check,independent,possible_figshare_file
+SRR12518579,PRJNA607895,SAMN14484924,Pelobates fuscus,Europe,SAMN14484924,candidate,short fragments only,NA,public archive,no,NA
+SRR36744732,PRJNA1400169,SAMN53833624,Spea multiplicata,America,SAMN53833624,candidate,source overlap and data-use review,SRR36744733,public archive + VGP review,no,NA
+SRR28842282,PRJNA1106242,SAMN41129423,Leptobrachium tengchongense,Asia,possible-59206043,unresolved,assembly link and cohort overlap,NA,public archive,no,59206043
+SRR28842292,PRJNA1106242,SAMN41129427,Leptobrachium guangxiense,Asia,possible-59205476,unresolved,assembly link and cohort overlap,NA,public archive,no,59205476
+SRR28842296,PRJNA1106242,SAMN41129419,Leptobrachium promustache,Asia,possible-59205506,unresolved,assembly link and cohort overlap,NA,public archive,no,59205506
+CNA0105940,CNP0005050,CNS0950950,Oreolalax rhodostigmatus,Asia,CNS0950950,unresolved,"source RNA, donor and lab overlap review",NA,CNGB terms pending,no,NA

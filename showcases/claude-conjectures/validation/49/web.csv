@@ -1,0 +1,38 @@
+id,day_utc_dec_2026,query,blocks,inspected_headings
+26,19,"""genome gazing"" ""moths"" chromosome shatter conjecture 49 replication",4,4
+27,19,"""Eilema griseolum"" ""chromosome"" shattered short fragments mosaic B chromosome genome lepidoptera",6,4
+28,19,"""Lepidoptera"" ""mosaic"" microfragments ""chromosome"" insertions short DNA ladder fragmentation Hifi sex chromosome Lepidoptera assemblies 2026",12,4
+29,19,Lepidoptera W chromosome assembly 2026 errors 10.64898/2026.07.21.739781 silkworm,13,4
+30,19,Project Psyche sequencing data release publication policy Darwin tree of life Sanger data reuse lepidoptera genome,18,4
+31,19,site:projectpsyche.org analysis group W chromosomes B chromosome Lepidoptera repeats 1200 genomes evolution,10,3
+32,19,"site:github.com ""Eilema"" ""conjectures"" chromosomes moth conjecture 49 replication Claude",9,3
+33,19,"site:zenodo.org ""moth"" genome Claude conjectures 49 junctions chromosome Project",7,3
+34,19,"""chromosomes may be partly built"" moths replication investigation Claude conjecture no. 49",3,3
+35,19,assembly validation long reads breakpoint CRAQ Inspector FlagGarrett false positive repeats joins chromosomes structural errors,18,3
+36,19,Lepidoptera W chromosomes sources fragments autosomes transposition B chromosomes ditrysia DNA moth translocated sequences butterfly W,13,3
+37,19,site:pmc.ncbi.nlm.nih.gov Hi-C chimeric ligation reads junction artifacts mapped same DNA restriction fragments,16,3
+38,19,site:pmc.ncbi.nlm.nih.gov anchored hybrid enrichment Lepidoptera targeted exons off target low coverage,8,3
+39,19,"""Ephestia elutella"" W chromosome Z genome female 35 pupae 2026 assembly recombination",6,3
+40,19,site:wellcomeopenresearch.org Eilema griseolum extra chromosome dingy footman B chromosome supernumerary sequence 21,4,3
+41,19,"site:biorxiv.org ""Wrong but useful"" W chromosome assemblies flawed silkworm",4,3
+42,19,"site:projectpsyche.org ""chromosome"" working groups publications B sex W Lepidoptera",6,3
+43,19,"""Ephestia elutella"" W chromosome 2026 assembly ilEphElut1 isolate resequencing GWH CNGB NGDC tobacco moth long read genome female",10,3
+44,19,"""Eilema griseolum"" OR ""Eilema griseola"" ""B chromosome"" ""footman"" moth genome assembly DNA sequences repeats B1 Barr scaffold",6,3
+45,19,"""Cosmia trapezina"" genome sequencing linked reads 10x Hi-C same individual ilCosTrap1",13,3
+46,19,"""ERR18253411"" OR ""SAN28001715"" OR ""ilEphElut1"" assembly details",0,0
+47,19,"""moth"" ""Claude Conjectures"" 49 OR CC049 chromosomes biology validation site:osf.io OR site:github.com OR site:biorxiv.org OR site:zenodo.org",2,2
+48,19,CRAQ genome assembly errors clipping reads structural assembly identification genome biology nature communications,17,3
+49,19,"""B chromosomes"" moths Lepidoptera donor chromosome fragments ""microhomology"" duplications repeats mechanisms DNA",9,3
+50,19,"""Ephestia elutella"" ""35"" pupae ONT Hi-C data Genome assembly SRR13340377",5,3
+51,19,%E8%9D%9D%20%E7%83%9F%E8%8D%89%E7%B2%89%E8%9E%9F%20Ephestia%20elutella%20%E7%BB%84%E8%A3%85%20%E5%8F%82%E8%80%83%E5%9F%BA%E5%9B%A0%E7%BB%84%20PacBio%20%E9%95%BF%E8%AF%BB%E9%95%BF%20%E6%95%B0%E6%8D%AE%E5%BA%93,12,3
+52,19,Nature methods genome assembly join detection kmer Hi-C assembly validation yak Merqury repeat assembly veritymap reads 2026,18,3
+53,20,"""Claude Conjectures"" ""moth"" ""junctions"" validation number 49 genome gazing",3,3
+54,20,"""GCA_963662185.1"" ""Eilema griseolum"" chromosome B1 genomic ""moths"" independent confirmation",1,1
+55,20,"""ERR18253411"" OR ""ilEphElut1"" moth datasets genome",0,0
+56,20,"site:github.com OR site:zenodo.org OR site:biorxiv.org ""Anthropic"" moth chromosomes nucleosome ladder Claude conjectures 49",9,3
+57,20,site:pacb.com PCR amplified ultra low input PacBio HiFi reads duplicate chimera limitations PCR,18,3
+F1,19,"""chimeric"" ""ligation junction"" HiCUP Hi-C PMID",NA,NA
+F2,19,"""Wrong but useful"" silkworm assembly conclusions Walters 2026 abstract",NA,NA
+F3,19,"""Eilema griseolum"" unlocalised B chromosome assembly Eilema Barr ilEilGris10 B",NA,NA
+F4,19,"""Identification of errors in draft genome assemblies"" CRAQ alignments clipped doi errors misassemblies",NA,NA
+F5,20,"""Topological mixing and irreversibility"" in animal chromosome evolution B chromosome moth fragments chromosomal rearrangement",NA,NA

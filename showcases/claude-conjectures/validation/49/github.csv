@@ -1,0 +1,12 @@
+query,count,repos
+"""Claude Conjectures"" ""moths"" in:readme",1,007xf/OpenMolLab
+"""Eilema griseolum"" ""conjecture"" in:readme",0,NA
+"""ERR18253411"" in:readme",0,NA
+"""chromosome stitching"" lepidoptera in:readme",0,NA
+"""conjecture 49"" ""Anthropic"" in:readme",1,MarcosCarreira/catalan-designs
+"""Claude Conjectures"" created:>=2026-12-19",14,Rahul-Gonal/MC38-Check|GodSpeed313/cc233-replication|jedhubbsBCH/claude-conjectures-audit|StephJones87/claude-conjectures-pharmacogenomics|Adrianolima01/sleep-phase-233|sirxcott/mc38-conjecture-290-audit|KitaKen1/note-claude-conjectures-60-figure-4|kamenlevi/claude-conjecture-235|KitaKen1/note-claude-conjectures-23-alignment-selection|KitaKen1/note-claude-conjectures-24-figure-5b|kamenlevi/claude-conjecture-152|shaheerKhanTai/conjecture-lab|bhandarimanish1-art/conjecture-lab|saluca-labs/conjectures-audit
+"""claude-conjecture-49""",0,NA
+"""conjecture-049"" moth",0,NA
+"""claude conjecture"" ""chromosome""",0,NA
+"""genome gazing"" created:>=2026-12-19",0,NA
+"""Claude Conjectures"" ""lepidoptera"" in:readme",1,rdleonhard/ghostwriter-conjecture

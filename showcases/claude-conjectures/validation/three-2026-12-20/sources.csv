@@ -1,0 +1,4 @@
+id,version,status,released,url,sha256,matches,files
+304,1,conjecture,2026-12-17T16:22:03Z,https://conjectures.claude.com/data/c/304/v1/page.json,abb83f94c422dd34a3e3d05034e0395e9ce9dc8221d8a0d5df99c88639f31a51,True,figures/ev-human-chart.svg|figures/ev-adarloss-chart.svg|share.png|figures/ev-rhesus-chart.svg|figure.svg|figures/ev-census-chart.svg
+252,3,conjecture,2026-12-17T16:21:29Z,https://conjectures.claude.com/data/c/252/v3/page.json,9befcb2f4047df4a8082117803f66161bf60464c397eed7b9a68de0cb7403c77,True,figure.svg|figures/ev-rna-chart.svg|share.png
+279,3,conjecture,2026-12-17T16:21:48Z,https://conjectures.claude.com/data/c/279/v3/page.json,44e986295c363f01636f2c4efb235a940c7864613cbe4bcb489dec80f8464427,True,figure.svg|share.png|figures/ev-census-chart.svg|figures/ev-structure-chart.svg

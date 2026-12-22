@@ -1,0 +1,7387 @@
+{
+  "mode": "full",
+  "families": 12,
+  "presentations": 3168,
+  "orientationPairs": 1584,
+  "countChecks": 2976,
+  "callDigest": "911d01f05ab824883167e427c3557d29b4129dc9a2f0408b9de0d7f28f124ca8",
+  "publicConstraints": {
+    "source": {
+      "copies": 89,
+      "ag": 11.4,
+      "tc": 2.4
+    },
+    "audit": {
+      "all": {
+        "copies": 1564,
+        "ag": 3.1043,
+        "tc": 2.7607,
+        "difference": 0.3436
+      },
+      "single": {
+        "copies": 569,
+        "ag": 4.37,
+        "tc": 4.13,
+        "difference": 0.2396
+      },
+      "both": {
+        "copies": 995,
+        "ag": 2.76,
+        "tc": 2.39,
+        "difference": 0.3668
+      }
+    },
+    "singleCopyShare": 0.363810742,
+    "weight": {
+      "ag": {
+        "equalCopyRange": [
+          3.340735294,
+          3.350735294
+        ],
+        "publishedRange": [
+          3.10425,
+          3.10435
+        ],
+        "compatible": false,
+        "impliedSingleShare": [
+          0.210714286,
+          0.216987578
+        ]
+      },
+      "tc": {
+        "equalCopyRange": [
+          3.018030691,
+          3.028030691
+        ],
+        "publishedRange": [
+          2.76065,
+          2.76075
+        ],
+        "compatible": false,
+        "impliedSingleShare": [
+          0.210143678,
+          0.215948276
+        ]
+      },
+      "difference": {
+        "equalCopyRange": [
+          0.320473274,
+          0.320573274
+        ],
+        "publishedRange": [
+          0.34355,
+          0.34365
+        ],
+        "compatible": false,
+        "impliedSingleShare": [
+          0.181603774,
+          0.183176101
+        ]
+      }
+    },
+    "sourceRange": [
+      8.9,
+      9.1
+    ],
+    "maximumAg": 4.375,
+    "minimumAgGap": 6.975,
+    "maximumMix": 1.99,
+    "minimumGap": 6.91,
+    "maximumCommonMix": 0.36685,
+    "complement": [
+      {
+        "share": 0.01,
+        "difference": 0.256161616,
+        "range": [
+          0.25510101,
+          0.257222222
+        ]
+      },
+      {
+        "share": 0.056905371,
+        "difference": -0.178718373,
+        "range": [
+          -0.184805288,
+          -0.172631458
+        ]
+      },
+      {
+        "share": 0.1,
+        "difference": -0.618222222,
+        "range": [
+          -0.629388889,
+          -0.607055556
+        ]
+      }
+    ],
+    "zeroThreshold": [
+      0.037752747,
+      0.03861236
+    ]
+  },
+  "unchanged": {
+    "n": 48,
+    "truth": {
+      "a": 2304,
+      "ag": 0,
+      "t": 2304,
+      "tc": 0,
+      "copy": 0,
+      "pooled": 0
+    },
+    "exact": {
+      "kept": 48,
+      "correct": 48,
+      "partialKept": 24,
+      "partialCorrect": 24,
+      "retained": {
+        "a": 2304,
+        "ag": 0,
+        "t": 2304,
+        "tc": 0,
+        "copy": 0,
+        "pooled": 0
+      },
+      "measured": {
+        "a": 2304,
+        "ag": 0,
+        "t": 2304,
+        "tc": 0,
+        "copy": 0,
+        "pooled": 0
+      },
+      "effects": {
+        "copy": {
+          "selection": 0,
+          "scoring": 0
+        },
+        "pooled": {
+          "selection": 0,
+          "scoring": 0
+        }
+      }
+    },
+    "tolerant": {
+      "kept": 48,
+      "correct": 48,
+      "partialKept": 24,
+      "partialCorrect": 24,
+      "retained": {
+        "a": 2304,
+        "ag": 0,
+        "t": 2304,
+        "tc": 0,
+        "copy": 0,
+        "pooled": 0
+      },
+      "measured": {
+        "a": 2304,
+        "ag": 0,
+        "t": 2304,
+        "tc": 0,
+        "copy": 0,
+        "pooled": 0
+      },
+      "effects": {
+        "copy": {
+          "selection": 0,
+          "scoring": 0
+        },
+        "pooled": {
+          "selection": 0,
+          "scoring": 0
+        }
+      }
+    }
+  },
+  "matrix": [
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 2,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 24,
+        "t": 1152,
+        "tc": 0,
+        "copy": 2.368551587,
+        "pooled": 2.083333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 12,
+          "t": 768,
+          "tc": 0,
+          "copy": 1.579034392,
+          "pooled": 1.5625
+        },
+        "measured": {
+          "a": 768,
+          "ag": 12,
+          "t": 768,
+          "tc": 0,
+          "copy": 1.579034392,
+          "pooled": 1.5625
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.789517195,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.520833333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 2,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 2,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 15,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 24,
+        "t": 1152,
+        "tc": 0,
+        "copy": 2.368551587,
+        "pooled": 2.083333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 12,
+          "t": 768,
+          "tc": 0,
+          "copy": 1.579034392,
+          "pooled": 1.5625
+        },
+        "measured": {
+          "a": 768,
+          "ag": 12,
+          "t": 768,
+          "tc": 0,
+          "copy": 1.579034392,
+          "pooled": 1.5625
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.789517195,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.520833333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 15,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 15,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 17,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 24,
+        "t": 1152,
+        "tc": 0,
+        "copy": 2.368551587,
+        "pooled": 2.083333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 17,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 17,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 60,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 24,
+        "t": 1152,
+        "tc": 0,
+        "copy": 2.368551587,
+        "pooled": 2.083333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 60,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": 60,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": "draw",
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 24,
+        "t": 1152,
+        "tc": 0,
+        "copy": 2.368551587,
+        "pooled": 2.083333333
+      },
+      "exact": {
+        "kept": 22,
+        "correct": 22,
+        "partialKept": 10,
+        "partialCorrect": 10,
+        "retained": {
+          "a": 1088,
+          "ag": 22,
+          "t": 1088,
+          "tc": 0,
+          "copy": 2.29978355,
+          "pooled": 2.022058824
+        },
+        "measured": {
+          "a": 1088,
+          "ag": 22,
+          "t": 1088,
+          "tc": 0,
+          "copy": 2.29978355,
+          "pooled": 2.022058824
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.068768037,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.061274509,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 24,
+          "t": 1152,
+          "tc": 0,
+          "copy": 2.368551587,
+          "pooled": 2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": "draw",
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 22,
+        "correct": 22,
+        "partialKept": 10,
+        "partialCorrect": 10,
+        "retained": {
+          "a": 1088,
+          "ag": 34,
+          "t": 1088,
+          "tc": 0,
+          "copy": 3.161075036,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1088,
+          "ag": 34,
+          "t": 1088,
+          "tc": 0,
+          "copy": 3.161075036,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.003006253,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 1,
+      "offset": "draw",
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 36,
+        "t": 1152,
+        "tc": 0,
+        "copy": 3.158068783,
+        "pooled": 3.125
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 10,
+        "partialCorrect": 10,
+        "retained": {
+          "a": 960,
+          "ag": 30,
+          "t": 960,
+          "tc": 0,
+          "copy": 3.16468254,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 960,
+          "ag": 30,
+          "t": 960,
+          "tc": 0,
+          "copy": 3.16468254,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.006613757,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 36,
+          "t": 1152,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 2,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 48,
+        "t": 1152,
+        "tc": 0,
+        "copy": 4.737103175,
+        "pooled": 4.166666667
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": -1.579034392,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -1.041666667,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 2,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 2,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 15,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 48,
+        "t": 1152,
+        "tc": 0,
+        "copy": 4.737103175,
+        "pooled": 4.166666667
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 24,
+          "t": 768,
+          "tc": 0,
+          "copy": 3.158068783,
+          "pooled": 3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": -1.579034392,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -1.041666667,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 15,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 15,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 17,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 48,
+        "t": 1152,
+        "tc": 0,
+        "copy": 4.737103175,
+        "pooled": 4.166666667
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 17,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 17,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 60,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 48,
+        "t": 1152,
+        "tc": 0,
+        "copy": 4.737103175,
+        "pooled": 4.166666667
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 60,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": 60,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": "draw",
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 48,
+        "t": 1152,
+        "tc": 0,
+        "copy": 4.737103175,
+        "pooled": 4.166666667
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 40,
+          "t": 1032,
+          "tc": 0,
+          "copy": 4.345238095,
+          "pooled": 3.875968992
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 40,
+          "t": 1032,
+          "tc": 0,
+          "copy": 4.345238095,
+          "pooled": 3.875968992
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.39186508,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.290697675,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 48,
+          "t": 1152,
+          "tc": 0,
+          "copy": 4.737103175,
+          "pooled": 4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": "draw",
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 64,
+          "t": 1032,
+          "tc": 0,
+          "copy": 6.240079365,
+          "pooled": 6.201550388
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 64,
+          "t": 1032,
+          "tc": 0,
+          "copy": 6.240079365,
+          "pooled": 6.201550388
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.076058201,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.048449612,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 2,
+      "offset": "draw",
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 72,
+        "t": 1152,
+        "tc": 0,
+        "copy": 6.316137566,
+        "pooled": 6.25
+      },
+      "exact": {
+        "kept": 16,
+        "correct": 16,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 792,
+          "ag": 48,
+          "t": 792,
+          "tc": 0,
+          "copy": 6.125992063,
+          "pooled": 6.060606061
+        },
+        "measured": {
+          "a": 792,
+          "ag": 48,
+          "t": 792,
+          "tc": 0,
+          "copy": 6.125992063,
+          "pooled": 6.060606061
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.190145503,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.189393939,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 72,
+          "t": 1152,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 2,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 96,
+        "t": 1152,
+        "tc": 0,
+        "copy": 9.474206349,
+        "pooled": 8.333333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": -3.158068783,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -2.083333333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": -3.158068783,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -2.083333333,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 2,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 96,
+          "t": 768,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 768,
+          "ag": 96,
+          "t": 768,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 96,
+          "t": 768,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 768,
+          "ag": 96,
+          "t": 768,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 2,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 15,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 96,
+        "t": 1152,
+        "tc": 0,
+        "copy": 9.474206349,
+        "pooled": 8.333333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 48,
+          "t": 768,
+          "tc": 0,
+          "copy": 6.316137566,
+          "pooled": 6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": -3.158068783,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -2.083333333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 15,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 96,
+          "t": 768,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 768,
+          "ag": 96,
+          "t": 768,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 15,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 17,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 96,
+        "t": 1152,
+        "tc": 0,
+        "copy": 9.474206349,
+        "pooled": 8.333333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 17,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 17,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 60,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 96,
+        "t": 1152,
+        "tc": 0,
+        "copy": 9.474206349,
+        "pooled": 8.333333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 60,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": 60,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": "draw",
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 96,
+        "t": 1152,
+        "tc": 0,
+        "copy": 9.474206349,
+        "pooled": 8.333333333
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 80,
+          "t": 1032,
+          "tc": 0,
+          "copy": 8.69047619,
+          "pooled": 7.751937984
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 80,
+          "t": 1032,
+          "tc": 0,
+          "copy": 8.69047619,
+          "pooled": 7.751937984
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.783730159,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.581395349,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 96,
+          "t": 1152,
+          "tc": 0,
+          "copy": 9.474206349,
+          "pooled": 8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": "draw",
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 128,
+          "t": 1032,
+          "tc": 0,
+          "copy": 12.48015873,
+          "pooled": 12.403100775
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 128,
+          "t": 1032,
+          "tc": 0,
+          "copy": 12.48015873,
+          "pooled": 12.403100775
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.152116402,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.096899225,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "ag",
+      "load": 4,
+      "offset": "draw",
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 144,
+        "t": 1152,
+        "tc": 0,
+        "copy": 12.632275132,
+        "pooled": 12.5
+      },
+      "exact": {
+        "kept": 16,
+        "correct": 16,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 792,
+          "ag": 96,
+          "t": 792,
+          "tc": 0,
+          "copy": 12.251984127,
+          "pooled": 12.121212121
+        },
+        "measured": {
+          "a": 792,
+          "ag": 96,
+          "t": 792,
+          "tc": 0,
+          "copy": 12.251984127,
+          "pooled": 12.121212121
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.380291005,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -0.378787879,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 144,
+          "t": 1152,
+          "tc": 0,
+          "copy": 12.632275132,
+          "pooled": 12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 2,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 24,
+        "copy": -2.368551587,
+        "pooled": -2.083333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 12,
+          "copy": -1.579034392,
+          "pooled": -1.5625
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 12,
+          "copy": -1.579034392,
+          "pooled": -1.5625
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.789517195,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.520833333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 2,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 2,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 15,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 24,
+        "copy": -2.368551587,
+        "pooled": -2.083333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 12,
+          "copy": -1.579034392,
+          "pooled": -1.5625
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 12,
+          "copy": -1.579034392,
+          "pooled": -1.5625
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.789517195,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.520833333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 15,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 15,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 17,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 24,
+        "copy": -2.368551587,
+        "pooled": -2.083333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 17,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 17,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 60,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 24,
+        "copy": -2.368551587,
+        "pooled": -2.083333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 60,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": 60,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": "draw",
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 24,
+        "copy": -2.368551587,
+        "pooled": -2.083333333
+      },
+      "exact": {
+        "kept": 22,
+        "correct": 22,
+        "partialKept": 10,
+        "partialCorrect": 10,
+        "retained": {
+          "a": 1088,
+          "ag": 0,
+          "t": 1088,
+          "tc": 22,
+          "copy": -2.29978355,
+          "pooled": -2.022058824
+        },
+        "measured": {
+          "a": 1088,
+          "ag": 0,
+          "t": 1088,
+          "tc": 22,
+          "copy": -2.29978355,
+          "pooled": -2.022058824
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.068768037,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.061274509,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 24,
+          "copy": -2.368551587,
+          "pooled": -2.083333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": "draw",
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 22,
+        "correct": 22,
+        "partialKept": 10,
+        "partialCorrect": 10,
+        "retained": {
+          "a": 1088,
+          "ag": 0,
+          "t": 1088,
+          "tc": 34,
+          "copy": -3.161075036,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1088,
+          "ag": 0,
+          "t": 1088,
+          "tc": 34,
+          "copy": -3.161075036,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.003006253,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 1,
+      "offset": "draw",
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 36,
+        "copy": -3.158068783,
+        "pooled": -3.125
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 10,
+        "partialCorrect": 10,
+        "retained": {
+          "a": 960,
+          "ag": 0,
+          "t": 960,
+          "tc": 30,
+          "copy": -3.16468254,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 960,
+          "ag": 0,
+          "t": 960,
+          "tc": 30,
+          "copy": -3.16468254,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": -0.006613757,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 36,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 2,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 48,
+        "copy": -4.737103175,
+        "pooled": -4.166666667
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 1.579034392,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 1.041666667,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 2,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 2,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 15,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 48,
+        "copy": -4.737103175,
+        "pooled": -4.166666667
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 24,
+          "copy": -3.158068783,
+          "pooled": -3.125
+        },
+        "effects": {
+          "copy": {
+            "selection": 1.579034392,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 1.041666667,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 15,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 15,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 17,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 48,
+        "copy": -4.737103175,
+        "pooled": -4.166666667
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 17,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 17,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 60,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 48,
+        "copy": -4.737103175,
+        "pooled": -4.166666667
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 60,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": 60,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": "draw",
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 48,
+        "copy": -4.737103175,
+        "pooled": -4.166666667
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 40,
+          "copy": -4.345238095,
+          "pooled": -3.875968992
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 40,
+          "copy": -4.345238095,
+          "pooled": -3.875968992
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.39186508,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.290697675,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 48,
+          "copy": -4.737103175,
+          "pooled": -4.166666667
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": "draw",
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 64,
+          "copy": -6.240079365,
+          "pooled": -6.201550388
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 64,
+          "copy": -6.240079365,
+          "pooled": -6.201550388
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.076058201,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.048449612,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 2,
+      "offset": "draw",
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 72,
+        "copy": -6.316137566,
+        "pooled": -6.25
+      },
+      "exact": {
+        "kept": 16,
+        "correct": 16,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 792,
+          "ag": 0,
+          "t": 792,
+          "tc": 48,
+          "copy": -6.125992063,
+          "pooled": -6.060606061
+        },
+        "measured": {
+          "a": 792,
+          "ag": 0,
+          "t": 792,
+          "tc": 48,
+          "copy": -6.125992063,
+          "pooled": -6.060606061
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.190145503,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.189393939,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 72,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 2,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 96,
+        "copy": -9.474206349,
+        "pooled": -8.333333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 3.158068783,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 2.083333333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 3.158068783,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 2.083333333,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 2,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 96,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 96,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 96,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 96,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 2,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 15,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 96,
+        "copy": -9.474206349,
+        "pooled": -8.333333333
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 48,
+          "copy": -6.316137566,
+          "pooled": -6.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 3.158068783,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 2.083333333,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 15,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 12,
+        "correct": 12,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 96,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 768,
+          "ag": 0,
+          "t": 768,
+          "tc": 96,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 15,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 0,
+        "correct": 0,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": null,
+        "measured": null,
+        "effects": {
+          "copy": null,
+          "pooled": null
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 17,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 96,
+        "copy": -9.474206349,
+        "pooled": -8.333333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 17,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 17,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 60,
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 96,
+        "copy": -9.474206349,
+        "pooled": -8.333333333
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 60,
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": 60,
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": "draw",
+      "kind": "fixed",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 96,
+        "copy": -9.474206349,
+        "pooled": -8.333333333
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 80,
+          "copy": -8.69047619,
+          "pooled": -7.751937984
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 80,
+          "copy": -8.69047619,
+          "pooled": -7.751937984
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.783730159,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.581395349,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 96,
+          "copy": -9.474206349,
+          "pooled": -8.333333333
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": "draw",
+      "kind": "equal",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 20,
+        "correct": 20,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 128,
+          "copy": -12.48015873,
+          "pooled": -12.403100775
+        },
+        "measured": {
+          "a": 1032,
+          "ag": 0,
+          "t": 1032,
+          "tc": 128,
+          "copy": -12.48015873,
+          "pooled": -12.403100775
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.152116402,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.096899225,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    {
+      "direction": "tc",
+      "load": 4,
+      "offset": "draw",
+      "kind": "second",
+      "n": 24,
+      "truth": {
+        "a": 1152,
+        "ag": 0,
+        "t": 1152,
+        "tc": 144,
+        "copy": -12.632275132,
+        "pooled": -12.5
+      },
+      "exact": {
+        "kept": 16,
+        "correct": 16,
+        "partialKept": 8,
+        "partialCorrect": 8,
+        "retained": {
+          "a": 792,
+          "ag": 0,
+          "t": 792,
+          "tc": 96,
+          "copy": -12.251984127,
+          "pooled": -12.121212121
+        },
+        "measured": {
+          "a": 792,
+          "ag": 0,
+          "t": 792,
+          "tc": 96,
+          "copy": -12.251984127,
+          "pooled": -12.121212121
+        },
+        "effects": {
+          "copy": {
+            "selection": 0.380291005,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0.378787879,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "measured": {
+          "a": 1152,
+          "ag": 0,
+          "t": 1152,
+          "tc": 144,
+          "copy": -12.632275132,
+          "pooled": -12.5
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    }
+  ],
+  "nulls": {
+    "balanced": {
+      "n": 48,
+      "truth": {
+        "a": 2304,
+        "ag": 48,
+        "t": 2304,
+        "tc": 48,
+        "copy": 0,
+        "pooled": 0
+      },
+      "exact": {
+        "kept": 24,
+        "correct": 24,
+        "partialKept": 0,
+        "partialCorrect": 0,
+        "retained": {
+          "a": 1536,
+          "ag": 24,
+          "t": 1536,
+          "tc": 24,
+          "copy": 0,
+          "pooled": 0
+        },
+        "measured": {
+          "a": 1536,
+          "ag": 24,
+          "t": 1536,
+          "tc": 24,
+          "copy": 0,
+          "pooled": 0
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 48,
+        "correct": 48,
+        "partialKept": 24,
+        "partialCorrect": 24,
+        "retained": {
+          "a": 2304,
+          "ag": 48,
+          "t": 2304,
+          "tc": 48,
+          "copy": 0,
+          "pooled": 0
+        },
+        "measured": {
+          "a": 2304,
+          "ag": 48,
+          "t": 2304,
+          "tc": 48,
+          "copy": 0,
+          "pooled": 0
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    "agNear": {
+      "n": 48,
+      "truth": {
+        "a": 2304,
+        "ag": 48,
+        "t": 2304,
+        "tc": 48,
+        "copy": 0,
+        "pooled": 0
+      },
+      "exact": {
+        "kept": 36,
+        "correct": 36,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1920,
+          "ag": 24,
+          "t": 1920,
+          "tc": 48,
+          "copy": -2.105379189,
+          "pooled": -1.25
+        },
+        "measured": {
+          "a": 1920,
+          "ag": 24,
+          "t": 1920,
+          "tc": 48,
+          "copy": -2.105379189,
+          "pooled": -1.25
+        },
+        "effects": {
+          "copy": {
+            "selection": -2.105379189,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": -1.25,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 48,
+        "correct": 48,
+        "partialKept": 24,
+        "partialCorrect": 24,
+        "retained": {
+          "a": 2304,
+          "ag": 48,
+          "t": 2304,
+          "tc": 48,
+          "copy": 0,
+          "pooled": 0
+        },
+        "measured": {
+          "a": 2304,
+          "ag": 48,
+          "t": 2304,
+          "tc": 48,
+          "copy": 0,
+          "pooled": 0
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    },
+    "tcNear": {
+      "n": 48,
+      "truth": {
+        "a": 2304,
+        "ag": 48,
+        "t": 2304,
+        "tc": 48,
+        "copy": 0,
+        "pooled": 0
+      },
+      "exact": {
+        "kept": 36,
+        "correct": 36,
+        "partialKept": 12,
+        "partialCorrect": 12,
+        "retained": {
+          "a": 1920,
+          "ag": 48,
+          "t": 1920,
+          "tc": 24,
+          "copy": 2.105379189,
+          "pooled": 1.25
+        },
+        "measured": {
+          "a": 1920,
+          "ag": 48,
+          "t": 1920,
+          "tc": 24,
+          "copy": 2.105379189,
+          "pooled": 1.25
+        },
+        "effects": {
+          "copy": {
+            "selection": 2.105379189,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 1.25,
+            "scoring": 0
+          }
+        }
+      },
+      "tolerant": {
+        "kept": 48,
+        "correct": 48,
+        "partialKept": 24,
+        "partialCorrect": 24,
+        "retained": {
+          "a": 2304,
+          "ag": 48,
+          "t": 2304,
+          "tc": 48,
+          "copy": 0,
+          "pooled": 0
+        },
+        "measured": {
+          "a": 2304,
+          "ag": 48,
+          "t": 2304,
+          "tc": 48,
+          "copy": 0,
+          "pooled": 0
+        },
+        "effects": {
+          "copy": {
+            "selection": 0,
+            "scoring": 0
+          },
+          "pooled": {
+            "selection": 0,
+            "scoring": 0
+          }
+        }
+      }
+    }
+  },
+  "controls": {
+    "genomic": {
+      "expected": "genomic",
+      "statuses": {
+        "genomic": 12
+      },
+      "exact": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      }
+    },
+    "fragment": {
+      "expected": "genomic",
+      "statuses": {
+        "genomic": 12
+      },
+      "exact": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      }
+    },
+    "block": {
+      "expected": "block",
+      "statuses": {
+        "block": 12
+      },
+      "exact": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      }
+    },
+    "eroded": {
+      "expected": "block",
+      "statuses": {
+        "assigned": 12
+      },
+      "exact": {
+        "accepted": 12,
+        "correct": 0,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 12,
+        "correct": 0,
+        "wrongParent": 0
+      }
+    },
+    "tie": {
+      "expected": "tie",
+      "statuses": {
+        "tie": 12
+      },
+      "exact": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 0,
+        "correct": 12,
+        "wrongParent": 0
+      }
+    },
+    "near": {
+      "expected": "assigned",
+      "statuses": {
+        "assigned": 12
+      },
+      "exact": {
+        "accepted": 12,
+        "correct": 12,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 12,
+        "correct": 12,
+        "wrongParent": 0
+      }
+    },
+    "displaced": {
+      "expected": "assigned",
+      "statuses": {
+        "assigned": 12
+      },
+      "exact": {
+        "accepted": 12,
+        "correct": 0,
+        "wrongParent": 12
+      },
+      "tolerant": {
+        "accepted": 12,
+        "correct": 0,
+        "wrongParent": 12
+      }
+    },
+    "isolated": {
+      "expected": "assigned",
+      "statuses": {
+        "assigned": 12
+      },
+      "exact": {
+        "accepted": 12,
+        "correct": 12,
+        "wrongParent": 0
+      },
+      "tolerant": {
+        "accepted": 12,
+        "correct": 12,
+        "wrongParent": 0
+      }
+    }
+  },
+  "frozenControl": true
+}

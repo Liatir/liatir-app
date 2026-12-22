@@ -1,0 +1,114 @@
+request_id,source,identifier,year,title
+publications,MED,40702183,2025,Complex genetic variation in nearly complete human genomes.
+publications,MED,40702182,2025,"Structural variation in 1,019 diverse humans based on long-read sequencing."
+publications,MED,40269156,2025,Human de novo mutation rates from a four-generation pedigree reference.
+publications,MED,37323659,2023,Discovery of non-reference processed pseudogenes in the Swedish population.
+publications,MED,33681998,2021,Higher Rates of Processed Pseudogene Acquisition in Humans and Three Great Apes Revealed by Long-Read Assemblies.
+publications,MED,28662076,2017,Landscape and variation of novel retroduplications in 26 human populations.
+publications,MED,26224704,2015,A Genome-Wide Landscape of Retrocopies in Primate Genomes.
+publications,MED,24026178,2013,Analysis of variable retroduplications in human populations suggests coupling of retrotransposition to cell division.
+additional,MED,23497673,2013,Retrotransposition of gene transcripts leads to structural variation in mammalian genomes.
+additional,MED,23359205,2013,Gene copy-number polymorphism caused by retrotransposition in humans.
+smad4,MED,28867604,2017,Characterization and Genomic Localization of a SMAD4 Processed Pseudogene.
+target0,PPR,PPR1117549,2025,The Chromosomal-Boundary Paradox of Processed Pseudogene Annotation in the T2T Era
+target0,MED,41699652,2026,Boundary-associated propagation of a processed pseudogene dissects pre-existing limitations of genome annotation in the T2T era.
+target0,MED,37055747,2023,Promoter evolution of mammalian gene duplicates.
+target0,MED,25538793,2014,Genes on B chromosomes of vertebrates.
+target0,MED,20615899,2010,Segmental duplications in the human genome reveal details of pseudogene formation.
+target0,MED,21177646,2011,Arxes: retrotransposed genes required for adipogenesis.
+target0,MED,18842824,2008,Analysis of copy number variants and segmental duplications in the human genome: Evidence for a change in the process of formation in recent evolutionary history.
+target0,MED,12421752,2002,Gene content and function of the ancestral chromosome fusion site in human chromosome 2q13-2q14.1 and paralogous regions.
+target1,PPR,PPR173445,2020,Higher rates of processed pseudogene acquisition in humans and three great apes revealed by long read assemblies
+target1,MED,33681998,2021,Higher Rates of Processed Pseudogene Acquisition in Humans and Three Great Apes Revealed by Long-Read Assemblies.
+target1,MED,36781728,2023,Finding Rearrangements in Nanopore DNA Reads with LAST and dnarrange.
+target1,PPR,PPR499696,2022,Finding rearrangements in nanopore DNA reads with last and dnarrange
+target1,MED,26165824,2015,Processed Pseudogene Confounding Deletion/Duplication Assays for SMAD4.
+target1,MED,28867604,2017,Characterization and Genomic Localization of a SMAD4 Processed Pseudogene.
+target1,MED,1359871,1992,Restriction fragment length variants in the marsupial Sminthopsis crassicaudata.
+papers-cited,MED,41699652,2026,Boundary-associated propagation of a processed pseudogene dissects pre-existing limitations of genome annotation in the T2T era.
+papers-cited,MED,41319129,2026,Genetic risk factor identification for common epilepsies guided by integrative omics data analysis.
+papers-cited,MED,42620747,2026,SERHL regulates invasion and metastasis through KLF16-PLCB1/PRKCA signaling in gastric cancer cells.
+papers-cited,MED,36672913,2023,Functional Characterization of a Phf8 Processed Pseudogene in the Mouse Genome.
+papers-cited,PPR,PPR558702,2022,Functional characterization of a PHF8 processed pseudogene in the mouse genome
+papers-cited,MED,35933092,2022,Identification of Pseudo-R genes in Vitis vinifera and characterization of their role as immunomodulators in host-pathogen interactions.
+papers-cited,MED,35077588,2022,Identification of processed pseudogenes in the genome of Thoroughbred horses: Possibility of gene-doping detection considering the presence of pseudogenes.
+papers-cited,MED,34165723,2021,Pseudogene Profiling for Cancer Subtype Classification.
+papers-cited,MED,34165707,2021,Computational Methods for Pseudogene Annotation Based on Sequence Homology.
+papers-cited,MED,33131056,2020,From membrane to mineralization: the curious case of the ABCC6 transporter.
+papers-cited,MED,31981699,2020,The genomic context of retrocopies increases their chance of functional relevancy in mammals.
+papers-cited,MED,31400206,2019,Gene Fusions Derived by Transcriptional Readthrough are Driven by Segmental Duplication in Human.
+papers-cited,MED,31161861,2019,Origination and Function of Plant Pseudogenes.
+papers-cited,MED,29703149,2018,CNVs are associated with genomic architecture in a songbird.
+papers-cited,MED,29206165,2017,Current Research on Non-Coding Ribonucleic Acid (RNA).
+papers-cited,MED,28445416,2017,Structure-Function Model for Kissing Loop Interactions That Initiate Dimerization of Ty1 RNA.
+papers-cited,MED,26781813,2016,Role of non-coding sequence variants in cancer.
+papers-cited,MED,26196062,2015,Gene structure variation in segmental duplication block C of human chromosome 7q 11.23 during primate evolution.
+papers-cited,MED,26054339,2015,Widespread rescue of Y-linked genes by gene movement to autosomes.
+papers-cited,MED,24871464,2014,"The CLRX.1/NOD24 (NLRP2P) pseudogene codes a functional negative regulator of NF-κB, pyrin-only protein 4."
+papers-cited,MED,24733912,2014,Enhanced evolution by stochastically variable modification of epigenetic marks in the early embryo.
+papers-cited,MED,24399747,2014,Using pseudogene database to identify lineage-specific genes and pseudogenes in humans and chimpanzees.
+papers-cited,MED,24823769,2014,Computational methods for pseudogene annotation based on sequence homology.
+papers-cited,MED,24312389,2013,Both positive and negative selection pressures contribute to the polymorphism pattern of the duplicated human CYP21A2 gene.
+papers-cited,MED,22611337,2012,Pseudogenes.
+papers-cited,MED,22383692,2012,Identification of gene mutations in autosomal dominant polycystic kidney disease through targeted resequencing.
+papers-cited,MED,22045666,2012,PTEN genomic deletions that characterize aggressive prostate cancer originate close to segmental duplications.
+papers-cited,MED,21177646,2011,Arxes: retrotransposed genes required for adipogenesis.
+long-cited,MED,41473691,2025,From Genomic Fossils to Functional Elements: The Evolving Story of Pseudogenes.
+long-cited,PPR,PPR1117549,2025,The Chromosomal-Boundary Paradox of Processed Pseudogene Annotation in the T2T Era
+long-cited,MED,40264183,2025,Structural features of somatic and germline retrotransposition events in humans.
+long-cited,MED,39350025,2024,"A large structural variant collection in Holstein cattle and associated database for variant discovery, characterization, and application."
+long-cited,MED,39086926,2024,hnRNPs: roles in neurodevelopment and implication for brain disorders.
+long-cited,MED,38946312,2024,Duplications and Retrogenes Are Numerous and Widespread in Modern Canine Genomic Assemblies.
+long-cited,PPR,PPR838452,2024,Contribution of de novo retroelements to birth defects and childhood cancers
+long-cited,MED,38060983,2023,Interchromosomal Colocalization with Parental Genes Is Linked to the Function and Evolution of Mammalian Retrocopies.
+long-cited,MED,37565562,2023,Comparative Genomic Analysis Identifies Great-Ape-Specific Structural Variants and Their Evolutionary Relevance.
+long-cited,MED,37289743,2023,Ancient segmentally duplicated LCORL retrocopies in equids.
+long-cited,MED,35961775,2022,"Recent, full-length gene retrocopies are common in canids."
+long-cited,MED,35875144,2022,Pseudogenes and Liquid Phase Separation in Epigenetic Expression.
+long-cited,MED,35641504,2022,Structural variant-based pangenome construction has low sensitivity to variability of haplotype-resolved bovine assemblies.
+long-cited,MED,35597955,2022,Exome-wide analysis of copy number variation shows association of the human leukocyte antigen region with asthma in UK Biobank.
+long-cited,PPR,PPR416036,2021,Structural variant-based pangenome construction has low sensitivity to variability of haplotype-resolved bovine assemblies
+long-cited,MED,34158502,2021,Comprehensive identification of transposable element insertions using multiple sequencing technologies.
+trioref,MED,42058905,2026,Characterization of retrocopies in 663 individuals with esophageal squamous cell carcinoma.
+trioref,MED,40264183,2025,Structural features of somatic and germline retrotransposition events in humans.
+trioref,MED,38060983,2023,Interchromosomal Colocalization with Parental Genes Is Linked to the Function and Evolution of Mammalian Retrocopies.
+trioref,MED,37289743,2023,Ancient segmentally duplicated LCORL retrocopies in equids.
+trioref,MED,35961775,2022,"Recent, full-length gene retrocopies are common in canids."
+trioref,MED,35627104,2022,mRNA Vaccines: Why Is the Biology of Retroposition Ignored?
+trioref,MED,34940842,2022,Tracing the Origin and Evolutionary Fate of Recent Gene Retrocopies in Natural Populations of the House Mouse.
+trioref,MED,32717039,2021,sideRETRO: a pipeline for identifying somatic and polymorphic insertions of processed pseudogenes or retrocopies.
+trioref,MED,33526666,2021,The mutational load in natural populations is significantly affected by high primary rates of retroposition.
+trioref,MED,33478113,2021,"Cancer, Retrogenes, and Evolution."
+trioref,MED,33510865,2021,Interpopulation differences of retroduplication variations (RDVs) in rice retrogenes and their phenotypic correlations.
+trioref,MED,34165723,2021,Pseudogene Profiling for Cancer Subtype Classification.
+trioref,PPR,PPR196562,2020,Insights into dispersed duplications and complex structural mutations from whole genome sequencing 706 families
+trioref,MED,32717834,2020,Multiple FGF4 Retrocopies Recently Derived within Canids.
+trioref,MED,32460305,2020,"Mapping and characterization of structural variation in 17,795 human genomes."
+trioref,MED,31848477,2020,Overcoming challenges and dogmas to understand the functions of pseudogenes.
+trioref,MED,31575651,2019,Pedigree-based estimation of human mobile element retrotransposition rates.
+trioref,MED,31522275,2020,An Evolutionary Perspective on the Impact of Genomic Copy Number Variation on Human Health.
+trioref,MED,31124564,2019,Resolving the Insertion Sites of Polymorphic Duplications Reveals a HERC2 Haplotype under Selection.
+trioref,MED,30353964,2019,Allele balance bias identifies systematic genotyping errors and false disease associations.
+trioref,MED,30096459,2018,Transcriptional activation of a chimeric retrogene PIPSL in a hominoid ancestor.
+trioref,MED,30003608,2019,The impact of transposable elements in adaptive evolution.
+trioref,MED,29901849,2018,Pinaceae show elevated rates of gene turnover that are robust to incomplete gene annotation.
+trioref,MED,29505568,2018,Spliced integrated retrotransposed element (SpIRE) formation in the human genome.
+trioref,PPR,PPR25044,2017,Pinaceae show elevated rates of gene duplication and gene loss that are robust to incomplete gene annotation
+trioref,MED,28662076,2017,Landscape and variation of novel retroduplications in 26 human populations.
+trioref,MED,28605529,2017,"The Genomic Impact of Gene Retrocopies: What Have We Learned from Comparative Genomics, Population Genomics, and Transcriptomic Analyses?"
+trioref,MED,28406439,2017,Protein-Coding Genes' Retrocopies and Their Functions.
+trioref,MED,27924034,2017,"Comprehensive characterization, annotation and innovative use of Infinium DNA methylation BeadChip probes."
+trioref,MED,27934698,2016,LTR-mediated retroposition as a mechanism of RNA-based duplication in metazoans.
+trioref,MED,27600022,2016,Emergence and evolution of inter-specific segregating retrocopies in cynomolgus monkey (Macaca fascicularis) and rhesus macaque (Macaca mulatta).
+trioref,MED,27389689,2016,Identification of Multiple Forms of RNA Transcripts Associated with Human-Specific Retrotransposed Gene Copies.
+trioref,MED,26912144,2016,Just how Lamarckian is CRISPR-Cas immunity: the continuum of evolvability mechanisms.
+trioref,MED,26657727,2016,Understanding genome structural variations.
+trioref,MED,26728716,2016,The life history of retrocopies illuminates the evolution of new mammalian genes.
+trioref,MED,26555943,2015,Evolutionary fate and implications of retrocopies in the African coelacanth genome.
+trioref,MED,26474060,2015,Inter-population Differences in Retrogene Loss and Expression in Humans.
+trioref,MED,26283688,2015,piRNAs derived from ancient viral processed pseudogenes as transgenerational sequence-specific immune memory in mammals.
+trioref,MED,26003631,2015,Adaptive potential of genomic structural variation in human and mammalian evolution.
+trioref,MED,26104698,2015,The Influence of LINE-1 and SINE Retrotransposons on Mammalian Genomes.
+trioref,MED,25184004,2014,Processed pseudogene insertions in somatic cells.
+trioref,MED,24739306,2014,RetrogeneDB--a database of animal retrogenes.
+trioref,MED,24615986,2014,Diversity through duplication: whole-genome sequencing reveals novel gene retrocopies in the human population.

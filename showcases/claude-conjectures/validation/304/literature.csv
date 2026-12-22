@@ -1,0 +1,129 @@
+query,accession,title,doi,year
+P1,39622636,The rate and spectrum of new mutations in mice inferred by long-read sequencing.,10.1101/gr.279982.124,2025
+P1,39467133,"The reconstruction of evolutionary dynamics of processed pseudogenes indicates deep silencing of ""retrobiome"" in naked mole rat.",10.1073/pnas.2313581121,2024
+P1,39095906,Evolution of retrocopies in the context of HUSH silencing.,10.1186/s13062-024-00507-9,2024
+P1,35961775,"Recent, full-length gene retrocopies are common in canids.",10.1101/gr.276828.122,2022
+P1,35114952,PΨFinder: a practical tool for the identification and visualization of novel pseudogenes in DNA sequencing data.,10.1186/s12859-022-04583-4,2022
+P1,33910608,Whole-genome sequencing with long reads reveals complex structure and origin of structural variation in human genetic variations and somatic mutations in cancer.,10.1186/s13073-021-00883-1,2021
+P1,32420407,CRISPR-Directed Therapeutic Correction at the NCF1 Locus Is Challenged by Frequent Incidence of Chromosomal Deletions.,10.1016/j.omtm.2020.04.015,2020
+P1,32408516,"Complex Analysis of Retroposed Genes' Contribution to Human Genome, Proteome and Transcriptome.",10.3390/genes11050542,2020
+P1,31455402,Frequent retrotransposition of endogenous genes in ERCC2-deficient cells derived from a patient with xeroderma pigmentosum.,10.1186/s13287-019-1381-z,2019
+P1,31288802,Retroposed copies of RET gene: a somatically acquired event in medullary thyroid carcinoma.,10.1186/s12920-019-0552-1,2019
+P1,29039010,Identification of Pseudogenes in Brachypodium distachyon Chromosomes.,10.1007/978-1-4939-7278-4_12,2018
+P1,27916797,Pseudogenes and Their Genome-Wide Prediction in Plants.,NA,2016
+P1,27613107,Contribution of type W human endogenous retroviruses to the human genome: characterization of HERV-W proviral insertions and processed pseudogenes.,10.1186/s12977-016-0301-x,2016
+P1,27333782,Evolutionary direction of processed pseudogenes.,10.1007/s11427-016-5074-x,2016
+P1,26563252,Are Synonymous Sites in Primates and Rodents Functionally Constrained?,10.1007/s00239-015-9719-3,2016
+P1,21177646,Arxes: retrotransposed genes required for adipogenesis.,10.1093/nar/gkq1289,2011
+P1,21106061,The rapid generation of chimerical genes expanding protein diversity in zebrafish.,10.1186/1471-2164-11-657,2010
+P1,18842134,Retrocopy contributions to the evolution of the human genome.,10.1186/1471-2164-9-466,2008
+P1,18042807,Exponential decay of GC content detected by strand-symmetric substitution rates influences the evolution of isochore structure.,NA,2008
+P1,17511669,APOBEC3 proteins: major players in intracellular defence against LINE-1-mediated retrotransposition.,NA,2007
+P1,17424906,"L1 elements, processed pseudogenes and retrogenes in mammalian genomes.",NA,2006
+P1,16925835,A computational approach for identifying pseudogenes in the ENCODE regions.,NA,2006
+P1,16671097,Genome-wide identification of pseudogenes capable of disease-causing gene conversion.,NA,2006
+P1,16612535,"Processed pseudogenes, processed genes, and spontaneous mutations in the Arabidopsis genome.",NA,2006
+P1,16469101,Evolution of the NANOG pseudogene family in the human and chimpanzee genomes.,NA,2006
+P1,16415359,"Origin and evolution of processed pseudogenes that stabilize functional Makorin1 mRNAs in mice, primates and other mammals.",NA,2006
+P1,15608268,HOPPSIGEN: a database of human and mouse processed pseudogenes.,NA,2005
+P1,15233988,Eleven daughters of NANOG.,NA,2004
+P1,15148580,A new role for expressed pseudogenes as ncRNA: regulation of mRNA stability of its homologous coding gene.,NA,2004
+P1,12885960,pANT: a method for the pairwise assessment of nonfunctionalization times of processed pseudogenes.,NA,2003
+P1,11504845,"Molecular evolution of Aldolase A pseudogenes in mice: multiple origins, subsequent duplications, and heterogeneity of evolutionary rates.",NA,2001
+P1,11145665,The targeting of somatic hypermutation closely resembles that of meiotic mutation.,NA,2001
+P1,10978293,Estimate of the mutation rate per nucleotide in humans.,NA,2000
+P1,10951206,Expression of the gene and processed pseudogenes encoding the human and rabbit translationally controlled tumour protein (TCTP).,NA,2000
+P1,10068040,The mouse genome contains two expressed intronless retroposed pseudogenes for the sentrin/sumo-1/PIC1 conjugating enzyme Ubc9.,NA,1998
+P1,9891849,Characterization of mouse ubiquitin-like SMT3A and SMT3B cDNAs and gene/pseudogenes.,NA,1998
+P1,9611270,The gene and processed pseudogenes of the rat mitochondrial single-strand DNA-binding protein: structure and promoter strength analyses.,NA,1998
+P1,9461394,Patterns and rates of indel evolution in processed pseudogenes from humans and murids.,NA,1997
+P1,9163745,Isolation and characterization of a processed pseudogene for murine cyclin D3.,NA,1997
+P1,9168134,Analysis of genes for human snRNP Sm-D1 protein and identification of the promoter sequence which shows segmental homology to the promoters of Sm-E and U1 snRNA genes.,NA,1997
+P1,9116028,Conserved mutations in human ferritin H pseudogenes: a second functional sequence or an evolutionary quirk?,NA,1997
+P1,8809088,"The three human cytochrome P450 lanosterol 14 alpha-demethylase (CYP51) genes reside on chromosomes 3, 7, and 13: structure of the two retrotransposed pseudogenes, association with a line-1 element, and evolution of the human CYP51 family.",NA,1996
+P1,7603328,Mutation analysis in two newly identified rat p53 pseudogenes.,NA,1995
+P1,8185829,Absence of p53 mutations and various frequencies of Ki-ras exon 1 mutations in rat hepatic tumors induced by different carcinogens.,NA,1994
+P1,8313523,The rat N-ras gene; interference of pseudogenes with the detection of activating point mutations.,NA,1994
+P1,8244394,The human prohibitin (PHB) gene family and its somatic mutations in human tumors.,NA,1993
+P1,1679549,Processed pseudogenes in Drosophila.,NA,1991
+P1,2619706,Human glyceraldehyde-3-phosphate dehydrogenase pseudogenes: molecular evolution and a possible mechanism for amplification.,NA,1989
+P1,2499684,Deletions in processed pseudogenes accumulate faster in rodents than in humans.,NA,1989
+P1,3210229,Mouse cytoskeletal gamma-actin: analysis and implications of the structure of cloned cDNA and processed pseudogenes.,NA,1988
+P1,3474518,Rate of base substitution in mammalian nuclear DNA is dependent on local sequence context.,NA,1987
+P1,3557110,Molecular nature of spontaneous mutations in mouse lactate dehydrogenase-A processed pseudogenes.,NA,1987
+P1,3025640,An unusual adenine phosphoribosyltransferase pseudogene is syntenic with its functional gene and is flanked by highly polymorphic DNAs.,NA,1986
+P1,3712438,Tubulin pseudogenes as markers for hominoid divergence.,NA,1986
+P1,4022011,Characterization of the functional gene and several processed pseudogenes in the human triosephosphate isomerase gene family.,NA,1985
+P2,39380061,DEMINING: A deep learning model embedded framework to distinguish RNA editing from DNA mutations in RNA sequencing data.,10.1186/s13059-024-03397-2,2024
+P2,37827987,"Identification of Bona Fide RNA Editing Sites: History, Challenges, and Opportunities.",10.1021/acs.accounts.3c00462,2023
+P2,37784060,FLARE: a fast and flexible workflow for identifying RNA editing foci.,10.1186/s12859-023-05452-4,2023
+P2,37468903,Lessons from discovery of true ADAR RNA editing sites in a human cell line.,10.1186/s12915-023-01651-w,2023
+P2,34529170,RDDSVM: accurate prediction of A-to-I RNA editing sites from sequence using support vector machines.,10.1007/s10142-021-00805-9,2021
+P2,32674054,MS2-TRIBE Evaluates Both Protein-RNA Interactions and Nuclear Organization of Transcription by RNA Editing.,10.1016/j.isci.2020.101318,2020
+P2,30911020,CREDO: Highly confident disease-relevant A-to-I RNA-editing discovery in breast cancer.,10.1038/s41598-019-41294-y,2019
+P2,26817607,RDDpred: a condition-specific RNA-editing prediction model from RNA-seq data.,10.1186/s12864-015-2301-y,2016
+P2,26463388,Genome-Wide Analysis of A-to-I RNA Editing.,10.1007/978-1-4939-3067-8_15,2016
+P2,26253977,Biochemical and Transcriptome-Wide Identification of A-to-I RNA Editing Sites by ICE-Seq.,10.1016/bs.mie.2015.03.014,2015
+P2,25855956,Transcriptome-wide identification of adenosine-to-inosine editing using the ICE-seq method.,10.1038/nprot.2015.037,2015
+P2,25396741,Detection theory in identification of RNA-DNA sequence differences using RNA-sequencing.,10.1371/journal.pone.0112040,2014
+P2,23537002,Prediction of constitutive A-to-I editing sites from human transcriptomes in the absence of genomic sequences.,10.1186/1471-2164-14-206,2013
+P2,22327324,Comprehensive analysis of RNA-Seq data reveals extensive RNA editing in a human transcriptome.,10.1038/nbt.2122,2012
+P2,15797904,A bioinformatic screen for novel A-I RNA editing sites reveals recoding editing in BC10.,NA,2005
+P3,41199327,Structural and transduction patterns of human-specific polymorphic SVA insertions.,10.1186/s13100-025-00373-w,2025
+P3,38060983,Interchromosomal Colocalization with Parental Genes Is Linked to the Function and Evolution of Mammalian Retrocopies.,10.1093/molbev/msad265,2023
+P3,37323659,Discovery of non-reference processed pseudogenes in the Swedish population.,10.3389/fgene.2023.1176626,2023
+P3,36895025,Localized assembly for long reads enables genome-wide analysis of repetitive regions at single-base resolution in human genomes.,10.1186/s40246-023-00467-7,2023
+P3,36781728,Finding Rearrangements in Nanopore DNA Reads with LAST and dnarrange.,10.1007/978-1-0716-2996-3_12,2023
+P3,33910608,Whole-genome sequencing with long reads reveals complex structure and origin of structural variation in human genetic variations and somatic mutations in cancer.,10.1186/s13073-021-00883-1,2021
+P3,33681998,Higher Rates of Processed Pseudogene Acquisition in Humans and Three Great Apes Revealed by Long-Read Assemblies.,10.1093/molbev/msab062,2021
+P3,28662076,Landscape and variation of novel retroduplications in 26 human populations.,10.1371/journal.pcbi.1005567,2017
+P3,26474060,Inter-population Differences in Retrogene Loss and Expression in Humans.,10.1371/journal.pgen.1005579,2015
+P3,25184004,Processed pseudogene insertions in somatic cells.,10.1186/1759-8753-5-20,2014
+P3,24026178,Analysis of variable retroduplications in human populations suggests coupling of retrotransposition to cell division.,10.1101/gr.154625.113,2013
+P3,18842824,Analysis of copy number variants and segmental duplications in the human genome: Evidence for a change in the process of formation in recent evolutionary history.,10.1101/gr.081422.108,2008
+P3,17658953,Population bottlenecks as a potential major shaping force of human genome architecture.,NA,2007
+P3,14729275,A processed pseudogene contributes to apparent mule deer prion gene heterogeneity.,NA,2004
+P3,12560500,Identification of pseudogenes in the Drosophila melanogaster genome.,NA,2003
+P3,12376094,A new family of chimeric retrotranscripts formed by a full copy of U6 small nuclear RNA fused to the 3' terminus of l1.,NA,2002
+P3,11961099,Evolution of the phosphoglycerate mutase processed gene in human and chimpanzee revealing the origin of a new primate gene.,NA,2002
+P3,11827946,Molecular fossils in the human genome: identification and analysis of the pseudogenes in chromosomes 21 and 22.,NA,2002
+P3,10951206,Expression of the gene and processed pseudogenes encoding the human and rabbit translationally controlled tumour protein (TCTP).,NA,2000
+P3,10331251,A simple method for estimating the intensity of purifying selection in protein-coding genes.,NA,1999
+P3,9425221,"Comparative analysis of the phosphomannomutase genes PMM1, PMM2 and PMM2psi: the sequence variation in the processed pseudogene is a reflection of the mutations found in the functional gene.",NA,1998
+P3,7628307,Thiopurine methyltransferase pharmacogenetics. Cloning of human liver cDNA and a processed pseudogene on human chromosome 18q21.1.,NA,1995
+P3,7831772,Spliced HERV-H endogenous retroviral sequences in human genomic DNA: evidence for amplification via retrotransposition.,NA,1995
+P3,7505766,Expression of (cac)n/(gtg)n simple repetitive sequences in mRNA of human lymphocytes.,NA,1994
+P3,8093911,Possible new genetic marker for human lymphoid leukemias as detected by ribosomal protein S14 cDNA.,NA,1993
+P3,1740343,Genetic variability of the murine creatine kinase B gene locus and related pseudogenes in different inbred strains of mice.,NA,1992
+P3,2117481,A deletion linked to a poly(ADP-ribose) polymerase gene on chromosome 13q33-qter occurs frequently in the normal black population as well as in multiple tumor DNA.,NA,1990
+P3,2361532,Polymorphisms detected in actin-related sequences of rats (Rattus norvegicus).,NA,1990
+P3,3341383,Chromosomal localization and racial distribution of the polymorphic human dihydrofolate reductase pseudogene (DHFRP1).,NA,1988
+P3,3909943,Processed pseudogenes: characteristics and evolution.,NA,1985
+E2,PPR1261080,Processed pseudogenes as dynamic substrates of vertebrate genome evolution,10.64898/2026.06.26.734816,2026
+E2,PPR1216704,The stress-induced transcription factor ATF4 has multiple conserved retrocopies that can alter gene expression,10.64898/2026.03.31.714484,2026
+E2,PPR777097,RCPedia: A global resource for studying and exploring retrocopies in diverse species,10.1101/2023.12.20.572530,2023
+E2,PPR1117549,The Chromosomal-Boundary Paradox of Processed Pseudogene Annotation in the T2T Era,10.21203/rs.3.rs-7991770/v1,2025
+E2,PPR1092248,Retrocopy formation and domestication shape genome evolution in sloths and other xenarthrans,10.1101/2025.09.25.678567,2025
+E2,PPR690797,Interchromosomal Colocalization with Parental Genes Is Linked to the Function and Evolution of Mammalian Retrocopies,10.1101/2023.07.12.548661,2023
+E2,PPR1226184,Systematic analysis of insertions signature in gnomAD revealed large set of novel processed pseudogenes,10.64898/2026.01.15.699685,2026
+E2,PPR1338409,RiboFlow v2: a configurable ribosome profiling pipeline reveals measurements sensitive to read-mapping methodology,10.64898/2026.10.05.756038,2026
+E2,PPR1331413,Host-gene expression across human tissues reveals cargo-specific intronic outcomes of L1-mediated retrotransposition,10.21203/rs.3.rs-10975043/v1,2026
+E2,PPR1096332,Epigenetic characterization of pseudogenes across human tissues,10.1101/2025.10.05.680540,2025
+E2,PPR1107349,RBMX functional retrocopy safeguards brain development,10.1101/2025.10.17.25337589,2025
+E2,PPR621516,Retro-miRs: Novel and functional miRNAs originated from mRNA retrotransposition,10.1101/2023.02.24.529967,2023
+E2,PPR634236,Retro-miRs: Novel and functional miRNAs originating from mRNA retrotransposition,10.21203/rs.3.rs-2679750/v1,2023
+E2,PPR600328,Human  VDAC  pseudogenes: an emerging role for  VDAC1P8  pseudogene in acute myeloid leukemia,10.1101/2023.01.20.524880,2023
+E2,PPR113008,Retrocopying expands the functional repertoire of APOBEC3 antiviral proteins in primates,10.1101/2020.02.12.944629,2020
+E2,PPR707965,"The Long Covid-19 Syndrome the Spike Protein and Stem Cells, the Underrated Role of Retrotransposons, a Working Hypothesis",10.20944/preprints202308.1130.v1,2023
+E2,PPR173445,Higher rates of processed pseudogene acquisition in humans and three great apes revealed by long read assemblies,10.1101/2020.06.07.139212,2020
+E2,PPR580722,Localized assembly for long reads enables genome-wide analysis of repetitive regions at single-base resolution in human genomes,10.21203/rs.3.rs-2327629/v1,2022
+E2,PPR579549,Localized assembly for long reads enables genome-wide analysis of repetitive regions at single-base resolution in human genomes,10.1101/2022.12.02.518938,2022
+E2,PPR405623,A genome-wide epistatic network underlies the molecular architecture of continuous color variation of body extremities: a rabbit model,10.1101/2021.10.07.463146,2021
+E2,PPR118322,"Identification and characterization of retro-DNAs, a new type of retrotransposons originated from DNA transposons, in primate genomes",10.1101/2020.03.19.999144,2020
+E2,PPR171823,A systematic screen of breast cancer patients’ exomes for retrotransposon insertions reveals disease associated genes,10.1101/2020.06.04.123240,2020
+E2,PPR46638,Pseudogenes in the mouse lineage: transcriptional activity and strain-specific history,10.1101/386656,2018
+E3,PPR1261080,Processed pseudogenes as dynamic substrates of vertebrate genome evolution,10.64898/2026.06.26.734816,2026
+E3,40702183,Complex genetic variation in nearly complete human genomes.,10.1038/s41586-025-09140-6,2025
+E3,40269156,Human de novo mutation rates from a four-generation pedigree reference.,10.1038/s41586-025-08922-2,2025
+D2,10.7302/dspace/29805,The Effects of LINE-1 Mediated Retrotransposition on Canine Genomes,10.7302/dspace/29805,2026
+D2,10.7302/25570,An Investigation of Gene Duplications in Canines,10.7302/25570,2025

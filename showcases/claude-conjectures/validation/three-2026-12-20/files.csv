@@ -1,0 +1,14 @@
+repo,file,blob,role
+spond/CV.js,blog/2026-12-17-pd1-loss-conjecture-252.html,d03839e2aa577ea3cbfde5e5ca08b3aeb1e62671,PDCD1 pathway analysis
+spond/CV.js,blog/2026-12-18-claude-conjectures-scorecard.html,8a476aaf7ef2f49aa965b37c50521f3f62c1992e,Same author summary
+cheungngo/enter-conjectures,results/109A/109AvJ_natural_pd1_loss.json,213a4b8e766b93304a0cf801393c3436269212a2,Inconclusive natural loss check
+cheungngo/enter-conjectures,results/109B/109BvD_Checkpoint_Toxicity_irAE.json,36bd185626792e212ed31dca91ab3ecc92e2695c,Clinical context only
+LBD-Literature-Based-Discovery/conjecture-lab,docs/RESONANCE.md,4e0f13595aa7096ea4b6fe41427b237e38a99823,304 listed in META-02
+LBD-Literature-Based-Discovery/conjecture-lab,network/track_leads.json,fe51488c7066f6687ef680d6bfaa4f7768ef205c,No named lead in file
+LBD-Literature-Based-Discovery/conjecture-lab,docs/observatory_snapshot.json,83ca379d38547fbd2b853c1349444676533839c5,Cross-case graph
+LBD-Literature-Based-Discovery/conjecture-lab,network/ledger.json,1a84fced074bcbf5483862981219d5efc953f7aa,"One META-02 submission, no verification"
+papipablito7/claude-conjectures-auditor,reports/dossiers/conj-304.html,15ce99da1ad08051d7edd66c7c3dbe402c2fc50f,Registry audit
+papipablito7/claude-conjectures-auditor,reports/dossiers/conj-279.html,b14e66aab60c85c98df9156e8eef1fa3f92a8916,Registry audit
+papipablito7/claude-conjectures-auditor,reports/dossiers/conj-252.html,7ef3b1179c80affe8899e958b45ae332ee6c8268,Registry audit
+1kg-ont-vienna/sv-analysis,README.md,361a3287847217aa237c15eca88e550f2f2f3805,Dataset documentation
+REPBIO-LAB/SVAN,README.md,0962a68f1e573ec2c434543072562c538a185e36,Annotation fields

@@ -1,0 +1,101 @@
+id,source,title,year,doi
+42800308,MED,Tumour-associated dsRNA accumulation and innate immune activation: mechanistic basis and therapeutic strategies.,2026,NA
+42697513,MED,Updated guide to RNA quantification by RNA sequencing and reverse transcription-qPCR.,2026,NA
+42310695,MED,A cytoplasmic index for quantifying immune-related A-to-I RNA editing.,2026,NA
+42376818,MED,VeloRM: disentangling pre- and post-splicing RNA modification dynamics at single-cell resolution.,2026,NA
+42184833,MED,Phenylalanyl-tRNA synthetase FARS-1/FARSA balances longevity and immunity by downregulating endogenous mitochondrial double-stranded RNAs.,2026,NA
+42115618,MED,Tumour-associated high endothelial venules drive portal-specific immune evasion in lymph nodes via ALOX12.,2026,NA
+41819598,MED,A transcriptome-wide systematic search does not detect A-to-I RNA editing in &lt;i&gt;cis&lt;/i&gt;-antisense RNA duplexes.,2026,NA
+42368672,MED,The regulatory mechanism and clinical significance of RNA editing in prostate cancer.,2026,NA
+41864246,MED,BmADARa-mediated RNA editing regulates silk gland development and silk protein expression via miR-3315 targeting BmSuc1 in Bombyx mori.,2026,NA
+41800619,MED,ADAR1 regulates dsRNA formation in nuclear and mitochondrial transcripts through editing-dependent and -independent mechanisms.,2026,NA
+41705210,MED,Structural and mechanistic basis of ADAR1-mediated RNA editing and immune regulation.,2026,NA
+41608661,MED,Identification of ADAR1i-124: The first effective A-to-I RNA editing inhibitor with promising cancer therapeutic potential.,2026,NA
+PPR1095475,PPR,Meta-analysis of genetic regulation of RNA editing in the human brain identifies new genes underlying neurological disease,2025,NA
+40956086,MED,&lt;i&gt;Apobec3&lt;/i&gt; shows rapid evolution in house mouse subspecies and unusual hypermutation patterns of endogenous mouse mammary tumor viruses.,2025,NA
+PPR1056143,PPR,A Cattle BodyMap of Transcriptome across 52 Tissues and 3 Developmental Stages Reveals New Genetic Insights into Beef Production Traits,2025,NA
+PPR1030863,PPR,Z-Form Stabilization By The Zα Domain Of ADAR1p150 Plays a Minor Role In A-To-I Editing in HEK293T Cells,2025,NA
+40503682,MED,"The mutation rate of SARS-CoV-2 is highly variable between sites and is influenced by sequence context, genomic region, and RNA structure.",2025,NA
+39126156,MED,Adenosine-to-inosine RNA editing in cancer: molecular mechanisms and downstream targets.,2025,NA
+40245050,MED,Mammary gland multi-omics data reveals new genetic insights into milk production traits in dairy cattle.,2025,NA
+40229561,MED,Leveraging genetics to understand ADAR1-mediated RNA editing in health and disease.,2025,NA
+40175891,MED,A novel mechanism for A-to-I RNA-edited CYP1A1 in promoting cancer progression in NSCLC.,2025,NA
+40101712,MED,Biochemical profiling and structural basis of ADAR1-mediated RNA editing.,2025,NA
+39656777,MED,"Genetic architecture of RNA editing, splicing and gene expression in schizophrenia.",2025,NA
+PPR963410,PPR,"The mutation rate of SARS-CoV-2 is highly variable between sites and is influenced by sequence context, genomic region, and RNA structure",2025,NA
+PPR967678,PPR,Biochemical Profiling and Structural Basis of ADAR1-Mediated RNA Editing,2025,NA
+39641903,MED,ADAR1 expression in different cancer cell lines and its change under heat shock.,2025,NA
+39870448,MED,Bioinformatic approaches for accurate assessment of A-to-I editing in complete transcriptomes.,2025,NA
+39555210,MED,Long-read transcriptomics of Ostreid herpesvirus 1 uncovers a conserved expression strategy for the capsid maturation module and pinpoints a mechanism for evasion of the ADAR-based antiviral defence.,2024,NA
+39385008,MED,"A circularly permuted CasRx platform for efficient, site-specific RNA editing.",2025,NA
+39380061,MED,DEMINING: A deep learning model embedded framework to distinguish RNA editing from DNA mutations in RNA sequencing data.,2024,NA
+38954486,MED,Inflammation primes the murine kidney for recovery by activating AZIN1 adenosine-to-inosine editing.,2024,NA
+39202357,MED,Bioinformatics for Inosine: Tools and Approaches to Trace This Elusive RNA Modification.,2024,NA
+38964433,MED,"Insights into ADAR gene complement, expression patterns, and RNA editing landscape in Chlamys farreri.",2024,NA
+38956576,MED,Detecting haplotype-specific transcript variation in long reads with FLAIR2.,2024,NA
+38889318,MED,Conserved A-to-I RNA editing with non-conserved recoding expands the candidates of functional editing sites.,2024,NA
+38848818,MED,Reovirus infection induces transcriptome-wide unique A-to-I editing changes in the murine fibroblasts.,2024,NA
+38932237,MED,Elucidation of the Epitranscriptomic RNA Modification Landscape of Chikungunya Virus.,2024,NA
+38702197,MED,Navigating the landscape of epitranscriptomics and host immunity.,2024,NA
+39392204,MED,Revealing the hidden RBP-RNA interactions with RNA modification enzyme-based strategies.,2024,NA
+38531645,MED,Multifaceted roles of RNA editing enzyme ADAR1 in innate immunity.,2024,NA
+38478033,MED,The first A-to-I RNA editome of hemipteran species Coridius chinensis reveals overrepresented recoding and prevalent intron editing in early-diverging insects.,2024,NA
+38265938,MED,Malignant A-to-I RNA editing by ADAR1 drives T cell acute lymphoblastic leukemia relapse via attenuating dsRNA sensing.,2024,NA
+39582096,MED,<i>In silico</i> and experimental approaches for validating RNA editing events in transcriptomes.,2024,NA
+38160061,MED,In search of critical dsRNA targets of ADAR1.,2024,NA
+38081817,MED,Dissecting the basis for differential substrate specificity of ADAR1 and ADAR2.,2023,NA
+PPR770761,PPR,WITHDRAWN: Changes in ADAR1 activity during Plasmodium infection contribute to protection from malaria,2023,NA
+38138955,MED,Identification and Interpretation of A-to-I RNA Editing Events in Insect Transcriptomes.,2023,NA
+37981664,MED,Tissue-specific temperature dependence of RNA editing levels in zebrafish.,2023,NA
+37946231,MED,Deep transcriptome profiling reveals limited conservation of A-to-I RNA editing in Xenopus.,2023,NA
+37958449,MED,RNA Editing in Cancer Progression.,2023,NA
+37895300,MED,Genome-Wide Analysis on Driver and Passenger RNA Editing Sites Suggests an Underestimation of Adaptive Signals in Insects.,2023,NA
+37827987,MED,"Identification of Bona Fide RNA Editing Sites: History, Challenges, and Opportunities.",2023,NA
+37759260,MED,"The Q/R editing site of AMPA receptor GluA2 subunit acts as an epigenetic switch regulating dendritic spines, neurodegeneration and cognitive deficits in Alzheimer's disease.",2023,NA
+37592344,MED,Differential adaptive RNA editing signals between insects and plants revealed by a new measurement termed haplotype diversity.,2023,NA
+37481717,MED,Genetic pathways regulating the longitudinal acquisition of cocaine self-administration in a panel of inbred and recombinant inbred mice.,2023,NA
+37474948,MED,L-GIREMI uncovers RNA editing sites in long-read RNA-seq.,2023,NA
+PPR677358,PPR,Malignant A-to-I RNA editing by ADAR1 drives T-cell acute lymphoblastic leukemia relapse via attenuating dsRNA sensing,2023,NA
+37321215,MED,Genetic perturbation of AMP biosynthesis extends lifespan and restores metabolic health in a naturally short-lived vertebrate.,2023,NA
+PPR674464,PPR,Detecting haplotype-specific transcript variation in long reads with FLAIR2,2023,NA
+37279397,MED,Meta-Analysis of Keratoconus Transcriptomic Data Revealed Altered RNA Editing Levels Impacting Keratin Genomic Clusters.,2023,NA
+37275274,MED,Over-expression of ADAR1 in mice does not initiate or accelerate cancer formation <i>in vivo</i>.,2023,NA
+37255666,MED,ADAR1-mediated RNA editing promotes B cell lymphomagenesis.,2023,NA
+37027465,MED,Widespread RNA hypoediting in schizophrenia and its relevance to mitochondrial function.,2023,NA
+36976379,MED,Retrospect of the Two-Year Debate: What Fuels the Evolution of SARS-CoV-2: RNA Editing or Replication Error?,2023,NA
+36847441,MED,Potential usages of A-to-I RNA editing patterns as diagnostic biomarkers.,2023,NA
+36799984,MED,Evidence Supporting That C-to-U RNA Editing Is the Major Force That Drives SARS-CoV-2 Evolution.,2023,NA
+36795564,MED,On the origin and evolution of RNA editing in metazoans.,2023,NA
+PPR598456,PPR,Dissecting the basis for differential substrate specificity of ADAR1 and ADAR2,2023,NA
+36684421,MED,ADAR RNA editing on antisense RNAs results in apparent U-to-C base changes on overlapping sense transcripts.,2022,NA
+38113001,MED,Recent Advances in Adenosine-to-Inosine RNA Editing in Cancer.,2023,NA
+37199468,MED,The continuing discovery on the evidence for RNA editing in SARS-CoV-2.,2023,NA
+36502941,MED,Altered RNA Editing in Atopic Dermatitis Highlights the Role of Double-Stranded RNA for Immune Surveillance.,2023,NA
+36518246,MED,ADAR1-dependent editing regulates human β cell transcriptome diversity during inflammation.,2022,NA
+36343976,MED,Inhibiting DNA methylation and RNA editing upregulates immunogenic RNA to transform the tumor microenvironment and prolong survival in ovarian cancer.,2022,NA
+36323256,MED,Spatiotemporal and genetic regulation of A-to-I editing throughout human brain development.,2022,NA
+35661108,MED,RNA editing detection in SARS-CoV-2 transcriptome should be different from traditional SNV identification.,2022,NA
+35637184,MED,Cellular and genetic drivers of RNA editing variation in the human brain.,2022,NA
+35507138,MED,Reconciling the debate on deamination on viral RNA.,2022,NA
+35379005,MED,ADAR-Editing during Ostreid Herpesvirus 1 Infection in <i>Crassostrea gigas</i>: Facts and Limitations.,2022,NA
+PPR472823,PPR,L-GIREMI uncovers RNA editing sites in long-read RNA-seq,2022,NA
+35279801,MED,"Commentary on ""Poor evidence for host-dependent regular RNA editing in the transcriptome of SARS-CoV-2"".",2022,NA
+35246538,MED,Landscape of adenosine-to-inosine RNA recoding across human tissues.,2022,NA
+35234938,MED,Virus-specific editing identification approach reveals the landscape of A-to-I editing and its impacts on SARS-CoV-2 characteristics and evolution.,2022,NA
+35179717,MED,Poor evidence for host-dependent regular RNA editing in the transcriptome of SARS-CoV-2.,2022,NA
+35065168,MED,"Inosine and its methyl derivatives: Occurrence, biogenesis, and function in RNA.",2022,NA
+35052382,MED,Detection of A-to-I RNA Editing in SARS-COV-2.,2021,NA
+34694399,MED,ADAR Editing in Viruses: An Evolutionary Force to Reckon with.,2021,NA
+34667118,MED,Global quantification exposes abundant low-level off-target activity by base editors.,2021,NA
+34664402,MED,The importance of RNA modifications: From cells to muscle physiology.,2022,NA
+34696401,MED,Viral Decoys: The Only Two Herpesviruses Infecting Invertebrates Evolved Different Transcriptional Strategies to Deflect Post-Transcriptional Editing.,2021,NA
+34592258,MED,Primate-specific retrotransposons and the evolution of circadian networks in the human brain.,2021,NA
+34520206,MED,Inosine Substitutions in RNA Activate Latent G-Quadruplexes.,2021,NA
+34525338,MED,Mutations in the adenosine deaminase ADAR1 that prevent endogenous Z-RNA binding induce Aicardi-Goutières-syndrome-like encephalopathy.,2021,NA
+34185879,MED,Towards a druggable epitranscriptome: Compounds that target RNA modifications in cancer.,2022,NA
+34367244,MED,RESIC: A Tool for Comprehensive Adenosine to Inosine RNA Editing Site Identification and Classification.,2021,NA
+PPR373624,PPR,ADAR mediated A-to-I RNA editing affects SARS-CoV-2 characteristics and fuels its evolution,2021,NA
+34589274,MED,MultiEditR: The first tool for the detection and quantification of RNA editing from Sanger sequencing demonstrates comparable fidelity to RNA-seq.,2021,NA
+34262593,MED,RNA-Seq Data for Reliable SNP Detection and Genotype Calling: Interest for Coding Variant Characterization and <i>Cis</i>-Regulation Analysis by Allele-Specific Expression in Livestock Species.,2021,NA
+34112917,MED,A porcine brain-wide RNA editing landscape.,2021,NA
+34100982,MED,Splicing and editing of ionotropic glutamate receptors: a comprehensive analysis based on human RNA-Seq data.,2021,NA

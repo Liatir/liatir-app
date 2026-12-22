@@ -1,0 +1,34 @@
+id,utc,query,results,screened,route,decision
+W1,2026-12-19,"""BRCA1"" spadefoots mustache toads loss frog BRCA1 Pelobatoidea Claude conjectures 229",6,4,web snippets,"discovery only, verify primary source"
+W2,2026-12-19,"site:github.com OR site:zenodo.org OR site:osf.io ""BRCA1"" ""spadefoot"" 229 frog conjectures",0,0,web snippets,no surfaced results
+W3,2026-12-19,"site:biorxiv.org OR site:medrxiv.org ""BRCA1"" ""Pelobates"" OR ""Leptobrachium"" OR ""spadefoot""",0,0,web snippets,no surfaced results
+W4,2026-12-19,"""Pelobates"" genome sequencing new reference genome fuscus syriacus vespertinus varaldii balcanicus Darwin Tree of life ERGA genomic reads nuclear assembly",14,4,web snippets,genome leads
+W5,2026-12-19,"""Spea multiplicata"" aSpeMul1 VGP genome Vertebrate genomics sample spadefoot sequences aSpeMul1",18,4,web snippets,VGP metadata
+W6,2026-12-19,"""PRJNA607895"" Pelobates fuscus genome ultraconserved Frog ZMUCR82140",13,3,web snippets,project lead
+W7,2026-12-19,"""Pelobates fuscus"" genomeark aPelFus1 HiFi sequencing long reads raw Pacbio data",14,3,web snippets,GenomeArk
+W8,2026-12-19,Leptobrachium amphibian Megophrys genome project sequencing long reads assembly China NGDC GSA genome Pelobatoidea,13,3,web snippets,assembly leads
+W9,2026-12-19,"""BRCA1"" missing vertebrates gene loss annotation false loss amphibian GC rich hidden genes amphibians",9,3,web snippets,method context
+W10,2026-12-19,"""BRCA1"" ""frog"" spadefoots site:github.com OR site:zenodo.org OR site:osf.io OR site:biostars.org conjectures 229",7,3,web snippets,no direct investigation retained
+W11,2026-12-19,genome false gene losses missing conserved genes vertebrate assembly errors long reads hidden genes GC biased Rhie Kim,15,3,web snippets,false-loss precedent
+W12,2026-12-19,"""BRCA1"" ortholog zebrafish missing found lost brca1 divergent fish new gene 2026 BARD1",13,3,web snippets,evolution context
+W13,2026-12-19,site:genome10k.soe.ucsc.edu data use policy VGP GenomeArk public use 2026,0,0,web snippets,no surfaced results
+W14,2026-12-19,site:insdc.org policy unrestricted access sequence data INSDC data use NCBI ENA,16,3,web snippets,INSDC policy
+W15,2026-12-19,"""Leptobrachium liui"" SRR13345317 whole genome population transcriptome PRJNA sequencing Megophryidae gene loss amphibians",11,3,web snippets,sample lead
+W16,2026-12-19,"""PRJNA1106242"" Leptobrachium genomes PacBio guangxiense promustache tengchongense 2026 genomes",0,0,web snippets,no surfaced results
+W17,2026-12-19,"""Boulenophrys wushanensis"" genome HiFi WGS sequencing SRR41376945 mitochondria",8,3,web snippets,project scope
+W18,2026-12-19,"""BRCA1"" spadefoots frog ""Claude Conjectures"" testing collaborators research online Github #229 BARD1",8,3,web snippets,no resolution
+W19,2026-12-19,VGP data use policy publication genomeark vertebrate genomes project 2026 use data publication moratorium,13,3,web snippets,VGP policy
+W20,2026-12-19,"""Pelobates"" or ""Leptobrachium"" BRCA1 BARD1 gene lost frog ""BRCA1"" spadefoot site:figshare.com OR site:datadryad.org OR site:zenodo.org",0,0,web snippets,no surfaced results
+W21,2026-12-19,"""Leptobrachium"" ""tengchongense"" ""promustache"" genomes long reads assemblies comparative genome male sex chromosome sequencing 2026 Leptobrachium guangxiense",8,3,web snippets,pangenome leads
+W22,2026-12-19,Leptobrachium de novo assemblies genomes 2026 chromosome evolution Central China Normal University sex determination Leptobrachium species multiple,13,3,web snippets,pangenome leads
+W23,2026-12-19,"""Leptobrachium"" genomic data sex microevolution genome 2026 PRJNA796693 data genome sequence Central China Normal University comparative males genomes moustache toad bioRxiv",14,3,web snippets,population studies
+W24,2026-12-19,"""Pelobates"" frog nuclear genome chromosome new genome assembly ancient DNA data non mitochondrial field samples PRJNA607895 vertebrate batrachia genome sequence European spadefoot site:datadryad.org OR site:figshare.com OR site:zenodo.org",8,3,web snippets,assembly leads
+W25,2026-12-19,"""Leptobrachium"" ""Pangenome"" data availability Figshare assembly zenodo GitHub ""PRJNA"" 282034",0,0,web snippets,no surfaced results
+W26,2026-12-19,"""Leptobrachium"" guangxiense assembly genome Chinese NGDC genome warehouse GWH promustache genome download Zenodo site:figshare.com OR site:ngdc.cncb.ac.cn OR site:zenodo.org OR site:datadryad.org",6,3,web snippets,archive search
+W27,2026-12-19,"""gr.282034.126"" Supplemental data genome research chromosome Leptobrachium Li github data access genome assemblies",7,3,web snippets,supplement search
+W28,2026-12-19,"""Leptobrachium"" ""PRJNA1106242"" genome site:ncbi.nlm.nih.gov OR site:ebi.ac.uk",0,0,web snippets,no surfaced results
+W29,2026-12-19,"""Oreolalax rhodostigmatus"" ""genome"" Lu 115640 accession genome sequencing data CRA figshare GSA data availability",8,6,web snippets,Lu 2025
+W30,2026-12-19,"""Leptobrachium liui"" ""PRJNA928231"" liver voucher LSU20191108JLS001 2019",0,0,web snippets,no surfaced results
+W31,2026-12-19,"""Oreolalax rhodostigmatus"" ""genome"" ngdc.cncb.ac.cn OR ""PRJCA"" OR ""CNP"" OR ""CRA"" Orho download assembly",3,3,web snippets,microbiome only
+W32,2026-12-19,"""Oreolalax rhodostigmatus"" chromosome genome download assembly site:ngdc.cncb.ac.cn OR site:figshare.com OR site:zenodo.org OR site:datadryad.org OR site:db.cngb.org",1,1,web snippets,wrong species
+W33,2026-12-19,"""CNP0005050"" OR ""CNP0005050"" Oreolalax rhodostigmatus genome assembly CNGb",7,4,web snippets,"Zhu et al. follow-up on CNP0005050, verify PMC12964613"

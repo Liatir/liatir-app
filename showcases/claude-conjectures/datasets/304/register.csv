@@ -1,0 +1,113 @@
+accession,source_blocks,type,related_record,resolution,partition
+GCA_000164785.2,dat4,assembly,C_hoffmanni-2.0.1,version resolved,source
+GCA_003704135.2,dat4,assembly,HU_Ppol_1.3.3,version resolved,source
+GCA_016696395.1,dat4,assembly,USYD_AStu_M,version resolved,source
+GCA_019924945.1,dat4,assembly,FelChav1.0,version resolved,source
+GCA_020226045.1,dat4,assembly,ASM2022604v1,version resolved,source
+GCA_020976825.1,dat4,assembly,BYU_Ohem_2021,version resolved,source
+GCA_021498475.1,dat4,assembly,ASM2149847v1,version resolved,source
+GCA_021653895.1,dat4,assembly,UFL_Mnatal_1.0,version resolved,source
+GCA_028645565.1,dat4,assembly,Papio_papio_HiC,version resolved,source
+GCA_031835075.1,dat4,assembly,ASM3183507v1,version resolved,source
+GCA_036325905.1,dat4,assembly,CXZ,version resolved,source
+GCA_903992545.1,dat4,assembly,mPipPip1.1,version resolved,source
+GCA_905335845.1,dat4,assembly,Sus_cebifrons.v1,version resolved,source
+GCA_907164435.1,dat4,assembly,mAcoDim1_REL_1905,version resolved,source
+GCA_907164505.1,dat4,assembly,mAcoKem2_REL_1905,version resolved,source
+GCA_921997135.2,dat4,assembly,SPRET_EiJ_v3,version resolved,source
+GCA_949786405.1,dat4,assembly,OncAre_H1_v1,version resolved,source
+GCA_949987585.1,dat4,assembly,GCA_949987585.2,"earlier version resolved, retain original",source
+GCF_000001405.40,ev-human|ev-census|dat1|dat4,assembly,GRCh38.p14,version resolved,source
+GCF_000001635.26,dat4,assembly,GCF_000001635.27,"earlier version resolved, retain original",source
+GCF_000003025.6,dat4,assembly,GCA_000003025.7,"earlier version resolved, retain original",source
+GCF_000165445.2,dat4,assembly,Mmur_3.0,version resolved,source
+GCF_002263795.3,ev-census|dat4,assembly,ARS-UCD2.0,version resolved,source
+GCF_002776525.5,ev-human,assembly,ASM277652v5,version resolved,source
+GCF_002863925.1,dat4,assembly,EquCab3.0,version resolved,source
+GCF_003254725.2,dat4,assembly,ASM325472v2,version resolved,source
+GCF_003339765.1,ev-human|ev-rhesus|dat2|dat4,assembly,Mmul_10,version resolved,source
+GCF_003369695.1,dat4,assembly,UOA_Brahman_1,version resolved,source
+GCF_003704035.1,dat4,assembly,HU_Pman_2.1.3,version resolved,source
+GCF_004664715.2,dat4,assembly,UCI_PerLeu_2.1,version resolved,source
+GCF_008632895.1,dat4,assembly,UCSF_Mcou_1,version resolved,source
+GCF_008692025.1,dat4,assembly,mPhoSin1.pri,version resolved,source
+GCF_008728515.1,ev-human|dat4,assembly,Panubis1.0,version resolved,source
+GCF_009806435.1,ev-census|dat4,assembly,UM_NZW_1.0,version resolved,source
+GCF_009829155.1,dat4,assembly,mMusErm1.Pri,version resolved,source
+GCF_009834535.1,dat4,assembly,BCGSAC_Cfer_1.0,version resolved,source
+GCF_011064425.1,dat4,assembly,Rrattus_CSIRO_v1,version resolved,source
+GCF_011100555.1,dat4,assembly,mCalJa1.2.pat.X,version resolved,source
+GCF_011100685.1,dat4,assembly,UU_Cfam_GSD_1.0,version resolved,source
+GCF_014570535.1,dat4,assembly,YNU_ManJav_2.0,version resolved,source
+GCF_015220235.1,dat4,assembly,mChoDid1.pri,version resolved,source
+GCF_015252025.1,dat4,assembly,Vero_WHO_p1.0,version resolved,source
+GCF_016432865.1,dat4,assembly,AdamAnt_v2,version resolved,source
+GCF_016509475.1,dat4,assembly,Fcat_Pben_1.1_paternal_pri,version resolved,source
+GCF_016699345.2,dat4,assembly,BCM_Sbol_2.1,version resolved,source
+GCF_016772045.2,dat4,assembly,ARS-UI_Ramb_v3.0,version resolved,source
+GCF_016881025.1,dat4,assembly,HiC_Itri_2,version resolved,source
+GCF_018345385.1,dat4,assembly,ASM1834538v1,version resolved,source
+GCF_018350175.1,dat4,assembly,F.catus_Fca126_mat1.0,version resolved,source
+GCF_018350195.1,dat4,assembly,P.tigris_Pti1_mat1.1,version resolved,source
+GCF_018350215.1,dat4,assembly,P.leo_Ple1_pat1.1,version resolved,source
+GCF_019320065.1,dat4,assembly,ASM1932006v1,version resolved,source
+GCF_019923935.1,dat4,assembly,NDDB_SH_1,version resolved,source
+GCF_021613505.1,dat4,assembly,UCLA_HA_Equagga_1.0,version resolved,source
+GCF_022355385.1,dat4,assembly,MUSNIG.SB6536,version resolved,source
+GCF_022837055.1,dat4,assembly,UM_Priviv_1.0,version resolved,source
+GCF_023699985.2,dat4,assembly,Ovbor_1.2,version resolved,source
+GCF_023721935.1,dat4,assembly,Puncia_PCG_1.0,version resolved,source
+GCF_024542745.1,dat4,assembly,ASM2454274v1,version resolved,source
+GCF_027580195.1,dat4,assembly,NWIPB_WYAK_1.1,version resolved,source
+GCF_028858775.2,ev-human|dat4,assembly,NHGRI_mPanTro3-v2.1_pri,version resolved,source
+GCF_028878055.3,ev-human,assembly,NHGRI_mSymSyn1-v2.1_pri,version resolved,source
+GCF_028885625.2,dat4,assembly,NHGRI_mPonPyg2-v2.1_pri,version resolved,source
+GCF_028885655.2,ev-human|dat4,assembly,NHGRI_mPonAbe1-v2.1_pri,version resolved,source
+GCF_029281585.2,ev-human|dat4,assembly,NHGRI_mGorGor1-v2.1_pri,version resolved,source
+GCF_029289425.2,dat4,assembly,NHGRI_mPanPan1-v2.1_pri,version resolved,source
+GCF_029378745.1,dat4,assembly,NIAB-ARS_B.indTharparkar_mat_pri_1.0,version resolved,source
+GCF_029407905.1,dat4,assembly,PCC_UOA_SB_1v2,version resolved,source
+GCF_030435805.1,dat4,assembly,mMusLut2.pri,version resolved,source
+GCF_032452875.1,dat4,assembly,ARS-OSU_banteng_1.0,version resolved,source
+GCF_033115175.1,dat4,assembly,mLepTim1.pri,version resolved,source
+GCF_036321535.1,dat4,assembly,mCamDro1.pat,version resolved,source
+GCF_036323735.1,dat4,assembly,GRCr8,version resolved,source
+GCF_036850765.1,dat4,assembly,mSacBil1_pri_phased_curated,version resolved,source
+GCF_036850995.1,dat4,assembly,mSacLep1_pri_phased_curated,version resolved,source
+GCF_037783145.1,dat4,assembly,EquPr2,version resolved,source
+GCF_037993035.2,ev-human|dat3|dat4,assembly,T2T-MFA8v1.1,version resolved,source
+GCF_040802235.1,dat4,assembly,MJ_LKY,version resolved,source
+GCF_040939455.1,dat4,assembly,M.murinus_Inina_mat1.0,version resolved,source
+GCF_041296235.1,dat4,assembly,EquAss-T2T_v2,version resolved,source
+GCF_041296265.1,dat4,assembly,TB-T2T,version resolved,source
+GCF_042477335.2,dat4,assembly,ARS-UI_OviCan_v2,version resolved,source
+GCF_043159975.1,dat4,assembly,mMacNem.hap1,version resolved,source
+GCF_047675955.1,ev-human|dat4,assembly,mChlSab1.0.hap1,version resolved,source
+GCF_048164855.1,dat4,assembly,mCanLup2.hap1,version resolved,source
+GCF_048418805.1,dat4,assembly,VulVul3,version resolved,source
+GCF_048565385.1,dat4,assembly,mSaiBol1.pri,version resolved,source
+GCF_048773025.1,dat4,assembly,ASM4877302v1,version resolved,source
+GCF_049350105.2,dat4,assembly,T2T-MMU8v2.0,version resolved,source
+GCF_049354715.1,dat4,assembly,calJac240_pri,version resolved,source
+GCF_049852395.1,dat4,assembly,HU_Pman_BW_mat_3.1,version resolved,source
+GCF_052094955.1,dat4,assembly,mIctTri1.hap1,version resolved,source
+GCF_053574225.1,dat4,assembly,GCF_053574225.2,"earlier version resolved, retain original",source
+GCF_903995425.1,dat4,assembly,mOncTor1.1,version resolved,source
+GCF_910594005.1,dat4,assembly,mCerEla1.1,version resolved,source
+GCF_963924675.1,dat4,assembly,mPhoPho1.1,version resolved,source
+GCF_963930625.1,dat4,assembly,mMunRee1.1,version resolved,source
+GCF_964237555.1,ev-census|dat4,assembly,mOryCun1.1,version resolved,source
+GSE293278,ev-human,GEO series,PRJNA1243474,"project metadata only, selection incomplete",source
+GSE99249,ev-human,GEO series,PRJNA386593,"project metadata only, selection incomplete",source
+NC_041754.1,ev-rhesus|dat2,chromosome,GCF_003339765.1,assembly member,source
+PRJNA1161384,ev-human,project or study,PRJNA1161384,"project metadata only, selection incomplete",source
+PRJNA1197453,ev-human,project or study,PRJNA1197453,"project metadata only, selection incomplete",source
+PRJNA1207995,ev-human,project or study,PRJNA1207995,"project metadata only, selection incomplete",source
+PRJNA1274714,ev-human,project or study,PRJNA1274714,"project metadata only, selection incomplete",source
+SRP040525,ev-human,project or study,PRJNA242558,"project metadata only, selection incomplete",source
+SRP125954,ev-human,project or study,PRJNA420514,"project metadata only, selection incomplete",source
+SRP295571,ev-human,project or study,PRJNA682225,"project metadata only, selection incomplete",source
+SRP317795,ev-human,project or study,PRJNA726243,"project metadata only, selection incomplete",source
+SRR21983924,ev-human,individual run,PRJNA892551,specified control run only,source
+SRR21983925,ev-human,individual run,PRJNA892551,specified control run only,source
+SRR21983926,ev-human,individual run,PRJNA892551,specified control run only,source

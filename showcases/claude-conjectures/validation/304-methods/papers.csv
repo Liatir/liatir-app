@@ -1,0 +1,32 @@
+id,pmcid,doi,title,pubYear,hasSuppl,isOpenAccess
+39766908,PMC11675541,10.3390/genes15121641,Identification of Retrocopies in Lepidoptera and Impact on Domestication of Silkworm.,2024,Y,Y
+39577413,PMC12022969,10.1016/j.immuni.2024.10.015,Cancer cells restrict immunogenicity of retrotransposon expression via distinct mechanisms.,2024,Y,N
+38942481,PMC11331410,10.1261/rna.080002.124,Discrete measurements of RNA polymerase and reverse transcriptase fidelity reveal evolutionary tuning.,2024,N,Y
+38946312,PMC11259980,10.1093/gbe/evae142,Duplications and Retrogenes Are Numerous and Widespread in Modern Canine Genomic Assemblies.,2024,Y,Y
+38904047,PMC11188314,10.3389/fendo.2024.1416433,Exploring early DNA methylation alterations in type 1 diabetes: implications of glycemic control.,2024,Y,Y
+38309276,NA,10.1016/j.molcel.2024.01.008,Alternative polyadenylation determines the functional landscape of inverted Alu repeats.,2024,N,N
+37289743,PMC10249811,10.1371/journal.pone.0286861,Ancient segmentally duplicated LCORL retrocopies in equids.,2023,Y,Y
+36781728,NA,10.1007/978-1-0716-2996-3_12,Finding Rearrangements in Nanopore DNA Reads with LAST and dnarrange.,2023,N,N
+36611869,PMC9818192,10.3390/cells12010075,Characterizing Relevant MicroRNA Editing Sites in Parkinson's Disease.,2022,Y,Y
+35859175,NA,10.1038/s41586-022-04974-w,ADAR1 prevents autoinflammation by suppressing spontaneous ZBP1 activation.,2022,N,N
+34484306,PMC8415311,10.3389/fgene.2021.719204,RetroScan: An Easy-to-Use Pipeline for Retrocopy Annotation and Visualization.,2021,Y,Y
+34144432,NA,10.1016/j.socscimed.2021.114114,Early childhood parenting and adolescent bullying behavior: Evidence from a randomized intervention at ten-year follow-up.,2021,N,N
+33681998,PMC8661421,10.1093/molbev/msab062,Higher Rates of Processed Pseudogene Acquisition in Humans and Three Great Apes Revealed by Long-Read Assemblies.,2021,Y,N
+33882257,PMC12925331,10.1146/annurev-virology-091919-065320,Adenosine Deaminases Acting on RNA (ADARs) and Viral Infections.,2021,N,Y
+32717039,NA,10.1093/bioinformatics/btaa689,sideRETRO: a pipeline for identifying somatic and polymorphic insertions of processed pseudogenes or retrocopies.,2021,N,N
+32003773,PMC8453238,10.1093/bioinformatics/btaa066,Statistical inference of differential RNA-editing sites from RNA-sequencing data by hierarchical modeling.,2020,Y,N
+31636457,NA,10.1038/s41592-019-0610-9,Genome-wide quantification of ADAR adenosine-to-inosine RNA editing activity.,2019,N,N
+29112050,NA,10.1097/mlr.0000000000000830,"Inference With Difference-in-Differences With a Small Number of Groups: A Review, Simulation Study, and Empirical Application Using SHARE Data.",2018,N,N
+28003535,NA,10.1093/sysbio/syw117,Species Delimitation with Gene Flow.,2017,N,N
+27934698,PMC5131818,10.1101/gr.204925.116,LTR-mediated retroposition as a mechanism of RNA-based duplication in metazoans.,2016,Y,Y
+27538485,PMC4989487,10.1186/s13742-016-0143-4,RES-Scanner: a software package for genome-wide identification of RNA-editing sites.,2016,N,Y
+26648264,PMC4824625,10.1038/nrm.2015.4,A-to-I editing of coding and non-coding RNAs by ADARs.,2016,N,N
+26224704,PMC4558860,10.1093/gbe/evv142,A Genome-Wide Landscape of Retrocopies in Primate Genomes.,2015,Y,Y
+25158696,PMC4365171,10.1038/ncomms5726,A genome-wide map of hyper-edited RNA reveals numerous new sites.,2014,Y,Y
+24615986,PMC4314676,10.1002/bies.201300181,Diversity through duplication: whole-genome sequencing reveals novel gene retrocopies in the human population.,2014,N,Y
+24195012,PMC3812793,10.4161/mge.25674,Non-LTR retrotransposons and microsatellites: Partners in genomic variation.,2013,N,Y
+21551137,PMC3117337,10.1093/bioinformatics/btr280,A cautionary note for retrocopy identification: DNA-based duplication of intron-containing genes significantly contributes to the origination of single exon genes.,2011,Y,N
+18497743,PMC2435129,10.1038/emboj.2008.94,Alu element-mediated gene silencing.,2008,Y,N
+17545186,NA,10.1093/molbev/msm108,"Context dependence, ancestral misidentification, and spurious signatures of natural selection.",2007,N,N
+16107591,NA,10.1093/molbev/msi238,Statistical alignment of retropseudogenes and their functional paralogs.,2005,N,N
+15534692,PMC526178,10.1371/journal.pbio.0020391,Widespread A-to-I RNA editing of Alu-containing mRNAs in the human transcriptome.,2004,Y,Y
