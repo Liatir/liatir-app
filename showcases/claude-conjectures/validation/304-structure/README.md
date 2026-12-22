@@ -1,6 +1,6 @@
 # Conjecture 304 · structural evidence trail
 
-21 December 2026 UTC · [Findings](../../report/304-structure.md) · [Local replay](../../structure/304/README.md) · [Checklist](../../../../.context/state/roadmap/claude-304-structure.md).
+21 December 2026 UTC · [Findings](../../report/304-structure.md) · [Local replay](../../structure/304/README.md) · [Checklist](../../../../.context/history/claude-304-2026-12-22/claude-304-structure.md).
 
 ## Scope and searches
 

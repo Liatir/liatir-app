@@ -1,6 +1,6 @@
 # Conjecture 304 · masked eligibility results
 
-21 December 2026 UTC · [Pilot record](../../../.context/state/roadmap/claude-304-pilot.md) · [Liatir workflow](../pilot/304/README.md) · [Validation and run history](../validation/304-pilot/README.md).
+21 December 2026 UTC · [Pilot record](../../../.context/history/claude-304-2026-12-22/claude-304-pilot.md) · [Liatir workflow](../pilot/304/README.md) · [Validation and run history](../validation/304-pilot/README.md).
 
 **Recommendation. Proceed to a separately authorized structural review with the substitution outcomes still hidden.** The 76 candidates with multiple annotated segments occupy 76 different positions and have 73 source gene labels. This removes one immediate concern about concentrating the inventory in just a few genes. It leaves the number of eligible, independent folded RNA regions unknown. No computational test of RNA editing, inheritance or the original 89-copy result took place.
 

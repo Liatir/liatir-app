@@ -1,6 +1,6 @@
 # 304 · source update and physical controls
 
-22 December 2026 UTC · [Record of checks](../validation/304-sources/README.md) · [Control candidates](../datasets/304-sources/controls.csv) · [Checklist](../../../.context/state/roadmap/claude-304-sources.md) · [Earlier selection study](304-development.md)
+22 December 2026 UTC · [Record of checks](../validation/304-sources/README.md) · [Control candidates](../datasets/304-sources/controls.csv) · [Checklist](../../../.context/history/claude-304-2026-12-22/claude-304-sources.md) · [Earlier selection study](304-development.md)
 
 **Decision. Deprioritize a general #304 replication.** The [live case page](https://conjectures.claude.com/genome-gazing/304) now says “Grant in review”. A grant application and a public audit make the broad question a poor fit for a low-competition project. This update identifies neither a funded award nor the proposed work, investigators or progress. A narrower comparison of how studies count repeated copies remains conditional. No study sequences or human substitution outcomes were analyzed here.
 

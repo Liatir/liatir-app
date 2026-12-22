@@ -1,6 +1,6 @@
 # 304 · decision after the methods review
 
-21 December 2026 UTC · [Completed review](../../../.context/state/roadmap/claude-304-methods.md) · [Source claims and competitor](304-claims.md) · [Methods](304-methods.md) · [Controls](304-alternatives.md) · [Draft protocol](304-protocol.md) · [Search and citation record](../validation/304-methods/README.md).
+21 December 2026 UTC · [Completed review](../../../.context/history/claude-304-2026-12-22/claude-304-methods.md) · [Source claims and competitor](304-claims.md) · [Methods](304-methods.md) · [Controls](304-alternatives.md) · [Draft protocol](304-protocol.md) · [Search and citation record](../validation/304-methods/README.md).
 
 **Narrow the project.** Do not prioritize a broad replication of the human A→G result. A [public audit dated 20 December](https://spond.github.io/CV.js/blog/2026-12-20-human-retrocopy-inherited-adar-edits-conjecture-304.html) already examines the signal, family concentration, duplicated blocks and RNA mapping. The earlier assessment missed this competition. The original source reports nine percentage points in 89 copies and the audit reports 0.3436 points in 1,564. Different selections and uncertain denominators preclude a direct contradiction. Neither number was reproduced here.
 

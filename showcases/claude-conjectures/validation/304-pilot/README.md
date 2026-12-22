@@ -1,6 +1,6 @@
 # Conjecture 304 · execution evidence
 
-21 December 2026 UTC · [Pilot assessment](../../report/304-pilot.md) · [Reproduction instructions](../../pilot/304/README.md) · [Scope and stop](../../../../.context/state/roadmap/claude-304-pilot.md).
+21 December 2026 UTC · [Pilot assessment](../../report/304-pilot.md) · [Reproduction instructions](../../pilot/304/README.md) · [Scope and stop](../../../../.context/history/claude-304-2026-12-22/claude-304-pilot.md).
 
 ## Provenance
 

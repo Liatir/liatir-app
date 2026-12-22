@@ -1,6 +1,6 @@
 # Conjecture 304 · structural eligibility in Vienna
 
-21 December 2026 UTC · [Prospective rules](../validation/304-structure/lock.md) · [Liatir pipeline](../structure/304/README.md) · [Evidence and limitations](../validation/304-structure/README.md) · [Decision](../../../.context/state/roadmap/claude-304-structure.md).
+21 December 2026 UTC · [Prospective rules](../validation/304-structure/lock.md) · [Liatir pipeline](../structure/304/README.md) · [Evidence and limitations](../validation/304-structure/README.md) · [Decision](../../../.context/history/claude-304-2026-12-22/claude-304-structure.md).
 
 **Stop the proposed independent test in this panel.** Only one of the original 76 records and one of the 216 excluded records showed both an exact splice boundary and support for two arms of a possible Alu hairpin in the same transcript. Neither record can be certified independent. No estimate of editing, transmission or effect size follows. Keep the outcomes masked.
 

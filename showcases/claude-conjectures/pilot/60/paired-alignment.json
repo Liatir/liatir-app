@@ -1,0 +1,48 @@
+{
+  "name": "60 | Map one paired library and check alignment counts",
+  "nodes": [
+    {
+      "id": "map-pair",
+      "type": "tool",
+      "position": {
+        "x": 120,
+        "y": 140
+      },
+      "data": {
+        "stepId": "bwa-mem",
+        "label": "Align one read pair set",
+        "inputs": {
+          "reference": "",
+          "readsR1": "",
+          "readsR2": "",
+          "threads": "4"
+        }
+      }
+    },
+    {
+      "id": "alignment-counts",
+      "type": "tool",
+      "position": {
+        "x": 500,
+        "y": 140
+      },
+      "data": {
+        "stepId": "samtools-flagstat",
+        "label": "Check alignment counts",
+        "inputs": {
+          "inputFile": "@pipe:map-pair:outputSam",
+          "threads": "1"
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "alignment-to-counts",
+      "source": "map-pair",
+      "sourceHandle": "outputSam",
+      "target": "alignment-counts",
+      "targetHandle": "inputFile"
+    }
+  ]
+}

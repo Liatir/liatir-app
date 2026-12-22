@@ -1,6 +1,6 @@
 # Conjecture 304 · preliminary research plan
 
-20–21 December 2026 UTC · explicitly authorized preliminary phase. [Research roadmap](claude-conjectures.md) · [Initial comparison](../../history/claude-three-candidates-2026-12-20.md) · [Evidence standard](../../decisions/conjecture-evidence.md).
+20–21 December 2026 UTC · explicitly authorized preliminary phase. [Research roadmap](../../state/roadmap/claude-conjectures.md) · [Initial comparison](../../history/claude-three-candidates-2026-12-20.md) · [Evidence standard](../../decisions/conjecture-evidence.md).
 
 Can an RNA editing signature be distinguished from inherited differences in the parent gene and DNA copying errors in independently observed human insertions? Evaluate public evidence only. Keep the candidate variant files and all sequence outcomes sealed. A later scientific pilot, implementation and any release require separate authorization.
 

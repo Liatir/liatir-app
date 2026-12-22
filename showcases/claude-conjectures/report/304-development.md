@@ -1,6 +1,6 @@
 # 304 · Can the mix of one-arm and two-arm copies explain the gap?
 
-22 December 2026 UTC · [Source checks](../validation/304-development/sources.md) · [Prospective rules](../validation/304-development/lock.md) · [Workflow](../benchmark/304-development/README.md) · [Evidence](../validation/304-development/README.md) · [Decision record](../../../.context/state/roadmap/claude-304-development.md)
+22 December 2026 UTC · [Source checks](../validation/304-development/sources.md) · [Prospective rules](../validation/304-development/lock.md) · [Workflow](../benchmark/304-development/README.md) · [Evidence](../validation/304-development/README.md) · [Decision record](../../../.context/history/claude-304-2026-12-22/claude-304-development.md)
 
 **Changing only the shares of the two published arm classes cannot explain the difference.** Even allowing different weights for A and T and rounding in the favorable direction, the audit's within-class rates imply an upper bound of **1.99 percentage points**. Anthropic's reported directional rates imply at least **8.90 points** under ordinary rounding. The shortfall is at least **6.91 points** under this restricted model. Changes in which families or positions enter each class remain possible.
 

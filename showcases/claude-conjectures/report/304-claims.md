@@ -1,6 +1,6 @@
 # 304 · two public analyses and the missing comparison
 
-21 December 2026 UTC · [Review record](../validation/304-methods/README.md) · [Plan](../../../.context/state/roadmap/claude-304-methods.md). Documentary assessment. All numerical biological observations below are **reported**. No substitution data were opened and no effect was recomputed.
+21 December 2026 UTC · [Review record](../validation/304-methods/README.md) · [Plan](../../../.context/history/claude-304-2026-12-22/claude-304-methods.md). Documentary assessment. All numerical biological observations below are **reported**. No substitution data were opened and no effect was recomputed.
 
 ## Correction to the priority assessment
 

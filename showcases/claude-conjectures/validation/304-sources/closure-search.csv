@@ -1,0 +1,16 @@
+service,query,limit,result,matches
+GitHub repositories,user:spond conjecture,50,0,
+GitHub repositories,user:veg conjecture,50,0,
+GitHub repositories,user:anthropics conjecture,50,0,
+GitHub repositories,"""retrocopy"" ""ADAR""",50,0,
+GitHub code,"spond ""304"" ""ADAR""",25,13,https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-12-20-human-retrocopy-inherited-adar-edits-conjecture-304.html https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-12-18-claude-conjectures-scorecard.html https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-12-21-mealybug-t3ef-mito-frameshift-conjecture-256.html https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-12-20-caddisfly-male-z-trans-splicing-conjecture-88.html https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-12-20-cloned-ant-maternal-mrna-retrocopy-conjecture-305.html https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-12-21-invertebrate-retrocopy-linkage-scattering-conjecture-296.html https://github.com/spond/lecture-notes/blob/a0b6aa8e3c0b759877c0f86ebf38de568455d1b8/L7.html https://github.com/spond/CV.js/blob/56cd36b0c0eac87ae59c87dc2af51bf562fa74e9/blog/2026-10-16-dfel.html https://github.com/spond/phylowas/blob/ce14914a6344f0ea341f7a24aa2700534ac904f0/data/json/geographic_range_top250.json https://github.com/spond/phylowas/blob/ce14914a6344f0ea341f7a24aa2700534ac904f0/data/json/litter_size_top250.json https://github.com/spond/phylowas/blob/ce14914a6344f0ea341f7a24aa2700534ac904f0/data/pathways/litter_size_pathways.csv https://github.com/spond/phylowas/blob/ce14914a6344f0ea341f7a24aa2700534ac904f0/data/pathways/geographic_range_pathways.csv https://github.com/spond/phylowas/blob/ce14914a6344f0ea341f7a24aa2700534ac904f0/phenotypes/carnivory.html
+GitHub code,"veg ""c304.focaloop""",25,0,
+GitHub code,"anthropics ""retrocopies"" ""ADAR""",25,0,
+Hugging Face,author=sergeilkp,40,dataset_search unavailable,Direct API request hf-pond in closure.csv
+Hugging Face,author=Anthropic query=conjectures,40,dataset_search unavailable,Direct API request hf-anth in closure.csv
+Hugging Face,query=c304.focaloop,40,dataset_search unavailable,Direct API request hf-archive in closure.csv
+Hugging Face,query=retrocopies,40,dataset_search unavailable,Direct API request hf-retro in closure.csv
+Web,"""c304.focaloop.tar.zst"" OR ""retrocopies"" ""Pond"" ADAR conjecture #304 data repository GitHub data download",,Targeted search,No linked event tables found
+Web,"site:conjectures.claude.com ""304"" ADAR data github files download supplementary retrocopies",,Targeted search,No linked event tables found
+Web,site:github.com/spond OR site:github.com/veg Claude conjectures data #304 retrocopies audit repository Pond OR site:zenodo.org,,Targeted search,No linked event tables found
+Web,"""Claude Conjectures"" ""304"" retrocopies site:zenodo.org OR site:figshare.com OR site:huggingface.co OR site:datadryad.org",,Targeted search,No linked event tables found

@@ -1,6 +1,6 @@
 # Conjecture 304 · preliminary decision
 
-21 December 2026 UTC · research/claude-conjectures only. [Checklist](../state/roadmap/claude-304-preliminaries.md) · [Roadmap](../state/roadmap/claude-conjectures.md) · [Evidence standard](../decisions/conjecture-evidence.md) · [Prior three-case review](claude-three-candidates-2026-12-20.md).
+21 December 2026 UTC · research/claude-conjectures only. [Checklist](claude-304-2026-12-22/claude-304-preliminaries.md) · [Roadmap](../state/roadmap/claude-conjectures.md) · [Evidence standard](../decisions/conjecture-evidence.md) · [Prior three-case review](claude-three-candidates-2026-12-20.md).
 
 **Narrow the question.** A limited, blinded eligibility count inside Liatir is the only next investment recommended. Stop before implementation or pilot. Strong publication potential depends on finding enough new families, independent support for the insertion history and a conclusion robust to alternative explanations. Do not promise priority, a high-profile paper or a definitive causal result.
 

@@ -1,6 +1,6 @@
 # 304 · artificial diagnostic evidence
 
-21 December 2026 UTC · [Findings](../../report/304-engineering.md) · [Prospective rules](lock.md) · [Source and reproduction](../../benchmark/304/README.md) · [Checklist](../../../../.context/state/roadmap/claude-304-engineering.md)
+21 December 2026 UTC · [Findings](../../report/304-engineering.md) · [Prospective rules](lock.md) · [Source and reproduction](../../benchmark/304/README.md) · [Checklist](../../../../.context/history/claude-304-2026-12-22/claude-304-engineering.md)
 
 ## Provenance
 

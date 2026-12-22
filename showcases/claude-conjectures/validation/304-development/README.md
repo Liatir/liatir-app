@@ -1,6 +1,6 @@
 # 304 · selection development evidence
 
-22 December 2026 UTC · [Findings](../../report/304-development.md) · [Source checks](sources.md) · [Local replay instructions](../../benchmark/304-development/README.md) · [Checklist](../../../../.context/state/roadmap/claude-304-development.md).
+22 December 2026 UTC · [Findings](../../report/304-development.md) · [Source checks](sources.md) · [Local replay instructions](../../benchmark/304-development/README.md) · [Checklist](../../../../.context/history/claude-304-2026-12-22/claude-304-development.md).
 
 ## Provenance and checks
 

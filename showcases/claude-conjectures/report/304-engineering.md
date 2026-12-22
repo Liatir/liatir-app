@@ -1,6 +1,6 @@
 # 304 · When a junction filter changes the measured signal
 
-21 December 2026 UTC · [Design](304-benchmark.md#first-bounded-experiment-proposed-separately) · [Prospective rules](../validation/304-engineering/lock.md) · [Implementation](../benchmark/304/README.md) · [Evidence](../validation/304-engineering/README.md) · [Decision record](../../../.context/state/roadmap/claude-304-engineering.md)
+21 December 2026 UTC · [Design](304-benchmark.md#first-bounded-experiment-proposed-separately) · [Prospective rules](../validation/304-engineering/lock.md) · [Implementation](../benchmark/304/README.md) · [Evidence](../validation/304-engineering/README.md) · [Decision record](../../../.context/history/claude-304-2026-12-22/claude-304-engineering.md)
 
 **A strict junction rule can lower the measured contrast by excluding changed copies.** In this artificial example it retained 8 of 16 target copies after two changes near a junction, down from 16 unchanged. The more tolerant rule retained all 16. The exact filter discarded all eight copies with only one junction. Each full copy had a second, unaffected junction. Scoring agreed with the known answer among the copies each method retained.
 

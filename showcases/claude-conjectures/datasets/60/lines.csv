@@ -1,0 +1,40 @@
+line,treatment,stage,generation,sample,library,run,instrument,paired_timepoints,role,compressed_bytes
+D2A1,Desiccated,endpoint,86,SAMN32958568,GC078309,SRR23282522,Illumina HiSeq 2500,false,no midpoint,3944187064
+D2B3,Desiccated,midpoint,50,SAMN32958569,GC1002743,SRR23282521,Illumina NovaSeq 6000,true,reserve,21706205982
+D2B3,Desiccated,endpoint,84,SAMN32958570,GC078306,SRR23282520,Illumina HiSeq 2500,true,reserve,4347997675
+D2B3,Desiccated,endpoint,84,SAMN32958570,GC1002744,SRR23282519,Illumina NovaSeq 6000,true,reserve,11779636404
+D2C1,Desiccated,midpoint,49,SAMN32958571,GC114728,SRR23282518,Illumina NovaSeq 6000,true,reserve,7552500460
+D2C1,Desiccated,endpoint,79,SAMN32958572,GC114729,SRR23282517,Illumina NovaSeq 6000,true,reserve,5998381672
+D2C3,Desiccated,midpoint,42,SAMN32958573,GC114730,SRR23282516,Illumina NovaSeq 6000,true,reserve,6742651350
+D2C3,Desiccated,endpoint,75,SAMN32958574,GC114731,SRR23282515,Illumina NovaSeq 6000,true,reserve,5515595692
+D3A1,Desiccated,endpoint,87,SAMN32958575,GC078308,SRR23282514,Illumina HiSeq 2500,false,no midpoint,4202838439
+D3A3,Desiccated,midpoint,49,SAMN32958576,GC114732,SRR23282513,Illumina NovaSeq 6000,true,reserve,9265579366
+D3A3,Desiccated,endpoint,84,SAMN32958577,GC114733,SRR23282511,Illumina NovaSeq 6000,true,reserve,5434688550
+D4A3,Desiccated,endpoint,82,SAMN32958578,GC078305,SRR23282510,Illumina HiSeq 2500,false,no midpoint,4432899196
+D4B4,Desiccated,midpoint,51,SAMN32958579,GC114734,SRR23282509,Illumina NovaSeq 6000,true,reserve,9736197700
+D4B4,Desiccated,endpoint,87,SAMN32958580,GC114735,SRR23282508,Illumina NovaSeq 6000,true,reserve,7243759791
+D5B3,Desiccated,endpoint,83,SAMN32958581,GC078307,SRR23282507,Illumina HiSeq 2500,false,no midpoint,5961845857
+D5C1,Desiccated,midpoint,45,SAMN32958582,GC114736,SRR23282506,Illumina NovaSeq 6000,true,reserve,7344069817
+D5C1,Desiccated,endpoint,79,SAMN32958583,GC114737,SRR23282505,Illumina NovaSeq 6000,true,reserve,6041455294
+D5C3,Desiccated,midpoint,45,SAMN32958584,GC114726,SRR23282504,Illumina NovaSeq 6000,true,test,10467529897
+D5C3,Desiccated,endpoint,81,SAMN32958585,GC114727,SRR23282503,Illumina NovaSeq 6000,true,test,7713977978
+H2A3,Hydrated,endpoint,117,SAMN32958550,GC078303,SRR23282535,Illumina HiSeq 2500,false,no midpoint,3821147118
+H2A3,Hydrated,endpoint,117,SAMN32958550,GC1002745,SRR23282534,Illumina NovaSeq 6000,false,no midpoint,24214579812
+H2B4,Hydrated,midpoint,62,SAMN32958551,GC114716,SRR23282523,Illumina NovaSeq 6000,true,reserve,1401011384
+H2B4,Hydrated,endpoint,119,SAMN32958552,GC114717,SRR23282512,Illumina NovaSeq 6000,true,reserve,7037698099
+H2C3,Hydrated,endpoint,122,SAMN32958553,GC087998,SRR23282502,Illumina NovaSeq 6000,false,no midpoint,8893000700
+H3A4,Hydrated,midpoint,65,SAMN32958554,GC114718,SRR23282501,Illumina NovaSeq 6000,true,reserve,7487443696
+H3A4,Hydrated,endpoint,129,SAMN32958555,GC114719,SRR23282500,Illumina NovaSeq 6000,true,reserve,5639290860
+H3C4,Hydrated,midpoint,68,SAMN32958556,GC114720,SRR23282499,Illumina NovaSeq 6000,true,comparison,5528882641
+H3C4,Hydrated,endpoint,133,SAMN32958557,GC114721,SRR23282498,Illumina NovaSeq 6000,true,comparison,7218879442
+H4A4,Hydrated,midpoint,61,SAMN32958558,GC1002741,SRR23282497,Illumina NovaSeq 6000,true,reserve,23045201352
+H4A4,Hydrated,endpoint,118,SAMN32958559,GC078304,SRR23282533,Illumina HiSeq 2500,true,reserve,3665145449
+H4A4,Hydrated,endpoint,118,SAMN32958559,GC1002742,SRR23282532,Illumina NovaSeq 6000,true,reserve,21411292596
+H4C2,Hydrated,endpoint,128,SAMN32958560,GC088000,SRR23282531,Illumina NovaSeq 6000,false,no midpoint,10786273089
+H5A2,Hydrated,midpoint,68,SAMN32958561,GC114714,SRR23282530,Illumina NovaSeq 6000,true,reserve,3269158457
+H5A2,Hydrated,endpoint,132,SAMN32958562,GC114715,SRR23282529,Illumina NovaSeq 6000,true,reserve,4071748488
+H5A3,Hydrated,endpoint,128,SAMN32958563,GC087999,SRR23282528,Illumina NovaSeq 6000,false,no midpoint,10424953059
+H5A4,Hydrated,midpoint,67,SAMN32958564,GC114722,SRR23282527,Illumina NovaSeq 6000,true,reserve,6560122097
+H5A4,Hydrated,endpoint,131,SAMN32958565,GC114723,SRR23282526,Illumina NovaSeq 6000,true,reserve,7210973586
+H5C2,Hydrated,midpoint,62,SAMN32958566,GC114724,SRR23282525,Illumina NovaSeq 6000,true,reserve,8354585989
+H5C2,Hydrated,endpoint,125,SAMN32958567,GC114725,SRR23282524,Illumina NovaSeq 6000,true,reserve,7848033661
