@@ -51,3 +51,14 @@ If a narrowly scoped Liatir study is justified, first check whether both inserti
 The owner prioritized a biological result on raw data within three weeks. Treat existing work as context for the marginal contribution. Drop an idea if the proposed analysis cannot resolve its question. The [final public search](../../showcases/claude-conjectures/validation/304-sources/README.md#closure-on-22-december) did not recover either event list for 304. Stop there. No outreach or continuing search.
 
 The [60 study](../../showcases/claude-conjectures/report/60.md) uses the chromosome 6 comparison reported by Houtain et al. to test a specific alternative to DNA excision on individual fragments sampled at two times. This reuses public data and may overlap the original analysis. The direct measurement, controls and terminal date determine whether to expand. Start the calendar at selection on 22 December 2026. Return site counts or the concrete failure by 12 January 2027. Prior authorization for 304 does not cover bulk downloads or biological execution of 60. Keep all scientific processing in Liatir.
+
+## 22 December 2026 · short status, proportional records, no outreach
+
+The owner reviewed the work to date. Four days produced about 80,000 words of records and no biological result, and the living report had become unreadable for its owner. The owner approved these rules for the rest of the initiative:
+
+- The living report opens with a short plain-language status for the owner, with every technical term explained. Closed detail moves to a dated history file. The 22 December move is the [detailed record](../history/claude-conjectures-2026-12-22/README.md).
+- Verify the data and results an experiment depends on. Do not repeat checks of records whose sources have not changed.
+- The owner will not contact researchers or data holders. Prefer questions that public data alone can decide. A study that needs someone else's private list is not selected.
+- Prefer candidates where heavy analysis of raw data is the deciding step. On a public catalog Liatir cannot be first, but it can go deeper than a quick audit. Competition alone no longer disqualifies a candidate.
+
+Rejected: keeping every stage's detail in the live report, which buried the current decision, and filtering candidates on visible competition alone, which removed every candidate it touched.
