@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-chromosome-6",
+  "description": "Map rotifer libraries and score chromosome 6 markers with Liatir's bundled bwa, samtools and bcftools.",
+  "private": true,
+  "version": "1.0.3",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Chromosome 6", "category": "Alignment" }
+}

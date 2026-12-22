@@ -6,11 +6,11 @@
 
 ## Resume here
 
-**In plain words.** No conjecture has been confirmed or refuted by this project yet. One test is active, #60, with a first result due **12 January 2027**. Nothing has been downloaded or run for it, and nothing has been spent.
+**In plain words.** No conjecture has been confirmed or refuted by this project yet. One test is active, #60, with a first result due **12 January 2027**. Step 1 started on 22 December with the owner's go: the data are downloading to the owner's disk E and each library is aligned in Liatir as it arrives. Nothing has been spent.
 
 **The #60 question.** *Adineta vaga* is a microscopic freshwater animal, a rotifer. Anthropic's conjecture says some of its DNA molecules carry a piece that other molecules lack, as if the piece were cut out. The usual explanation is simpler: the animal has two copies of each chromosome, and the two copies can differ. In one region of chromosome 6, line D5C3 lost the differences between its two copies. If both forms of a piece still appear there at generations 45 and 81, the simple explanation fails in that region. Line H3C4 and the initial clone serve as comparisons. The [plan](../../../showcases/claude-conjectures/report/60.md) fixes four dated steps and their stop rules.
 
-**Next step, due 25 December.** Download the reference genome and the four descendant libraries. These are 30.93 GB of free public data out of 84.59 GB for all [six selected runs](../../../showcases/claude-conjectures/datasets/60/first-test.csv). Align them in Liatir and recover the published chromosome 6 pattern. Downloading reads and running the biological analysis still need the owner's go.
+**Step 1, due 25 December, in progress.** Download the reference genome and the four descendant libraries. These are 30.93 GB of free public data out of 84.59 GB for all [six selected runs](../../../showcases/claude-conjectures/datasets/60/first-test.csv). Align them in Liatir and recover the published chromosome 6 pattern with the [step 1 Plugin](../../../showcases/claude-conjectures/pilot/60/README.md). Its pass and stop rules were fixed before any read was mapped.
 
 **Evidence at selection.** Reconciled all 39 run and sample assignments, 12 file headers and 45 public document fingerprints against [Table S1 and ENA](../../../showcases/claude-conjectures/validation/60/sources.csv). A deliberately swapped file checksum failed the comparison. The [paired alignment template](../../../showcases/claude-conjectures/pilot/60/paired-alignment.json) was checked against the Liatir registry without executing it.
 

@@ -62,3 +62,7 @@ The owner reviewed the work to date. Four days produced about 80,000 words of re
 - Prefer candidates where heavy analysis of raw data is the deciding step. On a public catalog Liatir cannot be first, but it can go deeper than a quick audit. Competition alone no longer disqualifies a candidate.
 
 Rejected: keeping every stage's detail in the live report, which buried the current decision, and filtering candidates on visible competition alone, which removed every candidate it touched.
+
+## 22 December 2026 · step 1 of 60 approved
+
+The owner approved step 1 of the [60 plan](../../showcases/claude-conjectures/report/60.md): download the reference and the four descendant libraries (30.93 GB of free public data) and run the chromosome 6 check in Liatir on the owner's computer. No spending. The initial clone and the long-read run (step 2, 53.7 GB) wait for a passed step 1. The thresholds of the check were fixed in the [Plugin](../../showcases/claude-conjectures/pilot/60/plugin/src/markers.js) before any read was mapped.
