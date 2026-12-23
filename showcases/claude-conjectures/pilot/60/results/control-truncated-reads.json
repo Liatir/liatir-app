@@ -1,0 +1,20 @@
+{
+  "status": 1,
+  "error": "the run ended error: [liatir] SRR23282504_1.fastq.gz: 3116265472 bytes, published 5128281135",
+  "workspace": "60 Rotifer",
+  "run": {
+    "id": "b6183829-0b5c-48b4-9b60-80f44b9d45a6",
+    "name": "60 Chromosome 6",
+    "status": "error",
+    "error": "[liatir] SRR23282504_1.fastq.gz: 3116265472 bytes, published 5128281135",
+    "steps": [
+      {
+        "name": "60 Chromosome 6",
+        "status": "error",
+        "durationMs": 240,
+        "error": "[liatir] SRR23282504_1.fastq.gz: 3116265472 bytes, published 5128281135"
+      }
+    ],
+    "outputs": []
+  }
+}

@@ -35,6 +35,37 @@ The [paired alignment template](paired-alignment.json) prepared at selection is 
 
 Run through Liatir on 22 December: the markers stage before any mapping was refused (`Reference not prepared`), and a library still downloading was refused on size (`3116265472 bytes, published 5128281135`). Both returned exit 1 and no outputs. A software rehearsal of every tool argument on 20,000 read pairs used the same bundled binaries outside Liatir. Its outputs were discarded and are not evidence.
 
+## Result, 23 December: failed under the fixed rule
+
+All four `map` runs and the `markers` run ended `done` with exit 0. Their Liatir outputs and run records are in [results/](results/).
+
+| Library | Reads | Mapped | Properly paired | Duplicates | Chr 6 median depth | Hours |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| D5C3-45 | 94,641,414 | 88.87% | 87.68% | 3,222,152 | 201 | 8.6 |
+| D5C3-81 | 71,055,907 | 97.80% | 96.64% | 2,455,951 | 161 | 6.4 |
+| H3C4-68 | 50,828,428 | 97.32% | 96.06% | 1,756,719 | 115 | 4.6 |
+| H3C4-133 | 65,841,607 | 85.75% | 84.49% | 1,963,108 | 132 | 6.0 |
+
+Joint calling found 246,470 SNP sites on chromosome 6. 215,224 of them are markers. The verdict is **failed**: `no terminal interval lost in both D5C3 libraries`. The scan took 45 minutes. Per-window figures are in [markers.tsv](results/markers.tsv).
+
+What the windows show:
+- **1.0–3.0 Mb:** lost in both D5C3 libraries. At most 4.5% of markers stay heterozygous in any of the 20 windows. Depth is 0.88–1.09× the chromosome median, so this is a loss by copying over, not a deletion.
+- **3.0–3.1 Mb:** about half the markers are retained, so the boundary lies in this window. The published boundary is 3.15 Mb.
+- **From 3.1 Mb onward:** markers are retained. The exception is one lost window, 3.8–3.9 Mb (0.6% retained).
+- **The tip, 0–1.0 Mb:**
+  - The first window keeps all its markers. Its depth is unusual: 0.57–0.64× in D5C3 and 0.34–0.37× in H3C4.
+  - 5 of the next 9 windows in each library retain 17–47% of markers, above the 10% rule.
+  - The fixed rule walks in from the chromosome end, so it stops at the first window. It finds no interval.
+
+The plan asks for a markers-only contrast: D5C3 lost, H3C4 kept, normal copy number. That contrast holds over 1.0–3.0 Mb, and its boundary is within 0.15 Mb of the published one. The fixed rule also required the loss to reach the chromosome end, and it does not. This run cannot tell whether the partial retention at the tip comes from reads misplaced among repeats near the end, or is real retained variation.
+
+Under its fixed rule, step 1 failed. No rule was changed and no other data were analyzed. Continuing needs the owner's approval of a declared amendment.
+
+Not yet examined:
+- Why D5C3-45 and H3C4-133 map at 86–89% against 97–98% for the other two. The plan's contamination limit is still open.
+
+Aborted control: a wrong-reference control could not run, because its reads had not finished downloading. The truncated-reads control above replaced it.
+
 ## Liatir finding
 
 Three functions in Liatir decide a file's type and disagree on `.fna.gz`. The Data library calls it `fasta.gz` (`dataFiles.svelte.ts`), the shared helper `gz` (`file-extensions.ts`), and run finalization `fna.gz` (`finalization.ts`). The command line checks a file input against the Data library type by exact match (`mcp/pipeline-inputs.ts`). So a Plugin declaring `gz` or `fna.gz` refuses NCBI's own reference file, and only `fasta.gz` works. Version 1.0.3 of this Plugin declares `fasta.gz`. Versions 1.0.0 to 1.0.2 were local builds that stopped at this check, and none of them read data. No core code was changed here.

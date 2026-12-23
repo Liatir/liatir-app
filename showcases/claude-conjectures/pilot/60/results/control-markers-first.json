@@ -1,0 +1,20 @@
+{
+  "status": 1,
+  "error": "the run ended error: [liatir] Reference not prepared; run the map stage first",
+  "workspace": "60 Rotifer",
+  "run": {
+    "id": "2fe71a87-6242-4a41-a1be-914d8d1c5d64",
+    "name": "60 Chromosome 6",
+    "status": "error",
+    "error": "[liatir] Reference not prepared; run the map stage first",
+    "steps": [
+      {
+        "name": "60 Chromosome 6",
+        "status": "error",
+        "durationMs": 250,
+        "error": "[liatir] Reference not prepared; run the map stage first"
+      }
+    ],
+    "outputs": []
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "stage": "map",
+  "library": "D5C3-81",
+  "run": "SRR23282503",
+  "line": "D5C3",
+  "generation": 81,
+  "inputs": [
+    {
+      "name": "SRR23282503_1.fastq.gz",
+      "bytes": 3786431361,
+      "md5": "b2f3c746df6000d70251848a4ba24888"
+    },
+    {
+      "name": "SRR23282503_2.fastq.gz",
+      "bytes": 3927546617,
+      "md5": "fc4a2d7cfd2f0b547248a8b0d03ba34a"
+    }
+  ],
+  "reference": {
+    "source": {
+      "name": "GCA_021613535.1_ASM2161353v1_genomic.fna.gz",
+      "bytes": 31640135,
+      "md5": "8226804dded0313675c63ca95de04330"
+    },
+    "fastaSha256": "8bdde797f286f5a63bf7455b7349d7749adc0a2d5584c942ef24a679d6fe0b78",
+    "reused": true
+  },
+  "bam": {
+    "path": "/mnt/e/liatir-60/work/bam/D5C3-81.bam",
+    "bytes": 5320049565
+  },
+  "duplicates": [
+    "COMMAND: /home/lorenzo/liatir-60/profile/.local/share/app.liatir.app/native-tools/aa96c3df397d5a474cd93330448263a328e9250d6b2c59195a58499c2bb5894d/venv/bin/samtools markdup -@ 6 -f /mnt/e/liatir-60/work/bam/D5C3-81.markdup.txt /mnt/e/liatir-60/work/bam/D5C3-81.sorted.bam /mnt/e/liatir-60/work/bam/D5C3-81.bam",
+    "READ: 71055907",
+    "WRITTEN: 71055907",
+    "EXCLUDED: 2280827",
+    "EXAMINED: 68775080",
+    "PAIRED: 68633364",
+    "SINGLE: 141716",
+    "DUPLICATE PAIR: 2402106",
+    "DUPLICATE SINGLE: 53845",
+    "DUPLICATE PAIR OPTICAL: 0",
+    "DUPLICATE SINGLE OPTICAL: 0",
+    "DUPLICATE NON PRIMARY: 0",
+    "DUPLICATE NON PRIMARY OPTICAL: 0",
+    "DUPLICATE PRIMARY TOTAL: 2455951",
+    "DUPLICATE TOTAL: 2455951",
+    "ESTIMATED_LIBRARY_SIZE: 478744020"
+  ],
+  "flagstat": {
+    "QC-passed reads": {
+      "total": 71055907,
+      "primary": 70335726,
+      "secondary": 0,
+      "supplementary": 720181,
+      "duplicates": 2455951,
+      "primary duplicates": 2455951,
+      "mapped": 69495261,
+      "mapped %": 97.8,
+      "primary mapped": 68775080,
+      "primary mapped %": 97.78,
+      "paired in sequencing": 70335726,
+      "read1": 35167863,
+      "read2": 35167863,
+      "properly paired": 67973134,
+      "properly paired %": 96.64,
+      "with itself and mate mapped": 68633364,
+      "singletons": 141716,
+      "singletons %": 0.2,
+      "with mate mapped to a different chr": 401666,
+      "with mate mapped to a different chr (mapQ >= 5)": 317276
+    },
+    "QC-failed reads": {
+      "total": 0,
+      "primary": 0,
+      "secondary": 0,
+      "supplementary": 0,
+      "duplicates": 0,
+      "primary duplicates": 0,
+      "mapped": 0,
+      "mapped %": null,
+      "primary mapped": 0,
+      "primary mapped %": null,
+      "paired in sequencing": 0,
+      "read1": 0,
+      "read2": 0,
+      "properly paired": 0,
+      "properly paired %": null,
+      "with itself and mate mapped": 0,
+      "singletons": 0,
+      "singletons %": null,
+      "with mate mapped to a different chr": 0,
+      "with mate mapped to a different chr (mapQ >= 5)": 0
+    }
+  },
+  "tools": {
+    "bwa": "[main] Version: 0.7.19-r1273",
+    "samtools": [
+      "samtools 1.24",
+      "Using htslib 1.24"
+    ]
+  },
+  "steps": [
+    {
+      "cmd": "bwa",
+      "args": [
+        "mem",
+        "-t",
+        "6",
+        "-R",
+        "@RG\\tID:D5C3-81\\tSM:D5C3-81\\tLB:SRR23282503\\tPL:ILLUMINA",
+        "-o",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.sam",
+        "/mnt/e/liatir-60/work/ref/GCA_021613535.1.fa",
+        "/mnt/e/liatir-60/inputs/SRR23282503_1.fastq.gz",
+        "/mnt/e/liatir-60/inputs/SRR23282503_2.fastq.gz"
+      ],
+      "seconds": 20779.5,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "fixmate",
+        "-@",
+        "6",
+        "-m",
+        "-O",
+        "bam,level=1",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.sam",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.fixmate.bam"
+      ],
+      "seconds": 477.4,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "sort",
+        "-@",
+        "6",
+        "-m",
+        "600M",
+        "-T",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.tmp",
+        "-O",
+        "bam,level=1",
+        "-o",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.sorted.bam",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.fixmate.bam"
+      ],
+      "seconds": 531.6,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "markdup",
+        "-@",
+        "6",
+        "-f",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.markdup.txt",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.sorted.bam",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam"
+      ],
+      "seconds": 420.4,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "index",
+        "-@",
+        "6",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam"
+      ],
+      "seconds": 171.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "flagstat",
+        "-@",
+        "6",
+        "-O",
+        "json",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam"
+      ],
+      "seconds": 168.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "coverage",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam"
+      ],
+      "seconds": 381.3,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "--version"
+      ],
+      "seconds": 3,
+      "status": "done",
+      "exitCode": 0
+    }
+  ],
+  "plugin": {
+    "name": "liatir-60-chromosome-6",
+    "version": "1.0.3",
+    "node": "v22.14.0"
+  },
+  "wallSeconds": 22984
+}

@@ -1,0 +1,26 @@
+{
+  "status": 0,
+  "workspace": "60 Rotifer",
+  "run": {
+    "id": "cb1291b0-3ae7-468a-b18f-599952e4d2dc",
+    "name": "60 Chromosome 6",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Chromosome 6",
+        "status": "done",
+        "durationMs": 21729019
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Summary",
+        "path": "/home/lorenzo/liatir-60/profile/.local/share/app.liatir.app/.liatir/.main/data/workspaces/78a08df6-e622-4415-bef4-28e05bfe4a7f/runs/0ca6b4d0-3fff-468c-a092-fd2ddb69a7ed/output/map-H3C4-133.json"
+      },
+      {
+        "label": "Table",
+        "path": "/home/lorenzo/liatir-60/profile/.local/share/app.liatir.app/.liatir/.main/data/workspaces/78a08df6-e622-4415-bef4-28e05bfe4a7f/runs/0ca6b4d0-3fff-468c-a092-fd2ddb69a7ed/output/map-H3C4-133.tsv"
+      }
+    ]
+  }
+}
