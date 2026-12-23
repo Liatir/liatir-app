@@ -27,6 +27,8 @@
 - A missed date or failed control ends a stage with its stated reason. No open-ended extension.
 - Write all research records in English. No infrastructure was provisioned, researcher contacted, result published or pushed, or core or CellGemma code changed.
 
+**Compute, 23 December.** Finish H3C4-133 locally. The first three Liatir runs took 70,271 seconds combined, including 63,456.3 seconds in BWA-MEM with six threads. That includes file access. If step 1 passes, try bounded Linux temporary storage first and keep bulk files on E. [WSL virtual space](https://learn.microsoft.com/en-us/windows/wsl/disk-space) showed 652 GiB free but C had only 101.6 GB. No speedup measured. If still too slow, quote Runpod before requesting approval. At 13:57 UTC, list-cpu-types (POD, 32 vCPUs) returned high stock of cpu3c in EU-RO-1 at $0.03 per vCPU-hour. Six hours with [120 GB of temporary storage](https://docs.runpod.io/pods/pricing) would cost about $5.86 assuming 720 hours per month. This illustrates price only. Preserve [BWA batch size](https://raw.githubusercontent.com/lh3/bwa/v0.7.19/bwa.1) and check output agreement before changing thread count.
+
 ## Candidate history
 
 These conclusions reflect the dated searches linked below. The whole catalog received an initial single-reviewer screen. Only selected candidates received detailed review. Earlier stop instructions and candidate rankings in the stage records describe the decisions at that time. The current decision is above.
