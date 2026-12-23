@@ -2,7 +2,7 @@
 
 22 December 2026 UTC · [Plan](../../report/60.md) · [Inputs](../../datasets/60/first-test.csv)
 
-[Secondary measurement of the same alignments](paired-check/README.md) · [First chromosome plot](../../validation/60/paired-check/three-chromosome.svg)
+[Secondary measurement of the same alignments](paired-check/README.md#four-library-measurement) · [Four-library chromosome plot](../../validation/60/paired-check/four-chromosome.svg)
 
 ## What runs
 

@@ -20,6 +20,20 @@ The reduction is localized and the predominant base agrees between generations 4
 
 **Exception at the tip.** The first 100 kb had 0/145 concordant predominant calls, with only 14,491 eligible bases. Read disagreement was 0.759%, 0.779% and 0.839% respectively. Next came 267/326 concordant calls. The 3.0–3.1 Mb window had 442/879, followed by 0/961. These observations describe the data. They do not set a new boundary. Repeats, low coverage, assembly differences or genuine variation near the tip remain possible. Shared mapping can bias both methods. This check does not establish copy number, segment excision or inheritance.
 
+## Four-library measurement
+
+23 December 2026 · [Figure](../../../validation/60/paired-check/four-chromosome.svg) · [Regions](../../../validation/60/paired-check/four-regions.json) · [139 windows](../../../validation/60/paired-check/four-windows.tsv) · [Mapping runs](../../../validation/60/paired-check/source-runs.json) · [Run IDs and hashes](../../../validation/60/paired-check/runs.json)
+
+Both H3C4 samples must support the same pair of common DNA letters. Both D5C3 samples must have at least 95% support for the same one of those letters to count as concordant. The last column uses the exported confirmSame and restricted counts. All unresolved sites remain in the denominator. The four disagreement rates instead use every eligible base.
+
+| Region | Eligible bases | D5C3-45 | D5C3-81 | H3C4-68 | H3C4-133 | Concordant / tested |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| First 3.15 Mb | 2,165,876 | 0.0719% | 0.0723% | 0.7820% | 0.7803% | 23,756 / 25,154 |
+| Middle | 6,442,868 | 0.6890% | 0.6899% | 0.7023% | 0.6997% | 1,075 / 70,142 |
+| Last 3.15 Mb | 2,213,541 | 0.7396% | 0.7390% | 0.7405% | 0.7394% | 6 / 23,313 |
+
+**The regional contrast persists with the second comparison sample.** Concordance reaches 94.44% on the left. The other 1,398 sites there remain unresolved. No site showed opposite predominant letters. At the tip only 12,333 of 100,000 bases passed the four depth filters. All 67 comparison markers there remained unresolved. The next window had 239/281 concordant markers. At 3.0–3.1 Mb the count was 416/821, followed by 0/887. The two comparison samples belong to one line, and both analyses reuse the same alignments. These are sensitivity checks of the local contrast. They cannot establish a uniform interval from coordinate zero or show that DNA was cut out.
+
 ## Reproduction
 
 Use the [primary setup](../README.md#replay) and the [secondary Plugin](src/index.js). Stage this directory beside the original plugin directory so that its tools.js helper is available at build time. Build unsigned with the same API and CLI, then import into a separate profile. No core changes. Run stage fixture first. It checks read filters and known counts. Supplying the D5C3 files in reverse order must fail. For stage three use the actual sorted and indexed BAM paths below. The integrated Samtools step uses the matching header and the first mate of each high-quality proper pair. It removes its own temporary SAM files on success.
@@ -30,7 +44,7 @@ liatir run "60 Paired check" --workspace "60 Secondary check" --json \
   --input "t81=$bam/D5C3-81.bam" --input "c68=$bam/H3C4-68.bam"
 ~~~
 
-The optional four-library comparison adds H3C4-133 to the depth filter and also reports the subset where it supports the same two common bases under the same comparison thresholds. The later sample comes from the same line. It is a check of persistence. To redraw the plot from the exported window table run node plot.mjs three in this directory. The script does no sequence processing.
+For the four-library comparison replace `stage=three` with `stage=four` and add `--input "c133=$bam/H3C4-133.bam"`. This adds H3C4-133 to the depth filter and then restricts the comparison to bases supported at both H3C4 times. Redraw the figures from the window tables with `node plot.mjs three` and `node plot.mjs four` in this directory.
 
 ## What the published boundary means
 

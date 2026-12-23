@@ -1,0 +1,182 @@
+{
+  "stage": "four",
+  "regions": {
+    "left": {
+      "start": 0,
+      "end": 3150000,
+      "usable": 2165876,
+      "markers": 27281,
+      "same": 25598,
+      "opposite": 0,
+      "unresolved": 1683,
+      "restricted": 25154,
+      "confirmSame": 23756,
+      "confirmOpposite": 0,
+      "confirmUnresolved": 1398,
+      "depth_D5C3-45": 59.339595555555555,
+      "discordance_D5C3-45": 0.0007194712338178425,
+      "depth_D5C3-81": 46.72369682539683,
+      "discordance_D5C3-81": 0.000723161265484271,
+      "depth_H3C4-68": 28.316747619047618,
+      "discordance_H3C4-68": 0.007820491063921211,
+      "depth_H3C4-133": 33.069539365079365,
+      "discordance_H3C4-133": 0.007802519187466595
+    },
+    "middle": {
+      "start": 3150000,
+      "end": 10743210,
+      "usable": 6442868,
+      "markers": 75207,
+      "same": 1139,
+      "opposite": 0,
+      "unresolved": 74068,
+      "restricted": 70142,
+      "confirmSame": 1075,
+      "confirmOpposite": 0,
+      "confirmUnresolved": 69067,
+      "depth_D5C3-45": 58.02163683080015,
+      "discordance_D5C3-45": 0.006889652515439442,
+      "depth_D5C3-81": 45.485905697326956,
+      "discordance_D5C3-81": 0.00689922076736217,
+      "depth_H3C4-68": 32.47415085319648,
+      "discordance_H3C4-68": 0.007023432819054875,
+      "depth_H3C4-133": 37.838124851018215,
+      "discordance_H3C4-133": 0.006996712778394578
+    },
+    "right": {
+      "start": 10743210,
+      "end": 13893210,
+      "usable": 2213541,
+      "markers": 25439,
+      "same": 7,
+      "opposite": 0,
+      "unresolved": 25432,
+      "restricted": 23313,
+      "confirmSame": 6,
+      "confirmOpposite": 0,
+      "confirmUnresolved": 23307,
+      "depth_D5C3-45": 50.05419428571429,
+      "discordance_D5C3-45": 0.007395902318603455,
+      "depth_D5C3-81": 39.32819079365079,
+      "discordance_D5C3-81": 0.00738997496981745,
+      "depth_H3C4-68": 27.95124285714286,
+      "discordance_H3C4-68": 0.007405330158495097,
+      "depth_H3C4-133": 32.81995523809524,
+      "discordance_H3C4-133": 0.007394497985290043
+    }
+  },
+  "libraries": [
+    {
+      "name": "D5C3-45",
+      "size": 13893210,
+      "records": 5630410,
+      "eligible": 3623790,
+      "acceptedBases": 785160911,
+      "source": {
+        "bytes": 7407051363,
+        "samSha256": "5f5cd17760b7701526827b7aa35ee4be2ac06e32ac2c3aa11d971b5b129fc82b",
+        "args": [
+          "view",
+          "-f",
+          "67",
+          "-F",
+          "3852",
+          "-q",
+          "30",
+          "--no-PG",
+          "-h",
+          "-o",
+          "OUTPUT",
+          "D5C3-45.bam",
+          "CP075497.1"
+        ],
+        "seconds": 45.2
+      },
+      "median": 58.07451
+    },
+    {
+      "name": "D5C3-81",
+      "size": 13893210,
+      "records": 4533785,
+      "eligible": 2839032,
+      "acceptedBases": 616447480,
+      "source": {
+        "bytes": 5320049565,
+        "samSha256": "45fef1580808a4c43d346b9c5571b8fbf0a10a30c7d730fb50c17b53b26d0e4d",
+        "args": [
+          "view",
+          "-f",
+          "67",
+          "-F",
+          "3852",
+          "-q",
+          "30",
+          "--no-PG",
+          "-h",
+          "-o",
+          "OUTPUT",
+          "D5C3-81.bam",
+          "CP075497.1"
+        ],
+        "seconds": 33.1
+      },
+      "median": 45.50326
+    },
+    {
+      "name": "H3C4-68",
+      "size": 13893210,
+      "records": 3197169,
+      "eligible": 1956066,
+      "acceptedBases": 423827217,
+      "source": {
+        "bytes": 3935572016,
+        "samSha256": "13a99cc314c491cc774296569b3956f81706b415468c343c92931ad9776dbb6b",
+        "args": [
+          "view",
+          "-f",
+          "67",
+          "-F",
+          "3852",
+          "-q",
+          "30",
+          "--no-PG",
+          "-h",
+          "-o",
+          "OUTPUT",
+          "H3C4-68.bam",
+          "CP075497.1"
+        ],
+        "seconds": 24.1
+      },
+      "median": 32.15631
+    },
+    {
+      "name": "H3C4-133",
+      "size": 13893210,
+      "records": 3642863,
+      "eligible": 2277610,
+      "acceptedBases": 494864736,
+      "source": {
+        "bytes": 5220040862,
+        "samSha256": "49ea79adeec87d246780ffddd24cd40764f13f7ab65a340e665ca27ea338ba11",
+        "args": [
+          "view",
+          "-f",
+          "67",
+          "-F",
+          "3852",
+          "-q",
+          "30",
+          "--no-PG",
+          "-h",
+          "-o",
+          "OUTPUT",
+          "H3C4-133.bam",
+          "CP075497.1"
+        ],
+        "seconds": 27.1
+      },
+      "median": 37.50613
+    }
+  ]
+}

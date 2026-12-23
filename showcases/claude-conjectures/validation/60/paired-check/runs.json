@@ -33,6 +33,17 @@
         "three-regions.json": "b8382a3be5bad095a8f230c74547f88f5f063a2c8eb183f79d226cc42c2e0ad8",
         "three-windows.tsv": "c8a316003f794c32865e1b1cc24a7c74ef28431b15ad3fba68514fe5c14ce081"
       }
+    },
+    {
+      "case": "four",
+      "run_id": "c8158892-a140-4546-a4d7-2fbc3302d9b6",
+      "status": "done",
+      "duration_ms": 229993,
+      "result_id": "b8e7baa9-10b6-4543-a66c-4a3a9d9f9cfe",
+      "sha256": {
+        "four-regions.json": "4846ac76d789647430631727ccf8fb177d4964143ad620604b6527f08b1c02f5",
+        "four-windows.tsv": "ed79c16f05a869e954955019ce38675dd491d78ab70178585552f485dfcfda0f"
+      }
     }
   ]
 }
