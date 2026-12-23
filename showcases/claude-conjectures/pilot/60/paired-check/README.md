@@ -31,3 +31,9 @@ liatir run "60 Paired check" --workspace "60 Secondary check" --json \
 ~~~
 
 The optional four-library comparison adds H3C4-133 to the depth filter and also reports the subset where it supports the same two common bases under the same comparison thresholds. The later sample comes from the same line. It is a check of persistence. To redraw the plot from the exported window table run node plot.mjs three in this directory. The script does no sequence processing.
+
+## What the published boundary means
+
+Houtain et al. compared each sample with the ancestor in 55,572-base windows on chromosome 6. The [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13564844/#F2) warns that repeated DNA can give misleading read placements near chromosome ends. [Figure 2A](https://pmc-oa-opendata.s3.amazonaws.com/PMC13564844.1/sciadv.aee0891-f2.webp) shows a lower score near coordinate zero than across much of the adjacent region. [Figure S5, page 10](https://pmc-oa-opendata.s3.amazonaws.com/PMC13564844.1/sciadv.aee0891_sm.pdf#page=10) shows variable coverage there. This is a visual comparison. The article does not establish uniform loss from the first base. Our 100 kb rule is stricter and measures something different. The exception alone cannot contradict the published regional result or establish a mapping artifact.
+
+Checked 23 December 2026 against the article XML in the [original ledger](../../../validation/60/sources.csv). SHA-256 for the linked Figure 2 and supplement respectively was 5672be8b4c87b411ddea8c58aacc8afa4e6f370abdc59bc37aabde00d204fec5 and ae7aceeb5dac387c596a2a0e13c43e0266b4f26aaaf96c3efd762b2c620cf33b.
