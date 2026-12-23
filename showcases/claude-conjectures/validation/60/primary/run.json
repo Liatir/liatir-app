@@ -1,0 +1,18 @@
+{
+  "source": "8f71f018d9e02c4d33c9687f1f5f95b4642277a0",
+  "app": "1.2.0",
+  "binary_sha256": "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a",
+  "bundle_sha256": "d068b48be5f47107d85e0d0d5832fd06c18d711c146807e77ebd40a4933afe5d",
+  "rebuilt_bundle_sha256": "dc45dae01417cb73cb7e303a77e4d1aacd88fcd577ca6a1ed79e080b49d0883b",
+  "payload_sha256": {
+    "index.js": "45baa947e5b637c093312e4575b3287586b3237d51bd477191a84813f1333629",
+    "manifest.json": "087c6aab7078f6cf13f55b1ca824fd25def9b144b2d505bb9e8cf38e6d6c8cb4"
+  },
+  "run_id": "48029b0e-de3a-4423-8290-edcf5edaddb8",
+  "result_id": "82045652-812d-46ca-aad0-26e3970a0b97",
+  "status": "done",
+  "sha256": {
+    "markers.json": "222c30d7ec63accf85d0595f0f5f42389dda3afa930e657233d3da40906b053f",
+    "markers.tsv": "2d3921db92ba6c41dc781aeb761a063bea3c2f4d24a6d2084f7a86f251444809"
+  }
+}

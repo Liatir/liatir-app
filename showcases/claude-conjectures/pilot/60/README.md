@@ -4,6 +4,25 @@
 
 [Secondary measurement of the same alignments](paired-check/README.md#four-library-measurement) · [Four-library chromosome plot](../../validation/60/paired-check/four-chromosome.svg)
 
+## Primary outcome
+
+23 December 2026 · [Figure](../../validation/60/primary/retention.svg) · [Summary and commands](../../validation/60/primary/markers.json) · [139 windows](../../validation/60/primary/markers.tsv) · [Run and file hashes](../../validation/60/primary/run.json) · [Four mapping runs](../../validation/60/paired-check/source-runs.json)
+
+**Stop before step 2.** All seven tool commands succeeded. Of 246,470 two-letter variant positions, 215,224 showed both letters in both H3C4 samples. Neither chromosome end yielded the required stretch of at least one million bases with at most 10% retention per informative window in both D5C3 samples.
+
+| Chromosome 6 position in bases | Comparison markers | D5C3-45 retention | D5C3-81 retention |
+| --- | ---: | ---: | ---: |
+| 0–100,000 | 258 | 100% | 100% |
+| 100,000–200,000 | 389 | 29.7% | 47.3% |
+| 200,000–300,000 | 603 | 17.5% | 31.4% |
+| 13,800,000–13,893,210 | 247 | 100% | 100% |
+
+**Denominators matter.** The marker count describes H3C4. Retention uses only those markers with a clear one-letter or two-letter call in the particular D5C3 sample. The exported table omits the number of such calls, so the precision of the reported rates at low depth is uncertain. Its het columns count all qualifying two-letter sites in each sample, including sites outside the comparison set. Do not report 258/258 or 247/247. Read depth in the first window was only 34.4–63.6% of the respective chromosome medians. Repeats, low coverage and genuine differences remain possible. The [secondary method](paired-check/README.md#four-library-measurement) applies stricter filters and leaves all 67 tip markers unresolved for shared predominance. Its counts answer a different question.
+
+**Exploratory observation.** In all 20 windows from 1.0 to 3.0 million bases, the exported retention rates are at most 4.5% in both D5C3 samples. The next window rises to 50.6% and 50.8%. Even the earlier 0.7–1.0 million region exceeds 10% in both samples. This pattern is consistent with the broader [published comparison](paired-check/README.md#what-the-published-boundary-means) but fails the terminal rule. No interval was selected. Copy number, residual mixture and orientation checks conditional on an interval were never reached. Neither excision nor its absence follows. Choosing the internal region now would require a separate validation design.
+
+The original workspace scored the four real libraries once. All mapping records agree on reference SHA-256 `8bdde797f286f5a63bf7455b7349d7749adc0a2d5584c942ef24a679d6fe0b78` for the uncompressed FASTA. This worktree verified the four run records and read its marker outputs without rerunning the analysis. The rebuilt and original archives differ, but both manifest and executable payload hashes match. The local mapping stages took 92,000 seconds summed across samples. Scoring took 2,701 seconds. No external compute charge. Redraw the figure with `node plot-retention.mjs` in this directory.
+
 ## What runs
 
 One Node Plugin, **60 Chromosome 6** ([source](plugin/src/index.js)), run directly with `liatir run` in released Linux Liatir 1.2.0. It starts Liatir's bundled tools itself (bwa 0.7.19, samtools 1.24 and bcftools 1.24 from the Native Tools box), so every scientific step runs inside Liatir. Large intermediate files go to a working directory given as `scratch`. The run outputs (a JSON summary and a TSV table) are stored by Liatir as the run's result.
@@ -13,7 +32,7 @@ One Node Plugin, **60 Chromosome 6** ([source](plugin/src/index.js)), run direct
 
 The scoring rules (`RULES` in markers.js) were fixed before any read was mapped. A **marker** is a biallelic SNP with quality ≥ 30 that is heterozygous (alternative fraction 0.2–0.8, depth 0.5–2× the library's median) in both H3C4 libraries. A window is **lost** in D5C3 when at most 10% of its markers stay heterozygous, among at least 10 markers. The terminal interval runs in from a chromosome end over lost windows in both D5C3 libraries. Step 1 **passes** when exactly one end has an interval of at least 1 Mb, D5C3 keeps a median of at least 80% of markers heterozygous elsewhere on chromosome 6, and every library's median depth inside the interval is 0.8–1.25× its chromosome median (a loss by copying over, not a deletion). A boundary within ±0.5 Mb of 3.15 Mb is **recovered**. Further out, it is **recovered with a different boundary**. The pooled minor-allele fraction at markers inside the interval estimates residual mixed DNA, the floor for false support in step 3.
 
-[Known-answer checks](check-analysis.mjs) cover a forward and a reversed interval, no loss, and a deletion that must fail: `node check-analysis.mjs`. They passed before the first real run.
+[Known-answer checks](check-analysis.mjs) covered a forward and a reversed interval, no loss, a deletion and sample order before the first run. Additional artificial controls on 23 December checked a sparse tip, exactly 10% retention, a value above 10% and unclassifiable calls. All passed. The scoring implementation stayed unchanged.
 
 ## Replay
 

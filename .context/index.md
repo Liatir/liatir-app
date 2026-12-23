@@ -27,7 +27,7 @@ Markdown and stays complete and meaningful without the tool.
 
 ## When relevant
 
-- [Claude Conjectures living research report](./state/roadmap/claude-conjectures.md) — research worktree only. The active [#60 test](../showcases/claude-conjectures/report/60.md), the [evidence standards](./decisions/conjecture-evidence.md), and the closed and paused work in the [detailed record](./history/claude-conjectures-2026-12-22/README.md), the [#304 stage records](./history/claude-304-2026-12-22/claude-304-sources.md) and the [archived 19 December review](./history/claude-conjectures-2026-12-19/README.md). Keep the report updated with each decision.
+- [Claude Conjectures living research report](./state/roadmap/claude-conjectures.md) — research worktree only. The stopped [#60 pilot](../showcases/claude-conjectures/report/60.md), the [evidence standards](./decisions/conjecture-evidence.md), and the closed and paused work in the [detailed record](./history/claude-conjectures-2026-12-22/README.md), the [#304 stage records](./history/claude-304-2026-12-22/claude-304-sources.md) and the [archived 19 December review](./history/claude-conjectures-2026-12-19/README.md). Keep the report updated with each decision.
 
 - [CellGemma integration plan](./state/roadmap/cellgemma/PLAN.md) — research, architecture, validation and implementation handoff for local cellular perturbation prediction.
 
