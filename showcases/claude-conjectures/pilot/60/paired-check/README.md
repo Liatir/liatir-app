@@ -1,0 +1,7 @@
+# Chromosome 6 · paired-line sensitivity check
+
+23 December 2026 UTC, before evaluating any marker counts. Keep the four-library [primary test](../README.md) unchanged. This check uses the two D5C3 samples and H3C4 at generation 68. Reserve H3C4 at 133 for a subsequent comparison. Reuse the full Liatir alignments read-only. Same data and mapping, different measurement.
+
+Count only first mates of proper pairs, excluding unmapped, secondary, supplementary, duplicate and failed reads. Use mapping and base quality at least 30, end-to-end matches without gaps or clipping and trim ten bases from each end. At sites with 0.5–2 times each sample's median window depth in all three libraries, measure the probability that two distinct reads disagree. Average equally over sites, without selecting variants. Report the first and last 3.15 million bases and the middle separately, plus nonoverlapping 100 kb windows. Use zero-based, half-open coordinates.
+
+At a second set of sites, require two common bases in H3C4-68, each with at least 30% support and at least two observations per strand, together at least 98%. Count sites where both D5C3 samples show the same one of those bases at 95% or more, the opposite bases, or neither pattern. Report the unresolved category in the denominator. The result tests local agreement through time. It cannot identify excised segments or replace the four-library decision.
