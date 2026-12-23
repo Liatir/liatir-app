@@ -2,6 +2,8 @@
 
 22 December 2026 UTC · [Plan](../../report/60.md) · [Inputs](../../datasets/60/first-test.csv)
 
+[Secondary measurement of the same alignments](paired-check/README.md) · [First chromosome plot](../../validation/60/paired-check/three-chromosome.svg)
+
 ## What runs
 
 One Node Plugin, **60 Chromosome 6** ([source](plugin/src/index.js)), run directly with `liatir run` in released Linux Liatir 1.2.0. It starts Liatir's bundled tools itself (bwa 0.7.19, samtools 1.24 and bcftools 1.24 from the Native Tools box), so every scientific step runs inside Liatir. Large intermediate files go to a working directory given as `scratch`. The run outputs (a JSON summary and a TSV table) are stored by Liatir as the run's result.

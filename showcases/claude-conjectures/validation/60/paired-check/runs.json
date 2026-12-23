@@ -1,0 +1,38 @@
+{
+  "base": "8f71f018d9e02c4d33c9687f1f5f95b4642277a0",
+  "plan": "d163c3e807cdf7c64a52cc73fb84fd5ed1dba2c9",
+  "app": "1.2.0",
+  "binary_sha256": "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a",
+  "bundle_sha256": "3ad8900b3c32c8a2f8d9a50eefb5882f58bf5164a8c76b2ab0322d427877516c",
+  "payload_sha256": {
+    "manifest.json": "dff779b0477b1cdb0cab6d035ee1eb2bdd0c59e5f985a0df94c98133efd8985e",
+    "index.js": "7844e611f266d9f7ccd2881991420cd86decd22048524e2846932a9942de7185"
+  },
+  "external_cost_eur": 0,
+  "commands": [
+    {
+      "case": "fixture",
+      "run_id": "09fba259-8863-4008-8594-62466e0ab320",
+      "status": "done",
+      "duration_ms": 30812
+    },
+    {
+      "case": "reject",
+      "run_id": "35db32e9-2a01-4d3c-adeb-946c64c8dd08",
+      "status": "error",
+      "duration_ms": 163,
+      "error": "[liatir] BAM labels or stages disagree"
+    },
+    {
+      "case": "three",
+      "run_id": "3bf86e66-72fe-452d-b871-656c4505f8ff",
+      "status": "done",
+      "duration_ms": 222922,
+      "result_id": "5c8065d5-2a42-4320-8cc0-5eab19ddd23c",
+      "sha256": {
+        "three-regions.json": "b8382a3be5bad095a8f230c74547f88f5f063a2c8eb183f79d226cc42c2e0ad8",
+        "three-windows.tsv": "c8a316003f794c32865e1b1cc24a7c74ef28431b15ad3fba68514fe5c14ce081"
+      }
+    }
+  ]
+}

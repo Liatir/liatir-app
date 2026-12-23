@@ -5,3 +5,29 @@
 Count only first mates of proper pairs, excluding unmapped, secondary, supplementary, duplicate and failed reads. Use mapping and base quality at least 30, end-to-end matches without gaps or clipping and trim ten bases from each end. At sites with 0.5–2 times each sample's median window depth in all three libraries, measure the probability that two distinct reads disagree. Average equally over sites, without selecting variants. Report the first and last 3.15 million bases and the middle separately, plus nonoverlapping 100 kb windows. Use zero-based, half-open coordinates.
 
 At a second set of sites, require two common bases in H3C4-68, each with at least 30% support and at least two observations per strand, together at least 98%. Count sites where both D5C3 samples show the same one of those bases at 95% or more, the opposite bases, or neither pattern. Report the unresolved category in the denominator. The result tests local agreement through time. It cannot identify excised segments or replace the four-library decision.
+
+## First measurement
+
+23 December 2026 · [Figure](../../../validation/60/paired-check/three-chromosome.svg) · [Regions](../../../validation/60/paired-check/three-regions.json) · [139 windows](../../../validation/60/paired-check/three-windows.tsv) · [Liatir run IDs and hashes](../../../validation/60/paired-check/runs.json)
+
+| Region | Eligible bases | Read disagreement D5C3-45 | D5C3-81 | H3C4-68 | Same predominant base in D5C3 at both times |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| First 3.15 Mb | 2,291,812 | 0.0712% | 0.0715% | 0.7511% | 25,713 / 27,451 |
+| Middle | 6,543,515 | 0.6825% | 0.6836% | 0.6959% | 1,143 / 75,426 |
+| Last 3.15 Mb | 2,286,867 | 0.7239% | 0.7231% | 0.7252% | 7 / 25,568 |
+
+The reduction is localized and the predominant base agrees between generations 45 and 81 wherever both samples met the 95% threshold in the first region. No marker in that region showed opposite predominant bases. The other 1,738 markers were unresolved. These linked positions do not constitute independent animals.
+
+**Exception at the tip.** The first 100 kb had 0/145 concordant predominant calls, with only 14,491 eligible bases. Read disagreement was 0.759%, 0.779% and 0.839% respectively. Next came 267/326 concordant calls. The 3.0–3.1 Mb window had 442/879, followed by 0/961. These observations describe the data. They do not set a new boundary. Repeats, low coverage, assembly differences or genuine variation near the tip remain possible. Shared mapping can bias both methods. This check does not establish copy number, segment excision or inheritance.
+
+## Reproduction
+
+Use the [primary setup](../README.md#replay) and the [secondary Plugin](src/index.js). Stage this directory beside the original plugin directory so that its tools.js helper is available at build time. Build unsigned with the same API and CLI, then import into a separate profile. No core changes. Run stage fixture first. It checks read filters and known counts. Supplying the D5C3 files in reverse order must fail. For stage three use the actual sorted and indexed BAM paths below. The integrated Samtools step uses the matching header and the first mate of each high-quality proper pair. It removes its own temporary SAM files on success.
+
+~~~sh
+liatir run "60 Paired check" --workspace "60 Secondary check" --json \
+  --input stage=three --input "t45=$bam/D5C3-45.bam" \
+  --input "t81=$bam/D5C3-81.bam" --input "c68=$bam/H3C4-68.bam"
+~~~
+
+The optional four-library comparison adds H3C4-133 to the depth filter and also reports the subset where it supports the same two common bases under the same comparison thresholds. The later sample comes from the same line. It is a check of persistence. To redraw the plot from the exported window table run node plot.mjs three in this directory. The script does no sequence processing.

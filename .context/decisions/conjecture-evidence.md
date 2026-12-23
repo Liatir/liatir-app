@@ -66,3 +66,7 @@ Rejected: keeping every stage's detail in the live report, which buried the curr
 ## 22 December 2026 · step 1 of 60 approved
 
 The owner approved step 1 of the [60 plan](../../showcases/claude-conjectures/report/60.md): download the reference and the four descendant libraries (30.93 GB of free public data) and run the chromosome 6 check in Liatir on the owner's computer. No spending. The initial clone and the long-read run (step 2, 53.7 GB) wait for a passed step 1. The thresholds of the check were fixed in the [Plugin](../../showcases/claude-conjectures/pilot/60/plugin/src/markers.js) before any read was mapped.
+
+## 23 December 2026 · share completed alignments and isolate the second check
+
+The owner authorized the pilot in a separate worktree. The original session had already recovered all four input pairs and completed three full Liatir alignments when this session resumed. Its fourth run began at 12:31 UTC on 23 December. Use those files read-only. Retire the partial transfer and planned 500,000-pair screen. No sampled read result enters the evidence. Keep the four-library rule in 8f71f018. The [secondary test](../../showcases/claude-conjectures/pilot/60/paired-check/README.md) was fixed at d163c3e8 before scoring. The first window disagrees with a simple uninterrupted loss. Do not shift the boundary or use the secondary result to waive a failure.
