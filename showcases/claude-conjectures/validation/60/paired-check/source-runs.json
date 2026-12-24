@@ -1,0 +1,78 @@
+[
+  {
+    "label": "D5C3-45",
+    "accession": "SRR23282504",
+    "id": "77050f75-2186-46ac-9f20-3b53e21441d0",
+    "bam_bytes": 7407051363,
+    "plugin": {
+      "name": "liatir-60-chromosome-6",
+      "version": "1.0.3",
+      "node": "v22.14.0"
+    },
+    "tools": {
+      "bwa": "[main] Version: 0.7.19-r1273",
+      "samtools": [
+        "samtools 1.24",
+        "Using htslib 1.24"
+      ]
+    },
+    "wall_seconds": 30839
+  },
+  {
+    "label": "D5C3-81",
+    "accession": "SRR23282503",
+    "id": "52616ce6-31ca-4beb-af11-8d69296d9626",
+    "bam_bytes": 5320049565,
+    "plugin": {
+      "name": "liatir-60-chromosome-6",
+      "version": "1.0.3",
+      "node": "v22.14.0"
+    },
+    "tools": {
+      "bwa": "[main] Version: 0.7.19-r1273",
+      "samtools": [
+        "samtools 1.24",
+        "Using htslib 1.24"
+      ]
+    },
+    "wall_seconds": 22984
+  },
+  {
+    "label": "H3C4-68",
+    "accession": "SRR23282499",
+    "id": "a00f2bed-ef00-4df7-9c96-919d0250066d",
+    "bam_bytes": 3935572016,
+    "plugin": {
+      "name": "liatir-60-chromosome-6",
+      "version": "1.0.3",
+      "node": "v22.14.0"
+    },
+    "tools": {
+      "bwa": "[main] Version: 0.7.19-r1273",
+      "samtools": [
+        "samtools 1.24",
+        "Using htslib 1.24"
+      ]
+    },
+    "wall_seconds": 16448
+  },
+  {
+    "label": "H3C4-133",
+    "accession": "SRR23282498",
+    "id": "cb1291b0-3ae7-468a-b18f-599952e4d2dc",
+    "bam_bytes": 5220040862,
+    "plugin": {
+      "name": "liatir-60-chromosome-6",
+      "version": "1.0.3",
+      "node": "v22.14.0"
+    },
+    "tools": {
+      "bwa": "[main] Version: 0.7.19-r1273",
+      "samtools": [
+        "samtools 1.24",
+        "Using htslib 1.24"
+      ]
+    },
+    "wall_seconds": 21729
+  }
+]

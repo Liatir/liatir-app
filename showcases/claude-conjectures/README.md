@@ -1,8 +1,8 @@
 # Which Claude Conjectures can public data settle?
 
-**Research draft, updated 22 December 2026.** This proposed Scientific Showcase includes a masked inventory, structural review and two artificial panels for 304. Human substitution outcomes remain hidden. No conjecture has been biologically validated here.
+**Research draft, updated 23 December 2026.** This proposed Scientific Showcase includes a masked inventory, structural review and two artificial panels for 304. Human substitution outcomes remain hidden. No conjecture has been biologically validated here.
 
-**Current selection · [60 rotifer chromosome 6](report/60.md).** [Input files](datasets/60/first-test.csv) · [line register](datasets/60/lines.csv) · [paired alignment template](pilot/60/paired-alignment.json). First result or stop by 12 January 2027. No biological study has run for #60. [304 closed](validation/304-sources/README.md#closure-on-22-december) when neither event list could be obtained from public resources.
+**Second test starting · [60 rotifer chromosome 6](report/60.md).** The rules of the exploratory [two-form test](pilot/60/two-forms/README.md) are fixed. The [first test](pilot/60/README.md#primary-outcome) failed at both ends of chromosome 6. A [second measurement](pilot/60/paired-check/README.md#four-library-measurement) on the same four samples supports a regional drop in DNA variation. Segment excision remains untested. [304 closed](validation/304-sources/README.md#closure-on-22-december) when neither event list could be obtained from public resources.
 
 **Earlier review · [304 source update](report/304-sources.md).** [Published controls](datasets/304-sources/README.md) · [source history](validation/304-sources/README.md) · [decision](../../.context/history/claude-304-2026-12-22/claude-304-sources.md). A grant application is under review. Neither complete event list surfaced. The SKA3 family and CIC duplications suggest ways to test the method. None has qualified as an independent control here. Deprioritize a general replication.
 

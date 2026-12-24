@@ -1,36 +1,20 @@
 # Claude Conjectures research roadmap
 
-**Living research report · 23 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Recorded base `e8cb1d0268d9b9fbe6b42618fca93c2e833f4907`
+**Living research report · 24 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
 
 [Decisions and evidence standards](../../decisions/conjecture-evidence.md) · [#60 experiment](../../../showcases/claude-conjectures/report/60.md) · [Candidate history](#candidate-history) · [Detailed record to 22 December](../../history/claude-conjectures-2026-12-22/README.md) · [Scientific Showcase](../../../showcases/claude-conjectures/README.md) · [Original review](../../history/claude-conjectures-2026-12-19/README.md)
 
 ## Resume here
 
-**In plain words.** No conjecture has been confirmed or refuted by this project yet. One test is active, #60, with a first result due **12 January 2027**. It is now paused.
+**In plain words.** No conjecture has been confirmed or refuted by this project yet. #60 stays open.
 
-Step 1 ended on 23 December and failed under its own rule:
+- **The first test failed on 23 December** and stays failed. It required a loss of DNA differences starting at a chromosome end. Both ends kept two common DNA letters at every classifiable position in the outermost windows. [Result and figure](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome).
+- **A second, separate test is starting**, approved by the owner on 24 December. It asks the actual question of #60, which nobody here has looked at yet: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? It uses the stretch from 1 to 3 million letters on chromosome 6. That stretch was chosen after seeing the first results, so this test is **exploratory**. [Rules, fixed before any new data](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md).
+- **Money.** The owner put $50 on RunPod for this test and approved one 32-processor server ($1.28 an hour) and one network disk. That amount is the ceiling.
 
-- The published loss on chromosome 6 is clearly there in line D5C3, from 1 to 3 million letters.
-- Its edge falls where the paper puts it.
-- The rule also required the loss to reach the very end of the chromosome. In the first million letters it is only partial.
+**What we learned.** In the tiny freshwater animal *Adineta vaga*, line D5C3 showed a strong drop in DNA variation farther inside chromosome 6 at generations 45 and 81. A [second measurement](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#four-library-measurement) on the same files supports this regional pattern. [The published study](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#what-the-published-boundary-means) used a different comparison. Neither result shows whether the animals cut DNA out.
 
-**Waiting for the owner:** stop #60, or continue with a declared change that keeps only the cleanly lost stretch. Nothing has been spent.
-
-**The #60 question.** *Adineta vaga* is a microscopic freshwater animal, a rotifer. Anthropic's conjecture says some of its DNA molecules carry a piece that other molecules lack, as if the piece were cut out. The usual explanation is simpler: the animal has two copies of each chromosome, and the two copies can differ. In one region of chromosome 6, line D5C3 lost the differences between its two copies. If both forms of a piece still appear there at generations 45 and 81, the simple explanation fails in that region. Line H3C4 and the initial clone serve as comparisons. The [plan](../../../showcases/claude-conjectures/report/60.md) fixes four dated steps and their stop rules.
-
-**Step 1, due 25 December, failed on 23 December under its fixed rule** ([result](../../../showcases/claude-conjectures/pilot/60/README.md#result-23-december-failed-under-the-fixed-rule)). Download the reference genome and the four descendant libraries. These are 30.93 GB of free public data out of 84.59 GB for all [six selected runs](../../../showcases/claude-conjectures/datasets/60/first-test.csv). Align them in Liatir and recover the published chromosome 6 pattern with the [step 1 Plugin](../../../showcases/claude-conjectures/pilot/60/README.md). Its pass and stop rules were fixed before any read was mapped.
-
-The alignments are slow because of where the files live, not because of the computer. Liatir runs in WSL2, and the files sit on drive E:, which WSL2 reaches through its slow link to Windows drives. Measured on 23 December while H3C4-133 was mapping: bwa was given 6 threads but used about 1 core on average, and one of its threads was waiting on that link. The wait includes the spinning disk behind it, and the measurement cannot separate the two. The obvious fix, moving the work onto WSL2's own Linux disk, does not fit:
-
-- Linux reports 652 GB free, but its disk is a file on C:, where only about 95 GB remain.
-- That file is already 312 GB, holds other projects, and does not shrink when files are deleted.
-- E: is a 2 TB spinning disk with about 1.2 TB free.
-
-Plan for step 2, if it goes ahead:
-
-- Give the work its own virtual disk stored on E:, attached to Linux. This needs the owner's administrator approval once.
-- Before relying on it, time a short test against the current setup.
-- Rent a server only if it is still too slow, and give the owner the price first.
+**Local computing limits, for reference.** Step 1 was slow because its files sat on drive E:, a spinning disk that WSL2 reaches through a slow link. BWA used about 1 of 6 cores on average. WSL2's own disk is a 312 GB file on C:, which has about 95 GB left and does not shrink. The second test therefore runs on a rented server.
 
 **Evidence at selection.** Reconciled all 39 run and sample assignments, 12 file headers and 45 public document fingerprints against [Table S1 and ENA](../../../showcases/claude-conjectures/validation/60/sources.csv). A deliberately swapped file checksum failed the comparison. The [paired alignment template](../../../showcases/claude-conjectures/pilot/60/paired-alignment.json) was checked against the Liatir registry without executing it.
 
@@ -38,14 +22,18 @@ Plan for step 2, if it goes ahead:
 
 ## Owner priorities and working rules
 
-- Scientific value and a credible original publication come before cost. External spending is possible if justified. No paid action or spending limit has been agreed. External compute spent so far is €0.
+- Scientific value and a credible original publication come before cost. External spending is possible if justified. The only approved spending is the $50 RunPod ceiling of 24 December for the second test of #60.
 - Prefer a decisive test on raw sequencing data with a useful result within three weeks. Competition alone does not disqualify an idea. Liatir's advantage is depth on raw data, not speed.
 - Do not contact researchers or data holders. Choose questions that public data alone can decide.
 - All scientific processing runs inside Liatir, including study-specific .lia Plugins. Shared cases are useful for validation. State separately when an observation comes from a genuinely new event or family.
 - Keep this page short. **Resume here** is the owner's status: plain words, every technical term explained. Evidence goes in the Showcase. A closed stage moves to a dated history file.
 - Spend verification on the data and results an experiment depends on. Do not repeat checks of records whose sources have not changed.
 - A missed date or failed control ends a stage with its stated reason. No open-ended extension.
-- Write all research records in English. No infrastructure was provisioned, researcher contacted, result published or pushed, or core or CellGemma code changed.
+- Write all research records in English. No researcher was contacted, result published or pushed, or core or CellGemma code changed.
+
+**Compute, 23 December.** H3C4-133 finished locally in 21,729 seconds. The first three Liatir runs took 70,271 seconds combined, including 63,456.3 seconds in BWA-MEM with six threads. That includes file access. The stop canceled the proposed Linux temporary storage trial. [WSL virtual space](https://learn.microsoft.com/en-us/windows/wsl/disk-space) showed 652 GiB free but C had only 101.6 GB. No speedup measured. The following quote was unused. At 13:57 UTC, list-cpu-types (POD, 32 vCPUs) returned high stock of cpu3c in EU-RO-1 at $0.03 per vCPU-hour. Six hours with [120 GB of temporary storage](https://docs.runpod.io/pods/pricing) would cost about $5.86 assuming 720 hours per month. This illustrates price only. Preserve [BWA batch size](https://raw.githubusercontent.com/lh3/bwa/v0.7.19/bwa.1) and check output agreement before changing thread count.
+
+**Verification, 23 December.** Liatir outputs matched their recorded hashes. Both four-library figures reproduced byte for byte. The original Plugin and the 19 December archive were unchanged. All seven verification suites passed locally (run 2026-12-23T19-41-55-123Z, 856 unit tests passed and 44 skipped). The separate Windows checkout required the four dependency installs in the CI workflow, SvelteKit sync, Git utilities and a local Python 3.13 environment providing python3.exe.
 
 ## Candidate history
 
@@ -61,6 +49,7 @@ These conclusions reflect the dated searches linked below. The whole catalog rec
 | 21–22 Dec | [#304 selection studies](../../history/claude-304-2026-12-22/claude-304-development.md) | A direct competing audit missed initially changed the publication case. The Vienna inventory was reproducible. The proposed independent panel was too weak. Two artificial experiments showed why selection must be tested before interpreting the biology. |
 | 22 Dec | [#304 source and control update](../../history/claude-304-2026-12-22/claude-304-sources.md) · [assessment](../../../showcases/claude-conjectures/report/304-sources.md) | A new grant notice raises competition risk. SKA3 offers a family control to investigate. CIC illustrates the risk of counting DNA duplications as new RNA copying events. Neither source list was recovered. |
 | 22 Dec | [Final source search](../../../showcases/claude-conjectures/validation/304-sources/closure.csv) and [#60 selection](../../../showcases/claude-conjectures/report/60.md) | Saved prior research locally in 62596df4. Closed #304. Chose a repeated test on actual DNA molecules over another round of summary comparisons. |
+| 23 Dec | [#60 step 1](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome) · [secondary check](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#four-library-measurement) | The terminal test failed at both ends. No interval qualified for the excision test. |
 
 ## Paused candidates
 

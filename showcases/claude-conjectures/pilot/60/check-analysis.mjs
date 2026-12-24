@@ -40,5 +40,20 @@ const deleted = analyze(build({ halved: true })).summary;       // loss by delet
 assert.equal(deleted.verdict, 'failed');
 assert.deepEqual(deleted.reasons, ['D5C3-45 depth ratio 0.5 inside the interval']);
 
+// The first window with enough comparison markers must itself pass.
+// Ignore a sparse tip, but never skip a qualifying window with uncertain calls.
+function withTip(count, retained, other = '100,1') {
+  const input = build();
+  const tip = Array.from({ length: count }, (_, i) =>
+    [i + 1, 'A', 'G', 99, i < retained ? '50,50' : other, '100,1', '50,50', '48,52'].join('\t'));
+  input.snpLines = [...tip, ...input.snpLines.filter(line => Number(line.split('\t')[0]) > 100_000)];
+  return analyze(input).summary;
+}
+
+assert.equal(withTip(9, 9).verdict, 'recovered');
+assert.equal(withTip(10, 1).verdict, 'recovered');
+assert.equal(withTip(10, 2).interval, null);
+assert.equal(withTip(10, 0, '90,10').interval, null);
+
 assert.throws(() => analyze({ ...build(), samples: [...samples].reverse() }), /Sample order/);
 console.log('analysis checks passed');

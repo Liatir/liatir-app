@@ -1,0 +1,165 @@
+{
+  "stage": "markers",
+  "rules": {
+    "contig": "CP075497.1",
+    "window": 100000,
+    "publishedEnd": 3150000,
+    "agreement": 500000,
+    "minQual": 30,
+    "minMapQ": 20,
+    "minBaseQ": 20,
+    "maxDepth": 1000,
+    "depthLow": 0.5,
+    "depthHigh": 2,
+    "hetLow": 0.2,
+    "hetHigh": 0.8,
+    "homTail": 0.02,
+    "minMarkers": 10,
+    "lostRetention": 0.1,
+    "minInterval": 1000000,
+    "keptRetention": 0.8,
+    "copyLow": 0.8,
+    "copyHigh": 1.25
+  },
+  "contigLength": 13893210,
+  "snpSites": 246470,
+  "medianWindowDepth": {
+    "D5C3-45": 201.35,
+    "D5C3-81": 160.92,
+    "H3C4-68": 114.86,
+    "H3C4-133": 131.67
+  },
+  "markers": 215224,
+  "interval": null,
+  "checks": null,
+  "verdict": "failed",
+  "reasons": [
+    "no terminal interval lost in both D5C3 libraries"
+  ],
+  "tools": {
+    "bcftools": [
+      "bcftools 1.24",
+      "Using htslib 1.24"
+    ]
+  },
+  "steps": [
+    {
+      "cmd": "samtools",
+      "args": [
+        "quickcheck",
+        "-v",
+        "/mnt/e/liatir-60/work/bam/D5C3-45.bam",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam",
+        "/mnt/e/liatir-60/work/bam/H3C4-68.bam",
+        "/mnt/e/liatir-60/work/bam/H3C4-133.bam"
+      ],
+      "seconds": 9,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "bedcov",
+        "-Q",
+        "20",
+        "-j",
+        "/mnt/e/liatir-60/work/markers/windows.bed",
+        "/mnt/e/liatir-60/work/bam/D5C3-45.bam",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam",
+        "/mnt/e/liatir-60/work/bam/H3C4-68.bam",
+        "/mnt/e/liatir-60/work/bam/H3C4-133.bam"
+      ],
+      "seconds": 213.2,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bcftools",
+      "args": [
+        "mpileup",
+        "-f",
+        "/mnt/e/liatir-60/work/ref/GCA_021613535.1.fa",
+        "-r",
+        "CP075497.1",
+        "-a",
+        "FORMAT/AD,FORMAT/DP",
+        "-q",
+        "20",
+        "-Q",
+        "20",
+        "-d",
+        "1000",
+        "-O",
+        "b",
+        "-o",
+        "/mnt/e/liatir-60/work/markers/pileup.bcf",
+        "/mnt/e/liatir-60/work/bam/D5C3-45.bam",
+        "/mnt/e/liatir-60/work/bam/D5C3-81.bam",
+        "/mnt/e/liatir-60/work/bam/H3C4-68.bam",
+        "/mnt/e/liatir-60/work/bam/H3C4-133.bam"
+      ],
+      "seconds": 2444.3,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bcftools",
+      "args": [
+        "call",
+        "-m",
+        "-v",
+        "-O",
+        "b",
+        "-o",
+        "/mnt/e/liatir-60/work/markers/calls.bcf",
+        "/mnt/e/liatir-60/work/markers/pileup.bcf"
+      ],
+      "seconds": 21,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bcftools",
+      "args": [
+        "query",
+        "-l",
+        "/mnt/e/liatir-60/work/markers/calls.bcf"
+      ],
+      "seconds": 3,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bcftools",
+      "args": [
+        "query",
+        "-i",
+        "TYPE=\"snp\" && N_ALT=1 && QUAL>=30",
+        "-f",
+        "%POS\\t%REF\\t%ALT\\t%QUAL[\\t%AD]\\n",
+        "-o",
+        "/mnt/e/liatir-60/work/markers/snps.tsv",
+        "/mnt/e/liatir-60/work/markers/calls.bcf"
+      ],
+      "seconds": 6,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bcftools",
+      "args": [
+        "--version"
+      ],
+      "seconds": 3,
+      "status": "done",
+      "exitCode": 0
+    }
+  ],
+  "plugin": {
+    "name": "liatir-60-chromosome-6",
+    "version": "1.0.3",
+    "node": "v22.14.0"
+  },
+  "wallSeconds": 2701
+}

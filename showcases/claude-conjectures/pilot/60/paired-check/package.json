@@ -1,0 +1,14 @@
+{
+  "name": "liatir-60-paired-check",
+  "description": "Measure first-mate chromosome diversity and agreement through time on sorted rotifer alignments.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@liatir/api": "2.0.1"
+  },
+  "liatir": {
+    "displayName": "60 Paired check",
+    "category": "Quality control"
+  }
+}

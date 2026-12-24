@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="678" viewBox="0 0 1160 678" font-family="Arial, Helvetica, sans-serif">
+<title>Chromosome 6 marker retention at both ends in D5C3</title>
+<desc>Both samples retain two DNA letters at all classifiable markers at each tip. Variation drops farther inside the chromosome. The predefined terminal test fails.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="36" font-size="14" fill="#00786c" font-weight="700" text-anchor="start">LIATIR    /    ADINETA VAGA     •     CHROMOSOME 6     /     PRIMARY TEST</text>
+<text x="38" y="78" font-size="31" fill="#163044" font-weight="700" text-anchor="start">Both chromosome tips retain variation in both samples</text>
+<text x="38" y="110" font-size="17" fill="#476072" font-weight="400" text-anchor="start">Share of classifiable comparison markers with two common DNA letters in D5C3. Each bar spans up to 100,000 bases.</text>
+<text x="208" y="149" font-size="16" fill="#163044" font-weight="700" text-anchor="start">First 3.6 million bases</text>
+<text x="38" y="230" font-size="20" fill="#163044" font-weight="700" text-anchor="start">D5C3</text>
+<text x="38" y="254" font-size="15" fill="#476072" font-weight="400" text-anchor="start">Generation 45</text>
+<text x="199" y="315" font-size="13" fill="#476072" font-weight="400" text-anchor="end">0%</text>
+<path d="M208 311h720" stroke="#d6e0e3" stroke-width="1.3" />
+<text x="199" y="300.5" font-size="13" fill="#a14415" font-weight="400" text-anchor="end">10%</text>
+<path d="M208 296.5h720" stroke="#d6e0e3" stroke-width="1.3" />
+<text x="199" y="242.5" font-size="13" fill="#476072" font-weight="400" text-anchor="end">50%</text>
+<path d="M208 238.5h720" stroke="#d6e0e3" stroke-width="1.3" />
+<text x="199" y="170" font-size="13" fill="#476072" font-weight="400" text-anchor="end">100%</text>
+<path d="M208 166h720" stroke="#d6e0e3" stroke-width="1.3" />
+<rect x="209.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="229.5" y="267.93" width="17" height="43.07" fill="#a14415"/>
+<rect x="249.5" y="285.62" width="17" height="25.38" fill="#a14415"/>
+<rect x="269.5" y="301.14" width="17" height="9.86" fill="#00786c"/>
+<rect x="289.5" y="305.34" width="17" height="5.66" fill="#00786c"/>
+<rect x="309.5" y="297.08" width="17" height="13.92" fill="#00786c"/>
+<rect x="329.5" y="297.8" width="17" height="13.2" fill="#00786c"/>
+<rect x="349.5" y="282.87" width="17" height="28.13" fill="#a14415"/>
+<rect x="369.5" y="266.34000000000003" width="17" height="44.66" fill="#a14415"/>
+<rect x="389.5" y="267.93" width="17" height="43.07" fill="#a14415"/>
+<rect x="409.5" y="310.27" width="17" height="0.73" fill="#00786c"/>
+<rect x="429.5" y="306.36" width="17" height="4.64" fill="#00786c"/>
+<rect x="449.5" y="308.97" width="17" height="2.03" fill="#00786c"/>
+<rect x="469.5" y="309.26" width="17" height="1.74" fill="#00786c"/>
+<rect x="489.5" y="305.92" width="17" height="5.08" fill="#00786c"/>
+<rect x="509.5" y="308.1" width="17" height="2.9" fill="#00786c"/>
+<rect x="529.5" y="310.13" width="17" height="0.87" fill="#00786c"/>
+<rect x="549.5" y="304.47" width="17" height="6.53" fill="#00786c"/>
+<rect x="569.5" y="310.56" width="17" height="0.44" fill="#00786c"/>
+<rect x="589.5" y="311" width="17" height="0" fill="#00786c"/>
+<rect x="609.5" y="309.26" width="17" height="1.74" fill="#00786c"/>
+<rect x="629.5" y="311" width="17" height="0" fill="#00786c"/>
+<rect x="649.5" y="310.56" width="17" height="0.44" fill="#00786c"/>
+<rect x="669.5" y="309.55" width="17" height="1.45" fill="#00786c"/>
+<rect x="689.5" y="311" width="17" height="0" fill="#00786c"/>
+<rect x="709.5" y="309.69" width="17" height="1.31" fill="#00786c"/>
+<rect x="729.5" y="311" width="17" height="0" fill="#00786c"/>
+<rect x="749.5" y="310.86" width="17" height="0.14" fill="#00786c"/>
+<rect x="769.5" y="311" width="17" height="0" fill="#00786c"/>
+<rect x="789.5" y="306.21" width="17" height="4.79" fill="#00786c"/>
+<rect x="809.5" y="237.63" width="17" height="73.37" fill="#a14415"/>
+<rect x="829.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="849.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="869.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="889.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="909.5" y="166" width="17" height="145" fill="#a14415"/>
+<path d="M208 296.5h720" stroke="#163044" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="38" y="426" font-size="20" fill="#163044" font-weight="700" text-anchor="start">D5C3</text>
+<text x="38" y="450" font-size="15" fill="#476072" font-weight="400" text-anchor="start">Generation 81</text>
+<text x="199" y="511" font-size="13" fill="#476072" font-weight="400" text-anchor="end">0%</text>
+<path d="M208 507h720" stroke="#d6e0e3" stroke-width="1.3" />
+<text x="199" y="496.5" font-size="13" fill="#a14415" font-weight="400" text-anchor="end">10%</text>
+<path d="M208 492.5h720" stroke="#d6e0e3" stroke-width="1.3" />
+<text x="199" y="438.5" font-size="13" fill="#476072" font-weight="400" text-anchor="end">50%</text>
+<path d="M208 434.5h720" stroke="#d6e0e3" stroke-width="1.3" />
+<text x="199" y="366" font-size="13" fill="#476072" font-weight="400" text-anchor="end">100%</text>
+<path d="M208 362h720" stroke="#d6e0e3" stroke-width="1.3" />
+<rect x="209.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="229.5" y="438.42" width="17" height="68.58" fill="#a14415"/>
+<rect x="249.5" y="461.47" width="17" height="45.53" fill="#a14415"/>
+<rect x="269.5" y="492.64" width="17" height="14.36" fill="#00786c"/>
+<rect x="289.5" y="500.33" width="17" height="6.67" fill="#00786c"/>
+<rect x="309.5" y="493.8" width="17" height="13.2" fill="#00786c"/>
+<rect x="329.5" y="492.79" width="17" height="14.21" fill="#00786c"/>
+<rect x="349.5" y="480.46" width="17" height="26.54" fill="#a14415"/>
+<rect x="369.5" y="465.96" width="17" height="41.04" fill="#a14415"/>
+<rect x="389.5" y="463.64" width="17" height="43.36" fill="#a14415"/>
+<rect x="409.5" y="505.69" width="17" height="1.31" fill="#00786c"/>
+<rect x="429.5" y="502.36" width="17" height="4.64" fill="#00786c"/>
+<rect x="449.5" y="505.11" width="17" height="1.89" fill="#00786c"/>
+<rect x="469.5" y="504.97" width="17" height="2.03" fill="#00786c"/>
+<rect x="489.5" y="501.78" width="17" height="5.22" fill="#00786c"/>
+<rect x="509.5" y="504.53" width="17" height="2.47" fill="#00786c"/>
+<rect x="529.5" y="505.98" width="17" height="1.02" fill="#00786c"/>
+<rect x="549.5" y="500.76" width="17" height="6.24" fill="#00786c"/>
+<rect x="569.5" y="506.56" width="17" height="0.44" fill="#00786c"/>
+<rect x="589.5" y="507" width="17" height="0" fill="#00786c"/>
+<rect x="609.5" y="504.97" width="17" height="2.03" fill="#00786c"/>
+<rect x="629.5" y="507" width="17" height="0" fill="#00786c"/>
+<rect x="649.5" y="506.56" width="17" height="0.44" fill="#00786c"/>
+<rect x="669.5" y="505.55" width="17" height="1.45" fill="#00786c"/>
+<rect x="689.5" y="507" width="17" height="0" fill="#00786c"/>
+<rect x="709.5" y="505.69" width="17" height="1.31" fill="#00786c"/>
+<rect x="729.5" y="507" width="17" height="0" fill="#00786c"/>
+<rect x="749.5" y="506.86" width="17" height="0.14" fill="#00786c"/>
+<rect x="769.5" y="507" width="17" height="0" fill="#00786c"/>
+<rect x="789.5" y="502.36" width="17" height="4.64" fill="#00786c"/>
+<rect x="809.5" y="433.34000000000003" width="17" height="73.66" fill="#a14415"/>
+<rect x="829.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="849.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="869.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="889.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="909.5" y="362" width="17" height="145" fill="#a14415"/>
+<path d="M208 492.5h720" stroke="#163044" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="208" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">0</text>
+<text x="308" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">0.5</text>
+<text x="408" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">1</text>
+<text x="508" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">1.5</text>
+<text x="608" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">2</text>
+<text x="708" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">2.5</text>
+<text x="808" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">3</text>
+<text x="928" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">3.6</text>
+<text x="986" y="149" font-size="16" fill="#163044" font-weight="700" text-anchor="start">Last 0.59 million</text>
+<path d="M986 311h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<path d="M986 296.5h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<path d="M986 238.5h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<path d="M986 166h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<rect x="987.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="1007.5" y="166.15" width="17" height="144.85" fill="#a14415"/>
+<rect x="1027.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="1047.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="1067.5" y="166" width="17" height="145" fill="#a14415"/>
+<rect x="1087.5" y="166" width="15.642" height="145" fill="#a14415"/>
+<path d="M986 296.5h118.642" stroke="#163044" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M986 507h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<path d="M986 492.5h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<path d="M986 434.5h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<path d="M986 362h118.642" stroke="#d6e0e3" stroke-width="1.3" />
+<rect x="987.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="1007.5" y="362.15" width="17" height="144.85" fill="#a14415"/>
+<rect x="1027.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="1047.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="1067.5" y="362" width="17" height="145" fill="#a14415"/>
+<rect x="1087.5" y="362" width="15.642" height="145" fill="#a14415"/>
+<path d="M986 492.5h118.642" stroke="#163044" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="986" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">13.3</text>
+<text x="1104" y="535" font-size="14" fill="#476072" font-weight="400" text-anchor="middle">13.89</text>
+<text x="38" y="535" font-size="15" fill="#163044" font-weight="700" text-anchor="start">Position (Mb)</text>
+<text x="38" y="577" font-size="16" fill="#a14415" font-weight="700" text-anchor="start">Above 10%</text>
+<text x="170" y="577" font-size="16" fill="#00786c" font-weight="700" text-anchor="start">At or below 10%</text>
+<text x="354" y="577" font-size="15" fill="#476072" font-weight="400" text-anchor="start">The dashed line marks the limit fixed before mapping. The center of the chromosome is omitted.</text>
+<text x="38" y="613" font-size="16" fill="#476072" font-weight="400" text-anchor="start">Comparison markers show two common letters in both H3C4 samples. The fraction excludes uncertain D5C3 calls.</text>
+<text x="38" y="643" font-size="15" fill="#476072" font-weight="400" text-anchor="start">CP075497.1    •    Mb = million bases    •    The final window spans 93,210 bases. DNA excision remains untested.</text>
+</svg>
