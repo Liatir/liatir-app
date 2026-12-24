@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-two-forms",
+  "description": "Find DNA segments present in only some molecules on one chromosome copy, then count both forms in rotifer libraries.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Two forms", "category": "Alignment" }
+}
