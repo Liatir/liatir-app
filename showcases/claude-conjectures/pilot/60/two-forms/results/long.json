@@ -1,0 +1,172 @@
+{
+  "stage": "long",
+  "input": {
+    "name": "SRR35653256_subreads.fastq.gz",
+    "bytes": 26905274098,
+    "md5": "fa3268d0c5e4f590cef29e68f6bf1c44"
+  },
+  "reference": {
+    "source": {
+      "name": "GCA_021613535.1_ASM2161353v1_genomic.fna.gz",
+      "bytes": 31640135,
+      "md5": "8226804dded0313675c63ca95de04330"
+    },
+    "fastaSha256": "8bdde797f286f5a63bf7455b7349d7749adc0a2d5584c942ef24a679d6fe0b78"
+  },
+  "flagstat": {
+    "QC-passed reads": {
+      "total": 2155449,
+      "primary": 1841165,
+      "secondary": 0,
+      "supplementary": 314284,
+      "duplicates": 0,
+      "primary duplicates": 0,
+      "mapped": 2128076,
+      "mapped %": 98.73,
+      "primary mapped": 1813792,
+      "primary mapped %": 98.51,
+      "paired in sequencing": 0,
+      "read1": 0,
+      "read2": 0,
+      "properly paired": 0,
+      "properly paired %": null,
+      "with itself and mate mapped": 0,
+      "singletons": 0,
+      "singletons %": null,
+      "with mate mapped to a different chr": 0,
+      "with mate mapped to a different chr (mapQ >= 5)": 0
+    },
+    "QC-failed reads": {
+      "total": 0,
+      "primary": 0,
+      "secondary": 0,
+      "supplementary": 0,
+      "duplicates": 0,
+      "primary duplicates": 0,
+      "mapped": 0,
+      "mapped %": null,
+      "primary mapped": 0,
+      "primary mapped %": null,
+      "paired in sequencing": 0,
+      "read1": 0,
+      "read2": 0,
+      "properly paired": 0,
+      "properly paired %": null,
+      "with itself and mate mapped": 0,
+      "singletons": 0,
+      "singletons %": null,
+      "with mate mapped to a different chr": 0,
+      "with mate mapped to a different chr (mapQ >= 5)": 0
+    }
+  },
+  "minimap2": [
+    "[M::main] Version: 2.31-r1302",
+    "[M::main] Real time: 612.248 sec; CPU: 15306.918 sec; Peak RSS: 13.969 GB"
+  ],
+  "steps": [
+    {
+      "cmd": "samtools",
+      "args": [
+        "faidx",
+        "/data/work/ref/GCA_021613535.1.fa"
+      ],
+      "seconds": 3.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bwa",
+      "args": [
+        "index",
+        "/data/work/ref/GCA_021613535.1.fa"
+      ],
+      "seconds": 84.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "minimap2",
+      "args": [
+        "-ax",
+        "map-hifi",
+        "--secondary=no",
+        "-Y",
+        "-t",
+        "30",
+        "-R",
+        "@RG\\tID:long\\tSM:long",
+        "-o",
+        "/data/work/two-forms/long.sam",
+        "/data/work/ref/GCA_021613535.1.fa",
+        "/data/inputs/SRR35653256_subreads.fastq.gz"
+      ],
+      "seconds": 613,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "sort",
+        "-@",
+        "30",
+        "-m",
+        "1G",
+        "-T",
+        "/data/work/two-forms/long.tmp",
+        "-O",
+        "bam,level=1",
+        "-o",
+        "/data/work/two-forms/long.bam",
+        "/data/work/two-forms/long.sam"
+      ],
+      "seconds": 282.4,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "index",
+        "-@",
+        "30",
+        "/data/work/two-forms/long.bam"
+      ],
+      "seconds": 39.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "flagstat",
+        "-@",
+        "30",
+        "-O",
+        "json",
+        "/data/work/two-forms/long.bam"
+      ],
+      "seconds": 12,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "coverage",
+        "-q",
+        "30",
+        "/data/work/two-forms/long.bam"
+      ],
+      "seconds": 390.6,
+      "status": "done",
+      "exitCode": 0
+    }
+  ],
+  "plugin": {
+    "name": "liatir-60-two-forms",
+    "version": "1.0.0",
+    "node": "v22.14.0"
+  },
+  "wallSeconds": 1465
+}

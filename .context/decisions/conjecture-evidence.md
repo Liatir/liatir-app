@@ -84,3 +84,7 @@ The owner chose to continue 60 after both sessions agreed on two points. The fir
 The owner asked for accuracy and efficiency over cost and put $50 on RunPod as the ceiling. Approved: one 32-processor, 128 GB CPU server at $1.28 an hour and one network disk, deleted at the end. Existing Pods on the account belong to other work and are not touched. One session continues the study. The parallel branch research/claude-60 was merged here.
 
 Rejected: calling the 1–3 Mb stretch a pass of step 1, and scoring short reads by alignment to a reference that contains only one of the two forms.
+
+**Outcome, 24 December.** [Positive](../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result): 13 of 13 candidate loci and 1 of 28 controls keep both forms. No rule was changed. It is recorded as exploratory support, not confirmation. A claim for publication needs the same rules on other lines and regions, named before any segment is counted.
+
+**Downloads from the EBI archive.** Always check the published MD5. Its server can write an XML error message into the data when its storage drops a connection, and the file size stays right. Four of 11 files arrived that way. [repair.sh](../../showcases/claude-conjectures/pilot/60/two-forms/server/repair.sh) replaces those bytes and checks the MD5 again.

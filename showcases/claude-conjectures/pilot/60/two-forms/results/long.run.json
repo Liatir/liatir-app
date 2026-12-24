@@ -1,0 +1,26 @@
+{
+  "status": 0,
+  "workspace": "60 Rotifer",
+  "run": {
+    "id": "c2d62469-15c2-4165-bc50-79593d96b468",
+    "name": "60 Two forms",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Two forms",
+        "status": "done",
+        "durationMs": 1465159
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Summary",
+        "path": "/root/p0/.local/share/app.liatir.app/.liatir/.main/data/workspaces/f518a0f3-5b1f-4e27-8453-6d0cede07f34/runs/c05d2e71-f451-43bc-91fe-b5734a7e93ca/output/long.json"
+      },
+      {
+        "label": "Table",
+        "path": "/root/p0/.local/share/app.liatir.app/.liatir/.main/data/workspaces/f518a0f3-5b1f-4e27-8453-6d0cede07f34/runs/c05d2e71-f451-43bc-91fe-b5734a7e93ca/output/long.tsv"
+      }
+    ]
+  }
+}

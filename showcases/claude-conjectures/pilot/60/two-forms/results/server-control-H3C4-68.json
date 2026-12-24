@@ -1,0 +1,245 @@
+{
+  "stage": "map",
+  "library": "H3C4-68",
+  "run": "SRR23282499",
+  "line": "H3C4",
+  "generation": 68,
+  "inputs": [
+    {
+      "name": "SRR23282499_1.fastq.gz",
+      "bytes": 2717446546,
+      "md5": "2b63e9f8cc9cc2aeec57baa3ef049d72"
+    },
+    {
+      "name": "SRR23282499_2.fastq.gz",
+      "bytes": 2811436095,
+      "md5": "ce13507644c1a43020240ac027c4de69"
+    }
+  ],
+  "reference": {
+    "source": {
+      "name": "GCA_021613535.1_ASM2161353v1_genomic.fna.gz",
+      "bytes": 31640135,
+      "md5": "8226804dded0313675c63ca95de04330"
+    },
+    "fastaSha256": "8bdde797f286f5a63bf7455b7349d7749adc0a2d5584c942ef24a679d6fe0b78",
+    "reused": false
+  },
+  "bam": {
+    "path": "/root/control/bam/H3C4-68.bam",
+    "bytes": 3935571989
+  },
+  "duplicates": [
+    "COMMAND: /root/pc/.local/share/app.liatir.app/native-tools/aa96c3df397d5a474cd93330448263a328e9250d6b2c59195a58499c2bb5894d/venv/bin/samtools markdup -@ 6 -f /root/control/bam/H3C4-68.markdup.txt /root/control/bam/H3C4-68.sorted.bam /root/control/bam/H3C4-68.bam",
+    "READ: 50828428",
+    "WRITTEN: 50828428",
+    "EXCLUDED: 1886356",
+    "EXAMINED: 48942072",
+    "PAIRED: 48830238",
+    "SINGLE: 111834",
+    "DUPLICATE PAIR: 1723864",
+    "DUPLICATE SINGLE: 32855",
+    "DUPLICATE PAIR OPTICAL: 0",
+    "DUPLICATE SINGLE OPTICAL: 0",
+    "DUPLICATE NON PRIMARY: 0",
+    "DUPLICATE NON PRIMARY OPTICAL: 0",
+    "DUPLICATE PRIMARY TOTAL: 1756719",
+    "DUPLICATE TOTAL: 1756719",
+    "ESTIMATED_LIBRARY_SIZE: 337604618"
+  ],
+  "flagstat": {
+    "QC-passed reads": {
+      "total": 50828428,
+      "primary": 50306426,
+      "secondary": 0,
+      "supplementary": 522002,
+      "duplicates": 1756719,
+      "primary duplicates": 1756719,
+      "mapped": 49464074,
+      "mapped %": 97.32,
+      "primary mapped": 48942072,
+      "primary mapped %": 97.29,
+      "paired in sequencing": 50306426,
+      "read1": 25153213,
+      "read2": 25153213,
+      "properly paired": 48324474,
+      "properly paired %": 96.06,
+      "with itself and mate mapped": 48830238,
+      "singletons": 111834,
+      "singletons %": 0.22,
+      "with mate mapped to a different chr": 307568,
+      "with mate mapped to a different chr (mapQ >= 5)": 245709
+    },
+    "QC-failed reads": {
+      "total": 0,
+      "primary": 0,
+      "secondary": 0,
+      "supplementary": 0,
+      "duplicates": 0,
+      "primary duplicates": 0,
+      "mapped": 0,
+      "mapped %": null,
+      "primary mapped": 0,
+      "primary mapped %": null,
+      "paired in sequencing": 0,
+      "read1": 0,
+      "read2": 0,
+      "properly paired": 0,
+      "properly paired %": null,
+      "with itself and mate mapped": 0,
+      "singletons": 0,
+      "singletons %": null,
+      "with mate mapped to a different chr": 0,
+      "with mate mapped to a different chr (mapQ >= 5)": 0
+    }
+  },
+  "tools": {
+    "bwa": "[main] Version: 0.7.19-r1273",
+    "samtools": [
+      "samtools 1.24",
+      "Using htslib 1.24"
+    ]
+  },
+  "steps": [
+    {
+      "cmd": "samtools",
+      "args": [
+        "faidx",
+        "/root/control/ref/GCA_021613535.1.fa"
+      ],
+      "seconds": 3.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bwa",
+      "args": [
+        "index",
+        "/root/control/ref/GCA_021613535.1.fa"
+      ],
+      "seconds": 90.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "bwa",
+      "args": [
+        "mem",
+        "-t",
+        "6",
+        "-R",
+        "@RG\\tID:H3C4-68\\tSM:H3C4-68\\tLB:SRR23282499\\tPL:ILLUMINA",
+        "-o",
+        "/root/control/bam/H3C4-68.sam",
+        "/root/control/ref/GCA_021613535.1.fa",
+        "/root/in/SRR23282499_1.fastq.gz",
+        "/root/in/SRR23282499_2.fastq.gz"
+      ],
+      "seconds": 2057.6,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "fixmate",
+        "-@",
+        "6",
+        "-m",
+        "-O",
+        "bam,level=1",
+        "/root/control/bam/H3C4-68.sam",
+        "/root/control/bam/H3C4-68.fixmate.bam"
+      ],
+      "seconds": 117.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "sort",
+        "-@",
+        "6",
+        "-m",
+        "600M",
+        "-T",
+        "/root/control/bam/H3C4-68.tmp",
+        "-O",
+        "bam,level=1",
+        "-o",
+        "/root/control/bam/H3C4-68.sorted.bam",
+        "/root/control/bam/H3C4-68.fixmate.bam"
+      ],
+      "seconds": 192.2,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "markdup",
+        "-@",
+        "6",
+        "-f",
+        "/root/control/bam/H3C4-68.markdup.txt",
+        "/root/control/bam/H3C4-68.sorted.bam",
+        "/root/control/bam/H3C4-68.bam"
+      ],
+      "seconds": 159.2,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "index",
+        "-@",
+        "6",
+        "/root/control/bam/H3C4-68.bam"
+      ],
+      "seconds": 6,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "flagstat",
+        "-@",
+        "6",
+        "-O",
+        "json",
+        "/root/control/bam/H3C4-68.bam"
+      ],
+      "seconds": 6,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "coverage",
+        "/root/control/bam/H3C4-68.bam"
+      ],
+      "seconds": 96.1,
+      "status": "done",
+      "exitCode": 0
+    },
+    {
+      "cmd": "samtools",
+      "args": [
+        "--version"
+      ],
+      "seconds": 3,
+      "status": "done",
+      "exitCode": 0
+    }
+  ],
+  "plugin": {
+    "name": "liatir-60-chromosome-6",
+    "version": "1.0.3",
+    "node": "v22.14.0"
+  },
+  "wallSeconds": 2742
+}

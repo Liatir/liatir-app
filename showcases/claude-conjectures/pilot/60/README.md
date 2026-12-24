@@ -82,8 +82,16 @@ The plan asks for a markers-only contrast: D5C3 lost, H3C4 kept, normal copy num
 
 Under its fixed rule, step 1 failed. No rule was changed and no other data were analyzed. Continuing needs the owner's approval of a declared amendment.
 
-Not yet examined:
-- Why D5C3-45 and H3C4-133 map at 86–89% against 97–98% for the other two. The plan's contamination limit is still open.
+**Why D5C3-45 and H3C4-133 map less well (checked 24 December): bacteria in the cultures.** The first 200,000 unplaced reads of each library were split by GC content (rotifer DNA is AT-rich).
+
+| Library | Unmapped reads | Unmapped, GC below 45% | Unmapped, GC 45% or more |
+| --- | ---: | ---: | ---: |
+| D5C3-45 | 11.2% | 1.6% | 9.7% |
+| D5C3-81 | 2.2% | 1.2% | 1.1% |
+| H3C4-68 | 2.7% | 1.2% | 1.6% |
+| H3C4-133 | 14.4% | 1.3% | 13.1% |
+
+The AT-rich share is the same everywhere, so the extra unmapped reads are all GC-rich. NCBI BLAST placed 28 of 30 sampled GC-rich reads in bacteria, mostly *Agrobacterium* and other soil and water genera; the other two had no match or only a 28-letter one. These reads do not align to the rotifer genome, so they do not affect the marker scores. This side check used samtools from the Liatir box and NCBI BLAST outside a Liatir run; no result depends on it.
 
 Aborted control: a wrong-reference control could not run, because its reads had not finished downloading. The truncated-reads control above replaced it.
 

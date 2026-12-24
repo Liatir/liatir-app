@@ -1,0 +1,5025 @@
+{
+  "stage": "decide",
+  "verdict": "both forms persist on one chromosome copy",
+  "candidates": 13,
+  "resolved": 13,
+  "persisting": 13,
+  "controls": 28,
+  "controlPersisting": 1,
+  "fisherP": 7.945482025141516e-10,
+  "comparisonBoth": {
+    "candidates": 13,
+    "controls": 28
+  },
+  "rows": [
+    {
+      "pos": 1093087,
+      "end": 1094645,
+      "length": 1558,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-1",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1093087,
+          "kind": "control",
+          "locus": "control-1",
+          "represents": true,
+          "joined": 0,
+          "left": 87,
+          "right": 111,
+          "retained": 198,
+          "conflict": 0,
+          "beside": {
+            "R": 406,
+            "L": 259
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 88,
+              "L": 0,
+              "none": 110
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1093087,
+          "kind": "control",
+          "locus": "control-1",
+          "represents": true,
+          "joined": 0,
+          "left": 84,
+          "right": 77,
+          "retained": 161,
+          "conflict": 0,
+          "beside": {
+            "R": 344,
+            "L": 210
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 79,
+              "L": 0,
+              "none": 82
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1093087,
+          "kind": "control",
+          "locus": "control-1",
+          "represents": true,
+          "joined": 24,
+          "left": 34,
+          "right": 33,
+          "retained": 67,
+          "conflict": 0,
+          "beside": {
+            "R": 135,
+            "L": 267
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 21,
+              "none": 3
+            },
+            "retained": {
+              "R": 29,
+              "L": 0,
+              "none": 38
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1093087,
+          "kind": "control",
+          "locus": "control-1",
+          "represents": true,
+          "joined": 34,
+          "left": 29,
+          "right": 29,
+          "retained": 58,
+          "conflict": 0,
+          "beside": {
+            "R": 167,
+            "L": 306
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 28,
+              "none": 6
+            },
+            "retained": {
+              "R": 32,
+              "L": 0,
+              "none": 26
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1176890,
+      "end": 1177619,
+      "length": 729,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-2",
+      "discoveryMinor": 0,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1176890,
+          "kind": "control",
+          "locus": "control-2",
+          "represents": true,
+          "joined": 52,
+          "left": 141,
+          "right": 163,
+          "retained": 303,
+          "conflict": 0,
+          "beside": {
+            "R": 546,
+            "L": 318
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 49,
+              "none": 3
+            },
+            "retained": {
+              "R": 281,
+              "L": 0,
+              "none": 22
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1176890,
+          "kind": "control",
+          "locus": "control-2",
+          "represents": true,
+          "joined": 49,
+          "left": 124,
+          "right": 124,
+          "retained": 248,
+          "conflict": 0,
+          "beside": {
+            "R": 424,
+            "L": 212
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 47,
+              "none": 2
+            },
+            "retained": {
+              "R": 227,
+              "L": 0,
+              "none": 21
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1176890,
+          "kind": "control",
+          "locus": "control-2",
+          "represents": true,
+          "joined": 85,
+          "left": 40,
+          "right": 40,
+          "retained": 80,
+          "conflict": 0,
+          "beside": {
+            "R": 133,
+            "L": 307
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 82,
+              "none": 3
+            },
+            "retained": {
+              "R": 70,
+              "L": 0,
+              "none": 10
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1176890,
+          "kind": "control",
+          "locus": "control-2",
+          "represents": true,
+          "joined": 77,
+          "left": 43,
+          "right": 42,
+          "retained": 85,
+          "conflict": 0,
+          "beside": {
+            "R": 154,
+            "L": 351
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 74,
+              "none": 3
+            },
+            "retained": {
+              "R": 79,
+              "L": 0,
+              "none": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1273543,
+      "end": 1273659,
+      "length": 116,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-3",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1273543,
+          "kind": "control",
+          "locus": "control-3",
+          "represents": true,
+          "joined": 0,
+          "left": 154,
+          "right": 142,
+          "retained": 204,
+          "conflict": 0,
+          "beside": {
+            "R": 519,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 201,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1273543,
+          "kind": "control",
+          "locus": "control-3",
+          "represents": true,
+          "joined": 0,
+          "left": 125,
+          "right": 120,
+          "retained": 165,
+          "conflict": 0,
+          "beside": {
+            "R": 432,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 164,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1273543,
+          "kind": "control",
+          "locus": "control-3",
+          "represents": true,
+          "joined": 44,
+          "left": 45,
+          "right": 44,
+          "retained": 62,
+          "conflict": 0,
+          "beside": {
+            "R": 163,
+            "L": 115
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 41,
+              "none": 3
+            },
+            "retained": {
+              "R": 62,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1273543,
+          "kind": "control",
+          "locus": "control-3",
+          "represents": true,
+          "joined": 49,
+          "left": 60,
+          "right": 63,
+          "retained": 80,
+          "conflict": 0,
+          "beside": {
+            "R": 205,
+            "L": 131
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 47,
+              "none": 2
+            },
+            "retained": {
+              "R": 80,
+              "L": 0,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1310496,
+      "end": 1310496,
+      "length": 2117,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-1",
+      "discoveryMinor": 0.05755395683453238,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1310496,
+          "kind": "candidate",
+          "locus": "candidate-1",
+          "represents": true,
+          "joined": 127,
+          "left": 23,
+          "right": 22,
+          "retained": 45,
+          "conflict": 0,
+          "beside": {
+            "R": 486,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 126,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 27,
+              "L": 0,
+              "none": 18
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1310496,
+          "kind": "candidate",
+          "locus": "candidate-1",
+          "represents": true,
+          "joined": 113,
+          "left": 7,
+          "right": 8,
+          "retained": 15,
+          "conflict": 0,
+          "beside": {
+            "R": 368,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 111,
+              "L": 0,
+              "none": 2
+            },
+            "retained": {
+              "R": 8,
+              "L": 0,
+              "none": 7
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1310496,
+          "kind": "candidate",
+          "locus": "candidate-1",
+          "represents": true,
+          "joined": 27,
+          "left": 3,
+          "right": 4,
+          "retained": 7,
+          "conflict": 0,
+          "beside": {
+            "R": 133,
+            "L": 139
+          },
+          "copies": {
+            "joined": {
+              "R": 26,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 3,
+              "L": 2,
+              "none": 2
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1310496,
+          "kind": "candidate",
+          "locus": "candidate-1",
+          "represents": true,
+          "joined": 49,
+          "left": 10,
+          "right": 10,
+          "retained": 20,
+          "conflict": 0,
+          "beside": {
+            "R": 171,
+            "L": 131
+          },
+          "copies": {
+            "joined": {
+              "R": 45,
+              "L": 0,
+              "none": 4
+            },
+            "retained": {
+              "R": 9,
+              "L": 3,
+              "none": 8
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1379838,
+      "end": 1379939,
+      "length": 101,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-4",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1379838,
+          "kind": "control",
+          "locus": "control-4",
+          "represents": true,
+          "joined": 0,
+          "left": 131,
+          "right": 123,
+          "retained": 175,
+          "conflict": 0,
+          "beside": {
+            "R": 504,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 174,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1379838,
+          "kind": "control",
+          "locus": "control-4",
+          "represents": true,
+          "joined": 0,
+          "left": 113,
+          "right": 106,
+          "retained": 143,
+          "conflict": 0,
+          "beside": {
+            "R": 425,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 143,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1379838,
+          "kind": "control",
+          "locus": "control-4",
+          "represents": true,
+          "joined": 42,
+          "left": 37,
+          "right": 38,
+          "retained": 46,
+          "conflict": 0,
+          "beside": {
+            "R": 158,
+            "L": 98
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 38,
+              "none": 4
+            },
+            "retained": {
+              "R": 45,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1379838,
+          "kind": "control",
+          "locus": "control-4",
+          "represents": true,
+          "joined": 48,
+          "left": 30,
+          "right": 32,
+          "retained": 42,
+          "conflict": 0,
+          "beside": {
+            "R": 155,
+            "L": 105
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 42,
+              "none": 6
+            },
+            "retained": {
+              "R": 41,
+              "L": 0,
+              "none": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1416181,
+      "end": 1416508,
+      "length": 327,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-5",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1416181,
+          "kind": "control",
+          "locus": "control-5",
+          "represents": true,
+          "joined": 0,
+          "left": 170,
+          "right": 139,
+          "retained": 293,
+          "conflict": 0,
+          "beside": {
+            "R": 629,
+            "L": 956
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 277,
+              "L": 0,
+              "none": 16
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1416181,
+          "kind": "control",
+          "locus": "control-5",
+          "represents": true,
+          "joined": 0,
+          "left": 108,
+          "right": 111,
+          "retained": 208,
+          "conflict": 0,
+          "beside": {
+            "R": 449,
+            "L": 755
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 199,
+              "L": 0,
+              "none": 9
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1416181,
+          "kind": "control",
+          "locus": "control-5",
+          "represents": true,
+          "joined": 37,
+          "left": 45,
+          "right": 38,
+          "retained": 74,
+          "conflict": 0,
+          "beside": {
+            "R": 188,
+            "L": 581
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 37,
+              "none": 0
+            },
+            "retained": {
+              "R": 71,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1416181,
+          "kind": "control",
+          "locus": "control-5",
+          "represents": true,
+          "joined": 48,
+          "left": 40,
+          "right": 38,
+          "retained": 76,
+          "conflict": 0,
+          "beside": {
+            "R": 198,
+            "L": 638
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 48,
+              "none": 0
+            },
+            "retained": {
+              "R": 73,
+              "L": 0,
+              "none": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1485552,
+      "end": 1485552,
+      "length": 176,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-6",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1485552,
+          "kind": "control",
+          "locus": "control-6",
+          "represents": true,
+          "joined": 129,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 388,
+            "L": 208
+          },
+          "copies": {
+            "joined": {
+              "R": 127,
+              "L": 0,
+              "none": 2
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1485552,
+          "kind": "control",
+          "locus": "control-6",
+          "represents": true,
+          "joined": 101,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 303,
+            "L": 135
+          },
+          "copies": {
+            "joined": {
+              "R": 100,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1485552,
+          "kind": "control",
+          "locus": "control-6",
+          "represents": true,
+          "joined": 33,
+          "left": 49,
+          "right": 53,
+          "retained": 78,
+          "conflict": 0,
+          "beside": {
+            "R": 103,
+            "L": 239
+          },
+          "copies": {
+            "joined": {
+              "R": 33,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 77,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1485552,
+          "kind": "control",
+          "locus": "control-6",
+          "represents": true,
+          "joined": 37,
+          "left": 36,
+          "right": 44,
+          "retained": 63,
+          "conflict": 0,
+          "beside": {
+            "R": 127,
+            "L": 230
+          },
+          "copies": {
+            "joined": {
+              "R": 37,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 63,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1512575,
+      "end": 1512768,
+      "length": 193,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-7",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1512575,
+          "kind": "control",
+          "locus": "control-7",
+          "represents": true,
+          "joined": 0,
+          "left": 116,
+          "right": 126,
+          "retained": 200,
+          "conflict": 0,
+          "beside": {
+            "R": 260,
+            "L": 80
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 176,
+              "L": 0,
+              "none": 24
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1512575,
+          "kind": "control",
+          "locus": "control-7",
+          "represents": true,
+          "joined": 0,
+          "left": 105,
+          "right": 116,
+          "retained": 179,
+          "conflict": 0,
+          "beside": {
+            "R": 237,
+            "L": 59
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 165,
+              "L": 0,
+              "none": 14
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1512575,
+          "kind": "control",
+          "locus": "control-7",
+          "represents": true,
+          "joined": 28,
+          "left": 27,
+          "right": 35,
+          "retained": 54,
+          "conflict": 0,
+          "beside": {
+            "R": 74,
+            "L": 158
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 28,
+              "none": 0
+            },
+            "retained": {
+              "R": 47,
+              "L": 0,
+              "none": 7
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1512575,
+          "kind": "control",
+          "locus": "control-7",
+          "represents": true,
+          "joined": 32,
+          "left": 42,
+          "right": 57,
+          "retained": 82,
+          "conflict": 0,
+          "beside": {
+            "R": 94,
+            "L": 166
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 32,
+              "none": 0
+            },
+            "retained": {
+              "R": 72,
+              "L": 0,
+              "none": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1532894,
+      "end": 1532894,
+      "length": 324,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-2",
+      "discoveryMinor": 0.06666666666666667,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1532894,
+          "kind": "candidate",
+          "locus": "candidate-2",
+          "represents": true,
+          "joined": 137,
+          "left": 18,
+          "right": 21,
+          "retained": 38,
+          "conflict": 0,
+          "beside": {
+            "R": 430,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 137,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 33,
+              "L": 0,
+              "none": 5
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1532894,
+          "kind": "candidate",
+          "locus": "candidate-2",
+          "represents": true,
+          "joined": 129,
+          "left": 7,
+          "right": 12,
+          "retained": 19,
+          "conflict": 0,
+          "beside": {
+            "R": 372,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 128,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 15,
+              "L": 0,
+              "none": 4
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1532894,
+          "kind": "candidate",
+          "locus": "candidate-2",
+          "represents": true,
+          "joined": 63,
+          "left": 3,
+          "right": 2,
+          "retained": 5,
+          "conflict": 0,
+          "beside": {
+            "R": 126,
+            "L": 115
+          },
+          "copies": {
+            "joined": {
+              "R": 33,
+              "L": 29,
+              "none": 1
+            },
+            "retained": {
+              "R": 3,
+              "L": 1,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1532894,
+          "kind": "candidate",
+          "locus": "candidate-2",
+          "represents": true,
+          "joined": 87,
+          "left": 8,
+          "right": 7,
+          "retained": 14,
+          "conflict": 0,
+          "beside": {
+            "R": 137,
+            "L": 142
+          },
+          "copies": {
+            "joined": {
+              "R": 38,
+              "L": 49,
+              "none": 0
+            },
+            "retained": {
+              "R": 7,
+              "L": 7,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1542431,
+      "end": 1542538,
+      "length": 107,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-8",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1542431,
+          "kind": "control",
+          "locus": "control-8",
+          "represents": true,
+          "joined": 0,
+          "left": 159,
+          "right": 155,
+          "retained": 199,
+          "conflict": 0,
+          "beside": {
+            "R": 530,
+            "L": 194
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 199,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1542431,
+          "kind": "control",
+          "locus": "control-8",
+          "represents": true,
+          "joined": 0,
+          "left": 107,
+          "right": 116,
+          "retained": 145,
+          "conflict": 0,
+          "beside": {
+            "R": 422,
+            "L": 177
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 144,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1542431,
+          "kind": "control",
+          "locus": "control-8",
+          "represents": true,
+          "joined": 43,
+          "left": 53,
+          "right": 47,
+          "retained": 64,
+          "conflict": 0,
+          "beside": {
+            "R": 175,
+            "L": 294
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 43,
+              "none": 0
+            },
+            "retained": {
+              "R": 64,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1542431,
+          "kind": "control",
+          "locus": "control-8",
+          "represents": true,
+          "joined": 46,
+          "left": 43,
+          "right": 46,
+          "retained": 58,
+          "conflict": 0,
+          "beside": {
+            "R": 176,
+            "L": 296
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 46,
+              "none": 0
+            },
+            "retained": {
+              "R": 58,
+              "L": 0,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1569655,
+      "end": 1569946,
+      "length": 291,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-9",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1569655,
+          "kind": "control",
+          "locus": "control-9",
+          "represents": true,
+          "joined": 0,
+          "left": 148,
+          "right": 156,
+          "retained": 279,
+          "conflict": 1,
+          "beside": {
+            "R": 666,
+            "L": 71
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 271,
+              "L": 0,
+              "none": 8
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1569655,
+          "kind": "control",
+          "locus": "control-9",
+          "represents": true,
+          "joined": 0,
+          "left": 103,
+          "right": 116,
+          "retained": 198,
+          "conflict": 1,
+          "beside": {
+            "R": 484,
+            "L": 77
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 193,
+              "L": 0,
+              "none": 5
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1569655,
+          "kind": "control",
+          "locus": "control-9",
+          "represents": true,
+          "joined": 27,
+          "left": 36,
+          "right": 40,
+          "retained": 68,
+          "conflict": 1,
+          "beside": {
+            "R": 184,
+            "L": 147
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 25,
+              "none": 2
+            },
+            "retained": {
+              "R": 64,
+              "L": 0,
+              "none": 4
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1569655,
+          "kind": "control",
+          "locus": "control-9",
+          "represents": true,
+          "joined": 50,
+          "left": 43,
+          "right": 57,
+          "retained": 87,
+          "conflict": 0,
+          "beside": {
+            "R": 224,
+            "L": 177
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 48,
+              "none": 2
+            },
+            "retained": {
+              "R": 85,
+              "L": 0,
+              "none": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1672796,
+      "end": 1674291,
+      "length": 1495,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-10",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1672796,
+          "kind": "control",
+          "locus": "control-10",
+          "represents": true,
+          "joined": 0,
+          "left": 144,
+          "right": 151,
+          "retained": 295,
+          "conflict": 0,
+          "beside": {
+            "R": 612,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 259,
+              "L": 0,
+              "none": 36
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1672796,
+          "kind": "control",
+          "locus": "control-10",
+          "represents": true,
+          "joined": 0,
+          "left": 113,
+          "right": 104,
+          "retained": 217,
+          "conflict": 0,
+          "beside": {
+            "R": 486,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 193,
+              "L": 0,
+              "none": 24
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1672796,
+          "kind": "control",
+          "locus": "control-10",
+          "represents": true,
+          "joined": 36,
+          "left": 51,
+          "right": 40,
+          "retained": 91,
+          "conflict": 0,
+          "beside": {
+            "R": 189,
+            "L": 119
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 36,
+              "none": 0
+            },
+            "retained": {
+              "R": 78,
+              "L": 0,
+              "none": 13
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1672796,
+          "kind": "control",
+          "locus": "control-10",
+          "represents": true,
+          "joined": 40,
+          "left": 45,
+          "right": 51,
+          "retained": 96,
+          "conflict": 0,
+          "beside": {
+            "R": 178,
+            "L": 150
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 40,
+              "none": 0
+            },
+            "retained": {
+              "R": 82,
+              "L": 0,
+              "none": 14
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1752086,
+      "end": 1752086,
+      "length": 2006,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-11",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1752086,
+          "kind": "control",
+          "locus": "control-11",
+          "represents": true,
+          "joined": 156,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 360,
+            "L": 305
+          },
+          "copies": {
+            "joined": {
+              "R": 145,
+              "L": 0,
+              "none": 11
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1752086,
+          "kind": "control",
+          "locus": "control-11",
+          "represents": true,
+          "joined": 116,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 287,
+            "L": 247
+          },
+          "copies": {
+            "joined": {
+              "R": 106,
+              "L": 0,
+              "none": 10
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1752086,
+          "kind": "control",
+          "locus": "control-11",
+          "represents": true,
+          "joined": 57,
+          "left": 37,
+          "right": 42,
+          "retained": 79,
+          "conflict": 0,
+          "beside": {
+            "R": 127,
+            "L": 288
+          },
+          "copies": {
+            "joined": {
+              "R": 50,
+              "L": 0,
+              "none": 7
+            },
+            "retained": {
+              "R": 0,
+              "L": 71,
+              "none": 8
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1752086,
+          "kind": "control",
+          "locus": "control-11",
+          "represents": true,
+          "joined": 48,
+          "left": 41,
+          "right": 57,
+          "retained": 98,
+          "conflict": 0,
+          "beside": {
+            "R": 148,
+            "L": 290
+          },
+          "copies": {
+            "joined": {
+              "R": 43,
+              "L": 0,
+              "none": 5
+            },
+            "retained": {
+              "R": 0,
+              "L": 81,
+              "none": 17
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1785045,
+      "end": 1785045,
+      "length": 191,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-12",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1785045,
+          "kind": "control",
+          "locus": "control-12",
+          "represents": true,
+          "joined": 136,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 425,
+            "L": 20
+          },
+          "copies": {
+            "joined": {
+              "R": 122,
+              "L": 0,
+              "none": 14
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1785045,
+          "kind": "control",
+          "locus": "control-12",
+          "represents": true,
+          "joined": 134,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 352,
+            "L": 22
+          },
+          "copies": {
+            "joined": {
+              "R": 130,
+              "L": 0,
+              "none": 4
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1785045,
+          "kind": "control",
+          "locus": "control-12",
+          "represents": true,
+          "joined": 39,
+          "left": 34,
+          "right": 34,
+          "retained": 53,
+          "conflict": 0,
+          "beside": {
+            "R": 139,
+            "L": 142
+          },
+          "copies": {
+            "joined": {
+              "R": 38,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 0,
+              "L": 47,
+              "none": 6
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1785045,
+          "kind": "control",
+          "locus": "control-12",
+          "represents": true,
+          "joined": 47,
+          "left": 46,
+          "right": 40,
+          "retained": 74,
+          "conflict": 0,
+          "beside": {
+            "R": 168,
+            "L": 190
+          },
+          "copies": {
+            "joined": {
+              "R": 45,
+              "L": 0,
+              "none": 2
+            },
+            "retained": {
+              "R": 0,
+              "L": 69,
+              "none": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1810745,
+      "end": 1810745,
+      "length": 445,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-3",
+      "discoveryMinor": 0.07633587786259542,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1810745,
+          "kind": "candidate",
+          "locus": "candidate-3",
+          "represents": true,
+          "joined": 123,
+          "left": 11,
+          "right": 13,
+          "retained": 23,
+          "conflict": 0,
+          "beside": {
+            "R": 466,
+            "L": 1
+          },
+          "copies": {
+            "joined": {
+              "R": 123,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 23,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1810745,
+          "kind": "candidate",
+          "locus": "candidate-3",
+          "represents": true,
+          "joined": 114,
+          "left": 8,
+          "right": 11,
+          "retained": 16,
+          "conflict": 0,
+          "beside": {
+            "R": 359,
+            "L": 1
+          },
+          "copies": {
+            "joined": {
+              "R": 114,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 14,
+              "L": 0,
+              "none": 2
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1810745,
+          "kind": "candidate",
+          "locus": "candidate-3",
+          "represents": true,
+          "joined": 82,
+          "left": 4,
+          "right": 5,
+          "retained": 9,
+          "conflict": 0,
+          "beside": {
+            "R": 130,
+            "L": 93
+          },
+          "copies": {
+            "joined": {
+              "R": 45,
+              "L": 33,
+              "none": 4
+            },
+            "retained": {
+              "R": 3,
+              "L": 3,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1810745,
+          "kind": "candidate",
+          "locus": "candidate-3",
+          "represents": true,
+          "joined": 82,
+          "left": 9,
+          "right": 4,
+          "retained": 13,
+          "conflict": 0,
+          "beside": {
+            "R": 145,
+            "L": 111
+          },
+          "copies": {
+            "joined": {
+              "R": 39,
+              "L": 41,
+              "none": 2
+            },
+            "retained": {
+              "R": 6,
+              "L": 4,
+              "none": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1815254,
+      "end": 1815368,
+      "length": 114,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-13",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1815254,
+          "kind": "control",
+          "locus": "control-13",
+          "represents": true,
+          "joined": 0,
+          "left": 136,
+          "right": 135,
+          "retained": 191,
+          "conflict": 0,
+          "beside": {
+            "R": 407,
+            "L": 13
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 180,
+              "L": 0,
+              "none": 11
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1815254,
+          "kind": "control",
+          "locus": "control-13",
+          "represents": true,
+          "joined": 0,
+          "left": 115,
+          "right": 108,
+          "retained": 153,
+          "conflict": 0,
+          "beside": {
+            "R": 318,
+            "L": 11
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 145,
+              "L": 0,
+              "none": 8
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1815254,
+          "kind": "control",
+          "locus": "control-13",
+          "represents": true,
+          "joined": 45,
+          "left": 34,
+          "right": 30,
+          "retained": 47,
+          "conflict": 0,
+          "beside": {
+            "R": 103,
+            "L": 165
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 45,
+              "none": 0
+            },
+            "retained": {
+              "R": 44,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1815254,
+          "kind": "control",
+          "locus": "control-13",
+          "represents": true,
+          "joined": 35,
+          "left": 41,
+          "right": 45,
+          "retained": 61,
+          "conflict": 0,
+          "beside": {
+            "R": 120,
+            "L": 168
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 35,
+              "none": 0
+            },
+            "retained": {
+              "R": 58,
+              "L": 0,
+              "none": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1839476,
+      "end": 1839635,
+      "length": 159,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-14",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1839476,
+          "kind": "control",
+          "locus": "control-14",
+          "represents": true,
+          "joined": 0,
+          "left": 145,
+          "right": 151,
+          "retained": 217,
+          "conflict": 0,
+          "beside": {
+            "R": 553,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 214,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1839476,
+          "kind": "control",
+          "locus": "control-14",
+          "represents": true,
+          "joined": 0,
+          "left": 122,
+          "right": 110,
+          "retained": 170,
+          "conflict": 0,
+          "beside": {
+            "R": 443,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 168,
+              "L": 0,
+              "none": 2
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1839476,
+          "kind": "control",
+          "locus": "control-14",
+          "represents": true,
+          "joined": 38,
+          "left": 34,
+          "right": 36,
+          "retained": 57,
+          "conflict": 0,
+          "beside": {
+            "R": 169,
+            "L": 131
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 38,
+              "none": 0
+            },
+            "retained": {
+              "R": 56,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1839476,
+          "kind": "control",
+          "locus": "control-14",
+          "represents": true,
+          "joined": 55,
+          "left": 48,
+          "right": 43,
+          "retained": 67,
+          "conflict": 0,
+          "beside": {
+            "R": 191,
+            "L": 174
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 55,
+              "none": 0
+            },
+            "retained": {
+              "R": 67,
+              "L": 0,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1859886,
+      "end": 1859987,
+      "length": 101,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-15",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1859886,
+          "kind": "control",
+          "locus": "control-15",
+          "represents": true,
+          "joined": 0,
+          "left": 159,
+          "right": 148,
+          "retained": 205,
+          "conflict": 0,
+          "beside": {
+            "R": 548,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 202,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1859886,
+          "kind": "control",
+          "locus": "control-15",
+          "represents": true,
+          "joined": 0,
+          "left": 103,
+          "right": 110,
+          "retained": 142,
+          "conflict": 0,
+          "beside": {
+            "R": 409,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 141,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1859886,
+          "kind": "control",
+          "locus": "control-15",
+          "represents": true,
+          "joined": 25,
+          "left": 40,
+          "right": 42,
+          "retained": 58,
+          "conflict": 0,
+          "beside": {
+            "R": 172,
+            "L": 128
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 25,
+              "none": 0
+            },
+            "retained": {
+              "R": 57,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1859886,
+          "kind": "control",
+          "locus": "control-15",
+          "represents": true,
+          "joined": 37,
+          "left": 50,
+          "right": 54,
+          "retained": 72,
+          "conflict": 0,
+          "beside": {
+            "R": 185,
+            "L": 162
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 37,
+              "none": 0
+            },
+            "retained": {
+              "R": 72,
+              "L": 0,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1953848,
+      "end": 1953848,
+      "length": 310,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-16",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1953848,
+          "kind": "control",
+          "locus": "control-16",
+          "represents": true,
+          "joined": 159,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 510,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 159,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1953848,
+          "kind": "control",
+          "locus": "control-16",
+          "represents": true,
+          "joined": 111,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 361,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 110,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1953848,
+          "kind": "control",
+          "locus": "control-16",
+          "represents": true,
+          "joined": 50,
+          "left": 46,
+          "right": 53,
+          "retained": 90,
+          "conflict": 0,
+          "beside": {
+            "R": 159,
+            "L": 201
+          },
+          "copies": {
+            "joined": {
+              "R": 50,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 87,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1953848,
+          "kind": "control",
+          "locus": "control-16",
+          "represents": true,
+          "joined": 44,
+          "left": 59,
+          "right": 44,
+          "retained": 93,
+          "conflict": 0,
+          "beside": {
+            "R": 162,
+            "L": 209
+          },
+          "copies": {
+            "joined": {
+              "R": 44,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 90,
+              "none": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 1954138,
+      "end": 1954138,
+      "length": 257,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-4",
+      "discoveryMinor": 0.0379746835443038,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 1954138,
+          "kind": "candidate",
+          "locus": "candidate-4",
+          "represents": true,
+          "joined": 145,
+          "left": 17,
+          "right": 12,
+          "retained": 28,
+          "conflict": 0,
+          "beside": {
+            "R": 530,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 144,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 28,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 1954138,
+          "kind": "candidate",
+          "locus": "candidate-4",
+          "represents": true,
+          "joined": 107,
+          "left": 5,
+          "right": 11,
+          "retained": 13,
+          "conflict": 0,
+          "beside": {
+            "R": 365,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 105,
+              "L": 0,
+              "none": 2
+            },
+            "retained": {
+              "R": 13,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 1954138,
+          "kind": "candidate",
+          "locus": "candidate-4",
+          "represents": true,
+          "joined": 45,
+          "left": 4,
+          "right": 4,
+          "retained": 8,
+          "conflict": 0,
+          "beside": {
+            "R": 165,
+            "L": 167
+          },
+          "copies": {
+            "joined": {
+              "R": 45,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 2,
+              "L": 6,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 1954138,
+          "kind": "candidate",
+          "locus": "candidate-4",
+          "represents": true,
+          "joined": 42,
+          "left": 4,
+          "right": 7,
+          "retained": 10,
+          "conflict": 0,
+          "beside": {
+            "R": 166,
+            "L": 163
+          },
+          "copies": {
+            "joined": {
+              "R": 42,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 4,
+              "L": 6,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2018082,
+      "end": 2018082,
+      "length": 4604,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-17",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2018082,
+          "kind": "control",
+          "locus": "control-17",
+          "represents": true,
+          "joined": 146,
+          "left": 43,
+          "right": 0,
+          "retained": 43,
+          "conflict": 0,
+          "beside": {
+            "R": 444,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 146,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 43
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2018082,
+          "kind": "control",
+          "locus": "control-17",
+          "represents": true,
+          "joined": 112,
+          "left": 37,
+          "right": 0,
+          "retained": 37,
+          "conflict": 0,
+          "beside": {
+            "R": 344,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 111,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 37
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2018082,
+          "kind": "control",
+          "locus": "control-17",
+          "represents": true,
+          "joined": 38,
+          "left": 47,
+          "right": 38,
+          "retained": 85,
+          "conflict": 0,
+          "beside": {
+            "R": 131,
+            "L": 168
+          },
+          "copies": {
+            "joined": {
+              "R": 38,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 58,
+              "none": 27
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2018082,
+          "kind": "control",
+          "locus": "control-17",
+          "represents": true,
+          "joined": 49,
+          "left": 86,
+          "right": 49,
+          "retained": 135,
+          "conflict": 0,
+          "beside": {
+            "R": 134,
+            "L": 214
+          },
+          "copies": {
+            "joined": {
+              "R": 49,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 85,
+              "none": 50
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2033745,
+      "end": 2033745,
+      "length": 256,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-5",
+      "discoveryMinor": 0.05333333333333334,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2033745,
+          "kind": "candidate",
+          "locus": "candidate-5",
+          "represents": true,
+          "joined": 110,
+          "left": 15,
+          "right": 18,
+          "retained": 30,
+          "conflict": 0,
+          "beside": {
+            "R": 189,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 94,
+              "L": 0,
+              "none": 16
+            },
+            "retained": {
+              "R": 12,
+              "L": 0,
+              "none": 18
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2033745,
+          "kind": "candidate",
+          "locus": "candidate-5",
+          "represents": true,
+          "joined": 116,
+          "left": 7,
+          "right": 7,
+          "retained": 12,
+          "conflict": 0,
+          "beside": {
+            "R": 170,
+            "L": 2
+          },
+          "copies": {
+            "joined": {
+              "R": 95,
+              "L": 0,
+              "none": 21
+            },
+            "retained": {
+              "R": 7,
+              "L": 0,
+              "none": 5
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2033745,
+          "kind": "candidate",
+          "locus": "candidate-5",
+          "represents": true,
+          "joined": 60,
+          "left": 8,
+          "right": 4,
+          "retained": 10,
+          "conflict": 0,
+          "beside": {
+            "R": 65,
+            "L": 52
+          },
+          "copies": {
+            "joined": {
+              "R": 29,
+              "L": 24,
+              "none": 7
+            },
+            "retained": {
+              "R": 3,
+              "L": 3,
+              "none": 4
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2033745,
+          "kind": "candidate",
+          "locus": "candidate-5",
+          "represents": true,
+          "joined": 84,
+          "left": 6,
+          "right": 14,
+          "retained": 18,
+          "conflict": 0,
+          "beside": {
+            "R": 79,
+            "L": 77
+          },
+          "copies": {
+            "joined": {
+              "R": 38,
+              "L": 42,
+              "none": 4
+            },
+            "retained": {
+              "R": 5,
+              "L": 1,
+              "none": 12
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2048092,
+      "end": 2048092,
+      "length": 538,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-18",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2048092,
+          "kind": "control",
+          "locus": "control-18",
+          "represents": true,
+          "joined": 148,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 205,
+            "L": 93
+          },
+          "copies": {
+            "joined": {
+              "R": 126,
+              "L": 0,
+              "none": 22
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2048092,
+          "kind": "control",
+          "locus": "control-18",
+          "represents": true,
+          "joined": 126,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 168,
+            "L": 97
+          },
+          "copies": {
+            "joined": {
+              "R": 99,
+              "L": 0,
+              "none": 27
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2048092,
+          "kind": "control",
+          "locus": "control-18",
+          "represents": true,
+          "joined": 32,
+          "left": 40,
+          "right": 42,
+          "retained": 79,
+          "conflict": 0,
+          "beside": {
+            "R": 54,
+            "L": 208
+          },
+          "copies": {
+            "joined": {
+              "R": 24,
+              "L": 0,
+              "none": 8
+            },
+            "retained": {
+              "R": 0,
+              "L": 73,
+              "none": 6
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2048092,
+          "kind": "control",
+          "locus": "control-18",
+          "represents": true,
+          "joined": 52,
+          "left": 51,
+          "right": 52,
+          "retained": 102,
+          "conflict": 0,
+          "beside": {
+            "R": 70,
+            "L": 240
+          },
+          "copies": {
+            "joined": {
+              "R": 42,
+              "L": 0,
+              "none": 10
+            },
+            "retained": {
+              "R": 0,
+              "L": 89,
+              "none": 13
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2121407,
+      "end": 2121407,
+      "length": 4780,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-19",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2121407,
+          "kind": "control",
+          "locus": "control-19",
+          "represents": true,
+          "joined": 132,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 464,
+            "L": 157
+          },
+          "copies": {
+            "joined": {
+              "R": 131,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2121407,
+          "kind": "control",
+          "locus": "control-19",
+          "represents": true,
+          "joined": 109,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 361,
+            "L": 109
+          },
+          "copies": {
+            "joined": {
+              "R": 109,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2121407,
+          "kind": "control",
+          "locus": "control-19",
+          "represents": true,
+          "joined": 47,
+          "left": 46,
+          "right": 36,
+          "retained": 82,
+          "conflict": 0,
+          "beside": {
+            "R": 225,
+            "L": 278
+          },
+          "copies": {
+            "joined": {
+              "R": 47,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 78,
+              "none": 4
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2121407,
+          "kind": "control",
+          "locus": "control-19",
+          "represents": true,
+          "joined": 56,
+          "left": 54,
+          "right": 40,
+          "retained": 94,
+          "conflict": 0,
+          "beside": {
+            "R": 230,
+            "L": 296
+          },
+          "copies": {
+            "joined": {
+              "R": 56,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 89,
+              "none": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2236529,
+      "end": 2236529,
+      "length": 4035,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-20",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2236529,
+          "kind": "control",
+          "locus": "control-20",
+          "represents": true,
+          "joined": 131,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 441,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 131,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2236529,
+          "kind": "control",
+          "locus": "control-20",
+          "represents": true,
+          "joined": 108,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 368,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 108,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2236529,
+          "kind": "control",
+          "locus": "control-20",
+          "represents": true,
+          "joined": 40,
+          "left": 34,
+          "right": 41,
+          "retained": 75,
+          "conflict": 0,
+          "beside": {
+            "R": 120,
+            "L": 163
+          },
+          "copies": {
+            "joined": {
+              "R": 40,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 70,
+              "none": 5
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2236529,
+          "kind": "control",
+          "locus": "control-20",
+          "represents": true,
+          "joined": 41,
+          "left": 39,
+          "right": 46,
+          "retained": 85,
+          "conflict": 0,
+          "beside": {
+            "R": 157,
+            "L": 168
+          },
+          "copies": {
+            "joined": {
+              "R": 41,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 75,
+              "none": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2255418,
+      "end": 2255418,
+      "length": 108,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-6",
+      "discoveryMinor": 0.049079754601226995,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2255418,
+          "kind": "candidate",
+          "locus": "candidate-6",
+          "represents": true,
+          "joined": 135,
+          "left": 13,
+          "right": 15,
+          "retained": 18,
+          "conflict": 0,
+          "beside": {
+            "R": 465,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 135,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 17,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2255418,
+          "kind": "candidate",
+          "locus": "candidate-6",
+          "represents": true,
+          "joined": 113,
+          "left": 6,
+          "right": 5,
+          "retained": 6,
+          "conflict": 0,
+          "beside": {
+            "R": 376,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 112,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 6,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2255418,
+          "kind": "candidate",
+          "locus": "candidate-6",
+          "represents": true,
+          "joined": 71,
+          "left": 5,
+          "right": 4,
+          "retained": 6,
+          "conflict": 0,
+          "beside": {
+            "R": 138,
+            "L": 114
+          },
+          "copies": {
+            "joined": {
+              "R": 34,
+              "L": 37,
+              "none": 0
+            },
+            "retained": {
+              "R": 4,
+              "L": 2,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2255418,
+          "kind": "candidate",
+          "locus": "candidate-6",
+          "represents": true,
+          "joined": 82,
+          "left": 7,
+          "right": 6,
+          "retained": 7,
+          "conflict": 0,
+          "beside": {
+            "R": 159,
+            "L": 185
+          },
+          "copies": {
+            "joined": {
+              "R": 39,
+              "L": 43,
+              "none": 0
+            },
+            "retained": {
+              "R": 2,
+              "L": 5,
+              "none": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2317878,
+      "end": 2317878,
+      "length": 219,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-7",
+      "discoveryMinor": 0.0851063829787234,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2317878,
+          "kind": "candidate",
+          "locus": "candidate-7",
+          "represents": true,
+          "joined": 97,
+          "left": 31,
+          "right": 31,
+          "retained": 53,
+          "conflict": 0,
+          "beside": {
+            "R": 450,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 96,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 51,
+              "L": 0,
+              "none": 2
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2317878,
+          "kind": "candidate",
+          "locus": "candidate-7",
+          "represents": true,
+          "joined": 108,
+          "left": 13,
+          "right": 18,
+          "retained": 26,
+          "conflict": 0,
+          "beside": {
+            "R": 388,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 108,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 26,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2317878,
+          "kind": "candidate",
+          "locus": "candidate-7",
+          "represents": true,
+          "joined": 34,
+          "left": 7,
+          "right": 3,
+          "retained": 9,
+          "conflict": 0,
+          "beside": {
+            "R": 128,
+            "L": 117
+          },
+          "copies": {
+            "joined": {
+              "R": 34,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 8,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2317878,
+          "kind": "candidate",
+          "locus": "candidate-7",
+          "represents": true,
+          "joined": 36,
+          "left": 9,
+          "right": 7,
+          "retained": 14,
+          "conflict": 0,
+          "beside": {
+            "R": 139,
+            "L": 145
+          },
+          "copies": {
+            "joined": {
+              "R": 36,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 11,
+              "L": 0,
+              "none": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2366097,
+      "end": 2366884,
+      "length": 787,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-21",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2366097,
+          "kind": "control",
+          "locus": "control-21",
+          "represents": true,
+          "joined": 0,
+          "left": 147,
+          "right": 141,
+          "retained": 288,
+          "conflict": 0,
+          "beside": {
+            "R": 528,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 238,
+              "L": 0,
+              "none": 50
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2366097,
+          "kind": "control",
+          "locus": "control-21",
+          "represents": true,
+          "joined": 0,
+          "left": 94,
+          "right": 107,
+          "retained": 201,
+          "conflict": 0,
+          "beside": {
+            "R": 404,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 153,
+              "L": 0,
+              "none": 48
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2366097,
+          "kind": "control",
+          "locus": "control-21",
+          "represents": true,
+          "joined": 44,
+          "left": 39,
+          "right": 36,
+          "retained": 75,
+          "conflict": 0,
+          "beside": {
+            "R": 169,
+            "L": 101
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 41,
+              "none": 3
+            },
+            "retained": {
+              "R": 56,
+              "L": 0,
+              "none": 19
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2366097,
+          "kind": "control",
+          "locus": "control-21",
+          "represents": true,
+          "joined": 34,
+          "left": 40,
+          "right": 56,
+          "retained": 96,
+          "conflict": 0,
+          "beside": {
+            "R": 209,
+            "L": 75
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 29,
+              "none": 5
+            },
+            "retained": {
+              "R": 82,
+              "L": 0,
+              "none": 14
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2539161,
+      "end": 2539161,
+      "length": 102,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-22",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2539161,
+          "kind": "control",
+          "locus": "control-22",
+          "represents": true,
+          "joined": 0,
+          "left": 144,
+          "right": 140,
+          "retained": 184,
+          "conflict": 0,
+          "beside": {
+            "R": 362,
+            "L": 2
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 169,
+              "L": 0,
+              "none": 15
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2539161,
+          "kind": "control",
+          "locus": "control-22",
+          "represents": true,
+          "joined": 0,
+          "left": 128,
+          "right": 113,
+          "retained": 158,
+          "conflict": 0,
+          "beside": {
+            "R": 317,
+            "L": 3
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 141,
+              "L": 0,
+              "none": 17
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2539161,
+          "kind": "control",
+          "locus": "control-22",
+          "represents": true,
+          "joined": 39,
+          "left": 41,
+          "right": 38,
+          "retained": 55,
+          "conflict": 0,
+          "beside": {
+            "R": 102,
+            "L": 138
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 38,
+              "none": 1
+            },
+            "retained": {
+              "R": 49,
+              "L": 0,
+              "none": 6
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2539161,
+          "kind": "control",
+          "locus": "control-22",
+          "represents": true,
+          "joined": 42,
+          "left": 50,
+          "right": 56,
+          "retained": 69,
+          "conflict": 0,
+          "beside": {
+            "R": 149,
+            "L": 176
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 42,
+              "none": 0
+            },
+            "retained": {
+              "R": 64,
+              "L": 0,
+              "none": 5
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2567956,
+      "end": 2568076,
+      "length": 120,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-23",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2567956,
+          "kind": "control",
+          "locus": "control-23",
+          "represents": true,
+          "joined": 0,
+          "left": 136,
+          "right": 135,
+          "retained": 193,
+          "conflict": 0,
+          "beside": {
+            "R": 571,
+            "L": 54
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 192,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2567956,
+          "kind": "control",
+          "locus": "control-23",
+          "represents": true,
+          "joined": 0,
+          "left": 113,
+          "right": 130,
+          "retained": 169,
+          "conflict": 0,
+          "beside": {
+            "R": 434,
+            "L": 55
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 168,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2567956,
+          "kind": "control",
+          "locus": "control-23",
+          "represents": true,
+          "joined": 41,
+          "left": 47,
+          "right": 48,
+          "retained": 63,
+          "conflict": 0,
+          "beside": {
+            "R": 192,
+            "L": 172
+          },
+          "copies": {
+            "joined": {
+              "R": 1,
+              "L": 40,
+              "none": 0
+            },
+            "retained": {
+              "R": 63,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2567956,
+          "kind": "control",
+          "locus": "control-23",
+          "represents": true,
+          "joined": 50,
+          "left": 54,
+          "right": 54,
+          "retained": 78,
+          "conflict": 0,
+          "beside": {
+            "R": 227,
+            "L": 221
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 50,
+              "none": 0
+            },
+            "retained": {
+              "R": 76,
+              "L": 0,
+              "none": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2634308,
+      "end": 2634308,
+      "length": 351,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-8",
+      "discoveryMinor": 0.1456953642384106,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2634308,
+          "kind": "candidate",
+          "locus": "candidate-8",
+          "represents": true,
+          "joined": 116,
+          "left": 43,
+          "right": 41,
+          "retained": 80,
+          "conflict": 0,
+          "beside": {
+            "R": 417,
+            "L": 1
+          },
+          "copies": {
+            "joined": {
+              "R": 113,
+              "L": 0,
+              "none": 3
+            },
+            "retained": {
+              "R": 57,
+              "L": 1,
+              "none": 22
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2634308,
+          "kind": "candidate",
+          "locus": "candidate-8",
+          "represents": true,
+          "joined": 113,
+          "left": 15,
+          "right": 20,
+          "retained": 31,
+          "conflict": 0,
+          "beside": {
+            "R": 324,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 109,
+              "L": 0,
+              "none": 4
+            },
+            "retained": {
+              "R": 17,
+              "L": 0,
+              "none": 14
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2634308,
+          "kind": "candidate",
+          "locus": "candidate-8",
+          "represents": true,
+          "joined": 61,
+          "left": 26,
+          "right": 16,
+          "retained": 38,
+          "conflict": 0,
+          "beside": {
+            "R": 101,
+            "L": 98
+          },
+          "copies": {
+            "joined": {
+              "R": 23,
+              "L": 35,
+              "none": 3
+            },
+            "retained": {
+              "R": 10,
+              "L": 11,
+              "none": 17
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2634308,
+          "kind": "candidate",
+          "locus": "candidate-8",
+          "represents": true,
+          "joined": 76,
+          "left": 17,
+          "right": 21,
+          "retained": 37,
+          "conflict": 0,
+          "beside": {
+            "R": 126,
+            "L": 145
+          },
+          "copies": {
+            "joined": {
+              "R": 33,
+              "L": 42,
+              "none": 1
+            },
+            "retained": {
+              "R": 9,
+              "L": 15,
+              "none": 13
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2655412,
+      "end": 2655412,
+      "length": 223,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-9",
+      "discoveryMinor": 0.2222222222222222,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2655412,
+          "kind": "candidate",
+          "locus": "candidate-9",
+          "represents": true,
+          "joined": 118,
+          "left": 39,
+          "right": 40,
+          "retained": 66,
+          "conflict": 0,
+          "beside": {
+            "R": 362,
+            "L": 1
+          },
+          "copies": {
+            "joined": {
+              "R": 118,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 57,
+              "L": 0,
+              "none": 9
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2655412,
+          "kind": "candidate",
+          "locus": "candidate-9",
+          "represents": true,
+          "joined": 119,
+          "left": 21,
+          "right": 14,
+          "retained": 30,
+          "conflict": 0,
+          "beside": {
+            "R": 290,
+            "L": 1
+          },
+          "copies": {
+            "joined": {
+              "R": 118,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 29,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2655412,
+          "kind": "candidate",
+          "locus": "candidate-9",
+          "represents": true,
+          "joined": 73,
+          "left": 14,
+          "right": 20,
+          "retained": 26,
+          "conflict": 0,
+          "beside": {
+            "R": 102,
+            "L": 100
+          },
+          "copies": {
+            "joined": {
+              "R": 37,
+              "L": 35,
+              "none": 1
+            },
+            "retained": {
+              "R": 11,
+              "L": 12,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2655412,
+          "kind": "candidate",
+          "locus": "candidate-9",
+          "represents": true,
+          "joined": 64,
+          "left": 16,
+          "right": 18,
+          "retained": 28,
+          "conflict": 0,
+          "beside": {
+            "R": 106,
+            "L": 112
+          },
+          "copies": {
+            "joined": {
+              "R": 33,
+              "L": 31,
+              "none": 0
+            },
+            "retained": {
+              "R": 13,
+              "L": 13,
+              "none": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2682087,
+      "end": 2682087,
+      "length": 102,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-10",
+      "discoveryMinor": 0.07051282051282051,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2682087,
+          "kind": "candidate",
+          "locus": "candidate-10",
+          "represents": true,
+          "joined": 136,
+          "left": 11,
+          "right": 12,
+          "retained": 16,
+          "conflict": 0,
+          "beside": {
+            "R": 488,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 135,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 16,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2682087,
+          "kind": "candidate",
+          "locus": "candidate-10",
+          "represents": true,
+          "joined": 114,
+          "left": 8,
+          "right": 7,
+          "retained": 10,
+          "conflict": 0,
+          "beside": {
+            "R": 408,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 113,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 9,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2682087,
+          "kind": "candidate",
+          "locus": "candidate-10",
+          "represents": true,
+          "joined": 70,
+          "left": 6,
+          "right": 6,
+          "retained": 6,
+          "conflict": 0,
+          "beside": {
+            "R": 127,
+            "L": 144
+          },
+          "copies": {
+            "joined": {
+              "R": 35,
+              "L": 35,
+              "none": 0
+            },
+            "retained": {
+              "R": 0,
+              "L": 6,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2682087,
+          "kind": "candidate",
+          "locus": "candidate-10",
+          "represents": true,
+          "joined": 94,
+          "left": 4,
+          "right": 6,
+          "retained": 7,
+          "conflict": 0,
+          "beside": {
+            "R": 155,
+            "L": 143
+          },
+          "copies": {
+            "joined": {
+              "R": 50,
+              "L": 43,
+              "none": 1
+            },
+            "retained": {
+              "R": 2,
+              "L": 4,
+              "none": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2707870,
+      "end": 2707870,
+      "length": 190,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-24",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2707870,
+          "kind": "control",
+          "locus": "control-24",
+          "represents": true,
+          "joined": 0,
+          "left": 135,
+          "right": 147,
+          "retained": 238,
+          "conflict": 0,
+          "beside": {
+            "R": 462,
+            "L": 24
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 225,
+              "L": 0,
+              "none": 13
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2707870,
+          "kind": "control",
+          "locus": "control-24",
+          "represents": true,
+          "joined": 0,
+          "left": 106,
+          "right": 127,
+          "retained": 177,
+          "conflict": 0,
+          "beside": {
+            "R": 342,
+            "L": 22
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 162,
+              "L": 0,
+              "none": 15
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2707870,
+          "kind": "control",
+          "locus": "control-24",
+          "represents": true,
+          "joined": 20,
+          "left": 43,
+          "right": 54,
+          "retained": 75,
+          "conflict": 0,
+          "beside": {
+            "R": 140,
+            "L": 125
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 20,
+              "none": 0
+            },
+            "retained": {
+              "R": 69,
+              "L": 0,
+              "none": 6
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2707870,
+          "kind": "control",
+          "locus": "control-24",
+          "represents": true,
+          "joined": 57,
+          "left": 38,
+          "right": 38,
+          "retained": 62,
+          "conflict": 0,
+          "beside": {
+            "R": 124,
+            "L": 180
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 57,
+              "none": 0
+            },
+            "retained": {
+              "R": 59,
+              "L": 0,
+              "none": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2810785,
+      "end": 2810984,
+      "length": 199,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-25",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2810785,
+          "kind": "control",
+          "locus": "control-25",
+          "represents": true,
+          "joined": 0,
+          "left": 150,
+          "right": 143,
+          "retained": 240,
+          "conflict": 0,
+          "beside": {
+            "R": 533,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 230,
+              "L": 0,
+              "none": 10
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2810785,
+          "kind": "control",
+          "locus": "control-25",
+          "represents": true,
+          "joined": 0,
+          "left": 131,
+          "right": 140,
+          "retained": 215,
+          "conflict": 0,
+          "beside": {
+            "R": 471,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 212,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2810785,
+          "kind": "control",
+          "locus": "control-25",
+          "represents": true,
+          "joined": 56,
+          "left": 31,
+          "right": 40,
+          "retained": 60,
+          "conflict": 0,
+          "beside": {
+            "R": 165,
+            "L": 136
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 55,
+              "none": 1
+            },
+            "retained": {
+              "R": 58,
+              "L": 0,
+              "none": 2
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2810785,
+          "kind": "control",
+          "locus": "control-25",
+          "represents": true,
+          "joined": 41,
+          "left": 58,
+          "right": 40,
+          "retained": 81,
+          "conflict": 0,
+          "beside": {
+            "R": 180,
+            "L": 141
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 41,
+              "none": 0
+            },
+            "retained": {
+              "R": 79,
+              "L": 0,
+              "none": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2850429,
+      "end": 2850429,
+      "length": 233,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-11",
+      "discoveryMinor": 0.11570247933884298,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2850429,
+          "kind": "candidate",
+          "locus": "candidate-11",
+          "represents": true,
+          "joined": 127,
+          "left": 25,
+          "right": 16,
+          "retained": 36,
+          "conflict": 0,
+          "beside": {
+            "R": 454,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 126,
+              "L": 0,
+              "none": 1
+            },
+            "retained": {
+              "R": 33,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2850429,
+          "kind": "candidate",
+          "locus": "candidate-11",
+          "represents": true,
+          "joined": 111,
+          "left": 11,
+          "right": 2,
+          "retained": 12,
+          "conflict": 0,
+          "beside": {
+            "R": 325,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 111,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 12,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2850429,
+          "kind": "candidate",
+          "locus": "candidate-11",
+          "represents": true,
+          "joined": 71,
+          "left": 6,
+          "right": 3,
+          "retained": 9,
+          "conflict": 0,
+          "beside": {
+            "R": 117,
+            "L": 120
+          },
+          "copies": {
+            "joined": {
+              "R": 32,
+              "L": 39,
+              "none": 0
+            },
+            "retained": {
+              "R": 2,
+              "L": 6,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2850429,
+          "kind": "candidate",
+          "locus": "candidate-11",
+          "represents": true,
+          "joined": 96,
+          "left": 7,
+          "right": 9,
+          "retained": 14,
+          "conflict": 0,
+          "beside": {
+            "R": 161,
+            "L": 152
+          },
+          "copies": {
+            "joined": {
+              "R": 45,
+              "L": 51,
+              "none": 0
+            },
+            "retained": {
+              "R": 7,
+              "L": 6,
+              "none": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2861471,
+      "end": 2861667,
+      "length": 196,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-26",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2861471,
+          "kind": "control",
+          "locus": "control-26",
+          "represents": true,
+          "joined": 0,
+          "left": 134,
+          "right": 144,
+          "retained": 223,
+          "conflict": 0,
+          "beside": {
+            "R": 578,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 220,
+              "L": 0,
+              "none": 3
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2861471,
+          "kind": "control",
+          "locus": "control-26",
+          "represents": true,
+          "joined": 0,
+          "left": 117,
+          "right": 126,
+          "retained": 196,
+          "conflict": 0,
+          "beside": {
+            "R": 473,
+            "L": 0
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 196,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2861471,
+          "kind": "control",
+          "locus": "control-26",
+          "represents": true,
+          "joined": 45,
+          "left": 41,
+          "right": 52,
+          "retained": 74,
+          "conflict": 0,
+          "beside": {
+            "R": 180,
+            "L": 138
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 44,
+              "none": 1
+            },
+            "retained": {
+              "R": 73,
+              "L": 0,
+              "none": 1
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2861471,
+          "kind": "control",
+          "locus": "control-26",
+          "represents": true,
+          "joined": 46,
+          "left": 40,
+          "right": 42,
+          "retained": 65,
+          "conflict": 0,
+          "beside": {
+            "R": 175,
+            "L": 145
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 46,
+              "none": 0
+            },
+            "retained": {
+              "R": 63,
+              "L": 0,
+              "none": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2896864,
+      "end": 2896864,
+      "length": 309,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-12",
+      "discoveryMinor": 0.06060606060606061,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2896864,
+          "kind": "candidate",
+          "locus": "candidate-12",
+          "represents": true,
+          "joined": 114,
+          "left": 87,
+          "right": 29,
+          "retained": 113,
+          "conflict": 0,
+          "beside": {
+            "R": 988,
+            "L": 387
+          },
+          "copies": {
+            "joined": {
+              "R": 114,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 42,
+              "L": 0,
+              "none": 71
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2896864,
+          "kind": "candidate",
+          "locus": "candidate-12",
+          "represents": true,
+          "joined": 113,
+          "left": 35,
+          "right": 18,
+          "retained": 53,
+          "conflict": 0,
+          "beside": {
+            "R": 795,
+            "L": 286
+          },
+          "copies": {
+            "joined": {
+              "R": 113,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 18,
+              "L": 0,
+              "none": 35
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2896864,
+          "kind": "candidate",
+          "locus": "candidate-12",
+          "represents": true,
+          "joined": 108,
+          "left": 23,
+          "right": 18,
+          "retained": 41,
+          "conflict": 0,
+          "beside": {
+            "R": 339,
+            "L": 304
+          },
+          "copies": {
+            "joined": {
+              "R": 40,
+              "L": 36,
+              "none": 32
+            },
+            "retained": {
+              "R": 7,
+              "L": 7,
+              "none": 27
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2896864,
+          "kind": "candidate",
+          "locus": "candidate-12",
+          "represents": true,
+          "joined": 119,
+          "left": 39,
+          "right": 21,
+          "retained": 60,
+          "conflict": 0,
+          "beside": {
+            "R": 400,
+            "L": 335
+          },
+          "copies": {
+            "joined": {
+              "R": 50,
+              "L": 27,
+              "none": 42
+            },
+            "retained": {
+              "R": 9,
+              "L": 10,
+              "none": 41
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2896967,
+      "end": 2896967,
+      "length": 5076,
+      "type": "I",
+      "kind": "control",
+      "locus": "control-27",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2896967,
+          "kind": "control",
+          "locus": "control-27",
+          "represents": true,
+          "joined": 0,
+          "left": 286,
+          "right": 133,
+          "retained": 419,
+          "conflict": 0,
+          "beside": {
+            "R": 954,
+            "L": 76
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 244,
+              "L": 42,
+              "none": 133
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2896967,
+          "kind": "control",
+          "locus": "control-27",
+          "represents": true,
+          "joined": 0,
+          "left": 235,
+          "right": 89,
+          "retained": 324,
+          "conflict": 0,
+          "beside": {
+            "R": 735,
+            "L": 60
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            },
+            "retained": {
+              "R": 178,
+              "L": 34,
+              "none": 112
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2896967,
+          "kind": "control",
+          "locus": "control-27",
+          "represents": true,
+          "joined": 41,
+          "left": 108,
+          "right": 39,
+          "retained": 147,
+          "conflict": 0,
+          "beside": {
+            "R": 369,
+            "L": 189
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 41,
+              "none": 0
+            },
+            "retained": {
+              "R": 69,
+              "L": 15,
+              "none": 63
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2896967,
+          "kind": "control",
+          "locus": "control-27",
+          "represents": true,
+          "joined": 41,
+          "left": 149,
+          "right": 44,
+          "retained": 193,
+          "conflict": 0,
+          "beside": {
+            "R": 440,
+            "L": 217
+          },
+          "copies": {
+            "joined": {
+              "R": 0,
+              "L": 40,
+              "none": 1
+            },
+            "retained": {
+              "R": 83,
+              "L": 32,
+              "none": 78
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2939038,
+      "end": 2939038,
+      "length": 332,
+      "type": "I",
+      "kind": "candidate",
+      "locus": "candidate-13",
+      "discoveryMinor": 0.14893617021276595,
+      "persists": true,
+      "call": "both forms",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2939038,
+          "kind": "candidate",
+          "locus": "candidate-13",
+          "represents": true,
+          "joined": 115,
+          "left": 30,
+          "right": 22,
+          "retained": 48,
+          "conflict": 0,
+          "beside": {
+            "R": 436,
+            "L": 167
+          },
+          "copies": {
+            "joined": {
+              "R": 107,
+              "L": 0,
+              "none": 8
+            },
+            "retained": {
+              "R": 37,
+              "L": 0,
+              "none": 11
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2939038,
+          "kind": "candidate",
+          "locus": "candidate-13",
+          "represents": true,
+          "joined": 109,
+          "left": 9,
+          "right": 9,
+          "retained": 18,
+          "conflict": 0,
+          "beside": {
+            "R": 333,
+            "L": 134
+          },
+          "copies": {
+            "joined": {
+              "R": 92,
+              "L": 0,
+              "none": 17
+            },
+            "retained": {
+              "R": 16,
+              "L": 0,
+              "none": 2
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2939038,
+          "kind": "candidate",
+          "locus": "candidate-13",
+          "represents": true,
+          "joined": 70,
+          "left": 6,
+          "right": 9,
+          "retained": 13,
+          "conflict": 0,
+          "beside": {
+            "R": 179,
+            "L": 227
+          },
+          "copies": {
+            "joined": {
+              "R": 28,
+              "L": 38,
+              "none": 4
+            },
+            "retained": {
+              "R": 5,
+              "L": 5,
+              "none": 3
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2939038,
+          "kind": "candidate",
+          "locus": "candidate-13",
+          "represents": true,
+          "joined": 86,
+          "left": 14,
+          "right": 12,
+          "retained": 25,
+          "conflict": 0,
+          "beside": {
+            "R": 236,
+            "L": 238
+          },
+          "copies": {
+            "joined": {
+              "R": 47,
+              "L": 36,
+              "none": 3
+            },
+            "retained": {
+              "R": 9,
+              "L": 6,
+              "none": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "pos": 2984050,
+      "end": 2984176,
+      "length": 126,
+      "type": "D",
+      "kind": "control",
+      "locus": "control-28",
+      "discoveryMinor": 0,
+      "persists": false,
+      "call": "one form",
+      "comparison": true,
+      "counts": {
+        "D5C3-45": {
+          "pos": 2984050,
+          "kind": "control",
+          "locus": "control-28",
+          "represents": true,
+          "joined": 138,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 338,
+            "L": 31
+          },
+          "copies": {
+            "joined": {
+              "R": 128,
+              "L": 0,
+              "none": 10
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "D5C3-81": {
+          "pos": 2984050,
+          "kind": "control",
+          "locus": "control-28",
+          "represents": true,
+          "joined": 106,
+          "left": 0,
+          "right": 0,
+          "retained": 0,
+          "conflict": 0,
+          "beside": {
+            "R": 269,
+            "L": 19
+          },
+          "copies": {
+            "joined": {
+              "R": 94,
+              "L": 0,
+              "none": 12
+            },
+            "retained": {
+              "R": 0,
+              "L": 0,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-68": {
+          "pos": 2984050,
+          "kind": "control",
+          "locus": "control-28",
+          "represents": true,
+          "joined": 25,
+          "left": 30,
+          "right": 30,
+          "retained": 45,
+          "conflict": 0,
+          "beside": {
+            "R": 85,
+            "L": 139
+          },
+          "copies": {
+            "joined": {
+              "R": 21,
+              "L": 0,
+              "none": 4
+            },
+            "retained": {
+              "R": 0,
+              "L": 45,
+              "none": 0
+            }
+          }
+        },
+        "H3C4-133": {
+          "pos": 2984050,
+          "kind": "control",
+          "locus": "control-28",
+          "represents": true,
+          "joined": 39,
+          "left": 45,
+          "right": 51,
+          "retained": 70,
+          "conflict": 0,
+          "beside": {
+            "R": 114,
+            "L": 214
+          },
+          "copies": {
+            "joined": {
+              "R": 36,
+              "L": 0,
+              "none": 3
+            },
+            "retained": {
+              "R": 0,
+              "L": 69,
+              "none": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "steps": [],
+  "plugin": {
+    "name": "liatir-60-two-forms",
+    "version": "1.0.0",
+    "node": "v22.14.0"
+  },
+  "wallSeconds": 0
+}

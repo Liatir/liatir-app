@@ -6,15 +6,17 @@
 
 ## Resume here
 
-**In plain words.** No conjecture has been confirmed or refuted by this project yet. #60 stays open.
+**In plain words.** #60 has its first positive result. It is exploratory, so it supports the conjecture without confirming it.
 
 - **The first test failed on 23 December** and stays failed. It required a loss of DNA differences starting at a chromosome end. Both ends kept two common DNA letters at every classifiable position in the outermost windows. [Result and figure](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome).
-- **A second, separate test is starting**, approved by the owner on 24 December. It asks the actual question of #60, which nobody here has looked at yet: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? It uses the stretch from 1 to 3 million letters on chromosome 6. That stretch was chosen after seeing the first results, so this test is **exploratory**. [Rules, fixed before any new data](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md).
-- **Money.** The owner put $50 on RunPod for this test and approved one 32-processor server ($1.28 an hour) and one network disk. That amount is the ceiling.
+- **The second test was positive on 24 December.** It asked the actual question of #60: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? They do, at 13 of 13 places. Ordinary inherited differences, used as controls, kept both forms at 1 of 28. Simple inheritance cannot explain that. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result).
+- **Why it is not a discovery yet.** It is one stretch of one line, chosen after seeing the first results. Anthropic had already proposed the idea, and its own test of this kind was inconclusive. We do not know how the two forms arise.
+- **Recommended next step, waiting for the owner.** Repeat the same test, with the same rules, on other lines that lost a chromosome copy in other regions. The regions come from the published table and are fixed before any segment is counted. If it holds there, it is worth publishing.
+- **Money.** The second test cost about $2.80 of the $50 on RunPod. The server and disk are deleted. The approval covered that test only.
 
-**What we learned.** In the tiny freshwater animal *Adineta vaga*, line D5C3 showed a strong drop in DNA variation farther inside chromosome 6 at generations 45 and 81. A [second measurement](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#four-library-measurement) on the same files supports this regional pattern. [The published study](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#what-the-published-boundary-means) used a different comparison. Neither result shows whether the animals cut DNA out.
+**What we learned.** In the tiny freshwater animal *Adineta vaga*, line D5C3 showed a strong drop in DNA variation farther inside chromosome 6 at generations 45 and 81. A [second measurement](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#four-library-measurement) on the same files supports this regional pattern. [The published study](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#what-the-published-boundary-means) used a different comparison. Neither of those two results looked at the segments.
 
-**Local computing limits, for reference.** Step 1 was slow because its files sat on drive E:, a spinning disk that WSL2 reaches through a slow link. BWA used about 1 of 6 cores on average. WSL2's own disk is a 312 GB file on C:, which has about 95 GB left and does not shrink. The second test therefore runs on a rented server.
+**Local computing limits, for reference.** Step 1 was slow because its files sat on drive E:, a spinning disk that WSL2 reaches through a slow link. BWA used about 1 of 6 cores on average. WSL2's own disk is a 312 GB file on C:, which has about 95 GB left and does not shrink. The second test therefore ran on a rented server, in under two hours. A repeated alignment there matched the local one record for record.
 
 **Evidence at selection.** Reconciled all 39 run and sample assignments, 12 file headers and 45 public document fingerprints against [Table S1 and ENA](../../../showcases/claude-conjectures/validation/60/sources.csv). A deliberately swapped file checksum failed the comparison. The [paired alignment template](../../../showcases/claude-conjectures/pilot/60/paired-alignment.json) was checked against the Liatir registry without executing it.
 
@@ -50,6 +52,7 @@ These conclusions reflect the dated searches linked below. The whole catalog rec
 | 22 Dec | [#304 source and control update](../../history/claude-304-2026-12-22/claude-304-sources.md) · [assessment](../../../showcases/claude-conjectures/report/304-sources.md) | A new grant notice raises competition risk. SKA3 offers a family control to investigate. CIC illustrates the risk of counting DNA duplications as new RNA copying events. Neither source list was recovered. |
 | 22 Dec | [Final source search](../../../showcases/claude-conjectures/validation/304-sources/closure.csv) and [#60 selection](../../../showcases/claude-conjectures/report/60.md) | Saved prior research locally in 62596df4. Closed #304. Chose a repeated test on actual DNA molecules over another round of summary comparisons. |
 | 23 Dec | [#60 step 1](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome) · [secondary check](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#four-library-measurement) | The terminal test failed at both ends. No interval qualified for the excision test. |
+| 24 Dec | [#60 two-form test](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result) | Exploratory and positive: 13 of 13 candidates and 1 of 28 controls keep both forms in D5C3. |
 
 ## Paused candidates
 

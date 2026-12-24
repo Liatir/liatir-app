@@ -1,0 +1,213 @@
+start	end	type	length	kind	locus	represents	R_with	R_without	R_other	L_with	L_without	L_other	repeat_share	reasons
+1066086	1066242	D	156	control			111	0	0	0	31	0	0	unusual depth
+1066313	1066869	D	556	control			112	0	0	0	31	0	0	unusual depth
+1066909	1067025	D	116	control			115	0	0	0	31	0	0	unusual depth
+1078374	1080483	D	2109	control	control-1		102	0	0	0	103	0	0.003	
+1093087	1094645	D	1558	control	control-1	1	119	0	0	0	124	0	0.175	
+1093870	1093870	I	1332				0	131	0	0	0	126		neither two forms on the retained copy nor one form per copy
+1130396	1130396	I	159	control	control-2		0	131	0	155	0	0	0	
+1148219	1148219	I	3898	control	control-2		0	149	0	89	0	1	0	
+1152821	1152821	I	212	control	control-2		0	143	0	77	0	2	0	
+1154314	1154314	I	108				0	134	0	111	10	17		neither two forms on the retained copy nor one form per copy
+1159053	1159053	I	104	control	control-2		0	125	0	134	0	0	0	
+1164600	1168619	D	4019	control	control-2		89	0	0	0	134	0	0	
+1173707	1173892	D	185	control	control-2		143	0	0	0	130	0	0	
+1176890	1177619	D	729	control	control-2	1	152	0	0	0	121	0	0	
+1182737	1182737	I	526	control			0	152	0	55	0	20	0	other rearrangements on the lost copy
+1182743	1182743	I	384	control			0	152	0	20	0	55	0	other rearrangements on the lost copy
+1182772	1182772	I	139	control			0	152	0	20	0	55	0	other rearrangements on the lost copy
+1191490	1191722	D	232	control	control-2		138	0	0	0	79	0	0	
+1209669	1209821	D	152				132	0	0	0	0	0		neither two forms on the retained copy nor one form per copy
+1233385	1233385	I	279				3	24	0	0	0	0		neither two forms on the retained copy nor one form per copy
+1233868	1233868	I	1411	candidate			13	15	0	0	0	0	0.003	unusual depth; no markers beside the site
+1249386	1249776	D	390	control			108	0	0	0	98	0	0.348	repeat-length change
+1251699	1251699	I	160	control	control-3		0	117	0	112	0	0	0	
+1252269	1252269	I	192	control	control-3		0	120	0	114	0	0	0	
+1252418	1252867	D	449	control	control-3		117	0	0	0	114	0	0	
+1259561	1259819	D	258	control	control-3		121	0	0	0	140	0	0.164	
+1267007	1267007	I	285	control	control-3		0	133	0	137	0	0	0	
+1273543	1273659	D	116	control	control-3	1	145	0	0	0	123	0	0	
+1274734	1274978	D	244	control	control-3		140	0	0	0	117	0	0	
+1276241	1276355	D	114	control	control-3		140	0	0	0	120	0	0	
+1277047	1277275	D	228	control	control-3		132	0	0	0	120	0	0	
+1280603	1280603	I	596	control			0	140	0	108	0	0	0	joined junction not unique
+1301142	1301245	D	103	control	control-4		139	0	0	0	133	0	0	
+1301516	1301685	D	169	control	control-4		139	0	0	0	133	0	0	
+1310496	1310496	I	2117	candidate	candidate-1	1	8	131	0	0	134	9	0	
+1310496	1310496	I	2407				0	131	8	9	134	0		neither two forms on the retained copy nor one form per copy
+1318732	1318732	I	2354	control	control-4		0	142	0	102	0	1	0	
+1318833	1318833	I	286	control	control-4		0	143	0	101	0	2	0	
+1327264	1327380	D	116	control	control-4		142	0	0	0	149	0	0	
+1327681	1327831	D	150	control	control-4		145	0	0	0	147	0	0	
+1328245	1328362	D	117	control	control-4		146	0	0	0	147	0	0	
+1328389	1329572	D	1183	control	control-4		138	0	0	0	147	0	0	
+1345054	1345054	I	595	control			0	122	0	115	0	0	0	joined junction not unique
+1345445	1345445	I	332	control	control-4		0	121	0	115	0	0	0	
+1345813	1345813	I	171	control	control-4		0	119	0	103	0	0	0	
+1346207	1346207	I	694	control			0	125	0	112	0	0	0.22	repeat-length change
+1346260	1346260	I	147	control	control-4		0	124	0	112	0	0	0	
+1355914	1356279	D	365	control	control-4		118	0	0	0	107	0	0	
+1360715	1360834	D	119	control	control-4		120	0	0	0	114	0	0	
+1367037	1367177	D	140	control	control-4		129	0	0	0	136	0	0	
+1371562	1371562	I	115	control	control-4		0	147	0	149	0	0	0	
+1379838	1379939	D	101	control	control-4	1	172	0	0	0	186	0	0	
+1390081	1391375	D	1294	control	control-4		125	1	0	0	134	0	0.013	
+1392280	1396404	D	4124	candidate			35	87	1	0	97	41	0.001	other rearrangements on the lost copy
+1394268	1395295	D	1027	control			42	0	94	0	53	97	0	other rearrangements on the retained copy; other rearrangements on the lost copy
+1415682	1416470	D	788				145	0	0	0	2	138		neither two forms on the retained copy nor one form per copy
+1415696	1416163	D	467	control	control-5		149	0	0	0	136	4	0	
+1416181	1416508	D	327	control	control-5	1	151	0	0	0	135	6	0	
+1423820	1423986	D	166	control	control-5		144	0	0	0	98	0	0	
+1424800	1425356	D	556	control	control-5		139	0	0	0	83	0	0.002	
+1426681	1426874	D	193				152	0	0	0	4	0		neither two forms on the retained copy nor one form per copy
+1462946	1463173	D	227	control	control-6		109	0	0	0	128	0	0	
+1465380	1465533	D	153	control	control-6		109	0	0	0	128	0	0	
+1483731	1484207	D	476	control			126	0	0	0	37	0	0.002	left junction not unique
+1484922	1485416	D	494	control	control-6		129	0	0	0	37	0	0	
+1485552	1485552	I	176	control	control-6	1	0	138	0	37	0	0	0	
+1504807	1505172	D	365	control			126	0	0	0	119	0	0.289	repeat-length change
+1506055	1506055	I	137				0	130	0	77	48	0		neither two forms on the retained copy nor one form per copy
+1506618	1506618	I	147				0	133	0	24	103	0		neither two forms on the retained copy nor one form per copy
+1507006	1507144	D	138				134	0	0	126	5	0		neither two forms on the retained copy nor one form per copy
+1507725	1507725	I	145				0	136	0	98	10	22		neither two forms on the retained copy nor one form per copy
+1507733	1507733	I	284				0	136	0	18	10	102		neither two forms on the retained copy nor one form per copy
+1509621	1509621	I	360				0	136	0	4	0	85		neither two forms on the retained copy nor one form per copy
+1509621	1509621	I	1164	control			0	136	0	67	0	22	0	other rearrangements on the lost copy
+1509621	1509621	I	2144				0	136	0	7	0	82		neither two forms on the retained copy nor one form per copy
+1509729	1509729	I	113				0	135	0	16	0	73		neither two forms on the retained copy nor one form per copy
+1509817	1509817	I	161				0	134	0	8	0	81		neither two forms on the retained copy nor one form per copy
+1509892	1509892	I	633	control			0	132	0	27	0	62	0.003	other rearrangements on the lost copy; right junction not unique
+1509893	1509893	I	264				0	132	0	15	0	74		neither two forms on the retained copy nor one form per copy
+1509893	1509893	I	3069				0	132	0	7	0	82		neither two forms on the retained copy nor one form per copy
+1512575	1512768	D	193	control	control-7	1	137	0	0	0	133	0	0	
+1512869	1513025	D	156	control	control-7		133	0	0	0	133	0	0	
+1529063	1529063	I	415				149	0	0	151	0	0		neither two forms on the retained copy nor one form per copy
+1529905	1530458	D	553	candidate	candidate-2		115	38	0	117	25	1	0	
+1531086	1531311	D	225	candidate	candidate-2		154	10	0	133	15	1	0	
+1532894	1532894	I	274				0	154	11	14	138	0		neither two forms on the retained copy nor one form per copy
+1532894	1532894	I	324	candidate	candidate-2	1	11	154	0	0	138	14	0	
+1542431	1542538	D	107	control	control-8	1	156	0	0	0	144	0	0	
+1543444	1543444	I	253	control	control-8		0	155	0	145	0	0	0	
+1548404	1548404	I	5221	control	control-8		0	134	0	85	0	0	0	
+1569361	1569361	I	152	control	control-9		0	149	0	125	0	0	0.007	
+1569655	1569946	D	291	control	control-9	1	150	0	0	0	128	0	0	
+1575455	1575455	I	8501				0	149	0	18	0	0		neither two forms on the retained copy nor one form per copy
+1575501	1575501	I	1905				0	150	0	18	0	0		neither two forms on the retained copy nor one form per copy
+1575662	1575662	I	241				0	150	0	18	0	0		neither two forms on the retained copy nor one form per copy
+1576163	1576163	I	424	control	control-9		0	150	0	116	0	0	0.066	
+1598976	1598976	I	179	control	control-10		154	0	0	0	147	0	0	
+1605831	1605831	I	121	control	control-10		0	137	0	126	0	11	0	
+1605891	1605891	I	158	control	control-10		0	137	0	134	0	3	0	
+1607927	1609437	D	1510	control	control-10		117	0	0	0	134	0	0.053	
+1616150	1616346	D	196	control	control-10		150	0	0	0	161	0	0	
+1616471	1616955	D	484	control	control-10		148	0	0	0	161	0	0	
+1633006	1633184	D	178	control	control-10		151	0	0	0	142	0	0	
+1635699	1635699	I	241	control	control-10		0	155	0	144	0	0	0	
+1653496	1653496	I	290	control	control-10		0	152	0	108	0	0	0	
+1655098	1655367	D	269	control	control-10		146	0	0	0	113	0	0	
+1668171	1668529	D	358	candidate			179	6	3	54	1	70	0	other rearrangements on the lost copy
+1668260	1668527	D	267				181	0	9	54	6	66		neither two forms on the retained copy nor one form per copy
+1668556	1668741	D	185				167	0	22	91	6	30		neither two forms on the retained copy nor one form per copy
+1668558	1668673	D	115				168	0	22	92	9	27		neither two forms on the retained copy nor one form per copy
+1668662	1668841	D	179	candidate			164	6	16	91	1	35	0	other rearrangements on the lost copy
+1668685	1668835	D	150				165	0	22	91	9	27		neither two forms on the retained copy nor one form per copy
+1668871	1669140	D	269				176	4	4	113	5	6		neither two forms on the retained copy nor one form per copy
+1669258	1669436	D	178				175	2	5	122	2	6		neither two forms on the retained copy nor one form per copy
+1669449	1669629	D	180				173	4	3	2	2	128		neither two forms on the retained copy nor one form per copy
+1672796	1674291	D	1495	control	control-10	1	172	0	0	0	143	0	0	
+1689849	1689849	I	276	control	control-10		0	163	0	118	0	6	0	
+1689936	1689936	I	105	control	control-10		0	164	0	124	0	0	0	
+1690450	1690450	I	120	control	control-10		0	157	0	134	0	0	0	
+1704900	1705827	D	927	control	control-10		152	0	0	0	56	0	0.002	
+1711287	1713039	D	1752	control	control-10		138	0	0	0	61	0	0.001	
+1714200	1714200	I	317	control	control-10		0	144	0	60	0	0	0	
+1720665	1720665	I	271	candidate			11	123	0	0	0	0	0	unusual depth; no markers beside the site
+1730138	1730138	I	341				0	108	0	6	0	0		neither two forms on the retained copy nor one form per copy
+1730768	1731530	D	762				102	0	0	0	6	0		neither two forms on the retained copy nor one form per copy
+1731821	1737073	D	5252				63	0	0	0	6	0		neither two forms on the retained copy nor one form per copy
+1751958	1751958	I	111	control	control-11		0	132	0	117	0	2	0	
+1752086	1752086	I	2006	control	control-11	1	0	133	0	119	0	0	0	
+1781102	1782311	D	1209	control	control-12		154	0	0	0	137	0	0.001	
+1785045	1785045	I	191	control	control-12	1	0	169	0	144	0	0	0	
+1810745	1810745	I	445	candidate	candidate-3	1	10	121	0	10	138	0	0	
+1815254	1815368	D	114	control	control-13	1	137	0	0	0	147	0	0	
+1828854	1837351	D	8497	control			41	0	0	0	33	58	0.173	other rearrangements on the lost copy
+1829021	1837517	D	8496				42	0	0	0	9	82		neither two forms on the retained copy nor one form per copy
+1829272	1837768	D	8496	control			42	0	0	0	22	69	0.131	other rearrangements on the lost copy; joined junction not unique; left junction not unique; right junction not unique
+1835530	1835530	I	102				0	98	0	1	0	90		neither two forms on the retained copy nor one form per copy
+1839476	1839635	D	159	control	control-14	1	91	0	0	0	116	0	0	
+1855106	1855106	I	659				130	0	0	125	0	0		neither two forms on the retained copy nor one form per copy
+1855337	1855337	I	244				0	0	130	125	0	0		neither two forms on the retained copy nor one form per copy
+1855337	1855337	I	291				130	0	0	0	0	125		neither two forms on the retained copy nor one form per copy
+1859886	1859987	D	101	control	control-15	1	145	0	0	0	149	0	0	
+1864427	1865662	D	1235	control	control-15		128	0	0	0	151	0	0.002	
+1891920	1891920	I	1567				0	148	0	5	153	0		neither two forms on the retained copy nor one form per copy
+1924641	1924760	D	119	control	control-16		135	0	0	0	130	0	0.029	
+1935529	1935529	I	164	control	control-16		139	0	2	0	149	0	0	
+1937526	1937526	I	955	candidate	candidate-4		40	116	2	41	105	1	0	
+1953011	1953011	I	153	control	control-16		0	157	0	158	0	0	0	
+1953848	1953848	I	310	control	control-16	1	0	160	0	161	0	0	0	
+1954138	1954138	I	257	candidate	candidate-4	1	6	152	0	5	156	0	0	
+1959071	1959071	I	1976				0	145	0	18	129	0		neither two forms on the retained copy nor one form per copy
+2011504	2011504	I	1833				0	180	0	89	32	1		neither two forms on the retained copy nor one form per copy
+2011625	2011625	I	1836				0	183	0	33	89	0		neither two forms on the retained copy nor one form per copy
+2014067	2014067	I	189	control			0	174	0	112	0	16	0.034	joined junction not unique; left junction not unique; right junction not unique
+2014102	2014102	I	136	control			0	174	0	112	0	16	0.074	joined junction not unique
+2014102	2014102	I	374				0	174	0	16	0	112		neither two forms on the retained copy nor one form per copy
+2018082	2018082	I	4604	control	control-17	1	0	161	0	92	0	0	0.156	
+2033745	2033745	I	256	candidate	candidate-5	1	8	142	1	7	143	0	0	
+2048092	2048092	I	538	control	control-18	1	0	148	0	88	0	0	0	
+2051625	2051625	I	664	control	control-18		0	144	0	140	0	0	0	
+2071868	2071868	I	141	control			0	136	0	142	0	4	0.157	joined junction not unique
+2071955	2071955	I	140				0	135	0	4	0	142		neither two forms on the retained copy nor one form per copy
+2121405	2121405	I	2460				0	146	0	6	0	67		neither two forms on the retained copy nor one form per copy
+2121407	2121407	I	4780	control	control-19	1	0	146	0	63	0	10	0.001	
+2121448	2121448	I	1599	control			0	146	0	53	0	20	0	other rearrangements on the lost copy
+2121488	2121488	I	2033				0	145	0	10	0	63		neither two forms on the retained copy nor one form per copy
+2121514	2121514	I	646	control	control-19		0	144	0	63	0	10	0	
+2151560	2151560	I	6688				0	176	0	25	160	2		neither two forms on the retained copy nor one form per copy
+2151848	2151848	I	6678				0	179	0	14	109	1		neither two forms on the retained copy nor one form per copy
+2152092	2152092	I	6698				0	179	0	5	121	0		neither two forms on the retained copy nor one form per copy
+2236529	2236529	I	4035	control	control-20	1	0	162	0	100	0	0	0	
+2250603	2250603	I	159	candidate	candidate-6		13	148	0	8	152	0	0	
+2255418	2255418	I	108	candidate	candidate-6	1	8	155	0	9	167	0	0	
+2272393	2272393	I	245	candidate	candidate-6		6	126	0	5	159	0	0	
+2317878	2317878	I	219	candidate	candidate-7	1	12	129	6	14	147	0	0	
+2317880	2317880	I	125	candidate	candidate-7		6	129	12	0	147	14	0	
+2335515	2335515	I	703				0	142	0	77	72	2		neither two forms on the retained copy nor one form per copy
+2335756	2335756	I	706				0	139	0	5	136	9		neither two forms on the retained copy nor one form per copy
+2336046	2336046	I	704				0	137	0	17	119	5		neither two forms on the retained copy nor one form per copy
+2336188	2336188	I	704				0	136	0	5	133	4		neither two forms on the retained copy nor one form per copy
+2341702	2341952	D	250	control	control-21		114	0	0	0	129	0	0	
+2346452	2346452	I	4043	control	control-21		0	126	0	22	0	0	0.002	
+2346921	2356407	D	9486				0	0	56	0	21	0		neither two forms on the retained copy nor one form per copy
+2352063	2352063	I	217				128	0	0	0	0	63		neither two forms on the retained copy nor one form per copy
+2356722	2356861	D	139	control	control-21		135	0	0	0	53	0	0	
+2364132	2364132	I	1681	control			0	142	0	120	0	0	0.618	repeat-length change
+2366097	2366884	D	787	control	control-21	1	149	0	0	0	151	0	0	
+2539161	2539161	I	102	control	control-22	1	132	0	0	0	147	0	0	
+2567603	2567603	I	547	control	control-23		0	189	0	70	0	0	0	
+2567956	2568076	D	120	control	control-23	1	190	0	0	0	70	0	0	
+2572883	2572883	I	684	candidate			14	160	0	0	0	0	0	no markers beside the site
+2573944	2574059	D	115	control	control-23		163	0	0	0	92	1	0	
+2634308	2634308	I	351	candidate	candidate-8	1	22	129	0	21	124	0	0	
+2655412	2655412	I	223	candidate	candidate-9	1	34	119	0	34	150	0	0	
+2658242	2658242	I	669	candidate	candidate-9		10	139	0	14	161	0	0	
+2682087	2682087	I	102	candidate	candidate-10	1	11	145	0	21	129	0	0	
+2707870	2707870	I	190	control	control-24	1	148	0	0	0	159	0	0	
+2778171	2778291	D	120				152	0	0	161	0	3		neither two forms on the retained copy nor one form per copy
+2778336	2778441	D	105				152	0	2	161	2	0		neither two forms on the retained copy nor one form per copy
+2781345	2781450	D	105	control			158	0	0	0	151	9	0.802	repeat-length change; left junction not unique
+2810785	2810984	D	199	control	control-25	1	129	0	0	0	145	0	0	
+2850429	2850429	I	233	candidate	candidate-11	1	14	107	0	10	151	0	0	
+2861471	2861667	D	196	control	control-26	1	145	0	0	0	107	0	0	
+2862009	2862009	I	215	control	control-26		0	144	0	109	0	0	0	
+2896864	2896864	I	309	candidate	candidate-12	1	6	93	1	38	108	0	0	
+2896967	2896967	I	5076	control	control-27	1	100	0	0	0	145	0	0.001	
+2939038	2939038	I	332	candidate	candidate-13	1	21	120	0	13	107	0	0	
+2971117	2971545	D	428	control	control-28		0	84	0	134	0	0	0	
+2973109	2976425	D	3316				0	2	0	100	0	2		neither two forms on the retained copy nor one form per copy
+2973711	2973711	I	3108				0	0	23	3	133	0		neither two forms on the retained copy nor one form per copy
+2976143	2976262	D	119				0	0	2	123	0	0		neither two forms on the retained copy nor one form per copy
+2983114	2983114	I	810	control	control-28		153	0	0	0	139	0	0	
+2984050	2984176	D	126	control	control-28	1	0	164	0	144	0	0	0	
