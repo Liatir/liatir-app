@@ -37,9 +37,9 @@ export function readMarkers(text) {
 }
 
 /** Group matching events seen in different reads into sites. */
-function cluster(reads) {
+function cluster(reads, region) {
   const all = reads.flatMap((read) => read.events.filter((e) => e.len >= RULES.minEvent && e.len <= RULES.maxEvent
-    && e.pos >= RULES.start && e.pos + (e.type === 'D' ? e.len : 0) <= RULES.stop));
+    && e.pos >= region.start && e.pos + (e.type === 'D' ? e.len : 0) <= region.stop));
   const sites = [];
   for (const type of ['I', 'D']) {
     const sorted = all.filter((e) => e.type === type).sort((a, b) => a.pos - b.pos);
@@ -163,7 +163,7 @@ function describe(site, observations) {
 }
 
 /** Occurrences of every word in the whole reference genome. */
-async function countInGenome(words, fasta) {
+export async function countInGenome(words, fasta) {
   const index = new WordIndex(words, RULES.k);
   const counts = new Uint32Array(index.words.length);
   const bytes = await fs.readFile(fasta);
@@ -185,16 +185,24 @@ export async function findSites({ samPath, snpsPath, fasta, snpsSha256 }) {
   const sha = createHash('sha256').update(snps).digest('hex');
   if (sha !== snpsSha256) throw new Guard(`Step 1 SNP table has SHA-256 ${sha}`);
   const markers = readMarkers(snps.toString('latin1')).filter((m) => m.pos >= RULES.start - 20000 && m.pos < RULES.stop + 20000);
-  const { reads, copies } = await loadReads(samPath);
+  const found = await scoreSites({ ...(await loadReads(samPath)), markers, fasta, region: RULES });
+  const { table, ...rest } = found;
+  return { summary: { stage: 'sites', rules: RULES, snpsSha256: sha, markers: markers.length, ...rest }, table };
+}
+
+/**
+ * Find and qualify the sites of one stretch of one contig. `exclude` may name a reason to leave a site out.
+ */
+export async function scoreSites({ reads, copies, markers, fasta, region, exclude = () => null }) {
   const assigned = assignCopies(reads, markers);
   const usable = assigned.R + assigned.L + assigned.mixed;
 
   const depthAt = (pos) => { let n = 0; for (const read of reads) { if (read.rs > pos) break; if (read.re > pos) n++; } return n; };
   const grid = [];
-  for (let pos = RULES.start; pos < RULES.stop; pos += 10000) grid.push(depthAt(pos));
+  for (let pos = region.start; pos < region.stop; pos += 10000) grid.push(depthAt(pos));
   const typical = median(grid);
 
-  const sites = cluster(reads);
+  const sites = cluster(reads, region);
   const all = [];
   for (const site of sites) {
     const observations = [];
@@ -223,6 +231,8 @@ export async function findSites({ samPath, snpsPath, fasta, snpsSha256 }) {
       && ((R.share >= RULES.fixedShare && L.share <= 1 - RULES.fixedShare) || (R.share <= 1 - RULES.fixedShare && L.share >= RULES.fixedShare))) kind = 'control';
     else reasons.push('neither two forms on the retained copy nor one form per copy');
     if (kind) {
+      const excluded = exclude(site);
+      if (excluded) reasons.push(excluded);
       for (const [name, copy] of [['retained', R], ['lost', L]]) {
         if (copy.other / Math.max(1, copy.n + copy.other) > RULES.maxOther) reasons.push(`other rearrangements on the ${name} copy`);
       }
@@ -274,7 +284,6 @@ export async function findSites({ samPath, snpsPath, fasta, snpsSha256 }) {
   const reasonCounts = {};
   for (const s of all) for (const r of s.reasons) reasonCounts[`${s.kind ?? 'none'}: ${r}`] = (reasonCounts[`${s.kind ?? 'none'}: ${r}`] ?? 0) + 1;
   const summary = {
-    stage: 'sites', rules: RULES, snpsSha256: sha, markers: markers.length,
     reads: reads.length, copiesRemoved: copies, assigned, typicalDepth: typical,
     sites: all.length, kinds: Object.fromEntries(['candidate', 'control'].map((k) => [k, {
       found: all.filter((s) => s.kind === k).length, qualified: qualified.filter((s) => s.kind === k).length, loci: loci(k)
@@ -284,5 +293,5 @@ export async function findSites({ samPath, snpsPath, fasta, snpsSha256 }) {
   const header = ['start', 'end', 'type', 'length', 'kind', 'locus', 'represents', 'R_with', 'R_without', 'R_other', 'L_with', 'L_without', 'L_other', 'repeat_share', 'reasons'];
   const rows = all.map((s) => [s.pos, s.end, s.type, s.len, s.kind ?? '', s.locus ?? '', s.represents ? 1 : '', s.R.with, s.R.without, s.R.other,
     s.L.with, s.L.without, s.L.other, s.repeatShare ?? '', s.reasons.join('; ')].join('\t'));
-  return { summary, table: [header.join('\t'), ...rows].join('\n') + '\n' };
+  return { ...summary, table: [header.join('\t'), ...rows].join('\n') + '\n' };
 }

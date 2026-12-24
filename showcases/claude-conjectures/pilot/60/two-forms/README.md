@@ -46,7 +46,7 @@ One-sided Fisher p = 8 × 10⁻¹⁰. All 41 loci also show both forms in both H
 - Loci in one stretch share one history. The p value describes the contrast between candidates and controls here, not the whole genome.
 - Nothing here shows cutting, when it happens, or whether egg cells keep the segments. Repeated insertion at the same places would also give two forms, though it is a less simple explanation.
 
-**Next.** The same fixed rules on other lines that lost a chromosome copy elsewhere, with the regions named before any segment is counted. That is the test that could be published.
+**Next.** The [same test on other lines](../other-lines/README.md) that lost a chromosome copy elsewhere, with the regions named before any segment is counted. That is the test that could be published.
 
 ## Rules
 

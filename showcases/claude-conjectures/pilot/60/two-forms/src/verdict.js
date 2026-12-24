@@ -30,7 +30,7 @@ export function fisher(a, n, c, m) {
 }
 
 /** Both forms tied to the chromosome copy that D5C3 later retained. */
-const onRetainedCopy = (c) => c.copies.joined.R >= RULES.minLinked && c.copies.retained.R >= RULES.minLinked;
+export const onRetainedCopy = (c) => c.copies.joined.R >= RULES.minLinked && c.copies.retained.R >= RULES.minLinked;
 
 /** Loci whose two forms are also present in the founding clone, for candidates on the retained copy itself. */
 export function confirm(sites, ancestor) {

@@ -79,12 +79,12 @@ export function queryAt(read, pos) {
 }
 
 /** Load the long reads of the test stretch. Reads with identical ends are copies of one molecule. */
-export async function loadReads(samPath) {
+export async function loadReads(samPath, contig = RULES.contig) {
   const groups = new Map();
   for await (const line of createInterface({ input: createReadStream(samPath, { highWaterMark: 4 << 20 }), crlfDelay: Infinity })) {
     if (!line || line[0] === '@') continue;
     const cols = line.split('\t', 11);
-    if (cols[2] !== RULES.contig || cols[9] === '*') continue;
+    if (cols[2] !== contig || cols[9] === '*') continue;
     const strand = Number(cols[1]) & 16 ? '-' : '+';
     const key = `${cols[0]}${strand}`;
     let group = groups.get(key);

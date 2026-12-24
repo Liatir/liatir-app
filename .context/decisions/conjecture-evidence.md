@@ -87,4 +87,6 @@ Rejected: calling the 1–3 Mb stretch a pass of step 1, and scoring short reads
 
 **Outcome, 24 December.** [Positive](../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result): 13 of 13 candidate loci and 1 of 28 controls keep both forms. No rule was changed. It is recorded as exploratory support, not confirmation. A claim for publication needs the same rules on other lines and regions, named before any segment is counted.
 
+**Other lines, 24 December.** The owner approved repeating the test on other lines. The [rules](../../showcases/claude-conjectures/pilot/60/other-lines/README.md) take every copy-neutral loss of at least 0.3 Mb in the published table, so no region is picked by hand. Lines, not single sites, decide. D5C3 and the stretch already examined are reported apart. Markers are now read from the long reads and found in short reads by exact words. Rejected: aligning all 19 libraries again, which would take hours longer for the same markers.
+
 **Downloads from the EBI archive.** Always check the published MD5. Its server can write an XML error message into the data when its storage drops a connection, and the file size stays right. Four of 11 files arrived that way. [repair.sh](../../showcases/claude-conjectures/pilot/60/two-forms/server/repair.sh) replaces those bytes and checks the MD5 again.

@@ -49,6 +49,28 @@ class Fastq {
   text(from, to) { return this.buffer.latin1Slice(from, Math.min(to, this.to)); }
 }
 
+/** Walk a paired library to its end, handing each pair of reads to `use`. Both files must hold the published number of pairs. */
+export async function eachPair(r1, r2, expectedPairs, use) {
+  const [a, b] = [new Fastq(r1), new Fastq(r2)];
+  let pairs = 0;
+  let letters = 0;
+  for (;;) {
+    let more = true;
+    while (more && !a.next()) more = await a.fill();
+    if (!more) {
+      do if (b.next()) throw new Guard('R2 has more reads than R1'); while (await b.fill());
+      break;
+    }
+    while (!b.next()) if (!(await b.fill())) throw new Guard('R2 has fewer reads than R1');
+    if (pairs % 100000 === 0 && a.id() !== b.id()) throw new Guard(`Reads out of step at pair ${pairs}: ${a.id()} and ${b.id()}`);
+    pairs++;
+    letters += a.to - a.from + b.to - b.from;
+    use(a, b);
+  }
+  if (expectedPairs && pairs !== expectedPairs) throw new Guard(`${pairs} read pairs, published ${expectedPairs}`);
+  return { pairs, letters };
+}
+
 /** Count fragments showing each form of every site, one pass over a paired library. */
 export async function countLibrary({ sites, r1, r2, expectedPairs }) {
   const roles = new Map();
@@ -63,25 +85,12 @@ export async function countLibrary({ sites, r1, r2, expectedPairs }) {
 
   const kept = sites.map(() => new Map());        // junction fragments, one per distinct molecule
   const beside = sites.map(() => ({ R: 0, L: 0 }));
-  const [a, b] = [new Fastq(r1), new Fastq(r2)];
-  let pairs = 0;
-  let letters = 0;
   let found = new Set();
   const hit = (id) => { found.add(id); };
-  for (;;) {
-    let more = true;
-    while (more && !a.next()) more = await a.fill();
-    if (!more) {
-      do if (b.next()) throw new Guard('R2 has more reads than R1'); while (await b.fill());
-      break;
-    }
-    while (!b.next()) if (!(await b.fill())) throw new Guard('R2 has fewer reads than R1');
-    if (pairs % 100000 === 0 && a.id() !== b.id()) throw new Guard(`Reads out of step at pair ${pairs}: ${a.id()} and ${b.id()}`);
-    pairs++;
-    letters += a.to - a.from + b.to - b.from;
+  const { pairs, letters } = await eachPair(r1, r2, expectedPairs, (a, b) => {
     index.scan(a.buffer, a.from, a.to, hit);
     index.scan(b.buffer, b.from, b.to, hit);
-    if (!found.size) continue;
+    if (!found.size) return;
 
     const seen = new Map();
     for (const id of found) for (const { s, role } of uses[id]) {
@@ -97,8 +106,7 @@ export async function countLibrary({ sites, r1, r2, expectedPairs }) {
       if (!kept[s].has(ends)) kept[s].set(ends, { joined: enough('joined'), left: enough('left'), right: enough('right'), copy });
     }
     found = new Set();
-  }
-  if (expectedPairs && pairs !== expectedPairs) throw new Guard(`${pairs} read pairs, published ${expectedPairs}`);
+  });
 
   const counts = sites.map((site, s) => {
     const out = { joined: 0, left: 0, right: 0, retained: 0, conflict: 0, beside: beside[s],
