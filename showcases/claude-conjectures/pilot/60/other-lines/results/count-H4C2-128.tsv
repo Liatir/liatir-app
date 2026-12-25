@@ -1,0 +1,13 @@
+locus	joined	left	right	retained	conflict	joined_R	joined_L	retained_R	retained_L
+H4C2:1:11.0/control-1	130	1	0	1	0	130	0	1	0
+H4C2:1:11.0/control-2	0	149	95	242	0	0	0	216	0
+H4C2:1:11.0/control-3	149	0	0	0	0	146	0	0	0
+H4C2:1:11.0/control-4	0	147	118	244	0	0	0	182	29
+H4C2:2:1.3/control-1	122	0	0	0	0	122	0	0	0
+H4C2:2:1.3/control-2	162	0	0	0	0	161	0	0	0
+H4C2:2:1.3/control-3	0	160	167	264	0	0	0	261	0
+H4C2:2:1.3/candidate-1	138	46	6	52	0	131	0	7	0
+H4C2:2:1.3/control-4	0	154	147	281	0	0	0	266	0
+H4C2:2:1.3/control-5	0	142	142	202	0	0	0	198	0
+H4C2:2:1.3/control-6	159	0	2	2	0	157	0	0	1
+H4C2:2:1.3/candidate-2	13	132	145	277	0	13	0	256	0

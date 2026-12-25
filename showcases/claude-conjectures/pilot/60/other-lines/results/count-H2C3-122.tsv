@@ -1,0 +1,5 @@
+locus	joined	left	right	retained	conflict	joined_R	joined_L	retained_R	retained_L
+H2C3:1:12.8/control-1	0	99	105	199	0	0	0	185	0
+H2C3:1:12.8/control-2	92	0	0	0	0	91	0	0	0
+H2C3:1:12.8/control-3	69	0	0	0	0	35	0	0	0
+H2C3:1:12.8/control-4	195	0	0	0	0	114	0	0	0

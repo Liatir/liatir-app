@@ -1,0 +1,42 @@
+{
+  "test": {
+    "verdict": "stop",
+    "problems": [
+      "2 lines with enough confirmed loci, 4 needed"
+    ],
+    "lines": [
+      "H4A4",
+      "D2B3"
+    ],
+    "candidates": 54,
+    "controls": 180,
+    "limits": {
+      "minLines": 4,
+      "lineShare": 0.75
+    },
+    "plugin": {
+      "name": "liatir-60-other-lines",
+      "version": "1.0.0",
+      "node": "v22.14.0"
+    }
+  },
+  "secondAnalysis": {
+    "verdict": "continue",
+    "problems": [],
+    "lines": [
+      "H4A4",
+      "D2B3"
+    ],
+    "candidates": 54,
+    "controls": 180,
+    "limits": {
+      "minLines": 2,
+      "lineShare": 1
+    },
+    "plugin": {
+      "name": "liatir-60-other-lines",
+      "version": "1.1.0",
+      "node": "v22.14.0"
+    }
+  }
+}

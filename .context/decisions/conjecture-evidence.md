@@ -94,3 +94,7 @@ Rejected: calling the 1–3 Mb stretch a pass of step 1, and scoring short reads
 ## 25 December 2026 · the research is public on main
 
 The research branch reached the public `main` on 25 December (commit 99952379, an unfinished merge pushed from the owner's computer). The owner decided that it can stay public. The rules of the [test in other lines](../../showcases/claude-conjectures/pilot/60/other-lines/README.md) were therefore public before any of its data was downloaded. That merge had also taken the app back from 1.2.1 to 1.2.0. The next commit restored it.
+
+## 25 December 2026 · a stopped test and the analysis after it are reported apart
+
+The test in other lines stopped under its own rule, with two measurable lines of the four required. The owner had asked for the work to be finished without further questions. A second analysis was therefore written, changing one limit, and committed before any descendant library of those lines was searched for segments. Rejected: relaxing the first test's rule and calling its result positive, and lowering the minimum length of a lost stretch as well, which would have changed which loci count. Always report the first test as unresolved beside the second result, and call the second exploratory.

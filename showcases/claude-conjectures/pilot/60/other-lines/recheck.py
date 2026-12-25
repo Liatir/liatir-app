@@ -4,7 +4,7 @@
 It shares nothing with src/decide.js. The limits are written out from README.md and ../two-forms/src/rules.js, and the
 stratified test is computed with exact fractions.
 """
-import json, sys
+import gzip, json, sys
 from fractions import Fraction
 from math import comb
 from pathlib import Path
@@ -12,7 +12,7 @@ from pathlib import Path
 here = Path(sys.argv[1])
 second = '--follow-up' in sys.argv
 MIN_LINES, SHARE = (2, 1) if second else (4, 0.75)
-load = lambda name: json.loads((here / f'{name}.json').read_text(encoding='utf-8'))
+load = lambda name: json.loads(gzip.decompress((here / f'{name}.json.gz').read_bytes()) if (here / f'{name}.json.gz').exists() else (here / f'{name}.json').read_bytes())
 events = {e['id']: e for e in load('regions')['events'] if e['usable']}
 loci, decided = load('sites')['loci'], load('decide-follow-up' if second else 'decide')
 counts = {label: {c['name']: c for c in load(f'count-{label}')['counts']} for label in {'ancestor'} | {l for e in events.values() for l in e['used']}}

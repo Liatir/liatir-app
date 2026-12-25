@@ -1,0 +1,5 @@
+locus	joined	left	right	retained	conflict	joined_R	joined_L	retained_R	retained_L
+H2B4:4:11.0/control-1	0	106	100	144	0	0	0	143	0
+H2B4:4:11.0/control-2	112	0	0	0	0	112	0	0	0
+H2B4:4:11.0/control-3	82	0	0	0	0	82	0	0	0
+H2B4:4:11.0/candidate-1	99	10	10	19	0	97	0	18	0

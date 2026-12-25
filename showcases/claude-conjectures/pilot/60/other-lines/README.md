@@ -1,6 +1,11 @@
 # 60 · the two-form test in other lines
 
-24 December 2026 · Rules fixed before any of these lines was downloaded · [Study](../../../report/60.md) · [First two-form test, positive and exploratory](../two-forms/README.md)
+24–25 December 2026 · [Study](../../../report/60.md) · [First two-form test](../two-forms/README.md)
+
+**In short**
+- **The test as first written ended unresolved.** Only two lines offered enough places to measure, and it asked for four.
+- **A second, exploratory analysis was positive in both of those lines.** Its rules were fixed before opening their data. DNA molecules with and without a segment both persist at **25 of 25 measurable candidate loci and 1 of 59 ordinary controls**. [Result](#result-of-the-second-analysis-both-forms-persist-in-two-other-lines).
+- The same thing had been seen in one line, D5C3. It now holds in three.
 
 ## Question
 
@@ -63,6 +68,38 @@ Everything else stays: the sites, the confirmed loci, the persistence rule, the 
 
 A positive result would mean that the pattern also holds in two other lines, each read in one sample. It could not say how common it is among lines. The test above stays unresolved whatever happens here.
 
+## Result of the second analysis: both forms persist in two other lines
+
+| Group | Line and place | Candidates with both forms | Controls with both forms | Result of the line |
+| --- | --- | ---: | ---: | --- |
+| **Primary** | D2B3, chromosome 1 | **12 of 12** | 1 of 25 | Both forms persist |
+| **Primary** | H4A4, chromosome 3 | **10 of 10** | 0 of 11 | Both forms persist |
+| Primary | H2B4, H4C2 and H5A2 | 1 of 1 in each | 0 of 19 | Too few loci to judge a line |
+| Primary | H2C3 | none | 0 of 4 | Too few loci to judge a line |
+| **All primary** | 6 lines | **25 of 25** | **1 of 59** | p = 1.5 × 10⁻¹⁶ |
+| Same stretch | D2B3, chromosome 6 | 11 of 11 | 1 of 26 | Reported apart |
+| Same line | D5C3, chromosome 1 | 4 of 4 | 1 of 67 | Reported apart |
+| Repeat | D5C3, chromosome 6 | 13 of 13 | 1 of 28 | The known answer, again |
+
+One more candidate, in H5A2, was too shallow to call. Every locus is in [decide-follow-up.tsv](results/decide-follow-up.tsv).
+
+**Why ordinary inheritance does not explain it.** Where a line has lost one chromosome copy, every difference between the two copies should be gone. The controls show that it is: at the 144 distinct loci where one form vanished, the form of the lost copy appears in 1 fragment across all libraries, against 44,335 of the other. The candidates sit between those controls and kept both forms every time. Something must keep or remake the two forms within each line.
+
+**Checks on the result**
+- **Separate code gives the same verdict.** [recheck.py](recheck.py) recomputes it from the saved counts, with the same call at every locus.
+- **The repeat is exact.** Of the 41 loci of the first test, 40 were found again with other markers on another machine. All 80 of their counts are identical.
+- **The segment is a stable minority.** In D2B3 and H4A4 a median of 7% of molecules carry it, against 7–9% in the founding clone. A fixed extra copy elsewhere in the genome would give a third or more. Three primary loci do have such high shares, so an extra copy stays possible there.
+- **Both forms sit on the copy that was kept.** Beside its markers there are 818 fragments with the segment and 3,054 without in D2B3, and 425 and 2,740 in H4A4. Beside markers of the lost copy there are 22 and 0, and 0 and 0. The 22 come from three loci.
+- **The exceptions are few.** Three of 147 distinct controls kept both forms. At one of them, seen in D5C3 and D2B3, the vanished form still sits beside markers of the lost copy, which suggests another copy of that sequence in the genome. The other two are unexplained.
+
+**What this does not show**
+- **It is exploratory.** The rules were written after the first test stopped, knowing how many loci each line offered but not what they would show.
+- **Two lines, one sample each.** All lines come from one clone and one laboratory, and the candidates from one long-read culture. D2B3 lost this part of chromosome 1 at generation 50 but not at 84, so its two samples are different branches. Its authors also report regions where they disagree.
+- **Loci in one stretch share one history.** The p value describes the contrast between candidates and controls, not the number of independent events.
+- **Nothing here shows cutting**, when it happens, or in which cells. Removal of the segment from some cells of each animal would fit. So would repeated insertion at the same places, a less simple explanation.
+
+**Next.** Whether egg cells keep the segment and body cells lose it is now the main question. That needs reads from separated tissues, which these data do not have.
+
 ## Checks before new data
 
 - **Decision rules.** [check.mjs](check.mjs) tests the exact p value, every verdict and the finding of lost stretches on invented counts. It includes a deletion mistaken for a loss, two samples that kept different copies, and a library too shallow to call a form absent.
@@ -73,6 +110,14 @@ A positive result would mean that the pattern also holds in two other lines, eac
 
 ## Computing
 
-Everything will run in released Liatir 1.2.0 on one rented server (16 processors, 64 GB; no 32-processor server was free) with the [server scripts](server/). There are 250 GB of downloads. Every file is accepted only on its published size and MD5.
+Everything ran in released Liatir 1.2.0 on one rented RunPod server (16 processors, 64 GB) with the [server scripts](server/). No 32-processor server was free. Version 1.0.0 of the Plugin (bundle SHA-256 2fb53871ea0b911f8fbc498915e27f1cca4616eb6e7876181403643fa8088f8a) ran every stage up to the stop. Version 1.1.0 (dd81743366edd6453639d91068f39eee1566af3676fc2626d602f29fa6e26d09) adds only the second analysis, and ran it from the founding clone's counts on.
 
-Build this directory beside `plugin/` and `two-forms/`, whose code it imports. Stages, in order: `long`, `markers`, `screen` for each library, `regions`, `sites`, `count` with `label=ancestor`, `confirm`, `count` for each other library, `decide`.
+- **Order of events.** The first test stopped at 04:48 UTC on 25 December ([log](results/run-first.txt)). The new rules were committed at 04:50 (8bebb115), and the first descendant library was opened after 04:52 ([log](results/run-second.txt)).
+- **Downloads.** 250 GB in 40 files, each accepted on its published size and MD5 ([record](results/downloads.txt)). The EBI server had again written error messages into the data, at five places in three files. Those ranges were fetched again before any file was read.
+- **Memory.** Node gives a Plugin 4 GB by default. The largest stretch needed more, so the marker stage failed once and ran again with a higher limit.
+- **Time.** Long reads 26 minutes, markers 2, all 19 libraries screened in 15, sites 4, founding clone 8, ten descendants 7.
+- **Cost.** About $2.15, including empty disks kept while looking for a server. The server and disk were deleted on 25 December after the copies were verified.
+
+Side figures come from [figures.py](figures.py), run outside Liatir on its saved outputs. The full stage records are in [results/](results/).
+
+Build this directory beside `plugin/` and `two-forms/`, whose code it imports. Stages, in order: `long`, `markers`, `screen` for each library, `regions`, `sites`, `count` with `label=ancestor`, `confirm`, `count` for each other library, `decide`. The second analysis repeats `confirm`, `count` and `decide` with `followUp=true`.

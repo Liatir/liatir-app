@@ -1,0 +1,9 @@
+locus	joined	left	right	retained	conflict	joined_R	joined_L	retained_R	retained_L
+H5A2:5:15.75/control-1	0	55	55	97	0	0	0	91	0
+H5A2:5:15.75/candidate-1	31	0	7	7	0	29	0	7	0
+H5A2:5:15.75/control-2	34	0	0	0	0	30	0	0	0
+H5A2:5:15.75/control-3	42	0	0	0	0	42	0	0	0
+H5A2:5:15.75/control-4	39	0	0	0	0	37	0	0	0
+H5A2:5:15.75/control-5	0	55	30	81	0	0	0	54	0
+H5A2:5:15.75/control-6	45	0	0	0	0	45	0	0	0
+H5A2:5:15.75/candidate-2	4	21	33	54	0	4	0	36	1
