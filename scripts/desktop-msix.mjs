@@ -42,7 +42,8 @@ function escapeXml(value) {
   return String(value).replace(/[<>&'"]/g, (character) => `&#${character.charCodeAt(0)};`);
 }
 
-export function msixManifest({ identity, version, displayName, executable, schemes, fileAssociations, executionAlias }) {
+/** `dataFolder` is the app identifier, which Tauri names the app's folder after in both AppData roots. */
+export function msixManifest({ identity, version, displayName, executable, dataFolder, schemes, fileAssociations, executionAlias }) {
   const protocols = schemes.map((scheme) => `
         <uap:Extension Category="windows.protocol">
           <uap:Protocol Name="${escapeXml(scheme)}" />
@@ -78,17 +79,27 @@ export function msixManifest({ identity, version, displayName, executable, schem
   xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
   xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
   xmlns:desktop6="http://schemas.microsoft.com/appx/manifest/desktop/windows10/6"
+  xmlns:virtualization="http://schemas.microsoft.com/appx/manifest/virtualization/windows10"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
-  IgnorableNamespaces="uap uap10 desktop6 rescap">
+  IgnorableNamespaces="uap uap10 desktop6 virtualization rescap">
   <Identity Name="${escapeXml(identity.name)}" Publisher="${escapeXml(identity.publisher)}" Version="${version}" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>${escapeXml(displayName)}</DisplayName>
     <PublisherDisplayName>${escapeXml(identity.publisherDisplayName)}</PublisherDisplayName>
     <Logo>Assets\\StoreLogo.png</Logo>
-    <!-- Otherwise Windows keeps what the app writes in its user's AppData apart, out of sight of
-         every other program: WSL2 with the native tools, ssh with the key of a server, the
-         Plugins and the person's own programs, all of which use those files. -->
+    <!-- Otherwise Windows keeps what the app writes in its two AppData folders apart, out of sight
+         of every other program: WSL2 with the native tools, ssh with the key of a server, the
+         Plugins and the person's own programs, all of which use those files. Only these two folders
+         are excluded; the rest of AppData stays virtualized, which is what the Store's review of
+         unvirtualizedResources asks for. Windows versions that cannot exclude a single folder
+         ignore the virtualization element and honour only the older, package-wide desktop6 one. -->
     <desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>
+    <virtualization:FileSystemWriteVirtualization>
+      <virtualization:ExcludedDirectories>
+        <virtualization:ExcludedDirectory>$(KnownFolder:RoamingAppData)\\${escapeXml(dataFolder)}</virtualization:ExcludedDirectory>
+        <virtualization:ExcludedDirectory>$(KnownFolder:LocalAppData)\\${escapeXml(dataFolder)}</virtualization:ExcludedDirectory>
+      </virtualization:ExcludedDirectories>
+    </virtualization:FileSystemWriteVirtualization>
   </Properties>
   <Resources>
     <Resource Language="en-us" />
@@ -165,6 +176,7 @@ export function assembleMsix({ root, appVersion, identity, executable, execution
     version: msixVersion(appVersion),
     displayName: config.productName,
     executable: executableName,
+    dataFolder: config.identifier,
     schemes: config.plugins?.['deep-link']?.desktop?.schemes ?? [],
     fileAssociations: config.bundle.fileAssociations ?? [],
     executionAlias,

@@ -1,5 +1,13 @@
 # Liatir 1 release notes
 
+## 1.2.1
+
+Only for Windows, from the Microsoft Store, which did not publish 1.2.0: this
+version brings everything in 1.2.0 below to Windows. Windows now shows the other
+programs Liatir works with, such as WSL2 and SSH, only Liatir's own two folders,
+and keeps the rest of the data apps keep in your user folder private, as the
+Microsoft Store asks.
+
 ## 1.2.0
 
 ### Run a pipeline on a server

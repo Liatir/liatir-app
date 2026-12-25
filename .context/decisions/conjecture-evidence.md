@@ -90,3 +90,7 @@ Rejected: calling the 1–3 Mb stretch a pass of step 1, and scoring short reads
 **Other lines, 24 December.** The owner approved repeating the test on other lines. The [rules](../../showcases/claude-conjectures/pilot/60/other-lines/README.md) take every copy-neutral loss of at least 0.3 Mb in the published table, so no region is picked by hand. Lines, not single sites, decide. D5C3 and the stretch already examined are reported apart. Markers are now read from the long reads and found in short reads by exact words. Rejected: aligning all 19 libraries again, which would take hours longer for the same markers.
 
 **Downloads from the EBI archive.** Always check the published MD5. Its server can write an XML error message into the data when its storage drops a connection, and the file size stays right. Four of 11 files arrived that way. [repair.sh](../../showcases/claude-conjectures/pilot/60/two-forms/server/repair.sh) replaces those bytes and checks the MD5 again.
+
+## 25 December 2026 · the research is public on main
+
+The research branch reached the public `main` on 25 December (commit 99952379, an unfinished merge pushed from the owner's computer). The owner decided that it can stay public. The rules of the [test in other lines](../../showcases/claude-conjectures/pilot/60/other-lines/README.md) were therefore public before any of its data was downloaded. That merge had also taken the app back from 1.2.1 to 1.2.0. The next commit restored it.
