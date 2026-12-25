@@ -42,8 +42,6 @@
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="246.0" y="228.0" fill="#666666" font-size="12" text-anchor="start" font-weight="400">11 of 11 near zero</text>
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="278.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Four lines with few places</text>
 <circle cx="277.2" cy="260.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="326.6" cy="260.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="394.1" cy="260.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="236.0" cy="286" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="246.0" y="290.0" fill="#666666" font-size="12" text-anchor="start" font-weight="400">23 of 23 near zero</text>
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="340.0" fill="#666666" font-size="12" text-anchor="start" font-weight="600">Reported apart</text>
@@ -65,18 +63,15 @@
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="442.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">D5C3, chromosome 1</text>
 <circle cx="262.7" cy="424.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="300.6" cy="424.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="327.0" cy="424.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="584.5" cy="424.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="690.6" cy="450.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
 <circle cx="236.0" cy="450" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="246.0" y="454.0" fill="#666666" font-size="12" text-anchor="start" font-weight="400">66 of 67 near zero</text>
 <text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="504.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">D5C3, chromosome 6 (seen first)</text>
 <circle cx="253.5" cy="486.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="277.9" cy="486.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="280.1" cy="477.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="286.9" cy="485.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="292.2" cy="493.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
-<circle cx="293.2" cy="478.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<circle cx="286.9" cy="486.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<circle cx="292.2" cy="478.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<circle cx="293.2" cy="493.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="293.6" cy="502.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="300.8" cy="486.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
 <circle cx="311.4" cy="486.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>

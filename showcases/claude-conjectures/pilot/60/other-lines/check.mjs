@@ -7,7 +7,7 @@ import { stratifiedP, decide, confirm } from './src/decide.js';
 import { qualify, outside } from './src/regions.js';
 import { stretchesOf } from './src/markers.js';
 import { EVENTS, LIBRARIES } from './src/inputs.js';
-import { FOLLOW_UP } from './src/rules.js';
+import { AREAS, FOLLOW_UP } from './src/rules.js';
 import { fisher } from '../two-forms/src/verdict.js';
 
 const near = (a, b) => assert.ok(Math.abs(a - b) <= 1e-9 * Math.max(a, b), `${a} is not ${b}`);
@@ -58,12 +58,12 @@ const markers = Array.from({ length: 1000 }, (_, i) => ({ contig, pos: i * 1000 
 const screen = (f) => markers.flatMap((m, i) => f(m.pos, i));
 const lostPart = (pos) => pos >= 200000 && pos < 600000;
 const events = [{ id: 'x:1', line: 'x', contig, start: 100000, stop: 700000 }];
-const run = (one) => qualify({ markers, events, libraryNames: ['ancestor', 'x-1', 'x-2'], screens: {
+const run = (one) => qualify({ markers, events, limits: AREAS, libraryNames: ['ancestor', 'x-1', 'x-2'], screens: {
   ancestor: screen((_, i) => (i % 10 ? [100, 100] : [200, 0])), 'x-1': screen(one), 'x-2': screen((pos) => (lostPart(pos) ? [0, 60] : [30, 30])) } })[0];
 const good = run((pos) => (lostPart(pos) ? [0, 80] : [40, 40]));
 assert.deepEqual([good.usable, good.lostLength, good.used.length, good.markers.length], [true, 400000, 2, 360]);
 assert.ok(good.markers.every((m) => m.kept === 71 && m.lost === 65));
-assert.deepEqual([305000, 203000, 190000].map((pos) => outside(good)({ pos, end: pos + 1000 })), [null, 'outside the lost windows', 'outside the lost windows']);
+assert.deepEqual([305000, 203000, 190000].map((pos) => outside(good, AREAS)({ pos, end: pos + 1000 })), [null, 'outside the lost windows', 'outside the lost windows']);
 assert.deepEqual(run((pos) => (lostPart(pos) ? [0, 40] : [40, 40])).used, ['x-2']);     // half the depth: a deletion, not a copy
 assert.deepEqual(run(() => [40, 40]).used, ['x-2']);                                     // both copies still there
 assert.equal(run((pos) => (lostPart(pos) ? [80, 0] : [40, 40])).markers.length, 0);      // the two samples kept different copies

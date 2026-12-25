@@ -52,8 +52,8 @@ const from = RULES.start - 20000;
 const span = RULES.stop - RULES.start + 40000;
 const axis = span + added.reduce((n, f) => n + f.len, 0);
 
-/** One molecule of a copy, choosing each segment by its share. Null when its start does not exist. */
-function molecule(copy, length, shares) {
+/** One molecule of a copy, choosing each segment by its share. Null when its start does not exist, or touches a part the lost copy lacks (`gone`). */
+function molecule(copy, length, shares, gone) {
   let start = from + between(0, axis - length);
   let seq = '';
   for (const f of added) {
@@ -66,6 +66,7 @@ function molecule(copy, length, shares) {
     }
     start -= f.len;
   }
+  if (gone && copy === 'L' && start + length > gone[0] && start < gone[1]) return null;
   const inside = features.find((f) => f.inRef && start > f.pos && start < f.pos + f.len);
   if (inside && random() >= shares(inside, copy)) return null;
   let at = start;
@@ -116,14 +117,17 @@ const libraries = {
   ancestor: { depth: 120, share: 0.5, shares: original },
   'keep-D5C3-45': { depth: 120, share: 0.997, shares: original }, 'keep-D5C3-81': { depth: 120, share: 0.997, shares: original },
   'lose-D5C3-45': { depth: 120, share: 0.997, shares: lose }, 'lose-D5C3-81': { depth: 120, share: 0.997, shares: lose },
-  'H3C4-68': { depth: 80, share: 0.5, shares: original }, 'H3C4-133': { depth: 80, share: 0.5, shares: original }
+  'H3C4-68': { depth: 80, share: 0.5, shares: original }, 'H3C4-133': { depth: 80, share: 0.5, shares: original },
+  // For ../one-copy: a line without the lost copy from 1.2 to 2.7 Mb, read as two libraries.
+  ...Object.fromEntries(['keep', 'lose'].flatMap((kind) => [1, 2].map((n) => [`one-${kind}-${n}`,
+    { depth: 50, share: 0.5, shares: kind === 'keep' ? original : lose, gone: [1200000, 2700000] }])))
 };
 {
   const [name, lib] = [part, libraries[part]];
   const [r1, r2] = [writer(`${name}_1.fastq.gz`), writer(`${name}_2.fastq.gz`)];
   for (let n = 0; n < (span * lib.depth) / 502; n++) {
     const length = between(400, 700);
-    let seq = molecule(random() < lib.share ? 'R' : 'L', length, lib.shares);
+    let seq = molecule(random() < lib.share ? 'R' : 'L', length, lib.shares, lib.gone);
     if (!seq) continue;
     if (random() < 0.5) seq = reverse(seq);
     const q = 'I'.repeat(251);

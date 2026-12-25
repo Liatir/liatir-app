@@ -6,7 +6,7 @@ import { LIBRARIES as FIRST } from '../../two-forms/src/inputs.js';
 export { REFERENCE } from '../../plugin/src/inputs.js';
 export { LONG_READS } from '../../two-forms/src/inputs.js';
 
-const library = (run, pairs, md5a, bytesA, md5b, bytesB) => ({
+export const library = (run, pairs, md5a, bytesA, md5b, bytesB) => ({
   run, pairs, r1: { name: `${run}_1.fastq.gz`, md5: md5a, bytes: bytesA }, r2: { name: `${run}_2.fastq.gz`, md5: md5b, bytes: bytesB }
 });
 
@@ -33,7 +33,7 @@ export const LIBRARIES = {
 };
 
 const CONTIG = { 1: 'CP075493.1', 2: 'CP075495.1', 3: 'CP075492.1', 4: 'CP075496.1', 5: 'CP075494.1', 6: 'CP075497.1' };
-const event = (id, chromosome, from, to, group = 'primary') => ({
+export const event = (id, chromosome, from, to, group = 'primary') => ({
   id, line: id.split(':')[0], contig: CONTIG[chromosome], start: Math.round(from * 1e6), stop: Math.round(to * 1e6), group
 });
 

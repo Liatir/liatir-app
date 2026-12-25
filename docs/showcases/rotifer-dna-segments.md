@@ -1,6 +1,6 @@
 ---
 title: Do rotifers remove segments of their own DNA?
-description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, at 25 of 25 places against 1 of 59 controls.
+description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, at 23 of 23 places against 1 of 59 controls.
 ---
 
 # Do rotifers remove segments of their own DNA?
@@ -14,7 +14,7 @@ copies of each chromosome and the copies can differ.
 
 We looked where a line of animals had **lost one of the two copies**. An inherited
 difference must end there, with one version left. At the new places we tested,
-both versions remained at **25 of 25** candidates and at **1 of 59** ordinary
+both versions remained at **23 of 23** candidates and at **1 of 59** ordinary
 differences used as controls. Simple inheritance does not explain that. The result
 does not show what does.
 
@@ -53,16 +53,21 @@ lists where a line lost one chromosome copy and doubled the other.
 | --- | ---: | ---: |
 | D2B3, chromosome 1 | 12 of 12 | 1 of 25 |
 | H4A4, chromosome 3 | 10 of 10 | 0 of 11 |
-| Four lines with few places | 3 of 3 | 0 of 23 |
-| **All new places** | **25 of 25** | **1 of 59** |
+| Four lines with few places | 1 of 1 | 0 of 23 |
+| **All new places** | **23 of 23** | **1 of 59** |
 | D2B3, chromosome 6 (reported apart) | 11 of 11 | 1 of 26 |
-| D5C3, chromosome 1 (reported apart) | 4 of 4 | 1 of 67 |
-| D5C3, chromosome 6 (seen first) | 13 of 13 | 1 of 28 |
+| D5C3, chromosome 1 (reported apart) | 3 of 3 | 1 of 67 |
+| D5C3, chromosome 6 (seen first) | 11 of 11 | 1 of 28 |
 
 If candidates and controls behaved alike, a contrast this strong in the new places
-would have a probability of 1.5 × 10⁻¹⁶. Neighboring places share one history, so
-this number does not count independent events. One further candidate had too few reads to judge. Separate code
-gave the same call at every place.
+would have a probability of 4 × 10⁻¹⁵. Neighboring places share one history, so
+this number does not count independent events. Separate code gave the same call at
+every place.
+
+**Corrected on 25 December.** This page first said 25 of 25. Two of those places had
+too few reads to count, and our rule had let them in because both versions were seen
+there. The table now counts places by the number of reads alone. The conclusion is
+the same.
 
 ## What did not work
 
@@ -83,7 +88,7 @@ gave the same call at every place.
   that water fleas, used as a comparison, also kept two forms.
 - **One clone, one laboratory.** The candidates come from one long-read culture.
   D2B3 and H4A4 were each read in one sample after the loss.
-- **Extra copies are possible in places.** At three of the 25 candidates, a third or
+- **Extra copies are possible in places.** At two of the 23 candidates, a third or
   more of the molecules carry the segment. Another copy elsewhere in the genome could
   explain those.
 - **Three of 147 distinct controls kept both versions.** One suggests another copy
@@ -96,12 +101,13 @@ rule out a difference between samples.
 
 ## What would test it next
 
-Neither test has started.
+The first is under way, with [rules published](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy)
+before its data was opened. The second has not started.
 
 - **The same clone, other lines.** In nine lines from the same laboratory, a stretch
   of at least 0.3 million letters is missing from one chromosome copy. Six of those
-  lines were not used here, and none has been searched for segments at its missing
-  stretch. Rules can be fixed before any of it is opened.
+  lines were not used here. With a single copy left, two inherited versions are
+  impossible.
 - **Other animals.** Thirteen samples from five wild rotifer populations now have
   [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from
   another laboratory.

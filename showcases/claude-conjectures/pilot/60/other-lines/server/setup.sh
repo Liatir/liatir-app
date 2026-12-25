@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Prepare the rented server: released Liatir 1.2.0, Node 22.14.0 and one private profile holding the Plugin.
+# usage: setup.sh [bundle name, its SHA-256, Plugin title]
 set -euo pipefail
+bundle=${1:-liatir-60-other-lines} sha=${2:-2fb53871ea0b911f8fbc498915e27f1cca4616eb6e7876181403643fa8088f8a} title=${3:-60 Other lines}
 export DEBIAN_FRONTEND=noninteractive
 mkdir -p /root/liatir /data/inputs /data/work /data/records
 cd /root/liatir
@@ -14,9 +16,9 @@ tar -xJf node.tar.xz -C /usr/local --strip-components=1
 apt-get install -qy ./liatir.deb aria2 xvfb psmisc > /root/liatir/apt.log 2>&1 || { tail -20 /root/liatir/apt.log; exit 1; }
 sha256sum "$(command -v liatir)"; node --version
 echo "cpu limit: $(cat /sys/fs/cgroup/cpu.max 2>/dev/null || cat /sys/fs/cgroup/cpu/cpu.cfs_quota_us) nproc $(nproc)"; free -g | sed -n 2p; df -h / /data | cat
-echo "2fb53871ea0b911f8fbc498915e27f1cca4616eb6e7876181403643fa8088f8a  /root/files/liatir-60-other-lines.lia" | sha256sum -c
+echo "$sha  /root/files/$bundle.lia" | sha256sum -c
 p=/root/p0; mkdir -p $p
-HOME=$p liatir plugins import /root/files/liatir-60-other-lines.lia --install-xvfb --json
-HOME=$p liatir help "60 Other lines" --workspace "60 Rotifer" --json | tail -c 300; echo
+HOME=$p liatir plugins import /root/files/$bundle.lia --install-xvfb --json
+HOME=$p liatir help "$title" --workspace "60 Rotifer" --json | tail -c 300; echo
 du -sh $p/.local/share/app.liatir.app/* 2>/dev/null || true
 echo SETUP-OK

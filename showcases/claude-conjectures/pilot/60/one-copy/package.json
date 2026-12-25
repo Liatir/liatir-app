@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-one-copy",
+  "description": "Ask whether two DNA forms persist in rotifer lines where a single chromosome copy is left.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 One copy", "category": "Alignment" }
+}

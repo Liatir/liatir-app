@@ -26,6 +26,11 @@ def rarer(c):
     return 100 * min(segment, c['joined']) / (segment + c['joined'])
 
 
+def counts_by_depth(r):
+    """Whether a candidate has reads enough to judge, whatever it shows (README, correction of the count)."""
+    return r['kind'] == 'control' or all((c['joined'] + (c['left'] + c['right']) / 2) * r['discoveryMinor'] >= 6 for c in r['counts'].values())
+
+
 def spread(shares):
     """Height of each dot, as near its lane as it can sit without covering another."""
     placed = []
@@ -49,7 +54,7 @@ for name, wanted in PLACES:
         continue
     body.append(text(20, y + LANE / 2 + 5, name))
     for kind, color, _ in KINDS:
-        mine = [r for r in rows if r['kind'] == kind and wanted(r) and r['call'] != 'unresolved']
+        mine = [r for r in rows if r['kind'] == kind and wanted(r) and counts_by_depth(r)]
         shares = sorted(min(rarer(c) for c in r['counts'].values()) for r in mine)
         # Loci within a dot or so of zero are drawn as one dot with their number, or they would hide one another.
         zero, seen = [s for s in shares if s < 1.5], [s for s in shares if s >= 1.5]

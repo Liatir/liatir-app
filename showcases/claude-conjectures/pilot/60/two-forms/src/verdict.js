@@ -10,12 +10,12 @@ export function forms(c) {
 }
 
 /** Both forms seen, each junction supported. `linked` also asks that the rarer form sits on the retained copy. */
-export function both(c, linked) {
+export function both(c, linked, limits = RULES) {
   const f = forms(c);
-  if (c.joined < RULES.minFragments || c.retained < RULES.minFragments || Math.min(c.left, c.right) < RULES.minBoundary || f.minor < RULES.minShare) return false;
+  if (c.joined < limits.minFragments || c.retained < limits.minFragments || Math.min(c.left, c.right) < limits.minBoundary || f.minor < limits.minShare) return false;
   if (!linked) return true;
   const { R, L } = c.copies[f.rarer];
-  return R + L >= RULES.minLinked && R / (R + L) >= RULES.linkedShare;
+  return R + L >= limits.minLinked && R / (R + L) >= limits.linkedShare;
 }
 
 const logFactorial = (n) => { let s = 0; for (let i = 2; i <= n; i++) s += Math.log(i); return s; };

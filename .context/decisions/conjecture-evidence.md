@@ -102,3 +102,9 @@ The test in other lines stopped under its own rule, with two measurable lines of
 ## 25 December 2026 · public report, with the idea credited to others
 
 The owner approved a public report of 60 and the push of all results. It is a [Showcase page](../../docs/showcases/rotifer-dna-segments.md) that opens with the word exploratory and lists the failed and the unresolved test beside the positive one. It credits the idea to Anthropic and to Houtain's 2024 thesis, and claims only the added measurement. Before any novelty claim, search theses as well as papers, and read the latest version of the conjecture page itself. Both already named the thesis and the public egg DNA that our notes had missed. Rejected: calling the result a discovery, and writing only about the positive analysis.
+
+## 25 December 2026 · depth alone decides which places count, and the next test has one copy
+
+While preparing the next test we found that the earlier Plugins counted a shallow candidate when both forms were seen and dropped it when they were not. The published 25 of 25 and 13 of 13 became 23 of 23 and 11 of 11, [corrected](../../showcases/claude-conjectures/pilot/60/other-lines/README.md#correction-of-the-count) on the public page with the reason. The Plugins' own records stay as they were. From now on a place counts or not before anyone looks at what it shows.
+
+The owner approved a [confirming test](../../showcases/claude-conjectures/pilot/60/one-copy/README.md) on every single-copy deletion of at least 0.3 Mb in the published table, for at most $5. Two forms on a single copy cannot be two inherited versions, which two identical copies could not exclude as cleanly. The samples of a line are added together, because one copy gives half the reads. Rejected: the wild populations first, which need a new method, and splitting the reads of each sample, which would leave most places too shallow.

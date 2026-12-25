@@ -14,7 +14,7 @@ studies; each directory here is its canonical technical package.
 | Study | Scope | Technical package | Large artifacts |
 | --- | --- | --- | --- |
 | [Single-cell foundation models vs established baselines](https://liatir.com/showcases/single-cell-foundation-benchmark) | Two datasets; ten completed configurations and two documented UCE blockers. No uniform pretrained advantage was observed. | [Protocol, results, figures and evidence](single-cell-foundation-benchmark/README.md) | [Zenodo DOI](https://doi.org/10.5281/zenodo.23187931) |
-| [Do rotifers remove segments of their own DNA?](https://liatir.com/showcases/rotifer-dna-segments) | Exploratory. Two versions of the same DNA remain after one chromosome copy is lost, at 25 of 25 places against 1 of 59 controls. The planned test before it ended unresolved. | [Rules, results and code](claude-conjectures/pilot/60/other-lines/README.md) | None. All inputs are public. |
+| [Do rotifers remove segments of their own DNA?](https://liatir.com/showcases/rotifer-dna-segments) | Exploratory. Two versions of the same DNA remain after one chromosome copy is lost, at 23 of 23 places against 1 of 59 controls. The planned test before it ended unresolved. | [Rules, results and code](claude-conjectures/pilot/60/other-lines/README.md) | None. All inputs are public. |
 
 Source, small results, figures and validation records belong in Git. Large data,
 embeddings and complete reproducibility archives belong in the study's external

@@ -60,3 +60,25 @@ again = {(r['pos'], r['kind'], r['length']): r for r in rows if r['group'] == 'r
 pairs = [(first[k]['counts'][l], again[k]['counts'][l]) for k in first.keys() & again.keys() for l in ('D5C3-45', 'D5C3-81')]
 same = sum(all(a[x] == b[x] for x in ('joined', 'left', 'right', 'retained')) for a, b in pairs)
 print(f'Repeat stretch: {len(first.keys() & again.keys())} of {len(first)} loci shared with the first test, {same} of {len(pairs)} counts identical')
+
+print('Candidates counted by depth alone: at least 6 expected fragments of the rarer form in every library, whatever they show')
+deep = lambda r: all((c['joined'] + (c['left'] + c['right']) / 2) * r['discoveryMinor'] >= 6 for c in r['counts'].values())
+for group in ('primary', 'same stretch', 'same line', 'repeat'):
+    mine = [r for r in rows if r['kind'] == 'candidate' and r['group'] == group]
+    print(f'  {group}: {sum(r["persists"] for r in mine if deep(r))} of {sum(map(deep, mine))}; too shallow {[(r["event"], r["pos"], r["call"]) for r in mine if not deep(r)]}')
+
+print('Fragments beside markers of the kept copy: rarer form seen, expected if the kept copy itself makes it, expected if a fixed amount sits elsewhere')
+for group in ('primary', 'same stretch', 'same line', 'repeat'):
+    seen = here_made = elsewhere = 0
+    for r in (r for r in rows if r['kind'] == 'candidate' and r['group'] == group and deep(r)):
+        kept = lambda c: {'joined': c['copies']['joined']['R'], 'retained': c['copies']['retained']['R'] / 2}
+        before = kept(clone[r['name']])
+        rarer_form = min(before, key=before.get)
+        part = before[rarer_form] / sum(before.values())
+        for c in r['counts'].values():
+            now = kept(c)
+            seen += now[rarer_form]
+            here_made += sum(now.values()) * part
+            # The kept copy was doubled. An amount fixed elsewhere would now stand against twice as much of the common form.
+            elsewhere += sum(now.values()) * part / (2 - part)
+    print(f'  {group}: {seen:.0f}, {here_made:.0f}, {elsewhere:.0f}')

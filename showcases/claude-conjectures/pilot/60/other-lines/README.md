@@ -4,7 +4,7 @@
 
 **In short**
 - **The test as first written ended unresolved.** Only two lines offered enough places to measure, and it asked for four.
-- **A second, exploratory analysis was positive in both of those lines.** Its rules were fixed before opening their data. DNA molecules with and without a segment both persist at **25 of 25 measurable candidate loci and 1 of 59 ordinary controls**. [Result](#result-of-the-second-analysis-both-forms-persist-in-two-other-lines).
+- **A second, exploratory analysis was positive in both of those lines.** Its rules were fixed before opening their data. DNA molecules with and without a segment both persist at **23 of 23 candidate loci deep enough to measure and 1 of 59 ordinary controls**. The count was first published as 25 of 25 ([correction](#correction-of-the-count)). [Result](#result-of-the-second-analysis-both-forms-persist-in-two-other-lines).
 - The same thing had been seen in one line, D5C3. It now holds in three.
 
 ## Question
@@ -74,21 +74,28 @@ A positive result would mean that the pattern also holds in two other lines, eac
 | --- | --- | ---: | ---: | --- |
 | **Primary** | D2B3, chromosome 1 | **12 of 12** | 1 of 25 | Both forms persist |
 | **Primary** | H4A4, chromosome 3 | **10 of 10** | 0 of 11 | Both forms persist |
-| Primary | H2B4, H4C2 and H5A2 | 1 of 1 in each | 0 of 19 | Too few loci to judge a line |
-| Primary | H2C3 | none | 0 of 4 | Too few loci to judge a line |
-| **All primary** | 6 lines | **25 of 25** | **1 of 59** | p = 1.5 × 10⁻¹⁶ |
+| Primary | H4C2 | 1 of 1 | 0 of 10 | Too few loci to judge a line |
+| Primary | H2B4, H2C3 and H5A2 | none deep enough | 0 of 13 | Too few loci to judge a line |
+| **All primary** | 6 lines | **23 of 23** | **1 of 59** | p = 4 × 10⁻¹⁵ |
 | Same stretch | D2B3, chromosome 6 | 11 of 11 | 1 of 26 | Reported apart |
-| Same line | D5C3, chromosome 1 | 4 of 4 | 1 of 67 | Reported apart |
-| Repeat | D5C3, chromosome 6 | 13 of 13 | 1 of 28 | The known answer, again |
+| Same line | D5C3, chromosome 1 | 3 of 3 | 1 of 67 | Reported apart |
+| Repeat | D5C3, chromosome 6 | 11 of 11 | 1 of 28 | The known answer, again |
 
-One more candidate, in H5A2, was too shallow to call. Every locus is in [decide-follow-up.tsv](results/decide-follow-up.tsv).
+Every locus is in [decide-follow-up.tsv](results/decide-follow-up.tsv).
+
+### Correction of the count
+
+The Plugin reported 25 of 25 (p = 1.5 × 10⁻¹⁶), and this page repeated it for some hours on 25 December. Its rule for shallow loci was uneven. A candidate with too few reads was left out when its second form was not seen, but counted when it was. That favors a positive result.
+
+The table above counts by depth alone: a candidate counts when at least 6 fragments of its rarer form are expected in every sample used, whatever it shows. This leaves out two primary candidates that showed both forms, in H2B4 and H5A2, and one in H5A2 that did not. It also leaves out one in D5C3 on chromosome 1 and two in the repeat. **The verdict does not change**, because every candidate of the two deciding lines is deep enough. The records in [results/](results/) keep the Plugin's own calls, and [figures.py](figures.py) prints both counts.
 
 **Why ordinary inheritance does not explain it.** Where a line has lost one chromosome copy, every difference between the two copies should be gone. The controls show that it is: at the 144 distinct loci where one form vanished, the form of the lost copy appears in 1 fragment across all libraries, against 44,335 of the other. The candidates sit between those controls and kept both forms every time. Something must keep or remake the two forms within each line.
 
 **Checks on the result**
 - **Separate code gives the same verdict.** [recheck.py](recheck.py) recomputes it from the saved counts, with the same call at every locus.
 - **The repeat is exact.** Of the 41 loci of the first test, 40 were found again with other markers on another machine. All 80 of their counts are identical.
-- **The segment is a stable minority.** In D2B3 and H4A4 a median of 7% of molecules carry it, against 7–9% in the founding clone. A fixed extra copy elsewhere in the genome would give a third or more. Three primary loci do have such high shares, so an extra copy stays possible there.
+- **The segment is a stable minority.** In D2B3 and H4A4 a median of 7% of molecules carry it, against 7–9% in the founding clone. A fixed extra copy elsewhere in the genome would give a third or more. Two of the 23 loci do have such high shares, so an extra copy stays possible there.
+- **The rarer form doubled with the chromosome copy.** This was noticed afterwards, with no rule in advance. The kept copy is present twice after the loss. If it gives rise to both forms, their proportion beside its markers stays the same. If the rarer form sat elsewhere in the genome in a fixed amount, its proportion would nearly halve. The primary loci show 625 such fragments. The first idea predicts 656 and the second 367. The two D5C3 stretches and D2B3 on chromosome 6 agree with the first.
 - **Both forms sit on the copy that was kept.** Beside its markers there are 818 fragments with the segment and 3,054 without in D2B3, and 425 and 2,740 in H4A4. Beside markers of the lost copy there are 22 and 0, and 0 and 0. The 22 come from three loci.
 - **The exceptions are few.** Three of 147 distinct controls kept both forms. At one of them, seen in D5C3 and D2B3, the vanished form still sits beside markers of the lost copy, which suggests another copy of that sequence in the genome. The other two are unexplained.
 - **Three more controls show one end of the vanished segment, never the other.** They are at 1,513,098 on chromosome 1 (D2B3), 12,379,440 on chromosome 1 (D5C3) and 2,018,082 on chromosome 6 (D2B3 and D5C3), with 37 to 301 fragments per sample. The rules ask for both ends, so they count as one form. The likely reason, not checked, is that the words of that end also occur elsewhere in the genome. If they counted as persisting, the controls would be 2 of 59 in the primary group and 6 of 147 overall. The figures above count a segment by whichever end has fewer fragments.

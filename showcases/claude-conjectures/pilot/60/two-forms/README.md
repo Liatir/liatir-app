@@ -17,6 +17,8 @@ Some *Adineta vaga* DNA molecules carry a segment that other molecules lack. Ord
 | Candidates | 13, all measurable | **13** |
 | Ordinary controls | 28 | 1 |
 
+**Added on 25 December.** The rule counted a shallow locus when both forms were seen there. By depth alone, 11 of the 13 candidates count and all 11 keep both forms. The verdict stays the same.
+
 One-sided Fisher p = 8 × 10⁻¹⁰. All 41 loci also show both forms in both H3C4 samples, where two copies remain.
 
 **Why ordinary inheritance does not fit here.** No trace of the lost chromosome copy was detected in the D5C3 samples. The simplest reading is that all sampled animals descend from one animal in which the two copies had become identical. That animal could pass on only one form of each segment, so the second form appeared later, at 13 separate places. This supports the conjecture that the two forms are made anew. It does not show how.
