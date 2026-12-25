@@ -134,9 +134,12 @@ rule out a difference between samples.
 
 ## What would test it next
 
-Not started. These lines have little left to add, since most of their losses are now
-examined.
+None of these has started.
 
+- **Long reads of a line with a single copy.** P500_C18_E3 also has
+  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593), which we
+  have not used. One read can cover a segment and thousands of letters around it, so it
+  could show each version whole on the only copy left.
 - **Other animals.** Thirteen samples from five wild rotifer populations have
   [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another
   laboratory. The same places with both versions there would show that the pattern is

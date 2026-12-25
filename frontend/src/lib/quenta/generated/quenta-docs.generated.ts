@@ -3,7 +3,7 @@
 
 import type { LiatirQuentaContextDocument } from '@liatir/core';
 
-export const QUENTA_DOCS_SEED_HASH = "a7291b3475bd81468004d27f53f71e6d9560e5d4d7294b0ca904105f64e3d7f8";
+export const QUENTA_DOCS_SEED_HASH = "48064fbf609252f34404a051debf689c3ba7fe9c89c9d00c807263beea524396";
 
 export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
   {
@@ -2651,8 +2651,8 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "sourceKind": "documentation",
     "title": "Do rotifers remove segments of their own DNA? — What would test it next",
     "locator": "Docs / Showcases / Rotifer Dna Segments / What would test it next",
-    "excerpt": "What would test it next Not started. These lines have little left to add, since most of their losses are now examined. - **Other animals.** Thirteen samples from five wild rotifer populations have [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJ…",
-    "content": "What would test it next\nNot started. These lines have little left to add, since most of their losses are now\nexamined.\n\n- **Other animals.** Thirteen samples from five wild rotifer populations have\n  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another\n  laboratory. The same places with both versions there would show that the pattern is\n  not special to one clone.\n- **Eggs against bodies.** Several egg and body samples from the same animals, read the\n  same way, would show whether egg cells keep the segments. No public data of that kind\n  is known to us."
+    "excerpt": "What would test it next None of these has started. - **Long reads of a line with a single copy.** P500_C18_E3 also has [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593), which we have not used. One read can cover a segment and thousa…",
+    "content": "What would test it next\nNone of these has started.\n\n- **Long reads of a line with a single copy.** P500_C18_E3 also has\n  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593), which we\n  have not used. One read can cover a segment and thousands of letters around it, so it\n  could show each version whole on the only copy left.\n- **Other animals.** Thirteen samples from five wild rotifer populations have\n  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another\n  laboratory. The same places with both versions there would show that the pattern is\n  not special to one clone.\n- **Eggs against bodies.** Several egg and body samples from the same animals, read the\n  same way, would show whether egg cells keep the segments. No public data of that kind\n  is known to us."
   },
   {
     "id": "docs:showcases/rotifer-dna-segments#what-liatir-handled",

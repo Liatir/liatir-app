@@ -31,7 +31,7 @@ The first five lines are new to this study. The last three were read before at o
 - **Same place as a deciding one:** D5B3, 3: 18.5–19.9. H2B4, 4: 0–0.51. P500_C18_E3, 6: 3.8–4.2.
 - **Place examined before in another line:** H2B4, 1: 15.3–16. H2C3, 6: 2.4–3.1. D2C1, 1: 11–12. D5C3, 1: 10.4–16 at generation 45, which is not in the table. Our earlier screen found one copy missing there, and two copies again at generation 81.
 
-The [file list](../../../datasets/60/one-copy.csv) has 16 libraries: every usable library of these lines, and the founding clone. H2B4 at generation 62 is left out because its authors excluded it for uneven coverage. The long reads and the reference are those of the [first test](../../../datasets/60/first-test.csv).
+The [file list](../../../datasets/60/one-copy.csv) has 16 libraries: every usable short-read library of these lines, and the founding clone. P500_C18_E3 also has two Nanopore long-read libraries (SRR23306593 and SRR23306595). They were not used here, and an earlier version of this page did not mention them. H2B4 at generation 62 is left out because its authors excluded it for uneven coverage. The long reads and the reference are those of the [first test](../../../datasets/60/first-test.csv).
 
 ## Rules
 
