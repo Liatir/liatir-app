@@ -2,7 +2,7 @@
   "name": "liatir-60-other-lines",
   "description": "Repeat the two-form test in rotifer lines that lost one chromosome copy in other places.",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "dependencies": { "@liatir/api": "2.0.1" },
   "liatir": { "displayName": "60 Other lines", "category": "Alignment" }

@@ -6,7 +6,7 @@ import { prepareReference } from '../../plugin/src/map.js';
 import { loadReads } from '../../two-forms/src/reads.js';
 import { scoreSites } from '../../two-forms/src/sites.js';
 import { countLibrary } from '../../two-forms/src/count.js';
-import { RULES, AREAS } from './rules.js';
+import { RULES, AREAS, FOLLOW_UP } from './rules.js';
 import { LONG_READS, LIBRARIES, EVENTS, ARTIFICIAL } from './inputs.js';
 import { stretchesOf, discover, keepUnique } from './markers.js';
 import { screenLibrary } from './screen.js';
@@ -22,6 +22,7 @@ const plugin = definePlugin({
     readsR1: field.file({ label: 'Reads R1 (screen and count stages)', accept: ['fastq.gz'] }),
     readsR2: field.file({ label: 'Reads R2 (screen and count stages)', accept: ['fastq.gz'] }),
     label: field.string({ label: 'Library label, such as H2B4-119 (screen and count stages)' }),
+    followUp: field.boolean({ label: 'Second analysis: decide from two measurable lines (confirm, count and decide stages)', default: false }),
     synthetic: field.boolean({ label: 'Artificial test data: skip the published checksums', default: false }),
     threads: field.number({ label: 'Threads', default: 6 })
   },
@@ -41,7 +42,8 @@ export default plugin.main(async ({ input, Liatir }) => {
   const threads = String(Math.max(1, Math.floor(input.threads || 6)));
   const synthetic = Boolean(input.synthetic);
   const events = synthetic ? ARTIFICIAL : EVENTS;
-  const minLines = synthetic ? 1 : AREAS.minLines;
+  const limits = input.followUp ? FOLLOW_UP : { minLines: synthetic ? 1 : AREAS.minLines, lineShare: AREAS.lineShare };
+  const confirmName = input.followUp ? 'confirm-follow-up' : 'confirm';
   const libraryNames = synthetic ? ['ancestor', 'D5C3-45', 'D5C3-81'] : Object.keys(LIBRARIES);
   const fasta = join(input.scratch, 'ref', 'GCA_021613535.1.fa');
   const longBam = join(dir, 'long.bam');
@@ -140,7 +142,7 @@ export default plugin.main(async ({ input, Liatir }) => {
     table = lines.join('\n') + '\n';
   } else if (input.stage === 'count') {
     // The rules stop the test before any descendant library is opened for segments.
-    if (input.label !== 'ancestor') await passed('confirm');
+    if (input.label !== 'ancestor') await passed(confirmName);
     const areas = Object.fromEntries((await load('regions')).events.map((e) => [e.id, e]));
     const { loci } = await load('sites');
     const mine = input.label === 'ancestor' ? loci : loci.filter((s) => areas[s.event].used.includes(input.label));
@@ -152,14 +154,16 @@ export default plugin.main(async ({ input, Liatir }) => {
     table = tsv(['locus', 'joined', 'left', 'right', 'retained', 'conflict', 'joined_R', 'joined_L', 'retained_R', 'retained_L'],
       result.counts.map((c) => [c.name, c.joined, c.left, c.right, c.retained, c.conflict, c.copies.joined.R, c.copies.joined.L, c.copies.retained.R, c.copies.retained.L]));
   } else if (input.stage === 'confirm') {
-    summary = confirm({ loci: (await load('sites')).loci, ancestor: (await load('count-ancestor')).counts, minLines });
+    name = confirmName;
+    summary = { ...confirm({ loci: (await load('sites')).loci, ancestor: (await load('count-ancestor')).counts, minLines: limits.minLines }), limits };
     table = tsv(['locus', 'joined', 'left', 'right'], summary.confirmed.map((s) => [s.name, s.ancestor.joined, s.ancestor.left, s.ancestor.right]));
   } else if (input.stage === 'decide') {
-    const { confirmed } = await passed('confirm');
+    if (input.followUp) name = 'decide-follow-up';
+    const { confirmed } = await passed(confirmName);
     const areas = (await load('regions')).events.filter((e) => e.usable);
     const counts = {};
     for (const label of new Set(areas.flatMap((e) => e.used))) counts[label] = (await load(`count-${label}`)).counts;
-    summary = decide({ confirmed, events: areas, counts, minLines });
+    summary = { ...decide({ confirmed, events: areas, counts, ...limits }), limits };
     table = tsv(['locus', 'line', 'group', 'contig', 'start', 'end', 'length', 'kind', 'discovery_minor', 'call', 'joined/left/right in each library'],
       summary.rows.map((r) => [r.name, r.line, r.group, r.contig, r.pos, r.end, r.length, r.kind, r.discoveryMinor.toFixed(3), r.call,
         Object.entries(r.counts).map(([l, c]) => `${l} ${c.joined}/${c.left}/${c.right}`).join('; ')]));
@@ -168,7 +172,7 @@ export default plugin.main(async ({ input, Liatir }) => {
   }
 
   summary = { stage: input.stage, ...summary, ...(synthetic ? { synthetic: true } : {}), rules: { ...RULES, ...AREAS }, steps,
-    plugin: { name: 'liatir-60-other-lines', version: '1.0.0', node: process.version }, wallSeconds: Math.round((Date.now() - started) / 1000) };
+    plugin: { name: 'liatir-60-other-lines', version: '1.1.0', node: process.version }, wallSeconds: Math.round((Date.now() - started) / 1000) };
   const content = JSON.stringify(summary) + '\n';
   await fs.writeFile(saved(name), content);
   return { summary: { fileName: `${name}.json`, content }, table: { fileName: `${name}.tsv`, content: table } };

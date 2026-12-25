@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute the verdict from the saved counts with separate code: usage recheck.py <directory with the stage records>.
+"""Recompute the verdict from the saved counts with separate code: usage recheck.py <directory with the stage records> [--follow-up]
 
 It shares nothing with src/decide.js. The limits are written out from README.md and ../two-forms/src/rules.js, and the
 stratified test is computed with exact fractions.
@@ -10,9 +10,11 @@ from math import comb
 from pathlib import Path
 
 here = Path(sys.argv[1])
+second = '--follow-up' in sys.argv
+MIN_LINES, SHARE = (2, 1) if second else (4, 0.75)
 load = lambda name: json.loads((here / f'{name}.json').read_text(encoding='utf-8'))
 events = {e['id']: e for e in load('regions')['events'] if e['usable']}
-loci, decided = load('sites')['loci'], load('decide')
+loci, decided = load('sites')['loci'], load('decide-follow-up' if second else 'decide')
 counts = {label: {c['name']: c for c in load(f'count-{label}')['counts']} for label in {'ancestor'} | {l for e in events.values() for l in e['used']}}
 
 
@@ -60,8 +62,8 @@ for event in sorted({r[1] for r in primary}):
 p = float(sum(v for x, v in chance.items() if x >= observed))
 
 measured = [r for r in results.values() if r != 'too few measurable loci']
-share = lambda name: measured.count(name) >= 0.75 * len(measured)
-verdict = ('unresolved: too few measurable lines' if len(measured) < 4 else 'both forms persist in other lines' if share('both forms persist') and p < 0.01
+share = lambda name: measured.count(name) >= SHARE * len(measured)
+verdict = ('unresolved: too few measurable lines' if len(measured) < MIN_LINES else 'both forms persist in other lines' if share('both forms persist') and p < 0.01
            else 'the second form disappears in other lines, as ordinary inheritance predicts' if share('second form disappears') else 'unresolved: mixed result')
 for event in sorted({r[1] for r in rows if r[3] != 'primary'}):
     a, n, c, m = tally([r for r in rows if r[1] == event])

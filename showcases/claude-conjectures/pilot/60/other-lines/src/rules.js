@@ -22,3 +22,7 @@ export const AREAS = {
   lineCandidates: 3, lineControls: 3,
   minLines: 4, lineShare: 0.75
 };
+
+// Second analysis, fixed on 25 December 2026 after the test above stopped at the founding clone with two measurable
+// lines, and before any descendant library was searched for segments. Every other limit stays as it is.
+export const FOLLOW_UP = { minLines: 2, lineShare: 1 };

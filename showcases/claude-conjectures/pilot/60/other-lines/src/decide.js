@@ -55,7 +55,7 @@ function lineResult(t) {
 }
 
 /** The decision, from the counts of every library that lost one copy at each locus. */
-export function decide({ confirmed, events, counts, minLines = AREAS.minLines }) {
+export function decide({ confirmed, events, counts, minLines = AREAS.minLines, lineShare = AREAS.lineShare }) {
   const used = Object.fromEntries(events.map((e) => [e.id, e.used]));
   const rows = confirmed.map((site) => {
     const c = Object.fromEntries(used[site.event].map((label) => {
@@ -81,7 +81,7 @@ export function decide({ confirmed, events, counts, minLines = AREAS.minLines })
   const showing = (result) => count(informative, (l) => l.result === result);
   let verdict = 'unresolved: mixed result';
   if (informative.length < minLines) verdict = 'unresolved: too few measurable lines';
-  else if (showing('both forms persist') >= AREAS.lineShare * informative.length && p < RULES.alpha) verdict = 'both forms persist in other lines';
-  else if (showing('second form disappears') >= AREAS.lineShare * informative.length) verdict = 'the second form disappears in other lines, as ordinary inheritance predicts';
+  else if (showing('both forms persist') >= lineShare * informative.length && p < RULES.alpha) verdict = 'both forms persist in other lines';
+  else if (showing('second form disappears') >= lineShare * informative.length) verdict = 'the second form disappears in other lines, as ordinary inheritance predicts';
   return { verdict, primary: tally(primary), stratifiedP: p, informativeLines: informative.length, persistingLines: showing('both forms persist'), lines, events: perEvent, rows };
 }

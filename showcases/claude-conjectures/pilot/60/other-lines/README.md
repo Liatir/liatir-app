@@ -43,6 +43,26 @@ Finding sites, recognizing the two forms and calling persistence use the [limits
 
 **What a result can mean.** Persistence in most lines would show that simple two-copy inheritance fails for these segments as a rule, not in one place. It would not show cutting, its timing or the cells involved. All lines descend from one clone, and candidate sites come from one long-read culture, so this is one strain of one species. Anthropic counted reads in 16 such regions, which are not named and probably overlap these. Its test asked a different question of them and was inconclusive.
 
+## Result of this test: unresolved, stopped at the founding clone
+
+On 25 December 2026 rule 4 ended the test. **Two primary lines had enough confirmed loci, H4A4 and D2B3. Four were needed.** No descendant library of these lines had been searched for segments.
+
+- **The losses are real but shorter than the table suggests.** Across each one, the share of markers still double falls from about 100% to 0%. Of the 17 primary events, 9 never reach 200,000 lost letters in any library. The other 8, in 6 lines, hold 27 candidate loci, and 26 of them were confirmed in the founding clone. 22 of those are in H4A4 and D2B3.
+- **The method gave the known answer up to this point.** In the repeat stretch it found and confirmed the 13 candidates of the first test and 28 controls. One control locus is represented by another position.
+
+## Second analysis, with its rules fixed before opening any descendant
+
+This is a new, exploratory analysis. Its rules were written after seeing how many loci each line offers, and before any descendant library was searched for segments. One limit changes, in [rules.js](src/rules.js):
+
+| | Test above | Second analysis |
+| --- | --- | --- |
+| Measurable primary lines needed | 4 | 2 |
+| Share of them that must agree | 75% | 100% |
+
+Everything else stays: the sites, the confirmed loci, the persistence rule, the result of one line, p < 0.01 over all primary events, and the groups reported apart. If the repeat stretch does not give *both forms persist* again, the analysis is invalid.
+
+A positive result would mean that the pattern also holds in two other lines, each read in one sample. It could not say how common it is among lines. The test above stays unresolved whatever happens here.
+
 ## Checks before new data
 
 - **Decision rules.** [check.mjs](check.mjs) tests the exact p value, every verdict and the finding of lost stretches on invented counts. It includes a deletion mistaken for a loss, two samples that kept different copies, and a library too shallow to call a form absent.

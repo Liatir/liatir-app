@@ -7,6 +7,7 @@ import { stratifiedP, decide, confirm } from './src/decide.js';
 import { qualify, outside } from './src/regions.js';
 import { stretchesOf } from './src/markers.js';
 import { EVENTS, LIBRARIES } from './src/inputs.js';
+import { FOLLOW_UP } from './src/rules.js';
 import { fisher } from '../two-forms/src/verdict.js';
 
 const near = (a, b) => assert.ok(Math.abs(a - b) <= 1e-9 * Math.max(a, b), `${a} is not ${b}`);
@@ -18,7 +19,7 @@ near(stratifiedP([]), 1);
 
 // Decisions on invented counts: `plan` gives, for each line, how many of 5 candidates and 6 controls persist.
 const seen = (joined, kept) => ({ joined, left: kept, right: kept, retained: 2 * kept, copies: { joined: { R: joined, L: 0, none: 0 }, retained: { R: 2 * kept, L: 0, none: 0 } } });
-function outcome(plan, { group = 'primary', total = 100 } = {}) {
+function outcome(plan, { group = 'primary', total = 100, limits = {} } = {}) {
   const events = [];
   const confirmed = [];
   const counts = {};
@@ -32,7 +33,7 @@ function outcome(plan, { group = 'primary', total = 100 } = {}) {
     // A form missing from either library of a line is not persistent.
     for (const label of event.used) counts[label] = mine.map((s) => ({ name: s.name, ...seen(total * 0.85, s.persists || (label.endsWith('-1') && s.kind === 'candidate') ? total * 0.15 : 0) }));
   });
-  return decide({ confirmed, events, counts });
+  return decide({ confirmed, events, counts, ...limits });
 }
 const all = [[5, 0], [5, 0], [4, 1], [5, 0]];
 assert.equal(outcome(all).verdict, 'both forms persist in other lines');
@@ -43,6 +44,13 @@ assert.equal(outcome([[5, 6], [5, 6], [5, 6], [5, 0]]).verdict, 'unresolved: mix
 assert.equal(outcome(all, { group: 'same line' }).verdict, 'unresolved: too few measurable lines');   // only primary events decide
 assert.equal(outcome([[0, 0], [0, 0], [0, 0], [0, 0]], { total: 20 }).verdict, 'unresolved: too few measurable lines');   // too shallow to call absence
 assert.equal(outcome([[5, 0], [5, 0], [5, 0], [0, 0], [5, 0]]).persistingLines, 4);
+// The second analysis needs two measurable lines, and all of them must agree.
+const second = (plan) => outcome(plan, { limits: FOLLOW_UP }).verdict;
+assert.equal(second([[5, 0], [5, 0]]), 'both forms persist in other lines');
+assert.equal(second([[0, 0], [0, 1]]), 'the second form disappears in other lines, as ordinary inheritance predicts');
+assert.equal(second([[5, 0], [0, 0]]), 'unresolved: mixed result');
+assert.equal(second([[5, 0], [5, 0], [5, 0], [0, 0]]), 'unresolved: mixed result');
+assert.equal(second([[5, 0]]), 'unresolved: too few measurable lines');
 
 // Lost stretches from invented marker counts: one marker every 1,000 letters over 1 Mb, copy lost from 200,000 to 600,000.
 const contig = 'c';
