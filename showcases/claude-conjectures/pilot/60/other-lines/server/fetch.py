@@ -65,38 +65,51 @@ class File:
             return len(self.done) == self.count
 
     def check(self):
-        digest = hashlib.md5()
+        """Compare with the published MD5. When it differs, the ranges holding an error message are suspect, or else all."""
+        digest, faults, at, tail = hashlib.md5(), set(), 0, b''
         with open(self.path, 'rb') as f:
             while block := f.read(1 << 24):
                 digest.update(block)
+                text = tail + block
+                found = text.find(FAULT)
+                while found >= 0:
+                    start = at - len(tail) + found
+                    faults |= {start // RANGE, min(self.size - 1, start + 1024) // RANGE}
+                    found = text.find(FAULT, found + 1)
+                at, tail = at + len(block), text[-len(FAULT) + 1:]
         good = os.path.getsize(self.path) == self.size and digest.hexdigest() == self.md5
-        say(f'{"OK" if good else "BAD"} {self.name} {time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}')
+        self.suspect = sorted(faults) or range(self.count)
+        say(f'{"OK" if good else "BAD"} {self.name} {time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}'
+            + ('' if good else f' fetching {len(self.suspect)} ranges again'))
         return good
+
+    def settle(self):
+        try:
+            for _ in range(4):
+                if self.check():
+                    return
+                with ThreadPoolExecutor(8) as again:
+                    list(again.map(self.fetch, self.suspect))
+        except Exception as error:
+            say(f'FAILED {self.name} {error!r}')
 
 
 def main():
     os.makedirs(DIR, exist_ok=True)
     os.makedirs(STATE, exist_ok=True)
     verified = {line.split()[1] for line in open(LOG) if line.startswith('OK ')}
-    files = [f for f in (File(*line.split()) for line in open(sys.argv[1]) if os.path.basename(line.split()[0]) not in verified)]
-    for round_ in range(3):
-        with ThreadPoolExecutor(WORKERS) as ranges, ThreadPoolExecutor(4) as checks:
-            results = {}
-            def one(f, i):
-                if f.fetch(i):
-                    results[f] = checks.submit(f.check)
-            for f in files:
-                missing = [i for i in range(f.count) if i not in f.done]
-                say(f'# {f.name}: {len(missing)} of {f.count} ranges to fetch')
-                if not missing:
-                    results[f] = checks.submit(f.check)
-                for i in missing:
-                    ranges.submit(one, f, i)
-            ranges.shutdown(wait=True)
-            files = [f for f in files if not results[f].result()]
-        for f in files:
-            f.done.clear()
-            open(f.state, 'w').close()
+    wanted = [line.split() for line in open(sys.argv[1])]
+    with ThreadPoolExecutor(4) as checks, ThreadPoolExecutor(WORKERS) as ranges:
+        def one(f, i):
+            if f.fetch(i):
+                checks.submit(f.settle)
+        for f in [File(*w) for w in wanted if os.path.basename(w[0]) not in verified]:
+            missing = [i for i in range(f.count) if i not in f.done]
+            say(f'# {f.name}: {len(missing)} of {f.count} ranges to fetch')
+            if not missing:
+                checks.submit(f.settle)
+            for i in missing:
+                ranges.submit(one, f, i)
     say('FETCH-DONE')
 
 

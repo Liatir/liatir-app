@@ -2,12 +2,15 @@
 # Run every stage in released Liatir. Each step starts when its files are verified; a refusal ends the run.
 # Liatir allows one run per profile, so libraries counted at the same time (at most 8) use separate private profiles.
 set -uo pipefail
+# Node gives a Plugin 4 GB by default; the long reads of the largest stretch (5.6 million letters) need more.
+export NODE_OPTIONS=--max-old-space-size=48000
 rec=/data/records; mkdir -p $rec; data=.local/share/app.liatir.app; in=/data/inputs; runs=/root/files/runs.tsv   # label, run
 ref=$in/GCA_021613535.1_ASM2161353v1_genomic.fna.gz
 ready() { for f in "$@"; do until grep -q "^OK $f " /root/fetch.log; do grep -q FETCH-DONE /root/fetch.log && { sleep 2; grep -q "^OK $f " /root/fetch.log || { echo "STOP $f not verified"; return 1; }; }; sleep 5; done; done; }
-one() { local p=$1 n=$2; shift 2; local t=$SECONDS
+# A finished step is not repeated when the script is started again.
+one() { local p=$1 n=$2; shift 2; local t=$SECONDS; [ -e "$rec/$n.ok" ] && return 0
   HOME=/root/$p liatir run "60 Other lines" --workspace "60 Rotifer" --json --install-xvfb --input scratch=/data/work "$@" > "$rec/$n.run.json" 2> "$rec/$n.err"
-  local code=$?; echo "$(date -u +%FT%TZ) $n exit $code in $((SECONDS - t)) s"; [ $code = 0 ] || { tail -c 600 "$rec/$n.err"; tail -c 600 "$rec/$n.run.json"; echo "STOP $n"; }; return $code; }
+  local code=$?; echo "$(date -u +%FT%TZ) $n exit $code in $((SECONDS - t)) s"; [ $code = 0 ] && touch "$rec/$n.ok" || { tail -c 600 "$rec/$n.err"; tail -c 600 "$rec/$n.run.json"; echo "STOP $n"; }; return $code; }
 library() { ready "$3_1.fastq.gz" "$3_2.fastq.gz" && one "p-$2" "$1-$2" --input "stage=$1" --input "label=$2" --input "readsR1=$in/$3_1.fastq.gz" --input "readsR2=$in/$3_2.fastq.gz"; }
 each() { local bad=0 pids=(); while read -r label run; do [ "$label" = "${2:-}" ] && continue; while [ "$(jobs -rp | wc -l)" -ge 8 ]; do sleep 2; done; library "$1" "$label" "$run" & pids+=($!); done < $runs; for p in "${pids[@]}"; do wait "$p" || bad=1; done; return $bad; }
 # The first run makes p0 unpack the tools; the other profiles then link to them.
