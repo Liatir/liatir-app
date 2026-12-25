@@ -1,11 +1,11 @@
 import { promises as fs } from 'node:fs';
 import { join, basename } from 'node:path';
 import { definePlugin, field, output } from '@liatir/api';
-import { Guard, checkFile, exists, runTool } from '../../plugin/src/tools.js';
+import { Guard, checkFile } from '../../plugin/src/tools.js';
 import { prepareReference } from '../../plugin/src/map.js';
-import { loadReads } from '../../two-forms/src/reads.js';
 import { scoreSites } from '../../two-forms/src/sites.js';
 import { countLibrary } from '../../two-forms/src/count.js';
+import { openDesk } from './desk.js';
 import { RULES } from './rules.js';
 import { LONG_READS } from './inputs.js';
 import { stretchesOf, discover, keepUnique } from './markers.js';
@@ -49,33 +49,7 @@ export const createStudy = ({ folder, title, plugin, limits, libraries, events: 
   const rules = { ...RULES, ...limits };
   const fasta = join(input.scratch, 'ref', 'GCA_021613535.1.fa');
   const longBam = join(dir, 'long.bam');
-  const steps = [];
-  const run = async (cmd, args, label) => {
-    const result = await runTool(Liatir, cmd, args, { label: `${title} ${label}` });
-    steps.push(result.record);
-    return result;
-  };
-  const saved = (name) => join(dir, `${name}.json`);
-  const load = async (name) => {
-    if (!(await exists(saved(name)))) throw new Guard(`Missing ${name}; run its stage first`);
-    const value = JSON.parse(await fs.readFile(saved(name), 'utf8'));
-    if (Boolean(value.synthetic) !== synthetic) throw new Guard(`${name} mixes artificial and real data`);
-    if (JSON.stringify(value.rules) !== JSON.stringify(rules)) throw new Guard(`${name} was made with other rules`);
-    return value;
-  };
-  const passed = async (name) => {
-    const value = await load(name);
-    if (value.verdict !== 'continue') throw new Guard(`The ${name} stage ended the test: ${value.problems.join('; ')}`);
-    return value;
-  };
-  const readsOf = async ({ contig, start, stop }) => {
-    const sam = join(dir, 'stretch.sam');
-    // 0x104 drops unmapped and secondary records; supplementary pieces of a read are kept and joined.
-    await run('samtools', ['view', '-@', threads, '-q', String(RULES.minMapQ), '-F', '0x104', '-o', sam, longBam, `${contig}:${start + 1}-${stop}`], `${contig} ${start}`);
-    const reads = await loadReads(sam, contig);
-    await fs.rm(sam);
-    return reads;
-  };
+  const { steps, run, saved, load, passed, readsOf } = openDesk({ Liatir, dir, title, rules, synthetic, threads });
   const library = async () => {
     const lib = libraries[input.label];
     if (!lib || !libraryNames.includes(input.label) || !input.readsR1 || !input.readsR2) throw new Guard('This stage needs a known label, readsR1 and readsR2');
@@ -102,7 +76,7 @@ export const createStudy = ({ folder, title, plugin, limits, libraries, events: 
   } else if (input.stage === 'markers') {
     const found = [];
     for (const region of stretchesOf(events)) {
-      const { reads, copies } = await readsOf(region);
+      const { reads, copies } = await readsOf(longBam, region);
       found.push({ ...region, reads: reads.length, copiesRemoved: copies, ...discover({ reads, region }) });
     }
     const stretches = await keepUnique(found, fasta);
@@ -128,7 +102,7 @@ export const createStudy = ({ folder, title, plugin, limits, libraries, events: 
     const loci = [];
     const lines = [];
     for (const event of areas) {
-      const found = await scoreSites({ ...(await readsOf({ contig: event.contig, start: Math.max(0, event.start - limits.margin), stop: event.stop + limits.margin })),
+      const found = await scoreSites({ ...(await readsOf(longBam, { contig: event.contig, start: Math.max(0, event.start - limits.margin), stop: event.stop + limits.margin })),
         markers: event.markers, fasta, region: event, exclude: outside(event, limits) });
       const { qualified, table: rows, verdict, problems, ...about } = found;
       const { R, L, mixed } = found.assigned;

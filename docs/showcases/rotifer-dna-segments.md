@@ -31,8 +31,11 @@ and [single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claud
   that these animals cut about 1,450 segments out of most copies of their genome.
   It described the two versions. Its own check of lines that had lost a chromosome
   copy was inconclusive.
-- **Antoine Houtain** had already raised the possibility of programmed DNA
-  elimination in the genus *Adineta*, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).
+- **Antoine Houtain** had already proposed programmed DNA elimination in relatives
+  of this animal, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).
+  It concerns large regions near chromosome ends, mainly in *Adineta ricciae*. The
+  thesis asks why *A. vaga* does not show the same signs, and does not describe short
+  segments inside chromosomes.
 - **This study** adds one measurement. It counts both versions, place by place, on
   the chromosome copy that remains, beside ordinary differences that must disappear.
 
@@ -134,11 +137,11 @@ rule out a difference between samples.
 
 ## What would test it next
 
-None of these has started.
+The rules of the first are
+[published](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules). The others have not started.
 
 - **Long reads of a line with a single copy.** P500_C18_E3 also has
-  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593), which we
-  have not used. One read can cover a segment and thousands of letters around it, so it
+  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593). One read can cover a segment and thousands of letters around it, so it
   could show each version whole on the only copy left.
 - **Other animals.** Thirteen samples from five wild rotifer populations have
   [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another

@@ -1,0 +1,5 @@
+label,line,technology,run,reads,file,url,md5,expected_bytes
+reference,,,,,GCA_021613535.1,https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/613/535/GCA_021613535.1_ASM2161353v1/GCA_021613535.1_ASM2161353v1_genomic.fna.gz,8226804dded0313675c63ca95de04330,31640135
+accurate,founding culture,PacBio HiFi,SRR35653256,,reads,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR356/056/SRR35653256/SRR35653256_subreads.fastq.gz,fa3268d0c5e4f590cef29e68f6bf1c44,26905274098
+nanopore-1,P500_C18_E3,Nanopore PromethION,SRR23306593,5414923,reads,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR233/093/SRR23306593/SRR23306593_1.fastq.gz,0056c25011fc73bfeaa5a0627339cf8b,94749755619
+nanopore-2,P500_C18_E3,Nanopore PromethION,SRR23306595,1838666,reads,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR233/095/SRR23306595/SRR23306595_1.fastq.gz,3888e25a579b9b04fa362b5cf40dd66c,30246145197

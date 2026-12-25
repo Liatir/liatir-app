@@ -3,7 +3,7 @@
 
 import type { LiatirQuentaContextDocument } from '@liatir/core';
 
-export const QUENTA_DOCS_SEED_HASH = "48064fbf609252f34404a051debf689c3ba7fe9c89c9d00c807263beea524396";
+export const QUENTA_DOCS_SEED_HASH = "b333badddea545a0bb2cc6cfc75b14f69239af9f79505987d1f7a534c23c4237";
 
 export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
   {
@@ -2604,7 +2604,7 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "title": "Do rotifers remove segments of their own DNA? — Whose idea this is",
     "locator": "Docs / Showcases / Rotifer Dna Segments / Whose idea this is",
     "excerpt": "Whose idea this is - **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60) that these animals cut about 1,450 segments out of most copies of their genome. It described the two versions. Its own check of lines that…",
-    "content": "Whose idea this is\n- **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60)\n  that these animals cut about 1,450 segments out of most copies of their genome.\n  It described the two versions. Its own check of lines that had lost a chromosome\n  copy was inconclusive.\n- **Antoine Houtain** had already raised the possibility of programmed DNA\n  elimination in the genus *Adineta*, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).\n- **This study** adds one measurement. It counts both versions, place by place, on\n  the chromosome copy that remains, beside ordinary differences that must disappear."
+    "content": "Whose idea this is\n- **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60)\n  that these animals cut about 1,450 segments out of most copies of their genome.\n  It described the two versions. Its own check of lines that had lost a chromosome\n  copy was inconclusive.\n- **Antoine Houtain** had already proposed programmed DNA elimination in relatives\n  of this animal, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).\n  It concerns large regions near chromosome ends, mainly in *Adineta ricciae*. The\n  thesis asks why *A. vaga* does not show the same signs, and does not describe short\n  segments inside chromosomes.\n- **This study** adds one measurement. It counts both versions, place by place, on\n  the chromosome copy that remains, beside ordinary differences that must disappear."
   },
   {
     "id": "docs:showcases/rotifer-dna-segments#what-we-did",
@@ -2651,8 +2651,8 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "sourceKind": "documentation",
     "title": "Do rotifers remove segments of their own DNA? — What would test it next",
     "locator": "Docs / Showcases / Rotifer Dna Segments / What would test it next",
-    "excerpt": "What would test it next None of these has started. - **Long reads of a line with a single copy.** P500_C18_E3 also has [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593), which we have not used. One read can cover a segment and thousa…",
-    "content": "What would test it next\nNone of these has started.\n\n- **Long reads of a line with a single copy.** P500_C18_E3 also has\n  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593), which we\n  have not used. One read can cover a segment and thousands of letters around it, so it\n  could show each version whole on the only copy left.\n- **Other animals.** Thirteen samples from five wild rotifer populations have\n  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another\n  laboratory. The same places with both versions there would show that the pattern is\n  not special to one clone.\n- **Eggs against bodies.** Several egg and body samples from the same animals, read the\n  same way, would show whether egg cells keep the segments. No public data of that kind\n  is known to us."
+    "excerpt": "What would test it next The rules of the first are [published](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules). The others have not started. - **Long reads of a line with a single copy.** P500_C18_E3 also h…",
+    "content": "What would test it next\nThe rules of the first are\n[published](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules). The others have not started.\n\n- **Long reads of a line with a single copy.** P500_C18_E3 also has\n  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593). One read can cover a segment and thousands of letters around it, so it\n  could show each version whole on the only copy left.\n- **Other animals.** Thirteen samples from five wild rotifer populations have\n  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another\n  laboratory. The same places with both versions there would show that the pattern is\n  not special to one clone.\n- **Eggs against bodies.** Several egg and body samples from the same animals, read the\n  same way, would show whether egg cells keep the segments. No public data of that kind\n  is known to us."
   },
   {
     "id": "docs:showcases/rotifer-dna-segments#what-liatir-handled",

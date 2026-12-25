@@ -72,7 +72,7 @@ function cluster(reads, region) {
 }
 
 /** Which form one read shows at a site: the event, the reference form, another change, or nothing usable. */
-function stateAt(read, site) {
+export function stateAt(read, site) {
   if (read.rs > site.pos - RULES.flank || read.re < site.end + RULES.flank) return null;
   const event = read.events.find((e) => e.type === site.type && Math.abs(e.pos - site.pos) <= RULES.positionSlack
     && Math.abs(e.len - site.len) <= Math.max(20, RULES.lengthSlack * site.len));

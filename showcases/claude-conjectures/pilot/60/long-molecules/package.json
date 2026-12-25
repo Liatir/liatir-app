@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-long-molecules",
+  "description": "Read both DNA forms, and their neighbours, on single long molecules of a rotifer line that lost one chromosome copy.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Long molecules", "category": "Alignment" }
+}
