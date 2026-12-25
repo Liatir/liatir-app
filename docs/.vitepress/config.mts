@@ -113,6 +113,7 @@ export default defineConfig({
         items: [
           { text: 'Overview', link: '/showcases/overview' },
           { text: 'Single-cell foundation models vs established baselines', link: '/showcases/single-cell-foundation-benchmark' },
+          { text: 'Do rotifers remove segments of their own DNA?', link: '/showcases/rotifer-dna-segments' },
         ],
       },
       {

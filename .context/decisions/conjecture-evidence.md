@@ -98,3 +98,7 @@ The research branch reached the public `main` on 25 December (commit 99952379, a
 ## 25 December 2026 · a stopped test and the analysis after it are reported apart
 
 The test in other lines stopped under its own rule, with two measurable lines of the four required. The owner had asked for the work to be finished without further questions. A second analysis was therefore written, changing one limit, and committed before any descendant library of those lines was searched for segments. Rejected: relaxing the first test's rule and calling its result positive, and lowering the minimum length of a lost stretch as well, which would have changed which loci count. Always report the first test as unresolved beside the second result, and call the second exploratory.
+
+## 25 December 2026 · public report, with the idea credited to others
+
+The owner approved a public report of 60 and the push of all results. It is a [Showcase page](../../docs/showcases/rotifer-dna-segments.md) that opens with the word exploratory and lists the failed and the unresolved test beside the positive one. It credits the idea to Anthropic and to Houtain's 2024 thesis, and claims only the added measurement. Before any novelty claim, search theses as well as papers, and read the latest version of the conjecture page itself. Both already named the thesis and the public egg DNA that our notes had missed. Rejected: calling the result a discovery, and writing only about the positive analysis.

@@ -1,6 +1,6 @@
 # 60 · the two-form test in other lines
 
-24–25 December 2026 · [Study](../../../report/60.md) · [First two-form test](../two-forms/README.md)
+24–25 December 2026 · [Study](../../../report/60.md) · [First two-form test](../two-forms/README.md) · [Public report](https://liatir.com/showcases/rotifer-dna-segments)
 
 **In short**
 - **The test as first written ended unresolved.** Only two lines offered enough places to measure, and it asked for four.
@@ -91,6 +91,7 @@ One more candidate, in H5A2, was too shallow to call. Every locus is in [decide-
 - **The segment is a stable minority.** In D2B3 and H4A4 a median of 7% of molecules carry it, against 7–9% in the founding clone. A fixed extra copy elsewhere in the genome would give a third or more. Three primary loci do have such high shares, so an extra copy stays possible there.
 - **Both forms sit on the copy that was kept.** Beside its markers there are 818 fragments with the segment and 3,054 without in D2B3, and 425 and 2,740 in H4A4. Beside markers of the lost copy there are 22 and 0, and 0 and 0. The 22 come from three loci.
 - **The exceptions are few.** Three of 147 distinct controls kept both forms. At one of them, seen in D5C3 and D2B3, the vanished form still sits beside markers of the lost copy, which suggests another copy of that sequence in the genome. The other two are unexplained.
+- **Three more controls show one end of the vanished segment, never the other.** They are at 1,513,098 on chromosome 1 (D2B3), 12,379,440 on chromosome 1 (D5C3) and 2,018,082 on chromosome 6 (D2B3 and D5C3), with 37 to 301 fragments per sample. The rules ask for both ends, so they count as one form. The likely reason, not checked, is that the words of that end also occur elsewhere in the genome. If they counted as persisting, the controls would be 2 of 59 in the primary group and 6 of 147 overall. The figures above count a segment by whichever end has fewer fragments.
 
 **What this does not show**
 - **It is exploratory.** The rules were written after the first test stopped, knowing how many loci each line offered but not what they would show.
@@ -98,7 +99,11 @@ One more candidate, in H5A2, was too shallow to call. Every locus is in [decide-
 - **Loci in one stretch share one history.** The p value describes the contrast between candidates and controls, not the number of independent events.
 - **Nothing here shows cutting**, when it happens, or in which cells. Removal of the segment from some cells of each animal would fit. So would repeated insertion at the same places, a less simple explanation.
 
-**Next.** Whether egg cells keep the segment and body cells lose it is now the main question. That needs reads from separated tissues, which these data do not have.
+- **Two forms alone do not prove removal.** [Anthropic](https://conjectures.claude.com/genome-gazing/60) reports that water fleas, its comparison animals, also kept two forms.
+
+**Next.** Two questions, neither started.
+- **Does it hold where one copy is simply missing?** [Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC13564844.1/sciadv.aee0891_tables_s1_to_s3.zip) lists 17 single-copy deletions of at least 0.3 million letters, 12.55 million in all, in nine lines. Six of these lines were not used here: P250_C8, P500_C18, P500_C30, H5A4, D2C1 and D5B3. No line has been searched for segments at its own deletion. Some of these places were already examined in other lines, on chromosomes 1 and 6, so new rules must say how they count. H5A4 and D5B3 lack the same stretch, so they are not two separate places. This can be tested with rules fixed in advance.
+- **Do egg cells keep the segment while body cells lose it?** Public reads of egg DNA exist ([PRJNA558051](https://www.ebi.ac.uk/ena/browser/view/PRJNA558051), line L1, one library). An earlier version of this page said that such reads were not available. Anthropic already compared 10 of its 15 runs with whole animals and found the segments in 23% and 26% of egg reads against 9% and 12%. It notes that this could reflect sample variation. Settling it needs more than one egg library.
 
 ## Checks before new data
 
@@ -118,6 +123,6 @@ Everything ran in released Liatir 1.2.0 on one rented RunPod server (16 processo
 - **Time.** Long reads 26 minutes, markers 2, all 19 libraries screened in 15, sites 4, founding clone 8, ten descendants 7.
 - **Cost.** About $2.15, including empty disks kept while looking for a server. The server and disk were deleted on 25 December after the copies were verified.
 
-Side figures come from [figures.py](figures.py), run outside Liatir on its saved outputs. The full stage records are in [results/](results/).
+Side figures come from [figures.py](figures.py) and the public chart from [plot.py](plot.py), both run outside Liatir on its saved outputs. The full stage records are in [results/](results/).
 
 Build this directory beside `plugin/` and `two-forms/`, whose code it imports. Stages, in order: `long`, `markers`, `screen` for each library, `regions`, `sites`, `count` with `label=ancestor`, `confirm`, `count` for each other library, `decide`. The second analysis repeats `confirm`, `count` and `decide` with `followUp=true`.

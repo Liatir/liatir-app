@@ -3,7 +3,7 @@
 
 import type { LiatirQuentaContextDocument } from '@liatir/core';
 
-export const QUENTA_DOCS_SEED_HASH = "55ebcab0696069f3c1da7a55d483997d2c79ebd4548f1cc711e926e8b77c68b0";
+export const QUENTA_DOCS_SEED_HASH = "5280b5a646e2f317b1ba73afa419ed0e9c77345bcacf551a72a8479ab6d6afc4";
 
 export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
   {
@@ -2575,12 +2575,84 @@ export const QUENTA_DOCS_SEED: LiatirQuentaContextDocument[] = [
     "content": "Single-cell foundation models vs established baselines\n[Read the study](/showcases/single-cell-foundation-benchmark)\n\nDo pretrained models preserve cell types and mix experimental batches better\nthan established methods? This study compares Geneformer and scGPT with PCA,\nHarmony and scVI on two human single-cell datasets: PBMC and Pancreas. UCE was\nrequested but remained blocked, with both causes retained.\n\nThe measured results did **not** show a uniform advantage for pretrained\nrepresentations. scGPT was competitive on PBMC, while established approaches\nremained particularly strong on Pancreas. Two datasets and one random seed do\nnot establish general superiority.\n\n- [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/single-cell-foundation-benchmark)\n- [Complete reproducibility artifacts: Zenodo DOI](https://doi.org/10.5281/zenodo.23187931)"
   },
   {
+    "id": "docs:showcases/overview#do-rotifers-remove-segments-of-their-own-dna",
+    "sourceKind": "documentation",
+    "title": "Liatir Scientific Showcases — Do rotifers remove segments of their own DNA?",
+    "locator": "Docs / Showcases / Overview / Do rotifers remove segments of their own DNA?",
+    "excerpt": "Do rotifers remove segments of their own DNA? [Read the study](/showcases/rotifer-dna-segments) Some DNA molecules of *Adineta vaga*, a microscopic animal, carry segments that others lack. If that were ordinary inheritance, one of the two versions should vani…",
+    "content": "Do rotifers remove segments of their own DNA?\n[Read the study](/showcases/rotifer-dna-segments)\n\nSome DNA molecules of *Adineta vaga*, a microscopic animal, carry segments that\nothers lack. If that were ordinary inheritance, one of the two versions should\nvanish where a line of animals has lost one chromosome copy. Both remained at 25 of\n25 places, against 1 of 59 ordinary differences used as controls.\n\nThe result is exploratory. A first test failed, the planned test in other lines\nended unresolved, and the cause of the two versions is still unknown.\n\n- [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)"
+  },
+  {
     "id": "docs:showcases/overview#reading-a-showcase",
     "sourceKind": "documentation",
     "title": "Liatir Scientific Showcases — Reading a showcase",
     "locator": "Docs / Showcases / Overview / Reading a showcase",
     "excerpt": "Reading a showcase Read the limitations alongside the results. A figure is an aid to inspection; the underlying measurements and their definitions are the evidence. Resource limits, hardware, missing results and the scope of each verification are reported so…",
     "content": "Reading a showcase\nRead the limitations alongside the results. A figure is an aid to inspection;\nthe underlying measurements and their definitions are the evidence. Resource\nlimits, hardware, missing results and the scope of each verification are reported\nso readers can judge what the study supports and reproduce the saved analysis."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA?",
+    "locator": "Docs / Showcases / Rotifer Dna Segments",
+    "excerpt": "**A Liatir Scientific Showcase · 25 December 2026 · exploratory, not peer reviewed** *Adineta vaga* is a rotifer, a microscopic freshwater animal that reproduces without males. Some of its DNA molecules carry short segments that other molecules lack. Inherita…",
+    "content": "**A Liatir Scientific Showcase · 25 December 2026 · exploratory, not peer reviewed**\n\n*Adineta vaga* is a rotifer, a microscopic freshwater animal that reproduces\nwithout males. Some of its DNA molecules carry short segments that other\nmolecules lack. Inheritance alone could explain that, because the animal has two\ncopies of each chromosome and the copies can differ.\n\nWe looked where a line of animals had **lost one of the two copies**. An inherited\ndifference must end there, with one version left. At the new places we tested,\nboth versions remained at **25 of 25** candidates and at **1 of 59** ordinary\ndifferences used as controls. Simple inheritance does not explain that. The result\ndoes not show what does.\n\n[Full results, rules and code](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)"
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#whose-idea-this-is",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — Whose idea this is",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / Whose idea this is",
+    "excerpt": "Whose idea this is - **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60) that these animals cut about 1,450 segments out of most copies of their genome. It described the two versions. Its own check of lines that…",
+    "content": "Whose idea this is\n- **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60)\n  that these animals cut about 1,450 segments out of most copies of their genome.\n  It described the two versions. Its own check of lines that had lost a chromosome\n  copy was inconclusive.\n- **Antoine Houtain** had already raised the possibility of programmed DNA\n  elimination in the genus *Adineta*, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).\n- **This study** adds one measurement. It counts both versions, place by place, on\n  the chromosome copy that remains, beside ordinary differences that must disappear."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#what-we-did",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — What we did",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / What we did",
+    "excerpt": "What we did All data are public. [Houtain and colleagues](https://doi.org/10.1126/sciadv.aee0891) kept lines of one *A. vaga* clone for up to 133 generations and sequenced them ([PRJNA929432](https://www.ebi.ac.uk/ena/browser/view/PRJNA929432)). Their study l…",
+    "content": "What we did\nAll data are public. [Houtain and colleagues](https://doi.org/10.1126/sciadv.aee0891)\nkept lines of one *A. vaga* clone for up to 133 generations and sequenced them\n([PRJNA929432](https://www.ebi.ac.uk/ena/browser/view/PRJNA929432)). Their study\nlists where a line lost one chromosome copy and doubled the other.\n\n1. **Find places in long DNA reads** from another culture of the same strain. A\n   *candidate* shows both versions on the chromosome copy the line later kept. A\n   *control* shows one version on each copy, as ordinary inheritance predicts.\n2. **Confirm both versions** in the founding animals' DNA.\n3. **Count each version** in the descendants, after the loss. Short DNA words that\n   occur in only one version identify it."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#result",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — Result",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / Result",
+    "excerpt": "Result ![Dot plot of six chromosome stretches. Candidates have 2 to 45 percent of DNA fragments with the rarer version. Nearly all controls are at zero.](/showcases/rotifer-dna-segments/both-versions.svg) | Line and place | Candidates with both versions | Con…",
+    "content": "Result\n![Dot plot of six chromosome stretches. Candidates have 2 to 45 percent of DNA fragments with the rarer version. Nearly all controls are at zero.](/showcases/rotifer-dna-segments/both-versions.svg)\n\n| Line and place | Candidates with both versions | Controls with both versions |\n| --- | ---: | ---: |\n| D2B3, chromosome 1 | 12 of 12 | 1 of 25 |\n| H4A4, chromosome 3 | 10 of 10 | 0 of 11 |\n| Four lines with few places | 3 of 3 | 0 of 23 |\n| **All new places** | **25 of 25** | **1 of 59** |\n| D2B3, chromosome 6 (reported apart) | 11 of 11 | 1 of 26 |\n| D5C3, chromosome 1 (reported apart) | 4 of 4 | 1 of 67 |\n| D5C3, chromosome 6 (seen first) | 13 of 13 | 1 of 28 |\n\nIf candidates and controls behaved alike, a contrast this strong in the new places\nwould have a probability of 1.5 × 10⁻¹⁶. Neighboring places share one history, so\nthis number does not count independent events. One further candidate had too few reads to judge. Separate code\ngave the same call at every place."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#what-did-not-work",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — What did not work",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / What did not work",
+    "excerpt": "What did not work - **The first test failed.** It looked for a loss of variation starting at the ends of chromosome 6, and found none. - **The test planned for other lines ended unresolved.** It needed four lines with enough places to judge. Only two had them…",
+    "content": "What did not work\n- **The first test failed.** It looked for a loss of variation starting at the ends\n  of chromosome 6, and found none.\n- **The test planned for other lines ended unresolved.** It needed four lines with\n  enough places to judge. Only two had them, because most losses are shorter than\n  the published table suggests.\n- **The result above comes from a second analysis.** It accepts two lines and\n  requires both to agree. We wrote its rules after learning how many places each\n  line offered, and before searching any descendant for segments. That is why we\n  call it exploratory."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#limits",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — Limits",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / Limits",
+    "excerpt": "Limits - **It does not show cutting**, when it would happen, or in which cells. Repeated insertion at the same places would also leave two versions. Anthropic reports that water fleas, used as a comparison, also kept two forms. - **One clone, one laboratory.*…",
+    "content": "Limits\n- **It does not show cutting**, when it would happen, or in which cells. Repeated\n  insertion at the same places would also leave two versions. Anthropic reports\n  that water fleas, used as a comparison, also kept two forms.\n- **One clone, one laboratory.** The candidates come from one long-read culture.\n  D2B3 and H4A4 were each read in one sample after the loss.\n- **Extra copies are possible in places.** At three of the 25 candidates, a third or\n  more of the molecules carry the segment. Another copy elsewhere in the genome could\n  explain those.\n- **Three of 147 distinct controls kept both versions.** One suggests another copy\n  in the genome. Two are unexplained.\n\nWhether egg cells keep the segments and body cells lose them is still open.\nAnthropic compared one [library of egg DNA](https://www.ebi.ac.uk/ena/browser/view/PRJNA558051)\nwith whole animals and found more segments in the eggs, but a single library cannot\nrule out a difference between samples."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#what-would-test-it-next",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — What would test it next",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / What would test it next",
+    "excerpt": "What would test it next Neither test has started. - **The same clone, other lines.** In nine lines from the same laboratory, a stretch of at least 0.3 million letters is missing from one chromosome copy. Six of those lines were not used here, and none has bee…",
+    "content": "What would test it next\nNeither test has started.\n\n- **The same clone, other lines.** In nine lines from the same laboratory, a stretch\n  of at least 0.3 million letters is missing from one chromosome copy. Six of those\n  lines were not used here, and none has been searched for segments at its missing\n  stretch. Rules can be fixed before any of it is opened.\n- **Other animals.** Thirteen samples from five wild rotifer populations now have\n  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from\n  another laboratory."
+  },
+  {
+    "id": "docs:showcases/rotifer-dna-segments#what-liatir-handled",
+    "sourceKind": "documentation",
+    "title": "Do rotifers remove segments of their own DNA? — What Liatir handled",
+    "locator": "Docs / Showcases / Rotifer Dna Segments / What Liatir handled",
+    "excerpt": "What Liatir handled Every step that decides the result ran in released Liatir 1.2.0, as a Plugin written for this study, on a rented server. The checks with separate code and the figure used its saved outputs. The [technical package](https://github.com/Liatir…",
+    "content": "What Liatir handled\nEvery step that decides the result ran in released Liatir 1.2.0, as a Plugin written\nfor this study, on a rented server. The checks with separate code and the figure used\nits saved outputs. The [technical package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)\nhas the rules, code, file checksums, counts at every place and run logs.\n[Earlier tests](https://github.com/Liatir/liatir-app/blob/main/showcases/claude-conjectures/report/60.md),\nincluding the failed one, are kept beside it."
   },
   {
     "id": "docs:showcases/single-cell-foundation-benchmark",

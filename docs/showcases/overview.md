@@ -32,6 +32,20 @@ not establish general superiority.
 - [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/single-cell-foundation-benchmark)
 - [Complete reproducibility artifacts: Zenodo DOI](https://doi.org/10.5281/zenodo.23187931)
 
+## Do rotifers remove segments of their own DNA?
+
+[Read the study](/showcases/rotifer-dna-segments)
+
+Some DNA molecules of *Adineta vaga*, a microscopic animal, carry segments that
+others lack. If that were ordinary inheritance, one of the two versions should
+vanish where a line of animals has lost one chromosome copy. Both remained at 25 of
+25 places, against 1 of 59 ordinary differences used as controls.
+
+The result is exploratory. A first test failed, the planned test in other lines
+ended unresolved, and the cause of the two versions is still unknown.
+
+- [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)
+
 ## Reading a showcase
 
 Read the limitations alongside the results. A figure is an aid to inspection;

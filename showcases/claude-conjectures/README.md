@@ -1,6 +1,6 @@
 # Which Claude Conjectures can public data settle?
 
-**Research draft, updated 23 December 2026.** This proposed Scientific Showcase includes a masked inventory, structural review and two artificial panels for 304. Human substitution outcomes remain hidden. No conjecture has been biologically validated here.
+**Research record, updated 25 December 2026.** One study has a [public report](https://liatir.com/showcases/rotifer-dna-segments), the rotifer study below. This package also includes a masked inventory, structural review and two artificial panels for 304. Human substitution outcomes remain hidden. No conjecture has been confirmed here.
 
 **Positive in three lines, exploratory · [60 rotifer](report/60.md).** In [two more lines](pilot/60/other-lines/README.md#result-of-the-second-analysis-both-forms-persist-in-two-other-lines), DNA molecules with and without a segment both persist at 25 of 25 loci after one chromosome copy was lost, against 1 of 59 ordinary controls. The test as first written ended unresolved, and this second analysis had its rules fixed before opening the data. Before that, in the [two-form test](pilot/60/two-forms/README.md#result), the same held at 13 of 13 loci in line D5C3, against 1 of 28 ordinary controls. The [first test](pilot/60/README.md#primary-outcome) failed at both ends of chromosome 6. A [second measurement](pilot/60/paired-check/README.md#four-library-measurement) on the same four samples supports a regional drop in DNA variation. How the two forms arise remains unknown. [304 closed](validation/304-sources/README.md#closure-on-22-december) when neither event list could be obtained from public resources.
 
@@ -48,4 +48,4 @@ Scores are priorities out of 100, never probabilities of truth. The last questio
 - [Desktop, server and command-line execution with cost estimates](report/execution.md).
 - [Internal research roadmap](../../.context/state/roadmap/claude-conjectures.md) records the review boundary and continuation order.
 
-After approval, follow the [existing Showcase](../single-cell-foundation-benchmark/README.md) for frozen protocols, small manifests, per-run evidence, measurements, limitations, failures and validation records. Large inputs and archives stay outside Git. No result, figure, publication, public documentation page or persistent archive has been created.
+After approval, follow the [existing Showcase](../single-cell-foundation-benchmark/README.md) for frozen protocols, small manifests, per-run evidence, measurements, limitations, failures and validation records. Large inputs and archives stay outside Git. Only the rotifer study has a public page and figure. There is no journal publication or persistent archive.
