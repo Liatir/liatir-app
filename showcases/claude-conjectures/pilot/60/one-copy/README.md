@@ -2,7 +2,7 @@
 
 25 December 2026 · [Study](../../../report/60.md) · [Test in other lines](../other-lines/README.md) · [Public report](https://liatir.com/showcases/rotifer-dna-segments)
 
-**Status.** Rules fixed. No sample below has been searched for segments at these places, with the one exception named under [What was known](#what-was-known-when-the-rules-were-fixed).
+**Status.** The test stopped at the founding clone and is **unresolved**: 3 lines had enough confirmed loci, and 4 were needed. A [second analysis](#second-analysis-with-its-rules-fixed-before-opening-any-descendant), exploratory, has its rules fixed. No descendant has been searched for segments at these places, with the one exception named under [What was known](#what-was-known-when-the-rules-were-fixed).
 
 ## Question
 
@@ -80,6 +80,39 @@ As before, the rarer form must be at least 2% of fragments, and at least 80% of 
 - **Artificial reads.** The [first test's artificial data](../two-forms/fixture.mjs), with one copy missing over 1.5 million letters, ran through every stage in released Liatir 1.2.0. Two libraries of ordinary depth were added together. The copy ratio came out at 0.49 to 0.51. With both forms kept, 7 of 7 candidates and 0 of 7 controls persisted. With one form removed, 0 of 7 and 0 of 7 did. Seven of nine planted candidates in that stretch were found. A separate program, [recheck.py](recheck.py), gives the same calls.
 - **Shared code.** The stages now live in [stages.js](../other-lines/src/stages.js), used by both tests. On the records of the test in other lines they give the same 24 places, the same founding clone check and the same calls at all 234 loci. Its original code is at commit dfc85ef8.
 
+## Result: stopped at the founding clone, unresolved
+
+The markers and the founding clone were read on 25 December. The Plugin then refused to open the descendants.
+
+| Line | Lost stretch found | Confirmed candidates | Confirmed controls | Enough for the stop rule |
+| --- | ---: | ---: | ---: | --- |
+| H2C3 | 1.08 Mb | 11 | 7 | Yes |
+| P500_C18_E3 | 0.78 Mb in 3 places | 4 | 11 | Yes |
+| D2C1 | 0.18 Mb | 1 | 3 | Yes |
+| H4A4 | 0.26 Mb | 4 | 1 | No, one control short |
+| P500_C30_E3 | 0.14 Mb | 0 | 1 | No |
+| P250_C8_E4, H2B4, H5A4 | None with one copy | – | – | No |
+
+Twenty candidates and 23 controls were confirmed at the deciding places. The limit that failed is the number of lines. At 6 of the 13 places our limits do not find one missing copy: both copies are still there, or the depth does not fit a single one.
+
+**The design was too hopeful.** Depth alone says that the test would have stayed unresolved without the stop. In H4A4 only the shallowest library, at 26 fragments, passes the limits, and D2C1 is expected to give 1.9 fragments of the rarer form where 3 are needed. Only H2C3 and P500_C18_E3 are deep enough.
+
+## Second analysis, with its rules fixed before opening any descendant
+
+This is a new, exploratory analysis. Its rules were written after seeing which places lost a copy, how many loci the founding clone confirms and how deep each library is. No descendant library has been searched for segments. Three limits change, in [rules.js](src/rules.js):
+
+| | Test above | Second analysis |
+| --- | --- | --- |
+| Lines that must count | 4 | 2 |
+| Share of them that must agree | 75% | 100% |
+| Candidates that must count | 10 | 6 |
+
+Everything else stays: the places, the sites, the confirmed loci, how a form is seen, which loci count, the result of one line, p < 0.01 with and without the line that has most candidates, and the groups reported apart.
+
+**What is expected from depth.** Two lines should count: P500_C18_E3 with 4 candidates and 11 controls, and H2C3 with about 6 and 7. If either falls short, the analysis is unresolved. There will be no third set of rules on these data.
+
+**What a result can mean.** It would hold for two lines, one library each. It cannot say how common the pattern is. The test above stays unresolved whatever happens here.
+
 ## Computing
 
-One rented server without a graphics card, at most $5 for the whole test, approved by the owner on 25 December. The [server scripts](../other-lines/server/) are those of the test in other lines, with this Plugin's name. The Plugin is version 1.0.0, bundle SHA-256 2bed17857f4b62f469735fe108da7b7ab823883fcb55083e4716469a103cbeec. Build this directory beside `plugin/`, `two-forms/` and `other-lines/`, whose code it imports.
+One rented server without a graphics card, at most $5 for the whole test, approved by the owner on 25 December. The [server scripts](../other-lines/server/) are those of the test in other lines, with this Plugin's name. Version 1.0.0 of the Plugin (bundle SHA-256 2bed17857f4b62f469735fe108da7b7ab823883fcb55083e4716469a103cbeec) ran every stage up to the stop. Version 1.1.0 (493a4c1044a9652ce37bccbce29386579b996312e109673cb40226facbee515e) adds only the second analysis (`followUp=true`), which repeats `confirm`, `count` and `decide`. Build this directory beside `plugin/`, `two-forms/` and `other-lines/`, whose code it imports.

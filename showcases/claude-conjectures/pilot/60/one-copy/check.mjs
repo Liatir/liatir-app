@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { confirm, decide } from './src/decide.js';
-import { LIMITS } from './src/rules.js';
+import { LIMITS, FOLLOW_UP } from './src/rules.js';
 import { EVENTS, LIBRARIES } from './src/inputs.js';
 import { EVENTS as EXAMINED } from '../other-lines/src/inputs.js';
 import { qualify, outside } from '../other-lines/src/regions.js';
@@ -50,6 +50,14 @@ assert.notEqual(decide(plan).verdict, yes);
 // The amount of the rarer form agrees with the clone when the kept copy still makes it.
 const amount = outcome([[4, 0], [4, 0], [4, 0], [4, 0]]).primary;
 assert.ok(Math.abs(amount.rarerSeen / amount.rarerExpected - 1) < 0.02, JSON.stringify(amount));
+
+// The second analysis decides from two lines, and both must agree.
+const second = (plan, options) => decide({ ...setup(plan, options), ...FOLLOW_UP }).verdict;
+assert.equal(second([[4, 0], [4, 0]]), yes);
+assert.equal(second([[0, 0], [0, 0]]), no);
+assert.equal(second([[4, 0], [4, 0], [4, 0], [0, 0]]), 'unresolved: mixed result');
+assert.equal(second([[4, 0], [4, 0]], { candidates: 2 }), 'unresolved: too few measurable candidates');
+assert.equal(second([[4, 0]], { candidates: 8 }), 'unresolved: too few measurable lines');
 
 const { confirmed: loci } = setup([[4, 0], [4, 0], [4, 0], [4, 0]]);
 const clone = (list, f = () => CLONE) => confirm({ loci: list, ancestor: list.map(f) });

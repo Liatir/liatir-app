@@ -20,3 +20,7 @@ export const LIMITS = {
   lineCandidates: 1, lineControls: 2,
   minLines: 4, minCandidates: 10, lineShare: 0.75
 };
+
+// Second analysis, fixed on 25 December 2026 after the test above stopped at the founding clone, and before any
+// descendant library was searched for segments. Every other limit stays as it is.
+export const FOLLOW_UP = { minLines: 2, minCandidates: 6, lineShare: 1 };

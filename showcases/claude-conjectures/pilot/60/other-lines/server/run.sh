@@ -2,7 +2,7 @@
 # Run every stage in released Liatir. Each step starts when its files are verified; a refusal ends the run.
 # usage: run.sh          the test
 #        run.sh second   the second analysis, from the founding clone on, with the libraries that lost a copy
-# TITLE names another Plugin with the same stages: TITLE="60 One copy" run.sh
+# TITLE and FOLDER name another Plugin with the same stages: TITLE="60 One copy" FOLDER=one-copy run.sh
 # Liatir allows one run per profile, so libraries counted at the same time (at most 8) use separate private profiles.
 set -uo pipefail
 title=${TITLE:-60 Other lines}
@@ -24,7 +24,7 @@ profiles() { while read -r label _; do
 done < $runs; }
 extra=()
 if [ "${1:-}" = second ]; then
-  extra=(--input followUp=true); used=$(node -p 'JSON.parse(fs.readFileSync("/data/work/other-lines/regions.json")).events.filter((e) => e.usable).flatMap((e) => e.used).join("|")')
+  extra=(--input followUp=true); used=$(node -p 'JSON.parse(fs.readFileSync("/data/work/'${FOLDER:-other-lines}'/regions.json")).events.filter((e) => e.usable).flatMap((e) => e.used).join("|")')
   grep -E "^($used)\b" $runs > /root/files/used.tsv; runs=/root/files/used.tsv; profiles &&
   one p0 confirm-follow-up --input stage=confirm && each count && one p0 decide-follow-up --input stage=decide
   echo "END $?"; exit

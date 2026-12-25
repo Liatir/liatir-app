@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute the verdict from the saved counts with separate code: usage recheck.py <directory with the stage records>
+"""Recompute the verdict from the saved counts with separate code: usage recheck.py <directory with the stage records> [second]
 
 It shares nothing with src/decide.js. The limits are written out from README.md, and the stratified test is computed with
 exact fractions.
@@ -10,9 +10,11 @@ from math import comb
 from pathlib import Path
 
 here = Path(sys.argv[1])
+second = 'second' in sys.argv[2:]
+min_lines, min_candidates, agree = (2, 6, 1) if second else (4, 10, 0.75)
 load = lambda name: json.loads(gzip.decompress((here / f'{name}.json.gz').read_bytes()) if (here / f'{name}.json.gz').exists() else (here / f'{name}.json').read_bytes())
 events = {e['id']: e for e in load('regions')['events'] if e['usable']}
-loci, decided = load('sites')['loci'], load('decide')
+loci, decided = load('sites')['loci'], load('decide-follow-up' if second else 'decide')
 counts = {label: {c['name']: c for c in load(f'count-{label}')['counts']} for label in {'ancestor'} | {l for e in events.values() for l in e['used']}}
 
 
@@ -68,8 +70,8 @@ for line in sorted({e['line'] for e in events.values() if e['group'] == 'primary
     print(f'{line}: candidates {a}/{n}, controls {c}/{m}: {results[line]}')
 p = chance(primary)
 without = {line: chance([r for r in primary if r[2] != line]) for line in sizes if sizes[line] == max(sizes.values())}
-share = lambda name: sum(results[l] == name for l in sizes) >= 0.75 * len(sizes)
-verdict = ('unresolved: too few measurable lines' if len(sizes) < 4 else 'unresolved: too few measurable candidates' if sum(sizes.values()) < 10
+share = lambda name: sum(results[l] == name for l in sizes) >= agree * len(sizes)
+verdict = ('unresolved: too few measurable lines' if len(sizes) < min_lines else 'unresolved: too few measurable candidates' if sum(sizes.values()) < min_candidates
            else 'both forms persist on a single chromosome copy' if share('both forms persist') and p < 0.01 and without[decided['largest']] < 0.01
            else 'the second form disappears, as ordinary inheritance predicts' if share('second form disappears') else 'unresolved: mixed result')
 for event in sorted({r[1] for r in rows if r[3] != 'primary'}):

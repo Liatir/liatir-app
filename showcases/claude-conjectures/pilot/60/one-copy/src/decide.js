@@ -50,7 +50,7 @@ function lineResult(t) {
 }
 
 /** The decision, from the added counts of every library of a line that has a single copy at each locus. */
-export function decide({ confirmed, events, counts, minLines = LIMITS.minLines, minCandidates = LIMITS.minCandidates }) {
+export function decide({ confirmed, events, counts, minLines = LIMITS.minLines, minCandidates = LIMITS.minCandidates, lineShare = LIMITS.lineShare }) {
   const used = Object.fromEntries(events.map((e) => [e.id, e.used]));
   const rows = confirmed.map((site) => {
     const libraries = Object.fromEntries(used[site.event].map((label) => {
@@ -83,7 +83,7 @@ export function decide({ confirmed, events, counts, minLines = LIMITS.minLines, 
   const [p, pWithoutLargest] = [chance(null), chance(largest)];
   const measurable = informative.reduce((n, l) => n + l.measurable, 0);
   const showing = (result) => count(informative, (l) => l.result === result);
-  const agree = (result) => showing(result) >= LIMITS.lineShare * informative.length;
+  const agree = (result) => showing(result) >= lineShare * informative.length;
   let verdict = 'unresolved: mixed result';
   if (informative.length < minLines) verdict = 'unresolved: too few measurable lines';
   else if (measurable < minCandidates) verdict = 'unresolved: too few measurable candidates';
