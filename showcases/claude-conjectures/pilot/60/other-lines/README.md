@@ -53,6 +53,6 @@ Finding sites, recognizing the two forms and calling persistence use the [limits
 
 ## Computing
 
-Everything will run in released Liatir 1.2.0 on one rented server (32 processors, 128 GB) with the [server scripts](server/). There are 250 GB of downloads. Every file is accepted only on its published size and MD5.
+Everything will run in released Liatir 1.2.0 on one rented server (16 processors, 64 GB; no 32-processor server was free) with the [server scripts](server/). There are 250 GB of downloads. Every file is accepted only on its published size and MD5.
 
 Build this directory beside `plugin/` and `two-forms/`, whose code it imports. Stages, in order: `long`, `markers`, `screen` for each library, `regions`, `sites`, `count` with `label=ancestor`, `confirm`, `count` for each other library, `decide`.
