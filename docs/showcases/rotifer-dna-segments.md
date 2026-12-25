@@ -1,6 +1,6 @@
 ---
 title: Do rotifers remove segments of their own DNA?
-description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, at 23 of 23 places against 1 of 59 controls.
+description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, even where a single copy is left.
 ---
 
 # Do rotifers remove segments of their own DNA?
@@ -15,10 +15,15 @@ copies of each chromosome and the copies can differ.
 We looked where a line of animals had **lost one of the two copies**. An inherited
 difference must end there, with one version left. At the new places we tested,
 both versions remained at **23 of 23** candidates and at **1 of 59** ordinary
-differences used as controls. Simple inheritance does not explain that. The result
-does not show what does.
+differences used as controls.
 
-[Full results, rules and code](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)
+Those lines had doubled the copy they kept. We then looked where **a single copy is
+left**, so that a cell can inherit only one version. Both versions remained at
+**12 of 12** candidates and at **1 of 23** controls. Simple inheritance does not
+explain either result. Neither shows what does.
+
+Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)
+and [single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy).
 
 ## Whose idea this is
 
@@ -36,7 +41,7 @@ does not show what does.
 All data are public. [Houtain and colleagues](https://doi.org/10.1126/sciadv.aee0891)
 kept lines of one *A. vaga* clone for up to 133 generations and sequenced them
 ([PRJNA929432](https://www.ebi.ac.uk/ena/browser/view/PRJNA929432)). Their study
-lists where a line lost one chromosome copy and doubled the other.
+lists where a line lost one chromosome copy, and whether it doubled the other.
 
 1. **Find places in long DNA reads** from another culture of the same strain. A
    *candidate* shows both versions on the chromosome copy the line later kept. A
@@ -45,7 +50,7 @@ lists where a line lost one chromosome copy and doubled the other.
 3. **Count each version** in the descendants, after the loss. Short DNA words that
    occur in only one version identify it.
 
-## Result
+## Result where the remaining copy was doubled
 
 ![Dot plot of six chromosome stretches. Candidates have 2 to 45 percent of DNA fragments with the rarer version. Nearly all controls are at zero.](/showcases/rotifer-dna-segments/both-versions.svg)
 
@@ -69,6 +74,30 @@ too few reads to count, and our rule had let them in because both versions were 
 there. The table now counts places by the number of reads alone. The conclusion is
 the same.
 
+## Result where a single copy is left
+
+| Line and place | Candidates with both versions | Controls with both versions |
+| --- | ---: | ---: |
+| P500_C18_E3, chromosomes 1, 4 and 6 | 4 of 4 | 0 of 11 |
+| H2C3, chromosome 6 | 7 of 7 | 0 of 7 |
+| D2C1, chromosome 4 | 1 of 1 | 0 of 3 |
+| Two lines with too few places | – | 1 of 2 |
+| **All deciding places** | **12 of 12** | **1 of 23** |
+| Three places reported apart | 13 of 14 | 1 of 75 |
+
+The probability of this contrast, if candidates and controls behaved alike, is
+8 × 10⁻⁷. None of these deciding places had been counted before.
+
+- **The lost copy is gone.** At the deciding places, 3,898 DNA fragments carry marks of
+  the copy that was kept and none carry marks of the lost one.
+- **The rarer version is a small minority.** Its median is 11% of the fragments. A
+  second copy present in every cell would give about half.
+- **It is usually the version with the segment**, at 10 of 12 places. Copying errors in
+  the laboratory can drop a segment, but they cannot add one back.
+
+So the molecules in one sample differ from each other at these places. Whether the
+difference lies between the cells of an animal or between animals is not known.
+
 ## What did not work
 
 - **The first test failed.** It looked for a loss of variation starting at the ends
@@ -76,10 +105,13 @@ the same.
 - **The test planned for other lines ended unresolved.** It needed four lines with
   enough places to judge. Only two had them, because most losses are shorter than
   the published table suggests.
-- **The result above comes from a second analysis.** It accepts two lines and
-  requires both to agree. We wrote its rules after learning how many places each
-  line offered, and before searching any descendant for segments. That is why we
-  call it exploratory.
+- **The single-copy test ended unresolved too.** It again needed four lines and found
+  three. Many of the published losses are too short, or did not show a single copy
+  within our limits.
+- **Both results above come from second analyses.** They accept two lines and require
+  every line to agree. We wrote their rules after learning how many places each line
+  offered, which is why we call the study exploratory. We committed them before
+  searching any descendant for segments.
 
 ## Limits
 
@@ -87,12 +119,13 @@ the same.
   insertion at the same places would also leave two versions. Anthropic reports
   that water fleas, used as a comparison, also kept two forms.
 - **One clone, one laboratory.** The candidates come from one long-read culture.
-  D2B3 and H4A4 were each read in one sample after the loss.
+  Every deciding line was read in one sample after the loss.
 - **Extra copies are possible in places.** At two of the 23 candidates, a third or
-  more of the molecules carry the segment. Another copy elsewhere in the genome could
-  explain those.
-- **Three of 147 distinct controls kept both versions.** One suggests another copy
-  in the genome. Two are unexplained.
+  more of the molecules carry the segment. At one of the 12, the rarer version has 40%.
+  Another copy elsewhere in the genome could explain those.
+- **A few controls kept both versions.** In the first analysis it was three of 147
+  distinct ones. One suggests another copy in the genome and two are unexplained. The
+  one in the single-copy analysis is unexplained too.
 
 Whether egg cells keep the segments and body cells lose them is still open.
 Anthropic compared one [library of egg DNA](https://www.ebi.ac.uk/ena/browser/view/PRJNA558051)
@@ -101,22 +134,22 @@ rule out a difference between samples.
 
 ## What would test it next
 
-The first is under way, with [rules published](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy)
-before its data was opened. The second has not started.
+Not started. These lines have little left to add, since most of their losses are now
+examined.
 
-- **The same clone, other lines.** In nine lines from the same laboratory, a stretch
-  of at least 0.3 million letters is missing from one chromosome copy. Six of those
-  lines were not used here. With a single copy left, two inherited versions are
-  impossible.
-- **Other animals.** Thirteen samples from five wild rotifer populations now have
-  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from
-  another laboratory.
+- **Other animals.** Thirteen samples from five wild rotifer populations have
+  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another
+  laboratory. The same places with both versions there would show that the pattern is
+  not special to one clone.
+- **Eggs against bodies.** Several egg and body samples from the same animals, read the
+  same way, would show whether egg cells keep the segments. No public data of that kind
+  is known to us.
 
 ## What Liatir handled
 
 Every step that decides the result ran in released Liatir 1.2.0, as a Plugin written
-for this study, on a rented server. The checks with separate code and the figure used
-its saved outputs. The [technical package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)
+for this study, on rented servers. The checks with separate code and the figure used
+its saved outputs. The [technical package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
 has the rules, code, file checksums, counts at every place and run logs.
 [Earlier tests](https://github.com/Liatir/liatir-app/blob/main/showcases/claude-conjectures/report/60.md),
 including the failed one, are kept beside it.

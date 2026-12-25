@@ -2,7 +2,7 @@
 
 25 December 2026 · [Study](../../../report/60.md) · [Test in other lines](../other-lines/README.md) · [Public report](https://liatir.com/showcases/rotifer-dna-segments)
 
-**Status.** The test stopped at the founding clone and is **unresolved**: 3 lines had enough confirmed loci, and 4 were needed. A [second analysis](#second-analysis-with-its-rules-fixed-before-opening-any-descendant), exploratory, has its rules fixed. No descendant has been searched for segments at these places, with the one exception named under [What was known](#what-was-known-when-the-rules-were-fixed).
+**Status.** The test stopped at the founding clone and is **unresolved**: 3 lines had enough confirmed loci, and 4 were needed. A [second analysis](#result-of-the-second-analysis-both-forms-persist-on-a-single-copy), exploratory, is **positive**. Both forms persist at 12 of 12 candidates and at 1 of 23 controls, in three lines that each have a single copy left. Its rules were fixed and published before any descendant was searched for segments.
 
 ## Question
 
@@ -113,6 +113,66 @@ Everything else stays: the places, the sites, the confirmed loci, how a form is 
 
 **What a result can mean.** It would hold for two lines, one library each. It cannot say how common the pattern is. The test above stays unresolved whatever happens here.
 
+## Result of the second analysis: both forms persist on a single copy
+
+| Line and place | Candidates with both forms | Controls with both forms | Result of the line |
+| --- | ---: | ---: | --- |
+| P500_C18_E3, chromosomes 1, 4 and 6 | **4 of 4** | 0 of 11 | Both forms persist |
+| H2C3, chromosome 6 | **7 of 7** | 0 of 7 | Both forms persist |
+| D2C1, chromosome 4 | **1 of 1** | 0 of 3 | Both forms persist |
+| P500_C30_E3, chromosome 3 | – | 1 of 1 | Too few loci |
+| H4A4, chromosome 6 | none deep enough | 0 of 1 | Too few loci |
+| **All deciding places** | **12 of 12** | **1 of 23** | p = 8 × 10⁻⁷, and 0.003 without H2C3 |
+| *Reported apart:* P500_C18_E3, chromosome 6 | 4 of 4 | 0 of 2 | Same place as H2C3 |
+| *Reported apart:* H2C3, chromosome 6, 2.4–3.1 | 5 of 6 | 0 of 7 | Place examined before |
+| *Reported apart:* D5C3, chromosome 1 | 4 of 4 | 1 of 66 | Used to try the method |
+
+None of the deciding loci was counted in the earlier tests. These are the 12 candidates, with fragments added over the libraries of a line:
+
+| Line | Chromosome: position | Segment length | Without the segment | With it, at each end | Rarer form |
+| --- | --- | ---: | ---: | ---: | --- |
+| P500_C18_E3 | 1: 7,099,032 | 457 | 151 | 7 and 11 | 6%, with |
+| P500_C18_E3 | 1: 7,127,007 | 230 | 98 | 40 and 39 | 29%, with |
+| P500_C18_E3 | 4: 3,223,326 | 409 | 134 | 3 and 7 | 4%, with |
+| P500_C18_E3 | 4: 3,303,872 | 144 | 123 | 9 and 11 | 8%, with |
+| H2C3 | 6: 3,297,439 | 328 | 20 | 30 and 29 | 40%, without |
+| H2C3 | 6: 3,384,688 | 250 | 51 | 6 and 4 | 9%, with |
+| H2C3 | 6: 3,547,698 | 100 | 38 | 10 and 10 | 21%, with |
+| H2C3 | 6: 3,667,203 | 396 | 40 | 4 and 7 | 12%, with |
+| H2C3 | 6: 3,856,895 | 637 | 117 | 67 and 17 | 26%, with |
+| H2C3 | 6: 4,045,207 | 228 | 108 | 2 and 6 | 4%, with |
+| H2C3 | 6: 4,116,173 | 126 | 6 | 101 and 112 | 5%, without |
+| D2C1 | 4: 241,047 | 2,121 | 33 | 8 and 16 | 27%, with |
+
+**What it means.** At these places a cell has one copy of the chromosome, so it can hold one inherited form. The samples hold both. The molecules, and so the cells or the animals of a line, must differ from each other there. Ordinary differences between the two original copies do not behave this way.
+
+**Checks on the result**
+- **Separate code gives the same verdict** and the same call at every locus ([recheck.py](recheck.py), with the word `second`).
+- **The lost copy is gone.** At the deciding places 3,898 fragments sit beside markers of the kept copy and none beside markers of the lost one. Leftover or foreign DNA from the founding clone would show there.
+- **An extra copy in every cell does not fit most places.** It would hold about half of the fragments, against the one copy left. The rarer form has a median of 11%, and less than a third at 11 of 12 loci. At 3,297,439 on chromosome 6 it has 40%, so an extra copy stays possible there.
+- **A deletion made in the laboratory does not fit either.** Copying errors can drop a segment from some molecules. They cannot add it back, and at 10 of 12 loci the rarer form is the one that carries the segment.
+- **The depth limit does not make the result.** Of all 20 confirmed candidates, shallow ones included, 17 show both forms. The other three are in H4A4, with only 12 to 18 fragments each.
+- **The amount agrees.** Beside the kept copy the rarer form has 107 fragments. Its share in the founding clone predicts 111.
+
+**What does not fit**
+- **One control kept both forms**, at 15,089,578 on chromosome 3 in P500_C30_E3: 7 fragments without the segment against about 154 with it. None of the 7 can be tied to the kept copy. It is unexplained.
+- **One control shows one end of the vanished segment**, at 3,961,262 on chromosome 6, in both H2C3 and P500_C18_E3. The rules ask for both ends. Counted as persisting, it would make the controls 2 of 23 and p = 6 × 10⁻⁶.
+- **One candidate reported apart has a single form left**, in H2C3 at 2,682,088. One fragment of the rarer form was seen where about four were expected.
+
+**What this does not show**
+- **It is exploratory.** The planned test ended unresolved, and these rules were written after its stop.
+- **Two lines carry it, one library each.** D2C1 adds one candidate. Neighboring loci in a stretch share one history, so p does not count independent events.
+- **One clone, one laboratory, one long-read culture**, as before.
+- **It does not show cutting**, its timing or the cells involved. Repeated insertion at the same places would also leave both forms.
+
+**Together with the earlier tests**, both forms persist in six lines: D5C3, D2B3, H4A4, P500_C18_E3, H2C3 and, at one locus, D2C1.
+
 ## Computing
 
-One rented server without a graphics card, at most $5 for the whole test, approved by the owner on 25 December. The [server scripts](../other-lines/server/) are those of the test in other lines, with this Plugin's name. Version 1.0.0 of the Plugin (bundle SHA-256 2bed17857f4b62f469735fe108da7b7ab823883fcb55083e4716469a103cbeec) ran every stage up to the stop. Version 1.1.0 (493a4c1044a9652ce37bccbce29386579b996312e109673cb40226facbee515e) adds only the second analysis (`followUp=true`), which repeats `confirm`, `count` and `decide`. Build this directory beside `plugin/`, `two-forms/` and `other-lines/`, whose code it imports.
+One rented RunPod server without a graphics card (32 processors, 128 GB, $1.47 an hour), with the [server scripts](../other-lines/server/) of the test in other lines and this Plugin's name. On the server only, the long reads used 30 threads and up to 14 libraries ran together. Version 1.0.0 of the Plugin (bundle SHA-256 2bed17857f4b62f469735fe108da7b7ab823883fcb55083e4716469a103cbeec) ran every stage up to the stop. Version 1.1.0 (493a4c1044a9652ce37bccbce29386579b996312e109673cb40226facbee515e) adds only the second analysis (`followUp=true`), which repeats `confirm`, `count` and `decide`.
+
+- **Order of events, all on 25 December, UTC.** The rules were pushed at 15:21 (69d05d92) and the first file was downloaded after that. The test stopped at 16:35 ([log](results/run-first.txt)). The new rules were pushed at 16:38 (0958b2d3) and the first descendant library was opened for segments after 16:39 ([log](results/run-second.txt)).
+- **Downloads.** 217 GB in 34 files, each accepted on its published size and MD5 ([record](results/downloads.txt)).
+- **Time and cost.** 82 minutes from renting to the verdict. About $2.10 of the $5 approved. The server was deleted after the copies were verified.
+
+The stage records are in [results/](results/). The Plugin's tables were not copied before the server was deleted. They only repeat these records. `confirm.json` is shortened to the names of the loci. The side figures come from [figures.py](figures.py), run outside Liatir on the saved records. Build this directory beside `plugin/`, `two-forms/` and `other-lines/`, whose code it imports.

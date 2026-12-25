@@ -1,0 +1,69 @@
+# GCA_021613535.1_ASM2161353v1_genomic.fna.gz: 1 of 1 ranges to fetch
+# SRR35653256_subreads.fastq.gz: 802 of 802 ranges to fetch
+# SRR13348929_1.fastq.gz: 388 of 388 ranges to fetch
+# SRR13348929_2.fastq.gz: 410 of 410 ranges to fetch
+# SRR23282512_1.fastq.gz: 103 of 103 ranges to fetch
+# SRR23282512_2.fastq.gz: 107 of 107 ranges to fetch
+# SRR23282502_1.fastq.gz: 131 of 131 ranges to fetch
+# SRR23282502_2.fastq.gz: 135 of 135 ranges to fetch
+# SRR23282497_1.fastq.gz: 334 of 334 ranges to fetch
+# SRR23282497_2.fastq.gz: 354 of 354 ranges to fetch
+# SRR23282532_1.fastq.gz: 310 of 310 ranges to fetch
+# SRR23282532_2.fastq.gz: 329 of 329 ranges to fetch
+# SRR23282533_1.fastq.gz: 52 of 52 ranges to fetch
+# SRR23282533_2.fastq.gz: 58 of 58 ranges to fetch
+# SRR23282527_1.fastq.gz: 96 of 96 ranges to fetch
+# SRR23282527_2.fastq.gz: 100 of 100 ranges to fetch
+# SRR23282526_1.fastq.gz: 106 of 106 ranges to fetch
+# SRR23282526_2.fastq.gz: 110 of 110 ranges to fetch
+# SRR23282518_1.fastq.gz: 111 of 111 ranges to fetch
+# SRR23282518_2.fastq.gz: 115 of 115 ranges to fetch
+# SRR23282517_1.fastq.gz: 88 of 88 ranges to fetch
+# SRR23282517_2.fastq.gz: 92 of 92 ranges to fetch
+# SRR23282507_1.fastq.gz: 85 of 85 ranges to fetch
+# SRR23282507_2.fastq.gz: 94 of 94 ranges to fetch
+# SRR23282504_1.fastq.gz: 153 of 153 ranges to fetch
+# SRR23282504_2.fastq.gz: 160 of 160 ranges to fetch
+# SRR23306601_1.fastq.gz: 238 of 238 ranges to fetch
+# SRR23306601_2.fastq.gz: 246 of 246 ranges to fetch
+# SRR23306598_1.fastq.gz: 328 of 328 ranges to fetch
+# SRR23306598_2.fastq.gz: 348 of 348 ranges to fetch
+# SRR23306596_1.fastq.gz: 146 of 146 ranges to fetch
+# SRR23306596_2.fastq.gz: 150 of 150 ranges to fetch
+# SRR23306597_1.fastq.gz: 100 of 100 ranges to fetch
+# SRR23306597_2.fastq.gz: 110 of 110 ranges to fetch
+OK GCA_021613535.1_ASM2161353v1_genomic.fna.gz 2026-12-25T15:23:19Z
+OK SRR35653256_subreads.fastq.gz 2026-12-25T15:28:38Z
+OK SRR13348929_1.fastq.gz 2026-12-25T15:30:55Z
+OK SRR13348929_2.fastq.gz 2026-12-25T15:33:18Z
+OK SRR23282512_1.fastq.gz 2026-12-25T15:33:39Z
+OK SRR23282512_2.fastq.gz 2026-12-25T15:34:20Z
+OK SRR23282502_1.fastq.gz 2026-12-25T15:35:40Z
+OK SRR23282502_2.fastq.gz 2026-12-25T15:37:01Z
+OK SRR23282497_1.fastq.gz 2026-12-25T15:40:18Z
+OK SRR23282497_2.fastq.gz 2026-12-25T15:42:19Z
+OK SRR23282532_1.fastq.gz 2026-12-25T15:44:35Z
+OK SRR23282532_2.fastq.gz 2026-12-25T15:47:19Z
+OK SRR23282533_1.fastq.gz 2026-12-25T15:47:35Z
+OK SRR23282533_2.fastq.gz 2026-12-25T15:48:02Z
+OK SRR23282527_1.fastq.gz 2026-12-25T15:48:48Z
+OK SRR23282527_2.fastq.gz 2026-12-25T15:49:35Z
+OK SRR23282526_1.fastq.gz 2026-12-25T15:50:24Z
+OK SRR23282526_2.fastq.gz 2026-12-25T15:51:14Z
+OK SRR23282518_1.fastq.gz 2026-12-25T15:54:25Z
+OK SRR23282518_2.fastq.gz 2026-12-25T15:54:36Z
+OK SRR23282517_1.fastq.gz 2026-12-25T15:55:01Z
+OK SRR23282517_2.fastq.gz 2026-12-25T15:55:43Z
+OK SRR23282507_1.fastq.gz 2026-12-25T15:56:25Z
+OK SRR23282507_2.fastq.gz 2026-12-25T15:57:09Z
+OK SRR23282504_1.fastq.gz 2026-12-25T15:58:27Z
+OK SRR23282504_2.fastq.gz 2026-12-25T16:00:17Z
+OK SRR23306601_1.fastq.gz 2026-12-25T16:04:53Z
+OK SRR23306601_2.fastq.gz 2026-12-25T16:07:17Z
+OK SRR23306598_1.fastq.gz 2026-12-25T16:10:31Z
+OK SRR23306598_2.fastq.gz 2026-12-25T16:13:57Z
+OK SRR23306596_1.fastq.gz 2026-12-25T16:14:52Z
+OK SRR23306596_2.fastq.gz 2026-12-25T16:16:09Z
+OK SRR23306597_1.fastq.gz 2026-12-25T16:16:56Z
+OK SRR23306597_2.fastq.gz 2026-12-25T16:17:51Z
+FETCH-DONE

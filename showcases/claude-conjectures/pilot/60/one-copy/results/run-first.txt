@@ -1,0 +1,53 @@
+2026-12-25T15:40:07Z long exit 0 in 688 s
+2026-12-25T15:41:26Z markers exit 0 in 74 s
+2026-12-25T15:43:59Z screen-H2B4-119 exit 0 in 153 s
+2026-12-25T15:44:35Z screen-H2C3-122 exit 0 in 189 s
+2026-12-25T15:47:21Z screen-ancestor exit 0 in 355 s
+2026-12-25T15:49:04Z screen-H4A4-118b exit 0 in 62 s
+2026-12-25T15:50:15Z screen-H4A4-61 exit 0 in 473 s
+2026-12-25T15:51:59Z screen-H5A4-67 exit 0 in 142 s
+2026-12-25T15:53:57Z screen-H5A4-131 exit 0 in 160 s
+2026-12-25T15:56:04Z screen-H4A4-118 exit 0 in 522 s
+2026-12-25T15:57:09Z screen-D2C1-49 exit 0 in 152 s
+2026-12-25T15:57:41Z screen-D2C1-79 exit 0 in 114 s
+2026-12-25T15:58:30Z screen-D5B3-83 exit 0 in 78 s
+2026-12-25T16:04:23Z screen-D5C3-45 exit 0 in 245 s
+2026-12-25T16:11:24Z screen-P250_C8_E4-1 exit 0 in 246 s
+2026-12-25T16:20:31Z screen-P500_C30_E3-1 exit 0 in 260 s
+2026-12-25T16:20:36Z screen-P500_C30_E3-2 exit 0 in 164 s
+2026-12-25T16:22:04Z screen-P500_C18_E3-1 exit 0 in 486 s
+2026-12-25T16:22:35Z regions exit 0 in 31 s
+2026-12-25T16:25:37Z sites exit 0 in 182 s
+2026-12-25T16:34:39Z count-ancestor exit 0 in 542 s
+2026-12-25T16:35:10Z confirm exit 0 in 31 s
+2026-12-25T16:35:11Z count-H5A4-131 exit 1 in 1 s
+STOP count-H5A4-131
+2026-12-25T16:35:11Z count-H2C3-122 exit 1 in 1 s
+STOP count-H2C3-122
+2026-12-25T16:35:11Z count-P500_C18_E3-1 exit 1 in 1 s
+2026-12-25T16:35:11Z count-P250_C8_E4-1 exit 1 in 1 s
+STOP count-P500_C18_E3-1
+STOP count-P250_C8_E4-1
+2026-12-25T16:35:11Z count-H4A4-118b exit 1 in 1 s
+STOP count-H4A4-118b
+2026-12-25T16:35:11Z count-D5C3-45 exit 1 in 1 s
+STOP count-D5C3-45
+2026-12-25T16:35:11Z count-H4A4-118 exit 1 in 1 s
+STOP count-H4A4-118
+2026-12-25T16:35:11Z count-H5A4-67 exit 1 in 1 s
+2026-12-25T16:35:11Z count-H4A4-61 exit 1 in 1 s
+STOP count-H4A4-61
+STOP count-H5A4-67
+2026-12-25T16:35:11Z count-D2C1-49 exit 1 in 1 s
+STOP count-D2C1-49
+2026-12-25T16:35:11Z count-H2B4-119 exit 1 in 1 s
+STOP count-H2B4-119
+2026-12-25T16:35:11Z count-P500_C30_E3-1 exit 1 in 1 s
+STOP count-P500_C30_E3-1
+2026-12-25T16:35:11Z count-D2C1-79 exit 1 in 1 s
+STOP count-D2C1-79
+2026-12-25T16:35:11Z count-D5B3-83 exit 1 in 1 s
+STOP count-D5B3-83
+2026-12-25T16:35:13Z count-P500_C30_E3-2 exit 1 in 1 s
+STOP count-P500_C30_E3-2
+END 1
