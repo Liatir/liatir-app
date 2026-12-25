@@ -1,0 +1,9 @@
+2026-12-25T19:18:29Z map-accurate exit 0 in 580 s
+2026-12-25T19:25:50Z map-nanopore-2 exit 0 in 441 s
+2026-12-25T19:47:42Z map-nanopore-1 exit 0 in 1262 s
+2026-12-25T19:50:04Z lost exit 0 in 142 s
+2026-12-25T19:50:44Z sites exit 0 in 40 s
+2026-12-25T19:51:16Z molecules-1 exit 0 in 32 s
+2026-12-25T19:51:47Z molecules-2 exit 0 in 31 s
+2026-12-25T19:52:18Z decide exit 0 in 31 s
+END 0

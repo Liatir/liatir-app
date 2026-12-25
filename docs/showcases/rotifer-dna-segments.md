@@ -1,6 +1,6 @@
 ---
 title: Do rotifers remove segments of their own DNA?
-description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, even where a single copy is left.
+description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, even in a line grown from a single egg.
 ---
 
 # Do rotifers remove segments of their own DNA?
@@ -19,18 +19,24 @@ differences used as controls.
 
 Those lines had doubled the copy they kept. We then looked where **a single copy is
 left**, so that a cell can inherit only one version. Both versions remained at
-**12 of 12** candidates and at **1 of 23** controls. Simple inheritance does not
-explain either result. Neither shows what does.
+**12 of 12** candidates and at **1 of 23** controls.
 
-Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)
-and [single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy).
+Last, we read one of those lines in **long molecules**. It grew from a single egg.
+Both versions sit whole on the one copy left, at **8 of 8** candidates and **0 of 11**
+controls, and at most places in about the same proportion as in the original strain.
+Simple inheritance does not explain these results. None of them shows what does.
+
+Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines),
+[single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy)
+and [long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules).
 
 ## Whose idea this is
 
 - **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60)
   that these animals cut about 1,450 segments out of most copies of their genome.
-  It described the two versions. Its own check of lines that had lost a chromosome
-  copy was inconclusive.
+  It described the two versions, found both in lines grown from a single egg, and
+  showed that neighboring segments tend to stay together. Its own check of lines that
+  had lost a chromosome copy was inconclusive.
 - **Antoine Houtain** had already proposed programmed DNA elimination in relatives
   of this animal, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).
   It concerns large regions near chromosome ends, mainly in *Adineta ricciae*. The
@@ -101,6 +107,30 @@ The probability of this contrast, if candidates and controls behaved alike, is
 So the molecules in one sample differ from each other at these places. Whether the
 difference lies between the cells of an animal or between animals is not known.
 
+## Result on whole molecules
+
+P500_C18_E3 was sequenced again after six more months, in reads long enough to hold a
+segment and thousands of letters around it. We fixed the rules before searching them.
+
+![Dot plot of twelve places. At ten, the share of molecules with the segment is nearly the same in the founding strain and in the line grown from one egg, mostly 3 to 7 percent.](/showcases/rotifer-dna-segments/same-share.svg)
+
+- **Both versions are there whole**, at 8 of 8 candidates and 0 of 11 controls, on the
+  only chromosome copy left. The short reads had already shown both versions at these
+  eight places.
+- **Neighboring segments mostly stay or go together**, in 4 of 5 pairs. At one of them a
+  segment often stays without its neighbor.
+- **The proportions are nearly the same as before.** At 10 of 12 places the share of
+  molecules with the segment matches another culture of the founding strain. One egg
+  with one chromosome copy would pass on one version, leaving 0% or 100%. We noticed
+  this while checking the result. It was not one of our questions.
+- **No molecule comes from the lost copy**, with or without the segments: 31,942
+  molecules match the copy that was kept and none match the other. An egg could in
+  principle carry two separate genomes, one with the segments and one without. Both
+  would then have had to lose the same stretch of the same copy, at three places.
+
+In these stretches, one inherited genome appears to give rise to both versions. That
+fits Anthropic's idea. It is still not proof that the segments are cut out.
+
 ## What did not work
 
 - **The first test failed.** It looked for a loss of variation starting at the ends
@@ -111,7 +141,11 @@ difference lies between the cells of an animal or between animals is not known.
 - **The single-copy test ended unresolved too.** It again needed four lines and found
   three. Many of the published losses are too short, or did not show a single copy
   within our limits.
-- **Both results above come from second analyses.** They accept two lines and require
+- **The long molecules added no new place.** We named five that had never been tested.
+  Four had lost too little DNA for our limits and one held no candidate.
+- **One place counted by our rules was false.** The rules gave 9 of 9 on long molecules.
+  At one place the reads belonged to another piece of DNA, so we report 8 of 8.
+- **The first two results come from second analyses.** They accept two lines and require
   every line to agree. We wrote their rules after learning how many places each line
   offered, which is why we call the study exploratory. We committed them before
   searching any descendant for segments.
@@ -122,7 +156,8 @@ difference lies between the cells of an animal or between animals is not known.
   insertion at the same places would also leave two versions. Anthropic reports
   that water fleas, used as a comparison, also kept two forms.
 - **One clone, one laboratory.** The candidates come from one long-read culture.
-  Every deciding line was read in one sample after the loss.
+  Every deciding line was read in one sample after the loss, except P500_C18_E3, which
+  was read twice.
 - **Extra copies are possible in places.** At two of the 23 candidates, a third or
   more of the molecules carry the segment. At one of the 12, the rarer version has 40%.
   Another copy elsewhere in the genome could explain those.
@@ -137,12 +172,8 @@ rule out a difference between samples.
 
 ## What would test it next
 
-The rules of the first are
-[published](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules). The others have not started.
+Neither of these has started.
 
-- **Long reads of a line with a single copy.** P500_C18_E3 also has
-  [public Nanopore reads](https://www.ebi.ac.uk/ena/browser/view/SRR23306593). One read can cover a segment and thousands of letters around it, so it
-  could show each version whole on the only copy left.
 - **Other animals.** Thirteen samples from five wild rotifer populations have
   [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another
   laboratory. The same places with both versions there would show that the pattern is

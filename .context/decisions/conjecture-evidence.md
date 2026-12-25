@@ -114,3 +114,12 @@ The owner approved a [confirming test](../../showcases/claude-conjectures/pilot/
 The one-copy test stopped under its own rule, with three lines of the four required. Read depth alone showed that only two would have been deep enough, so the design had been too hopeful. The data was on the server, unopened, and within the approved $5. A second analysis was written with three limits changed: two lines, all in agreement, and six candidates. It was pushed at 16:38 UTC, before the first descendant was searched for segments. The page said in advance that there would be no third set of rules on these data. Rejected: calling its positive result the outcome of the planned test, and lowering the depth a place needs, which would have changed which places count.
 
 This is the second planned test in a row that stopped for too few places. Before a next test is fixed, estimate from public tables and depth how many places will count, and set the minimum from that estimate.
+
+## 25 December 2026 · long molecules of a single-copy line
+
+The owner approved up to $5 and supplied Houtain's thesis. The [test](../../showcases/claude-conjectures/pilot/60/long-molecules/README.md) took both Nanopore libraries of P500_C18_E3 and every loss the published table lists for that line. Its rules were pushed at 19:04 UTC, before the server existed. Both planned answers were positive.
+
+- **One locus the rules counted is reported as false.** The verdict of the rules stays 9 of 9, and every public text leads with 8 of 8. Rejected: dropping it silently, and reporting only the number the rules gave. In a next test, molecules with and without a segment must reach equally far on both sides of it.
+- **The shares after a single egg and the absence of the lost copy are reported as unplanned.** They are the strongest argument so far against inheritance, but they were noticed after the result. A next test that uses them must fix the rule first, on other lines.
+- **Rejected: a search for removed pieces as DNA circles.** These libraries were treated to remove short fragments, and most segments are under 700 letters. Finding none would say nothing.
+- **Selected alignments were copied home while the server ran** (1.5 GB instead of 152 GB). Later checks then needed no server. Do the same next time.

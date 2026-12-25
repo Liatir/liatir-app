@@ -40,12 +40,13 @@ Some DNA molecules of *Adineta vaga*, a microscopic animal, carry segments that
 others lack. If that were ordinary inheritance, one of the two versions should
 vanish where a line of animals has lost one chromosome copy. Both remained at 23 of
 23 places, against 1 of 59 ordinary differences used as controls. Where a single copy
-is left, they remained at 12 of 12 places, against 1 of 23.
+is left, they remained at 12 of 12 places, against 1 of 23. Long reads of one of those
+lines, grown from a single egg, show both versions whole on that copy.
 
-The result is exploratory. A first test failed, the planned test in other lines
-ended unresolved, and the cause of the two versions is still unknown.
+The result is exploratory. A first test failed, two planned tests ended unresolved,
+and the cause of the two versions is still unknown.
 
-- [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines)
+- [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
 
 ## Reading a showcase
 

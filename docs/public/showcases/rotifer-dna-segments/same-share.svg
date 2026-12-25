@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 512" width="760" height="512" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>After a single egg, most places show the same share as before</title>
+<rect width="760" height="512" rx="8" fill="#ffffff"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="34.0" fill="#191919" font-size="17" text-anchor="start" font-weight="600">After a single egg, most places show the same share as before</text>
+<circle cx="25.0" cy="62" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="36.0" y="66.0" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Founding strain, another culture</text>
+<path d="M261.0 55.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="273.0" y="66.0" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Line grown from one egg, one chromosome copy left</text>
+<line x1="236.0" x2="236.0" y1="94" y2="438" stroke="#191919"/><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="236.0" y="456.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">0%</text>
+<line x1="332.0" x2="332.0" y1="94" y2="438" stroke="#e4e4e4"/><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="332.0" y="456.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">20%</text>
+<line x1="428.0" x2="428.0" y1="94" y2="438" stroke="#e4e4e4"/><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="428.0" y="456.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">40%</text>
+<line x1="524.0" x2="524.0" y1="94" y2="438" stroke="#e4e4e4"/><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="524.0" y="456.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">60%</text>
+<line x1="620.0" x2="620.0" y1="94" y2="438" stroke="#e4e4e4"/><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="620.0" y="456.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">80%</text>
+<line x1="716.0" x2="716.0" y1="94" y2="438" stroke="#191919"/><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="716.0" y="456.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">100%</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="114.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 1, 7,099,032</text>
+<circle cx="257.9" cy="106" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M258.7 107.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="142.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 1, 7,125,682</text>
+<circle cx="266.4" cy="134" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M255.6 135.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<line x1="399.0" x2="381.2" y1="166" y2="166" stroke="#666666" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="170.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 1, 7,127,007</text>
+<circle cx="399.0" cy="166" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M381.2 159.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<line x1="290.4" x2="258.9" y1="194" y2="194" stroke="#666666" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="198.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 4, 3,223,326</text>
+<circle cx="290.4" cy="194" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M258.9 187.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="226.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 4, 3,299,028</text>
+<circle cx="259.6" cy="218" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M269.6 219.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="254.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 4, 3,303,872</text>
+<circle cx="267.2" cy="246" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M269.6 247.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<line x1="503.1" x2="416.7" y1="278" y2="278" stroke="#666666" stroke-width="2"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="282.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 6, 3,856,895</text>
+<circle cx="503.1" cy="278" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M416.7 271.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="310.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 6, 3,920,778</text>
+<circle cx="265.8" cy="302" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M266.8 303.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="338.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 6, 3,932,666</text>
+<circle cx="265.8" cy="330" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M261.0 331.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="366.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 6, 4,045,207</text>
+<circle cx="255.9" cy="358" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M259.4 359.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="394.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 6, 4,109,039</text>
+<circle cx="250.8" cy="386" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M260.1 387.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="20.0" y="422.0" fill="#191919" font-size="13" text-anchor="start" font-weight="400">Chromosome 6, 4,116,173</text>
+<circle cx="692.3" cy="414" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
+<path d="M690.8 415.5l6.5 6.5l-6.5 6.5l-6.5 -6.5z" fill="#f47230" stroke="#ffffff" stroke-width="1"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="476.0" y="476.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">DNA molecules that carry the segment</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="476.0" y="496.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">Simple inheritance from one egg would leave 0% or 100%</text>
+</svg>
