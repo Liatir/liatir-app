@@ -2,7 +2,7 @@
 
 26 December 2026 · [Study](../../../report/60.md) · [Last test, on long molecules](../long-molecules/README.md) · [Test on single animals](../single-animals/README.md) · [Public report](https://liatir.com/showcases/rotifer-dna-segments)
 
-**Status.** Draft. The limits below are provisional until depth and markers of the lines are known. No line has been opened for segments.
+**Status.** Rules fixed on 26 December 2026, after reading depth and markers of all lines and before opening any line for segments. The first question [cannot be decided](#what-depth-and-markers-already-tell) with new places. The second can. Results will follow.
 
 ## Question
 
@@ -28,8 +28,9 @@ They are in [rules.js](src/rules.js).
 3. **Confirmed places.** Both forms must also be in the short reads of the founding culture, with the segment still at 25% or less. No line is opened for segments before that.
 4. **Lost copies.** From single-letter differences alone, in windows of 50,000 letters. A window is lost when at most 10% of its markers still show both letters. A second genome that kept both copies would leave a little of the lost letter, so up to 10% of it does not count as a copy still there. Otherwise this rule would hide what the first question looks for.
 5. **Samples of one line** are added together.
+6. **Only new places decide.** Where an earlier test read the segments of the same line, the place is reported apart.
 
-**First question.** Only places that no earlier test read can decide. For each line, the fragments with a segment that sit beside a marker of the lost copy are added up. Two inherited genomes predict how many there should be: the founding culture says how the segments split between the two copies. A line counts when that prediction is at least 5 fragments.
+**First question.** For each line, the fragments with a segment that sit beside a marker of the lost copy are added up. Two inherited genomes predict how many there should be: the founding culture says how the segments split between the two copies. A line counts when that prediction is at least 5 fragments.
 
 | Result | Condition |
 | --- | --- |
@@ -41,11 +42,18 @@ They are in [rules.js](src/rules.js).
 
 | Result | Condition |
 | --- | --- |
-| **The share is kept** | At least 10 lines count, and in 75% of them at least 75% of the places have the same share |
-| **It settled, as ordinary inheritance predicts** | At least 10 lines count, and in 75% of them at least 75% of the places settled |
+| **The share is kept** | At least 15 lines count, and in 75% of them at least 75% of the places have the same share |
+| **It settled, as ordinary inheritance predicts** | At least 15 lines count, and in 75% of them at least 75% of the places settled |
 | **Unresolved** | Anything else |
 
-**Reported beside the result, not decided:** the places read by earlier tests, how the shares of all places of a sample move together, as if one dial moved them, and whether the places that are common in the founding culture stay the common ones.
+**Reported beside the result, not decided:** the places read by earlier tests, whether ordinary differences settle where a line lost one copy, how the shares of all places of a sample move together, as if one dial moved them, and whether the places that are common in the founding culture stay the common ones.
+
+## What depth and markers already tell
+
+The founding culture was read first. In its long reads the Plugin found 557 candidates and locked them with 600 controls. Its short reads confirmed **543 candidates and all 600 controls**. The markers and depth of the 22 lines then say how many of those places can count ([estimate.mjs](estimate.mjs)). No line was opened for segments.
+
+- **First question: unresolved, whatever the lines show.** Nine lines lost one copy over at least 100,000 letters. Those stretches hold 57 confirmed candidates, and earlier tests had already read 56 of them in the same lines. **One new place** is left, in D5C3, and 3 lines are needed. The Plugin still counts the places read before. Earlier tests [reported](../one-copy/README.md#result-of-the-second-analysis-both-forms-persist-on-a-single-copy) most of those fragments without a rule for them, so they are not new evidence.
+- **Second question: enough data.** 19 lines have at least 20 new places that are deep enough, 18 of them over 200. D2A1, D3A1 and D4A3 were read too thinly. The minimum was raised from 10 lines to 15.
 
 ## What a result can mean
 
@@ -56,13 +64,13 @@ They are in [rules.js](src/rules.js).
 ## Checks before the data
 
 - **Decision rules.** [check.mjs](check.mjs) tests every verdict on invented counts.
-- **Artificial reads.** [fixture.mjs](fixture.mjs) builds the founding culture and four lines on 2 million real letters of chromosome 6. In released Liatir 1.2.0, 34 of 42 planted candidates and 18 of 20 controls were found and confirmed, and nothing else was. All four lines were called right:
+- **Artificial reads.** [fixture.mjs](fixture.mjs) builds the founding culture and four lines on 2 million real letters of chromosome 6. In released Liatir 1.2.0, 33 of 42 planted candidates and 18 of 20 controls were found and confirmed, and nothing else was. All four lines were called right:
 
 | Artificial line | Fragments with a segment on the lost copy | Predicted by two genomes | Places with the same share |
 | --- | ---: | ---: | ---: |
-| Keeps every share | – | – | 34 of 34 |
-| Settled on one form | – | – | 0 of 34 |
-| Lost a copy, one genome | 0 | 148 | 28 of 28 |
-| Lost a copy, a second genome keeps both | 274 | 261 | 28 of 31 |
+| Keeps every share | – | – | 33 of 33 |
+| Settled on one form | – | – | 0 of 33 |
+| Lost a copy, one genome | 0 | 148 | 27 of 27 |
+| Lost a copy, a second genome keeps both | 274 | 261 | 27 of 30 |
 
 - **Separate code.** [recheck.py](recheck.py) repeats both decisions from the saved counts and agrees with the Plugin.

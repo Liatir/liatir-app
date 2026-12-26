@@ -71,10 +71,10 @@ export function rankCorrelation(x, y) {
   return a.length > 2 && size(a) && size(b) ? cross / size(a) / size(b) : null;
 }
 
-/** Second question: is the share of each form in a line the one of the founding culture, or has it settled at none or all? */
-export function sameShare({ lines, minLines = DECISION.shareLines }) {
+/** Second question: is the share of each form in a line the one of the founding culture, or has it settled at none or all? `read` as above. */
+export function sameShare({ lines, read = false, minLines = DECISION.shareLines }) {
   const rows = lines.map(({ line, sites }) => {
-    const all = sites.filter((s) => s.kind === 'candidate').map(compare);
+    const all = sites.filter((s) => s.kind === 'candidate' && s.read === read).map(compare);
     const mine = all.filter((c) => c.call !== 'does not count');
     const n = Object.fromEntries(['same share', 'settled', 'between'].map((call) => [call, count(mine, (c) => c.call === call)]));
     const result = mine.length < DECISION.lineSites ? 'too few sites' : share(n['same share'], mine.length) >= DECISION.siteShare ? 'same share'

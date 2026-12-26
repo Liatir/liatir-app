@@ -153,7 +153,7 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
       }) };
     });
     const few = synthetic ? { minLines: 1 } : {};
-    summary = { oneGenome: { new: oneGenome({ lines: result, ...few }), readBefore: oneGenome({ lines: result, read: true, minLines: 1 }) }, sameShare: sameShare({ lines: result, ...few }),
+    summary = { oneGenome: { new: oneGenome({ lines: result, ...few }), readBefore: oneGenome({ lines: result, read: true, minLines: 1 }) }, sameShare: { new: sameShare({ lines: result, ...few }), readBefore: sameShare({ lines: result, read: true, minLines: 1 }) },
       sites: result.flatMap(({ line, sites: s }) => s.map((x) => ({ line, contig: x.contig, pos: x.pos, len: x.len, kind: x.kind, lost: x.lost, read: x.read, ...compare(x), copies: x.now.copies }))) };
     table = tsv(['line', 'contig', 'position', 'kind', 'lost', 'share_founding', 'share_line', 'fragments', 'call'],
       summary.sites.map((s) => [s.line, s.contig, s.pos, s.kind, s.lost ?? '', s.before.toFixed(4), s.after.toFixed(4), s.total, s.kind === 'candidate' ? s.call : '']));

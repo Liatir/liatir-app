@@ -29,10 +29,12 @@ assert.equal(oneGenome({ lines: lost(seen(90, 5, 0)).slice(0, 2) }).verdict, 'un
 assert.equal(oneGenome({ lines: lost(seen(90, 5, 0)).map((l) => ({ ...l, sites: l.sites.map((s) => ({ ...s, read: true })) })) }).verdict, 'unresolved: too few lines');
 
 const lines = (n, now) => Array.from({ length: n }, (_, i) => line(`l${i}`, many(DECISION.lineSites, { now })));
-assert.equal(sameShare({ lines: lines(12, seen(90, 5, 5)) }).verdict, 'the lines keep the share of the founding culture');
-assert.equal(sameShare({ lines: lines(12, seen(100, 0)) }).verdict, 'the lines settled on one form, as ordinary inheritance predicts');
-assert.equal(sameShare({ lines: [...lines(6, seen(100, 0)), ...lines(6, seen(90, 5, 5))] }).verdict, 'unresolved: mixed result');
-assert.equal(sameShare({ lines: lines(9, seen(90, 5, 5)) }).verdict, 'unresolved: too few lines');
+const enough = DECISION.shareLines;
+assert.equal(sameShare({ lines: lines(enough, seen(90, 5, 5)) }).verdict, 'the lines keep the share of the founding culture');
+assert.equal(sameShare({ lines: lines(enough, seen(100, 0)) }).verdict, 'the lines settled on one form, as ordinary inheritance predicts');
+assert.equal(sameShare({ lines: [...lines(enough / 2, seen(100, 0)), ...lines(enough / 2 + 1, seen(90, 5, 5))] }).verdict, 'unresolved: mixed result');
+assert.equal(sameShare({ lines: lines(enough - 1, seen(90, 5, 5)) }).verdict, 'unresolved: too few lines');
+assert.equal(sameShare({ lines: lines(enough, seen(90, 5, 5)), read: true }).verdict, 'unresolved: too few lines');
 assert.deepEqual([rankCorrelation([1, 2, 3, 4], [10, 20, 30, 40]), rankCorrelation([1, 2, 3], [3, 2, 1])].map((x) => Math.round(x * 100)), [100, -100]);
 console.log('the rules hold');
 
@@ -45,8 +47,8 @@ if (truthPath) {
   for (const kind of ['candidate', 'control']) console.log(`${kind}: ${sites.filter((s) => s.kind === kind).length} of ${truth.filter((f) => f.truth === kind).length} confirmed`);
   const result = json('decide');
   for (const l of result.oneGenome.new.lines) console.log(`lost copy, ${l.line}: ${l.sites} sites, ${l.lost} fragments on the lost copy, ${l.kept} on the kept one, ${l.predicted.toFixed(1)} predicted by two genomes`);
-  for (const l of result.sameShare.lines) console.log(`share, ${l.line}: ${l['same share']} same, ${l.settled} settled, ${l.between} between of ${l.counted}; rank correlation ${l.correlation?.toFixed(2)}`);
+  for (const l of result.sameShare.new.lines) console.log(`share, ${l.line}: ${l['same share']} same, ${l.settled} settled, ${l.between} between of ${l.counted}; rank correlation ${l.correlation?.toFixed(2)}`);
   const [one, two] = ['One', 'Two'].map((n) => result.oneGenome.new.lines.find((l) => l.line === n));
   assert.ok(one.counts && one.lost <= 0.1 * one.predicted && two.counts && two.lost >= 0.5 * two.predicted);
-  assert.deepEqual(['Same', 'Settled', 'One'].map((n) => result.sameShare.lines.find((l) => l.line === n).result), ['same share', 'settled', 'same share']);
+  assert.deepEqual(['Same', 'Settled', 'One'].map((n) => result.sameShare.new.lines.find((l) => l.line === n).result), ['same share', 'settled', 'same share']);
 }

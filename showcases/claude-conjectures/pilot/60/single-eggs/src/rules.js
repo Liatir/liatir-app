@@ -21,7 +21,8 @@ export const DECISION = {
   hetLow: 0.2, hetHigh: 0.8, homTail: 0.1, depthLow: 0.2, depthHigh: 2.5,
   evenStretches: false,
 
-  // First question, only at places that no earlier test read
+  // Both questions: only places that no earlier test read in that line
+  // First question
   predictedLost: 5,                // fragments of the lost copy that two genomes predict, for a line to count
   lostLines: 3, oneGenome: 0.1, twoGenomes: 0.5,
 
@@ -29,5 +30,5 @@ export const DECISION = {
   expectedMinor: 6,                // expected fragments with the segment, for a site to count
   near: 2.5, gone: 0.1, fixed: 0.4,   // the share against that of the founding culture
   lineSites: 20, siteShare: 0.75,
-  shareLines: 10, lineShare: 0.75
+  shareLines: 15, lineShare: 0.75    // depth lets 19 lines count
 };

@@ -23,12 +23,12 @@ for (const line of new Set(stretches.map((s) => s.line))) {
     const stretch = mine.find((s) => s.contig === site.contig);
     const copy = lostCopy(site, stretch);
     const ratio = copy ? depth(stretch.used) : all;
-    if (forms(site.founding).withSegment * ratio >= DECISION.expectedMinor) counted++;
+    if (!readBefore(line, site) && forms(site.founding).withSegment * ratio >= DECISION.expectedMinor) counted++;
     if (copy && readBefore(line, site)) before++;
     else if (copy) { lost++; predicted += site.founding.copies.retained[copy] * ratio; }
   }
   if (predicted >= DECISION.predictedLost) lines++;
   if (counted >= DECISION.lineSites) deep++;
-  console.log(`${line}: depth ${all.toFixed(2)} of the founding culture, ${(mine.reduce((n, s) => n + s.lostLength, 0) / 1e6).toFixed(1)} million letters lost, ${lost} new places there (${before} read before), ${predicted.toFixed(1)} fragments predicted by two genomes; ${counted} places deep enough`);
+  console.log(`${line}: depth ${all.toFixed(2)} of the founding culture, ${(mine.reduce((n, s) => n + s.lostLength, 0) / 1e6).toFixed(1)} million letters lost, ${lost} new places there (${before} read before), ${predicted.toFixed(1)} fragments predicted by two genomes; ${counted} new places deep enough`);
 }
 console.log(`first question: ${lines} lines can count, ${DECISION.lostLines} needed. Second question: ${deep} lines, ${DECISION.shareLines} needed`);

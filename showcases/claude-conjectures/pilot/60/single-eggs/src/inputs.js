@@ -49,5 +49,7 @@ export const LIBRARIES = {
 };
 export const CHROMOSOMES = ['CP075492.1', 'CP075493.1', 'CP075494.1', 'CP075495.1', 'CP075496.1', 'CP075497.1'];
 export const lineOf = (label) => label.split('-')[0];
+// The first test also read H3C4, as a comparison, where D5C3 lost a copy.
+const READ = [...OTHER, ...SINGLE, { line: 'H3C4', contig: 'CP075497.1', start: 1e6, stop: 3e6 }];
 /** Did an earlier test read the segments of this line at this place? */
-export const readBefore = (line, site) => [...OTHER, ...SINGLE].some((e) => e.line === line && e.contig === site.contig && site.pos >= e.start && site.pos < e.stop);
+export const readBefore = (line, site) => READ.some((e) => e.line === line && e.contig === site.contig && site.pos >= e.start && site.pos < e.stop);

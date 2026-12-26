@@ -9,7 +9,7 @@ from pathlib import Path
 here = Path(sys.argv[1])
 load = lambda name: json.loads(gzip.decompress(p.read_bytes()) if (p := here / f'{name}.json.gz').exists() else (here / f'{name}.json').read_bytes())
 decided, locked, regions = load('decide'), load('lock')['sites'], load('regions')['stretches']
-LINES, SHARE_LINES = (1, 1) if decided.get('synthetic') else (3, 10)
+LINES, SHARE_LINES = (1, 1) if decided.get('synthetic') else (3, 15)
 middle = lambda v: sorted(v)[len(v) // 2]
 ratio = lambda a, b: a / b if b else 0
 
@@ -56,7 +56,9 @@ for line, own in libraries.items():
             same = False
         if site['kind'] != 'candidate':
             continue
-        if gone and (line, site['contig'], site['pos']) not in read_before:
+        if (line, site['contig'], site['pos']) in read_before:
+            continue
+        if gone:
             was = before['copies']['retained']
             lost_total += carry[gone]
             kept_total += carry['L' if gone == 'R' else 'R']
@@ -84,7 +86,7 @@ second = ('unresolved: too few lines' if len(told) < SHARE_LINES else
           'the lines settled on one form, as ordinary inheritance predicts' if told.count('settled') >= 0.75 * len(told) else 'unresolved: mixed result')
 print(f'{len(counted)} lines, ratio {whole:.3f}: {first}\n{len(told)} lines: {second}')
 
-one, two = decided['oneGenome']['new'], decided['sameShare']
+one, two = decided['oneGenome']['new'], decided['sameShare']['new']
 same = (same and first == one['verdict'] and second == two['verdict'] and abs(whole - one['ratio']) < 1e-9
         and all((r['lost'], r['kept']) == copies[r['line']][:2] and abs(r['predicted'] - copies[r['line']][2]) < 1e-6 for r in one['lines'])
         and shares == {r['line']: r['result'] for r in two['lines']})
