@@ -1,0 +1,70 @@
+# 60 · the same few nuclei, and the same places in other species
+
+**Plan of 26 December 2026** · [Living report](claude-conjectures.md) · [Decisions](../../decisions/conjecture-evidence.md) · [Plan of the two tests before](../../history/claude-60-next-tests.md)
+
+## Progress
+
+Update this table, commit and push after each finished step. Mark a step done only with proof: a commit, a file or a check. For test 9 write the state, never the numbers or the direction, until the owner has seen the result.
+
+| Step | State | Date | Proof | Spent |
+| --- | --- | --- | --- | ---: |
+| Plan written | Done | 26 December 2026 | This document | $0 |
+| Test 8, nuclei: Plugin, artificial data, trial without the segments | Running | | | |
+| Test 8: rules published | | | | |
+| Test 8: run, separate recount, published | | | | |
+| Test 9, species: Plugin, artificial data, how related the genomes are | | | | |
+| Test 9: rules published | | | | |
+| Test 9: run, separate recount, shown to the owner | | | | |
+| Servers and temporary key deleted | | | | |
+| Draft of the scientific article, for the owner to read | | | | |
+
+- **Servers on now:** `liatir-60-hic`, id `qsbm2ykwu1nl7r`, 16 processors, $0.736 an hour, since 14:23 UTC. No network disk.
+- **Balance before the first server:** $26.84.
+- **Next action:** write the Plugin of test 8 and count contacts among ordinary places only, to size the test.
+
+## Start here
+
+1. Work in `C:\Users\loren\Documents\GitHub\liatir-conjectures`, branch `research/claude-conjectures`. Publish with `git push origin HEAD:main`. Leave the `liatir-stack` and `liatir-60` checkouts alone, and the seven stopped CellGemma Pods.
+2. Read *Resume here* in the living report, then this plan.
+3. Answer the owner in short, plain Italian.
+
+**Approved by the owner on 26 December**
+
+- **Both tests, with no ceiling on spending.** All of the RunPod credit may be used, and they will add more if it is needed. Say the hourly price in chat before creating a server.
+- **Everything runs in Liatir and can be repeated there.** What Liatir cannot do yet becomes a Plugin, or goes through an API Connector or MCP. That includes side numbers and figures, which earlier tests made with loose scripts.
+- **All computing runs on RunPod, even small jobs.** Only editing, commits and repository checks run on the owner's computer.
+- **Results that use the Sanger animals (test 9) stay off `main` until the owner has seen them.** Test 8 uses public data and can be published as before.
+- **Do not contact researchers.** Rules are public before the data that decide are opened, and do not change afterwards. A negative or unresolved result is reported as plainly as a positive one.
+
+## Test 8 · do the segments sit in the same few nuclei?
+
+**Why it matters.** About 5–7% of the molecules carry a segment. If some cells keep the whole genome and the others remove the segments, all segments sit in the same few nuclei. If each segment comes and goes alone, they do not. No test so far separates these two.
+
+**Data.** One public Hi-C library of the founding clone (SRR13348925, 55,464,776 pairs of 68 letters). Each pair joins two stretches of DNA that lay together in one nucleus.
+
+**Idea.** Take contacts between two places on **different chromosomes**. If one end falls in a segment, how often does the other end fall in a segment too?
+
+- Independent segments: as often as at any other contact of the same two places.
+- Segments in the same 5% of nuclei: about 20 times more often.
+- Ordinary inherited insertions are in every nucleus, so they must show no excess. They check the method.
+
+**The weak point is the small number of contacts.** The 543 known places add up to about 34,000 letters in 200 million. By a rough estimate that gives about 5 segment-to-segment contacts if all sit together and fewer than 1 if not. Two things raise it, and both must be settled before the segments are read in this library:
+
+1. **A wider list of segments.** The count grows with the square of their length. Earlier tests needed two readable junctions and markers beside each segment. This one only needs words that no other place has.
+2. **The whole genome as partner**, not only the surroundings of the known places.
+
+**Order of work.** Write the Plugin and check it on artificial nuclei with known answers. Then a trial that leaves the segments out of the word list, so that it cannot see them. It measures how many contacts there are and whether ordinary insertions behave. Fix the rules from that and publish them. Only then read the segments.
+
+## Test 9 · removed, or inserted?
+
+**Why it matters.** Both forms on one chromosome copy could also mean that segments are inserted again and again. A segment as old as the split between two species cannot be a recent insertion. If it is rare in each of them, most copies must lose it again in every generation.
+
+**Data.** The genomes and site lists of test 6, in `E:/liatir-60/private/single-animals`: *Adineta* NORD6, AUS7 and *A. vaga*, *Macrotrachela* LONGA1 and AUS9. They use Sanger data.
+
+**Idea.** Find the same place in two species by the letters beside it. Ask whether both species have a rare segment there, and whether the two segments resemble each other. Compare with ordinary insertions, and with chance.
+
+**Before the rules:** how related the genomes are, from the letters beside the places only. If two species are too distant to compare such places at all, the test cannot decide, and the page says so before the run.
+
+**Also:** do the ends of the segments in the wild animals look like those of *A. vaga*? The pattern is learned in *A. vaga* and tested in the others.
+
+**The 11 wild clones L1 to L11 cannot serve here.** Only 12–15% of their short reads match our reference.
