@@ -9,18 +9,18 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Step | State | Date | Proof | Spent |
 | --- | --- | --- | --- | ---: |
 | Plan written | Done | 26 December 2026 | This document | $0 |
-| Test 6: Plugin and artificial animals | Not started | | | |
-| Test 6, step A: trial | Not started | | | |
+| Test 6: Plugin and artificial animals | Running: code written, artificial animals from end to end on a server | 26 December 2026 | `single-animals/check.mjs` passes on invented molecules | |
+| Test 6, step A: trial | Running: downloads and assembly only | 26 December 2026 | | |
 | Test 6, step B: rules published | Not started | | | |
 | Test 6: run and separate recount | Not started | | | |
 | Test 6: shown to the owner | Not started | | | |
-| Test 7: rules published | Not started | | | |
+| Test 7: rules published | Started: Plugin written, not yet run on artificial lines | 26 December 2026 | `single-eggs/check.mjs` passes on invented lines | |
 | Test 7: run and separate recount | Not started | | | |
 | Living report, decisions and status updated | Not started | | | |
 
-- **Servers and disks on now:** none.
-- **Spent so far:** $0 of $40.
-- **Next action:** write the `60 Single animals` Plugin and its artificial animals.
+- **Servers and disks on now** (both in EUR-IS-1, no network disk): `liatir-60-dev`, id `hrnl7js2lu4tak`, 8 processors, $0.368 an hour, since 01:23 UTC on 26 December; `liatir-60-trial`, id `2x79frh1yc5fni`, 32 processors, $1.472 an hour, since 01:31 UTC.
+- **Spent so far:** under $0.50 of $40, estimated from the hourly prices.
+- **Next action:** pass the artificial animals, publish the Plugin code of test 6, then the trial on SVEN1, AUS9 and *A. vaga*.
 
 ## Start here
 
