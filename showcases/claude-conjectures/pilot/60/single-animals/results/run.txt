@@ -1,0 +1,77 @@
+== Decision in Liatir
+2026-12-26T04:53:22Z decide exit 0 in 32 s
+END decide NORD6-b,NORD6-c,NORD6-d,LONGA1-b,LONGA1-c,LONGA1-d,AUS7-b,AUS7-c,TARDI-b 0
+
+== recheck.py on all animals (it writes 0 for a p too small for its number format)
+NORD6-b: molecules with a segment 1175 of 1876, candidates 215 of 247, spread 0.90, controls 3 of 428: both forms
+NORD6-c: molecules with a segment 1197 of 1612, candidates 189 of 233, spread 0.83, controls 2 of 502: both forms
+NORD6-d: molecules with a segment 1011 of 1685, candidates 210 of 250, spread 0.88, controls 2 of 420: both forms
+LONGA1-b: molecules with a segment 0 of 0, candidates 0 of 0, spread 0.00, controls 0 of 0: too few loci
+LONGA1-c: molecules with a segment 116 of 158, candidates 27 of 34, spread 0.86, controls 0 of 26: both forms
+LONGA1-d: molecules with a segment 0 of 0, candidates 0 of 0, spread 0.00, controls 0 of 0: too few loci
+AUS7-b: molecules with a segment 1079 of 1634, candidates 239 of 331, spread 0.79, controls 2 of 705: both forms
+AUS7-c: molecules with a segment 1427 of 1645, candidates 284 of 340, spread 0.87, controls 0 of 713: both forms
+TARDI-b: molecules with a segment 0 of 0, candidates 0 of 0, spread 0.00, controls 0 of 212: too few loci
+6 animals, p = 0: one animal holds both forms on one chromosome copy
+
+== recheck.py on one animal at a time, with the raw letters of the reads
+AUS7-b: molecules with a segment 1079 of 1634, candidates 239 of 331, spread 0.79, controls 2 of 705: both forms
+1 animals, p = 3.3e-154: unresolved: too few animals
+AUS7-b: segment words held by molecules with it, median 0.63, without it 0.00; letters of molecules with a segment that fit their copy 106743, the other copy 100
+NORD6-b: molecules with a segment 1175 of 1876, candidates 215 of 247, spread 0.90, controls 3 of 428: both forms
+1 animals, p = 2.6e-136: unresolved: too few animals
+NORD6-b: segment words held by molecules with it, median 0.49, without it 0.00; letters of molecules with a segment that fit their copy 207516, the other copy 200
+NORD6-c: molecules with a segment 1197 of 1612, candidates 189 of 233, spread 0.83, controls 2 of 502: both forms
+1 animals, p = 3.6e-129: unresolved: too few animals
+NORD6-c: segment words held by molecules with it, median 0.61, without it 0.00; letters of molecules with a segment that fit their copy 108950, the other copy 84
+NORD6-d: molecules with a segment 1011 of 1685, candidates 210 of 250, spread 0.88, controls 2 of 420: both forms
+1 animals, p = 2.4e-129: unresolved: too few animals
+NORD6-d: segment words held by molecules with it, median 0.50, without it 0.00; letters of molecules with a segment that fit their copy 173403, the other copy 138
+LONGA1-c: molecules with a segment 116 of 158, candidates 27 of 34, spread 0.86, controls 0 of 26: both forms
+1 animals, p = 6.1e-11: unresolved: too few animals
+LONGA1-c: segment words held by molecules with it, median 0.70, without it 0.00; letters of molecules with a segment that fit their copy 4577, the other copy 2
+AUS7-c: molecules with a segment 1427 of 1645, candidates 284 of 340, spread 0.87, controls 0 of 713: both forms
+1 animals, p = 6.1e-201: unresolved: too few animals
+AUS7-c: segment words held by molecules with it, median 0.65, without it 0.00; letters of molecules with a segment that fit their copy 148259, the other copy 129
+LONGA1-d: molecules with a segment 0 of 0, candidates 0 of 0, spread 0.00, controls 0 of 0: too few loci
+0 animals, p = 1: unresolved: too few animals
+LONGA1-d: segment words held by molecules with it, median 0.00, without it 0.00; letters of molecules with a segment that fit their copy 0, the other copy 0
+
+== related.mjs
+NORD6-a and NORD6-b: 7.0% of differences shared, at 460 places
+NORD6-a and NORD6-c: 12.4% of differences shared, at 458 places
+LONGA1-a and LONGA1-b: 0.5% of differences shared, at 5 places
+LONGA1-a and LONGA1-c: 10.3% of differences shared, at 504 places
+AUS7-a and AUS7-b: 24.4% of differences shared, at 541 places
+AUS7-b and AUS7-c: 22.3% of differences shared, at 562 places
+LONGA1-b and LONGA1-c: 0.0% of differences shared, at 5 places
+LONGA1-b and LONGA1-d: 16.3% of differences shared, at 4 places
+LONGA1-c and LONGA1-d: 0.0% of differences shared, at 4 places
+NORD6-b and NORD6-c: 7.4% of differences shared, at 527 places
+NORD6-b and NORD6-d: 35.3% of differences shared, at 537 places
+NORD6-c and NORD6-d: 7.3% of differences shared, at 523 places
+TARDI-a and TARDI-b: 15.0% of differences shared, at 521 places
+
+== neighbors.mjs
+NORD6-a: 22 neighbors, 4 with enough molecules { together: 4 }
+  molecules with both segments 27, the first only 10, the second only 17, neither 444; p = 9.3e-24
+AUS7-a: 42 neighbors, 8 with enough molecules { together: 8 }
+  molecules with both segments 62, the first only 15, the second only 41, neither 1046; p = 1.3e-59
+LONGA1-a: 3 neighbors, 1 with enough molecules { together: 1 }
+  molecules with both segments 4, the first only 0, the second only 0, neither 52; p = 7.9e-5
+AUS9-a: 20 neighbors, 2 with enough molecules { 'in between': 1, together: 1 }
+  molecules with both segments 19, the first only 18, the second only 15, neither 350; p = 5.5e-14
+VAGA-a: 365 neighbors, 216 with enough molecules { together: 179, 'in between': 20, independent: 9, 'one form left': 8 }
+  molecules with both segments 1573, the first only 656, the second only 605, neither 27743; p = 0.0e+0
+
+== Molecules at the candidates that count, and copies of one molecule that kept or skipped a segment
+NORD6-b molecules 21676 with 1300 share pooled 0.060 quartiles 0.016 0.038 0.072 on both copies 118 kept 466 skipped 1
+NORD6-c molecules 18316 with 1270 share pooled 0.069 quartiles 0.014 0.04 0.103 on both copies 125 kept 493 skipped 0
+NORD6-d molecules 19302 with 1127 share pooled 0.058 quartiles 0.014 0.039 0.079 on both copies 109 kept 366 skipped 0
+LONGA1-c molecules 1380 with 116 share pooled 0.084 quartiles 0.022 0.065 0.121 on both copies 16 kept 26 skipped 0
+AUS7-b molecules 19400 with 1180 share pooled 0.061 quartiles 0 0.038 0.082 on both copies 127 kept 439 skipped 0
+AUS7-c molecules 19428 with 1497 share pooled 0.077 quartiles 0.018 0.051 0.103 on both copies 170 kept 476 skipped 1
+
+== Trial: known.mjs
+73 confirmed places, 58 with the segment as the rarer form on both copies
+found 50 of 58 (86%)

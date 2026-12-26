@@ -42,7 +42,8 @@ vanish where a line of animals has lost one chromosome copy. Both remained at 23
 23 places, against 1 of 59 ordinary differences used as controls. Where a single copy
 is left, they remained at 12 of 12 places, against 1 of 23. In 20 lines where every
 generation came from a single egg, the proportions of the two versions stayed close to
-those of the founding animals.
+those of the founding animals. And in six of six single wild animals of other species, one
+animal holds both versions on the same chromosome copy.
 
 The study is exploratory. A first test failed, two planned tests and half of another
 ended unresolved, and the cause of the two versions is still unknown.

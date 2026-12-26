@@ -126,7 +126,7 @@ The owner approved up to $5 and supplied Houtain's thesis. The [test](../../show
 
 ## 26 December 2026 · single wild animals next, on rented servers only
 
-The owner approved a [plan for two more tests](../state/roadmap/claude-60-next-tests.md) and up to $40 on RunPod for both.
+The owner approved a [plan for two more tests](../history/claude-60-next-tests.md) and up to $40 on RunPod for both.
 
 - **Single animals first.** Every sample so far is a culture, so a difference between animals and one inside an animal look the same. The archive registers the 13 wild rotifers of PRJEB63369 as whole adults, each with its own specimen number. The test checks that a sample is one animal. This is a better reason to use them than being from another place.
 - **Find the sites in one animal and decide in others of the same species.** Without a founding clone, this keeps finding and testing apart. A mistake of copying or assembly would not repeat in another animal.
@@ -144,3 +144,12 @@ The [test on lines grown from single eggs](../../showcases/claude-conjectures/pi
 - **The common factor of each sample is reported, not decided.** All places of a sample move together while ordinary differences stay still. The rules had named this in advance as something to report. The comparison with ordinary differences was added after the result, and every page says so.
 - **Eggs and embryos are named as one possibility and nothing more.** The archive does not say how many each sample held. A test needs samples of the same clone with a known number of eggs, and we know of no public ones.
 - **Two tests that share a server need separate record directories.** Both have a step called `decide`, and the second was at first skipped as already done. No record was used from the wrong test.
+
+## 26 December 2026 · the single wild animals are published, without their genomes
+
+The [test on single wild animals](../../showcases/claude-conjectures/pilot/60/single-animals/README.md) was positive under rules pushed at 04:10 UTC, before the animals were opened. The owner saw the result first and agreed the same day to publish it.
+
+- **Only the answer to our question is public**: the counts at each place, the logs and the figure, with credit to the Wellcome Sanger Institute and the accession numbers. The archive calls the data a pre-publication release, and whoever produced them normally publishes the first broad analysis. The assembled genomes, the letters of the segments and the lists of molecules stay private, with their hashes on record. Do not commit them later without asking the owner again.
+- **A last search** on 26 December found no paper that names PRJEB63369 in Europe PMC and no assembly of the project in the archive.
+- **The trial's numbers are public too**, with the two of its conditions that were not met as first planned: 40 molecules on each copy, and no third version of a place in any animal.
+- **The claim stays at "both forms inside one animal".** An adult can carry an egg or an embryo. Rejected: writing that the difference arises in the body, or that it is shown in several species without saying that two of the three groups are *Adineta* and the third rests on one animal.

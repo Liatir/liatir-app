@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" width="760" height="414" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>In six single wild animals, most segment places hold both versions on one chromosome copy</title>
+<rect width="760" height="414" rx="8" fill="#ffffff"/>
+<text x="20" y="34" fill="#191919" font-size="17" font-weight="600">Six single wild animals: both versions on one chromosome copy</text>
+<circle cx="25" cy="60" r="5" fill="#257de0"/>
+<text x="36" y="64" fill="#666666" font-size="13">Places with a DNA segment</text>
+<path d="M235 54.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<text x="247" y="64" fill="#666666" font-size="13">Ordinary differences, used as controls</text>
+<text x="20" y="96" fill="#666666" font-size="12">Animal</text>
+<text x="650" y="96" fill="#666666" font-size="12" text-anchor="end">Segments</text>
+<text x="740" y="96" fill="#666666" font-size="12" text-anchor="end">Controls</text>
+<line x1="170" x2="170" y1="106" y2="340" stroke="#666666"/>
+<line x1="265" x2="265" y1="106" y2="340" stroke="#e4e4e4"/>
+<line x1="360" x2="360" y1="106" y2="340" stroke="#e4e4e4"/>
+<line x1="455" x2="455" y1="106" y2="340" stroke="#e4e4e4"/>
+<line x1="550" x2="550" y1="106" y2="340" stroke="#e4e4e4"/>
+<text x="170" y="358" fill="#666666" font-size="12" text-anchor="middle">0%</text>
+<text x="265" y="358" fill="#666666" font-size="12" text-anchor="middle">25%</text>
+<text x="360" y="358" fill="#666666" font-size="12" text-anchor="middle">50%</text>
+<text x="455" y="358" fill="#666666" font-size="12" text-anchor="middle">75%</text>
+<text x="550" y="358" fill="#666666" font-size="12" text-anchor="middle">100%</text>
+<text x="20" y="126" fill="#191919" font-size="13"><tspan font-style="italic">Adineta</tspan> NORD6, b</text>
+<path d="M172.7 116.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<circle cx="500.8" cy="122" r="5" fill="#257de0"/>
+<text x="650" y="126" fill="#191919" font-size="13" text-anchor="end">215 of 247</text>
+<text x="740" y="126" fill="#191919" font-size="13" text-anchor="end">3 of 428</text>
+<text x="20" y="158" fill="#191919" font-size="13"><tspan font-style="italic">Adineta</tspan> NORD6, c</text>
+<path d="M171.5 148.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<circle cx="478.2" cy="154" r="5" fill="#257de0"/>
+<text x="650" y="158" fill="#191919" font-size="13" text-anchor="end">189 of 233</text>
+<text x="740" y="158" fill="#191919" font-size="13" text-anchor="end">2 of 502</text>
+<text x="20" y="190" fill="#191919" font-size="13"><tspan font-style="italic">Adineta</tspan> NORD6, d</text>
+<path d="M171.8 180.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<circle cx="489.2" cy="186" r="5" fill="#257de0"/>
+<text x="650" y="190" fill="#191919" font-size="13" text-anchor="end">210 of 250</text>
+<text x="740" y="190" fill="#191919" font-size="13" text-anchor="end">2 of 420</text>
+<text x="20" y="222" fill="#191919" font-size="13"><tspan font-style="italic">Adineta</tspan> AUS7, b</text>
+<path d="M171.1 212.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<circle cx="444.4" cy="218" r="5" fill="#257de0"/>
+<text x="650" y="222" fill="#191919" font-size="13" text-anchor="end">239 of 331</text>
+<text x="740" y="222" fill="#191919" font-size="13" text-anchor="end">2 of 705</text>
+<text x="20" y="254" fill="#191919" font-size="13"><tspan font-style="italic">Adineta</tspan> AUS7, c</text>
+<path d="M170 244.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<circle cx="487.4" cy="250" r="5" fill="#257de0"/>
+<text x="650" y="254" fill="#191919" font-size="13" text-anchor="end">284 of 340</text>
+<text x="740" y="254" fill="#191919" font-size="13" text-anchor="end">0 of 713</text>
+<text x="20" y="286" fill="#191919" font-size="13"><tspan font-style="italic">Macrotrachela</tspan>, c</text>
+<path d="M170 276.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<circle cx="471.8" cy="282" r="5" fill="#257de0"/>
+<text x="650" y="286" fill="#191919" font-size="13" text-anchor="end">27 of 34</text>
+<text x="740" y="286" fill="#191919" font-size="13" text-anchor="end">0 of 26</text>
+<line x1="20" x2="740" y1="302" y2="302" stroke="#e4e4e4"/>
+<text x="20" y="324" fill="#191919" font-size="13">Tardigrade</text>
+<path d="M170 314.5l5.5 5.5l-5.5 5.5l-5.5 -5.5z" fill="#f47230"/>
+<text x="650" y="324" fill="#666666" font-size="13" text-anchor="end">none found</text>
+<text x="740" y="324" fill="#191919" font-size="13" text-anchor="end">0 of 212</text>
+<text x="20" y="394" fill="#666666" font-size="12">Share of places where the animal has molecules with the segment on a chromosome copy that mostly lacks it</text>
+</svg>

@@ -1,6 +1,8 @@
 # 60 · next tests
 
-**Plan of 26 December 2026** · [Living report](claude-conjectures.md) · [Decisions](../../decisions/conjecture-evidence.md) · [Last test](../../../showcases/claude-conjectures/pilot/60/long-molecules/README.md)
+**Closed on 26 December 2026.** Both tests are finished and published. [Test 6](../../showcases/claude-conjectures/pilot/60/single-animals/README.md#result) was positive. [Test 7](../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#result) gave one positive answer and one unresolved. What follows is the plan as it stood, with its progress.
+
+**Plan of 26 December 2026** · [Living report](../state/roadmap/claude-conjectures.md) · [Decisions](../decisions/conjecture-evidence.md) · [Last test](../../showcases/claude-conjectures/pilot/60/long-molecules/README.md)
 
 ## Progress
 
@@ -9,19 +11,20 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Step | State | Date | Proof | Spent |
 | --- | --- | --- | --- | ---: |
 | Plan written | Done | 26 December 2026 | This document | $0 |
-| Test 6: Plugin and artificial animals | Done | 26 December 2026 | [Checks before the data](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#checks-before-the-data): five artificial animals called right in Liatir 1.2.0, `recheck.py` agrees | about $0.60 |
+| Test 6: Plugin and artificial animals | Done | 26 December 2026 | [Checks before the data](../../showcases/claude-conjectures/pilot/60/single-animals/README.md#checks-before-the-data): five artificial animals called right in Liatir 1.2.0, `recheck.py` agrees | about $0.60 |
 | Test 6, step A: trial | Done: go on. Too few molecules for single sites, so all sites of an animal are counted together, as this plan foresees | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/single-animals/trial` | about $6, with the genomes of the other animals |
-| Test 6, step B: rules published | Done, before any animal that finds or decides was opened for segments | 26 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#rules), in the commit that added this line. Bundle SHA-256 `ea51cafa…c715a` | |
+| Test 6, step B: rules published | Done, before any animal that finds or decides was opened for segments | 26 December 2026 | [Rules](../../showcases/claude-conjectures/pilot/60/single-animals/README.md#rules), in the commit that added this line. Bundle SHA-256 `ea51cafa…c715a` | |
 | Test 6: run and separate recount | Done. All 13 animals were read, the decision ran once in Liatir and `recheck.py` agrees | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/single-animals/records`, checks in `logs-private` | about $2 |
-| Test 6: shown to the owner | **Waits for the owner.** Shown in chat. Nothing is published until they answer | 26 December 2026 | | |
-| Test 7: rules published | Done, before any line was opened for segments. The first question cannot be decided: one new place is left where 3 lines are needed. The second can: 19 lines are deep enough, 15 needed | 26 December 2026 | [What depth and markers already tell](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#what-depth-and-markers-already-tell), in the commit that added this line. Bundle SHA-256 `1ecff277…4877de` | |
-| Test 7: run and separate recount | Done. The share of the segments is kept in 20 of 20 lines. Two genomes in each egg: unresolved, as announced | 26 December 2026 | [Result](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#result), in the commit that added this line. 38 of 38 libraries without errors, `recheck.py` agrees ([log](../../../showcases/claude-conjectures/pilot/60/single-eggs/results/run.txt)) | about $6 |
-| Public page, living report, decisions and status updated | Done for test 7. Test 6 is only named as finished and waiting | 26 December 2026 | The same commit, `syngraphe check --strict` without problems | |
+| Test 6: shown to the owner | Done. They agreed to publish the answer to our question | 26 December 2026 | [Decision](../decisions/conjecture-evidence.md) | |
+| Test 6: published | Done, after a last look for a publication by the producers of the data (none found) | 26 December 2026 | [Result](../../showcases/claude-conjectures/pilot/60/single-animals/README.md#result), in the commit that added this line | $0 |
+| Test 7: rules published | Done, before any line was opened for segments. The first question cannot be decided: one new place is left where 3 lines are needed. The second can: 19 lines are deep enough, 15 needed | 26 December 2026 | [What depth and markers already tell](../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#what-depth-and-markers-already-tell), in the commit that added this line. Bundle SHA-256 `1ecff277…4877de` | |
+| Test 7: run and separate recount | Done. The share of the segments is kept in 20 of 20 lines. Two genomes in each egg: unresolved, as announced | 26 December 2026 | [Result](../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#result), in the commit that added this line. 38 of 38 libraries without errors, `recheck.py` agrees ([log](../../showcases/claude-conjectures/pilot/60/single-eggs/results/run.txt)) | about $6 |
+| Public page, living report, decisions and status updated | Done for both tests | 26 December 2026 | The commits that published them, `syngraphe check --strict` without problems | |
 | Servers, disks and temporary key deleted | Done | 26 December 2026 | A fresh list of the account shows only the seven stopped CellGemma Pods | |
 
 - **Servers and disks on now:** none. The four of this plan, all in EUR-IS-1 and without a network disk, are deleted: `liatir-60-dev`, id `hrnl7js2lu4tak`, $0.368 an hour; `liatir-60-trial`, id `2x79frh1yc5fni`, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, $0.736.
 - **Spent:** $15.39 of $40, from the account balance at 06:51 UTC.
-- **Next action:** the owner decides whether test 6 is published. If they agree, publish only the answer to our question, credit the Sanger Institute and give the accession numbers, then update the public page and move this plan to `history/`. If they do not, move the plan and leave the records in `E:/liatir-60/private/single-animals`. Neither needs a server.
+- **Next action:** none in this plan. The genomes, segment letters and molecule lists of test 6 stay in `E:/liatir-60/private/single-animals`. One reported extra of the plan was not done: whether segment ends found in *A. vaga* also mark the segments of the wild animals.
 
 ## Start here
 
@@ -138,7 +141,7 @@ It would show that the forms differ **inside one animal**, in more than one spec
 
 Turns the two unplanned findings of the last test into a planned one, on lines not yet used for them. Same clone, so it adds firmness, not breadth. Start its downloads while the rules of test 6 are being written.
 
-- **Data.** The short reads of PRJNA929432 ([list](../../../showcases/claude-conjectures/datasets/60/lines.csv), 22 lines, 39 runs, 323 GB) and the founding culture. Leave out P500_C18_E3, where the findings were made, and report places already read apart.
+- **Data.** The short reads of PRJNA929432 ([list](../../showcases/claude-conjectures/datasets/60/lines.csv), 22 lines, 39 runs, 323 GB) and the founding culture. Leave out P500_C18_E3, where the findings were made, and report places already read apart.
 - **Question 1.** Where a line lost one chromosome copy, do fragments with the segment ever show the lost copy? Two inherited genomes predict that they do. One genome predicts none. Anthropic's own test of this was inconclusive.
 - **Question 2.** At each site, is the share in the line the same as in the founding culture, instead of 0% or 100%? Anthropic reported both forms in all 22 lines, not this comparison.
 - **Reported, not decided.** Do all sites of a sample rise and fall together, as if one dial moved them?
@@ -146,7 +149,7 @@ Turns the two unplanned findings of the last test into a planned one, on lines n
 
 ## What to build
 
-One Plugin per test, `60 Single animals` and `60 Single eggs`, beside the others in [pilot/60](../../../showcases/claude-conjectures/pilot/60/README.md). Reuse before writing:
+One Plugin per test, `60 Single animals` and `60 Single eggs`, beside the others in [pilot/60](../../showcases/claude-conjectures/pilot/60/README.md). Reuse before writing:
 
 | Need | Existing code |
 | --- | --- |
@@ -200,4 +203,4 @@ The study page of PRJEB63369 calls it a "pre-publication release" and points to 
 
 - **Test 6 positive:** the strongest result of the study. Propose to the owner a short scientific report covering all tests, the failed and unresolved ones included.
 - **Test 6 negative or unresolved:** say so just as clearly. Test 7 still stands on its own.
-- **Always:** update the living report, the decision record and [project status](../current.md), run `syngraphe check --strict`, and move this plan to `history/`.
+- **Always:** update the living report, the decision record and [project status](../state/current.md), run `syngraphe check --strict`, and move this plan to `history/`.

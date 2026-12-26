@@ -2,7 +2,10 @@
 
 26 December 2026 · [Study](../../../report/60.md) · [Last test, on long molecules](../long-molecules/README.md) · [Public report](https://liatir.com/showcases/rotifer-dna-segments)
 
-**Status.** Rules fixed on 26 December 2026, before any animal that finds or decides was opened for segments. The limits came from a trial on two excluded animals and the *A. vaga* culture, whose numbers are not shown yet. Results will follow.
+**Status.** Positive, under rules published before any animal that finds or decides was opened for segments. In **six of six** wild animals that count, one adult has molecules with and without the segments on the **same chromosome copy**. The difference exists inside single animals, and not only in *A. vaga*.
+
+- One of the three groups rests on a single animal with few places. The other two belong to *Adineta*, like *A. vaga*.
+- An adult can carry an egg or an embryo, so this does not say which cells differ. It does not show cutting.
 
 ## Question
 
@@ -98,4 +101,91 @@ The amount may be lower than in the first animal, because animals can hold diffe
 - **One defect found this way.** The assembler kept the two chromosome copies in separate pieces, because it misjudged how often the genome had been read. The Plugin now passes it the depth that it had measured itself.
 - **Separate code.** [recheck.py](recheck.py) repeats the decision from the saved molecules and agrees with the Plugin. It can also look for the words of each segment in the raw letters of every read.
 - **Few molecules.** [power.mjs](power.mjs) cuts the *A. vaga* culture into two sets of molecules that share none, one to find the sites and one to decide, each as thin as a wild animal. The rules gave the known answer at every depth tried.
-- **Trial.** Two animals that never decide and the *A. vaga* culture set the limits. In the other animals the trial read only depth, relatedness and copies, never segments.
+- **Trial.** Two animals that never decide and the *A. vaga* culture set the limits ([numbers](#trial)). In the other animals the trial read only depth, relatedness and copies, never segments.
+
+## Result
+
+**One animal holds both forms on one chromosome copy.** *Found*, *amount* and *spread* are defined in [rule 8](#rules).
+
+| Animal | Molecules with a segment, found of expected | Amount | Candidates that show one | Controls that show one | Spread | Third version of a place | Call |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| NORD6-b | 1,175 of 1,876 | 0.63 | 215 of 247 | 3 of 428 | 0.90 | 3% | Both forms |
+| NORD6-c | 1,197 of 1,612 | 0.74 | 189 of 233 | 2 of 502 | 0.83 | 4% | Both forms |
+| NORD6-d | 1,011 of 1,685 | 0.60 | 210 of 250 | 2 of 420 | 0.88 | 5% | Both forms |
+| AUS7-b | 1,079 of 1,634 | 0.66 | 239 of 331 | 2 of 705 | 0.79 | 3% | Both forms |
+| AUS7-c | 1,427 of 1,645 | 0.87 | 284 of 340 | 0 of 713 | 0.87 | 2% | Both forms |
+| LONGA1-c | 116 of 158 | 0.73 | 27 of 34 | 0 of 26 | 0.86 | 46% | Both forms |
+| **All six** | **6,005 of 8,610** | **0.70** | **1,164 of 1,435** | **9 of 2,794** | | | |
+| LONGA1-b, LONGA1-d | – | – | – | – | – | – | Too few loci |
+| Tardigrade TARDI-b | – | – | – | 0 of 212 | – | 13% | Too few loci |
+
+![Dot plot of six animals. In each, 72 to 87 percent of the places with a segment show both versions on one chromosome copy, and under 1 percent of the controls do. The tardigrade has no such place.](../../../../../docs/public/showcases/rotifer-dna-segments/single-animals.svg)
+
+- **Chance.** If candidates and controls behaved alike, the contrast in LONGA1-c would have a probability of 6 × 10⁻¹¹. In each of the other five it is below 10⁻¹²⁸. Places on one chromosome share a history, so this does not count independent events.
+- **The places repeat in animals of other clones.** Two animals of one clone would share nearly all the differences between their two chromosome copies. Those of a group share 7–35%. The segments were located in one animal, and others that are not its clone hold both forms at the same places.
+- **Two LONGA1 animals do not fit the first one.** At the places read, LONGA1-c has 46,693 reads, LONGA1-b 4,816 and LONGA1-d 3,442. They are probably another species under the same provisional name. They dropped out by depth.
+- **LONGA1-c is the weakest animal.** It has few places, and a third version at 46% of them, close to our limit of 50%. Without its group, five animals of two groups are left, all with both forms. That is exactly the minimum, and the verdict is the same.
+
+### Tardigrades
+
+The first tardigrade holds **no candidate** in the 53 million letters searched, beside 270 ordinary differences. The deciding one therefore had only controls to show, and shows a segment molecule at none of them. Rotifers read about as deeply hold many:
+
+| Animal that finds | Molecules on each copy | Candidates | Per million letters |
+| --- | ---: | ---: | ---: |
+| *A. vaga* culture, thinned | 40 | 311 | 3.6 |
+| | 30 | 211 | 2.5 |
+| | 20 | 78 | 0.9 |
+| AUS7-a | 44 | 353 | 3.8 |
+| NORD6-a | 42 | 266 | 3.0 |
+| AUS9-a, trial only | 30 | 208 | 1.9 |
+| **Tardigrade TARDI-a** | **28** | **0** | **0** |
+| LONGA1-a | 20 | 75 | 0.7 |
+| SVEN1-a, trial only | 11 | 1 | 0.01 |
+
+So the way this project copied and sequenced single animals does not create the pattern by itself. SVEN1-a was read too thinly to say anything: the rules ask for 20 molecules on a copy. For the thinned culture the table gives the candidates that also had enough molecules to decide, so slightly fewer than were found.
+
+## Beside the result
+
+The rules asked to report these, not to decide on them.
+
+- **Neighboring segments stay together** on one molecule, in 13 of 13 pairs with enough molecules in the three groups. In AUS9 it is 1 of 2, and in the *A. vaga* culture 179 of 216.
+- **The segments are rare.** They are on 6–8% of the molecules at these places, and on 4–7% at a typical one. Single places have too few molecules to say whether they all share one value.
+- **Copying seldom skipped a segment.** Of 2,268 molecules that were read more than once and carry one, 2 had a copy without it.
+- **No candidate had to be left out for a third version.** At none do the molecules with a segment share two differences that the others of their copy lack.
+
+## What this shows, and what it does not
+
+- **It shows** both forms inside single animals, in groups that the archive lists as separate species, from another laboratory. Two groups of animals in one culture were the last way to place the difference between animals, and they cannot explain this.
+- **An adult can carry an egg or an embryo.** The molecules with the segments could come from there. That fits the idea of Anthropic and Houtain, and nothing here tests it.
+- **One animal per tube is what the archive says.** Rule 9 would catch animals of two clones. Two animals of the same clone, one with and one without the segments, would look like one. That would have to be so in all six tubes.
+- **It does not show cutting**, when it would happen, or in which cells.
+- **The animals are wild and their names provisional.** Whether NORD6 and AUS7 are two species is the archive's statement, not our finding.
+
+## Trial
+
+- **Known places.** The method, without knowing the lines, found 50 of the 58 places of *A. vaga* that earlier tests had confirmed and that fit the new rules (86%, at least 80% required).
+- **Depth.** The plan wanted 40 molecules on each copy of a typical place. AUS9 had 30 and SVEN1 11. For this case the plan foresaw counting all sites of an animal together, and the rules do so.
+- **Third version of a place.** The plan wanted none in a trial animal. The first form of this rule found one at 64% of the places of the *A. vaga* culture, which is a single clone, so the rule was wrong. The final form gives 11% there, 1% in AUS9 and 13% in SVEN1. Pieces of a genome that exist twice cause some in every animal, so the limit is half of the places. Two artificial animals in one tube gave 100%.
+- **Genome.** 80% of the letters assembled for AUS9 and 56% for SVEN1 lie in pieces of at least 100,000 letters. More than half was required.
+- **Copies.** The DNA had been copied before sequencing. Among the reads at the places measured, 19–50% were copies of a molecule already seen.
+- **Known answer.** The *A. vaga* culture, thinned to 11–30 molecules on each copy to decide, gave *both forms* at all five depths tried, with an amount of 0.84–0.92 and at most one control.
+
+## Checks on the result
+
+- **Separate code** ([recheck.py](recheck.py)) gives the same counts for every animal and the same verdict.
+- **Raw letters.** The same program went back to the reads. Molecules said to carry a segment hold a median of 49–70% of its 15-letter words, and the others hold none. Beside the segment, 749,448 of their letters fit their own chromosome copy and 653 the other one.
+- **One run, one decision.** Nothing was changed after the animals were opened.
+
+## Data and credit
+
+The reads were produced by the **Wellcome Sanger Institute**, project [PRJEB63369](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369). The run of each animal is in the [file list](../../../datasets/60/single-animals.csv). The archive calls the project part of a pre-publication release. On 26 December 2026 Europe PMC held no paper that names it, and the archive no assembly in it.
+
+We therefore publish **only the answer to our question**: the counts at every place ([decide.json.gz](results/decide.json.gz)) and the [logs](results/run.txt). The assembled genomes, the letters of the segments and the lists of molecules stay unpublished. The code makes them again from the public reads, and [their SHA-256](results/records.sha256) are recorded.
+
+## Computing
+
+Four rented RunPod servers without a graphics card, with 8, 32, 16 and 16 processors, [setup.sh and fetch.py](../other-lines/server/) of an earlier test, [server/](server/) and [run.sh](run.sh). Plugin 1.0.0, bundle SHA-256 ea51cafa11846e3f1f004702e9f4efc0f7c658bfab7ec51114f174dc84fc715a, in released Liatir 1.2.0. Genomes were assembled with hifiasm 0.25.0.
+
+- **Order of events, 26 December, UTC.** The rules were pushed at 04:10 (4abb3c60). The search for segments began after that, and the first list of sites was locked at 04:14. The decision ran at 04:53.
+- **Held back.** The result was shown to the study's owner first and published the same day, after they agreed. Commit 3e750d66 records that it was finished and waiting.
+- **Cost.** About $9, with the artificial data and the trial. All servers were deleted after the copies were verified.
