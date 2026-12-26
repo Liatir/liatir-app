@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-species",
+  "description": "Ask whether two species of rotifers hold the same rare DNA segments at the same places.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Species", "category": "Alignment" }
+}

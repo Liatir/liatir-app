@@ -12,15 +12,15 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Test 8, nuclei: Plugin, artificial data, trial without the segments | Running | | | |
 | Test 8: rules published | | | | |
 | Test 8: run, separate recount, published | | | | |
-| Test 9, species: Plugin, artificial data, how related the genomes are | | | | |
-| Test 9: rules published | | | | |
+| Test 9, species: Plugin, artificial data, how related the genomes are | Done | 26 December 2026 | [Three artificial pairs called right in Liatir, the same counts from separate code](../../../showcases/claude-conjectures/pilot/60/species/README.md#checks-before-the-data) | |
+| Test 9: rules published | Done | 26 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/species/README.md#rules), in the commit that adds them | |
 | Test 9: run, separate recount, shown to the owner | | | | |
 | Servers and temporary key deleted | | | | |
 | Draft of the scientific article, for the owner to read | | | | |
 
 - **Servers on now:** `liatir-60-hic`, id `qsbm2ykwu1nl7r`, 16 processors, $0.736 an hour, since 14:23 UTC. No network disk.
 - **Balance before the first server:** $26.84.
-- **Next action:** write the Plugin of test 8 and count contacts among ordinary places only, to size the test.
+- **Next action:** finish the trial of test 8, which cannot see the segments, publish its rules, then read the contacts. Test 9 can run at any time now, and its result goes to the owner first.
 
 ## Start here
 
