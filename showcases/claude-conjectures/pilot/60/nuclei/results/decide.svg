@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 296" width="760" height="296" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Unresolved: too few contacts</title>
+<rect width="760" height="296" rx="8" fill="#ffffff"/>
+<text x="20.0" y="34.0" fill="#191919" font-size="17" text-anchor="start" font-weight="600">Unresolved: too few contacts</text>
+<circle cx="26.0" cy="60.0" r="6" fill="#666666" stroke="#ffffff" stroke-width="2"/>
+<text x="38.0" y="64.0" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Found, with 95% limits</text>
+<path d="M220.0 53.0l7 7l-7 7l-7 -7z" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="233.0" y="64.0" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Expected if the same few nuclei held all segments</text>
+<line x1="236.0" x2="236.0" y1="98" y2="242" stroke="#e4e4e4"/><text x="236.0" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">0</text>
+<line x1="301.2" x2="301.2" y1="98" y2="242" stroke="#e4e4e4"/><text x="301.2" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">5</text>
+<line x1="366.3" x2="366.3" y1="98" y2="242" stroke="#e4e4e4"/><text x="366.3" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">10</text>
+<line x1="431.5" x2="431.5" y1="98" y2="242" stroke="#e4e4e4"/><text x="431.5" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">15</text>
+<line x1="496.7" x2="496.7" y1="98" y2="242" stroke="#e4e4e4"/><text x="496.7" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">20</text>
+<line x1="561.9" x2="561.9" y1="98" y2="242" stroke="#e4e4e4"/><text x="561.9" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">25</text>
+<line x1="627.0" x2="627.0" y1="98" y2="242" stroke="#e4e4e4"/><text x="627.0" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">30</text>
+<line x1="692.2" x2="692.2" y1="98" y2="242" stroke="#e4e4e4"/><text x="692.2" y="260.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">35</text>
+<line x1="249.0" x2="249.0" y1="98" y2="242" stroke="#666666"/>
+<text x="20.0" y="116.0" fill="#191919" font-size="13" text-anchor="start" font-weight="600">Two rare segments</text>
+<text x="20.0" y="133.0" fill="#666666" font-size="12" text-anchor="start" font-weight="400">15 met, 0.7 by chance</text>
+<line x1="389.7" x2="688.8" y1="118" y2="118" stroke="#257de0" stroke-width="3" stroke-opacity="0.35" stroke-linecap="round"/>
+<path d="M409.5 111.0l7 7l-7 7l-7 -7z" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<circle cx="510.6" cy="118.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="20.0" y="162.0" fill="#191919" font-size="13" text-anchor="start" font-weight="600">A segment and an ordinary one</text>
+<text x="20.0" y="179.0" fill="#666666" font-size="12" text-anchor="start" font-weight="400">14 met, 6.9 by chance</text>
+<line x1="250.5" x2="280.5" y1="164" y2="164" stroke="#f47230" stroke-width="3" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="262.5" cy="164.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="20.0" y="208.0" fill="#191919" font-size="13" text-anchor="start" font-weight="600">Two ordinary insertions</text>
+<text x="20.0" y="225.0" fill="#666666" font-size="12" text-anchor="start" font-weight="400">19 met, 19.9 by chance</text>
+<line x1="243.5" x2="255.5" y1="210" y2="210" stroke="#f47230" stroke-width="3" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="248.5" cy="210.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="476.0" y="282.0" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">Meetings between different chromosomes, in times of what chance gives (1)</text>
+</svg>

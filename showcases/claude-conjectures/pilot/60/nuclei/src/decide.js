@@ -127,3 +127,35 @@ export function decide(all) {
   else if (main.p < DECISION.alpha) verdict = 'the segments share their nuclei in part';
   return { verdict, held, secondHomes, ...table };
 }
+
+/** Every meeting of two segments on different chromosomes. `near` counts the contacts of one with half a million letters around the other: more than one would hint at a shared neighborhood in the genome instead of a shared nucleus. */
+export function listMeetings(all) {
+  const library = clean(all);
+  const { sites, special, maps } = library;
+  const map = dense(maps.other);
+  const size = maps.other.length;
+  const partners = sites.map(() => []);
+  const ends = endsOf(library, map, size, (i, bin) => partners[i].push(bin));
+  const near = (i, j) => partners[i].filter((bin) => Math.abs(bin - sites[j].bin) <= 5).length;
+  const show = (i, j) => ({ contig: sites[i].contig, pos: sites[i].pos, len: sites[i].len, share: sites[i].share, ends: ends[i], near: near(i, j) });
+  return meetings({ ...library, rows: maps.other, one: 'segment', two: 'segment' }).pairs.map((key) => {
+    const [i, j] = key.split(' ').map(Number);
+    return { contacts: special.filter(([, x, , y]) => (x === i && y === j) || (x === j && y === i)).length, one: show(i, j), two: show(j, i) };
+  });
+}
+
+/** The same count for parts of the list: the rarer and the commoner half, segments under 1,000 letters, those that meet once, and all of them before second homes are taken out. */
+export function splitMeetings(all) {
+  const library = clean(all);
+  const middle = median(library.sites.filter((s) => s.kind === 'segment').map((s) => s.share));
+  const used = library.sites.map(() => 0);
+  for (const key of meetings({ ...library, rows: library.maps.other, one: 'segment', two: 'segment' }).pairs) for (const i of key.split(' ')) used[i]++;
+  const count = (from, name, one, two = one) => {
+    const { met, expected } = meetings({ ...from, rows: from.maps.other, sites: from.sites.map((s, i) => (s.kind === 'segment' ? { ...s, kind: name(s, i) } : s)), one, two });
+    return { met, expected, p: tail(met, expected) };
+  };
+  const half = (s) => (s.share < middle ? 'rarer' : 'commoner');
+  return { middle, 'rarer-rarer': count(library, half, 'rarer'), 'rarer-commoner': count(library, half, 'rarer', 'commoner'), 'commoner-commoner': count(library, half, 'commoner'),
+    'under 1,000 letters': count(library, (s) => (s.len < 1000 ? 'short' : 'long'), 'short'), 'segments that meet at most once': count(library, (_, i) => (used[i] < 2 ? 'once' : 'often'), 'once'),
+    'with second homes': count(all, () => 'segment', 'segment') };
+}

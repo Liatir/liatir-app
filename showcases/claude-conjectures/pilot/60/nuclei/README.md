@@ -2,7 +2,7 @@
 
 26 December 2026 · [Study](../../../report/60.md) · [Last tests: single animals](../single-animals/README.md) and [single eggs](../single-eggs/README.md) · [Public report](https://liatir.com/showcases/rotifer-dna-segments)
 
-**Status.** Rules fixed. The rare segments have not been looked up in the library of contacts yet.
+**Status. Unresolved by the published rules, with a strong count.** Two rare segments on different chromosomes met **15 times, where chance gives 0.7**. The rules also asked that at least 10 meetings be predicted if one group of nuclei held all segments, and this library predicts **9.5**. So the verdict is *unresolved: too few contacts*, and it stays that way. Ordinary insertions met 19 times, and 19.9 were expected. No other public library of this kind exists for these animals.
 
 ## Question
 
@@ -82,6 +82,60 @@ The Plugin first read the library with the words of the rare segments **left out
 - **One rule was added here.** At first the ordinary insertions met 22 times, where 37.9 were expected. The reason was second homes: at 152 of 1,045 insertions more than a fifth of the contacts with other chromosomes went to a single region. That inflated what was expected. With rule 7 they meet **19 times, and 19.9 are expected**. The rule was chosen on ordinary insertions only.
 - **The archive counts 55,464,776 records.** The 2,598 that are not pairs are long single sequences in a third file, which holds no contacts.
 
+## Result
+
+**Unresolved: too few contacts.** The library was read for the rare segments once, after the rules were public.
+
+| Meetings between different chromosomes | Found | By chance | Times chance (95% limits) |
+| --- | ---: | ---: | ---: |
+| **Two rare segments** | **15** | **0.7** | **21 (12–35)** |
+| A rare segment and an ordinary insertion | 14 | 6.9 | 2.0 (1.1–3.4) |
+| Two ordinary insertions | 19 | 19.9 | 0.96 (0.58–1.5) |
+
+![The rare segments met 21 times as often as chance. One group of nuclei predicts 13 times. Ordinary insertions met as often as chance.](results/decide.svg)
+
+- **Why it is unresolved.** In this library a segment is held by about 7.4% of the nuclei. If the same nuclei held all of them, 9.5 meetings would be expected, just under the 10 that the rules require. The trial had foreseen 19. The difference comes from rule 7, which left out 15 segments with a second home and lowered chance from 1.3 to 0.7.
+- **What the count says apart from that limit.** Independent segments would reach 15 meetings with a probability of 2 × 10⁻¹⁵. The amount is 1.6, with 95% limits of 0.9 and 2.7, so the count agrees with one group of nuclei and not with segments that come and go on their own. We wrote the limit before seeing the count and do not change it after.
+- **Segments met ordinary insertions twice as often as expected** (p = 0.011). The rules said there should be no excess, and we cannot explain this one. If chance were also twice as high between two segments, 1.4 meetings would be expected instead of 15.
+
+**Reported beside the result**
+
+| Part | Found | By chance | p |
+| --- | ---: | ---: | ---: |
+| Two segments of the rarer half (under 6.6% of the molecules) | 2 | 0.2 | 0.01 |
+| A rarer and a commoner one | 8 | 0.4 | 4 × 10⁻⁹ |
+| Two of the commoner half | 5 | 0.2 | 1 × 10⁻⁶ |
+| Two segments under 1,000 letters | 8 | 0.1 | 3 × 10⁻¹² |
+| Without the segments that met twice | 13 | 0.7 | 1 × 10⁻¹² |
+| All segments, before second homes are taken out | 16 | 1.3 | 1 × 10⁻¹² |
+| Same chromosome, at least a million letters apart: two segments | 3 | 0.8 | 0.04 |
+| The same: a segment and an ordinary insertion | 2 | 6.0 | 0.98 |
+| The same: two ordinary insertions | 21 | 21.0 | 0.53 |
+
+The excess is there in the rarer and in the commoner half, and among short segments alone.
+
+## Checks on the result
+
+- **The 15 meetings are 15 separate contacts**, between 29 different segments on all six chromosomes. No segment is in more than two. If one of them really lay near the other in the genome, many of its contacts would go there. At most two do, within half a million letters.
+- **Separate code** ([recheck.py](recheck.py)) finds the same direction and a smaller excess: 20 meetings of two segments against 3.6 by chance, reached in none of 10,000 shuffles. It places whole reads instead of words that name one place, so it also counts reads that may belong elsewhere. Its controls lie a little above chance as well: 40 against 30.0 for a segment and an ordinary insertion (reached in 4.5% of the shuffles), and 77 against 61.9 for two ordinary ones (3.5%).
+- **The run is the same as the trial** in the number of pairs, and within 0.1% in every other total.
+- **Running the decision again** gives the same record.
+
+## What this shows, and what it does not
+
+- **It points to a few nuclei that keep many segments at once.** It does not settle it, by our own rule.
+- **Segments could also gather in one corner of every nucleus.** Contacts alone cannot exclude it. It would have to bring them together about twenty times more often than the places where they lie.
+- **It does not say which nuclei**, whether they belong to eggs, or whether the others cut the segments out.
+- **It cannot be repeated on public data.** On 26 December the European archive held no other library of contacts of a bdelloid rotifer. Anthropic's 79 pairs against 11, in wild samples, are the only similar measurement we know of. A second library of the clone, read more deeply, should decide.
+
+## Computing
+
+One rented RunPod server without a graphics card (16 processors, 64 GB, $0.736 an hour), shared with the [test on other species](../species/README.md), and a small one ($0.184 an hour) for the last table. Released Liatir 1.2.0.
+
+- **Order of events, 26 December, UTC.** The rules were pushed at 15:36:13 (b3bfd515). The segments were first looked up at 15:36:14 and the decision ran at 15:58 ([log](results/run.txt)).
+- **Bundles.** Plugin 1.0.0, SHA-256 8b860ac51c5ca4e913f34e91368f0623de1cf99547e98137d5b1cba3447bfbfe, read the library and decided. The `pairs` stage was added after the result, to repeat the side numbers inside Liatir, in bundle e165ca60ef4da5715af8fb68453cb6f4c8e31bad3e1b105f7dcdb608e3cba9c5.
+- **Cost.** About $1.60 for this test and the one on other species together. The servers were deleted after the copies were verified.
+
 ## Files
 
-[run.sh](run.sh) runs the stages of the [Plugin](src/index.js) in the released Liatir app. The Plugin also draws the figure.
+[run.sh](run.sh) runs the stages of the [Plugin](src/index.js) in the released Liatir app. The Plugin also draws the figure. The records are in [results/](results/).

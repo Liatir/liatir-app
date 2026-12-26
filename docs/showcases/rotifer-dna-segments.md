@@ -28,24 +28,30 @@ controls, and at most places in about the same proportion as in the original str
 Next, we checked those proportions in 22 other lines, where every generation came from
 a **single egg**. In all **20 lines** with enough data they are kept, across 543 places.
 
-Last, we read **single wild animals** of other species, sequenced by another laboratory.
+Then we read **single wild animals** of other species, sequenced by another laboratory.
 In **six of six** with enough data, one animal holds both versions on the same
 chromosome copy. So the difference exists inside an animal, not only between animals.
+
+Last, we asked whether **the same few cell nuclei** hold all the segments. In a library
+that records which pieces of DNA touched, two segments met 15 times where chance gives
+0.7. The library is small, and by the rules we had published this is **unresolved**.
 
 Simple inheritance does not explain these results. None of them shows what does.
 
 Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines),
 [single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy),
 [long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules),
-[single eggs](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-eggs)
-and [single animals](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-animals).
+[single eggs](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-eggs),
+[single animals](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-animals)
+and [nuclei](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/nuclei).
 
 ## Whose idea this is
 
 - **Anthropic** proposed in [Claude Conjectures #60](https://conjectures.claude.com/genome-gazing/60)
   that these animals cut about 1,450 segments out of most copies of their genome.
   It described the two versions, found both in lines grown from a single egg, and
-  showed that neighboring segments tend to stay together. Its own check of lines that
+  showed that neighboring segments tend to stay together. In wild samples it also found
+  that segments share nuclei, 79 pairs against 11 by chance. Its own check of lines that
   had lost a chromosome copy was inconclusive.
 - **Antoine Houtain** had already proposed programmed DNA elimination in relatives
   of this animal, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).
@@ -196,6 +202,32 @@ from there. This test cannot tell.
 As far as we could find, the Sanger Institute has not published its own analysis of these
 animals. We report only the answer to our question, and not the genomes we assembled.
 
+## Do the same few nuclei hold all the segments?
+
+There are two possibilities. A few nuclei keep the whole genome with all its segments, and
+the others have lost them. Or each segment comes and goes on its own, and every nucleus
+holds a different few. Counting molecules cannot tell them apart.
+
+**Contacts can.** A public library of the founding clone
+([SRR13348925](https://www.ebi.ac.uk/ena/browser/view/SRR13348925)) records which pieces of
+DNA lay side by side in a nucleus. Two segments on different chromosomes can only touch in
+a nucleus that holds both.
+
+![Dot plot of three kinds of meetings. Two segments met 15 times, 21 times more often than by chance. One group of nuclei predicts 13 times. Ordinary differences met as often as chance.](/showcases/rotifer-dna-segments/nuclei.svg)
+
+- **Two segments met 15 times, where chance gives 0.7.** If the same nuclei held all the
+  segments, 9.5 meetings would be expected.
+- **By our rules this is unresolved.** They ask that at least 10 meetings be expected, so
+  that no verdict rests on too small a library. We missed that by a little. We wrote the
+  limit before the count and do not move it afterwards.
+- **Ordinary differences met as often as chance**, 19 times against 19.9. A segment and an
+  ordinary difference met 14 times against 6.9, which we cannot explain.
+- **Separate code points the same way**, with a smaller excess: 20 meetings against 3.6.
+
+The count points to a few nuclei that keep many segments at once. DNA of one kind can also
+gather in one corner of a nucleus, and this library cannot exclude that. We found no other
+public library that could repeat the test.
+
 ## What did not work
 
 - **The first test failed.** It looked for a loss of variation starting at the ends
@@ -208,8 +240,10 @@ animals. We report only the answer to our question, and not the genomes we assem
   within our limits.
 - **The long molecules added no new place.** We named five that had never been tested.
   Four had lost too little DNA for our limits and one held no candidate.
-- **Half of the last test could not be decided.** It asked for three lines with new places
+- **Half of the test on single eggs could not be decided.** It asked for three lines with new places
   where a chromosome copy is lost, and only one was left.
+- **The test on nuclei ended unresolved.** The library holds a little too few contacts for
+  the limit we had set.
 - **Two of the eight wild animals could not be used.** Their DNA did not match the first
   animal of their group.
 - **One place counted by our rules was false.** The rules gave 9 of 9 on long molecules.
@@ -250,6 +284,8 @@ rule out a difference between samples.
 - **Eggs against bodies.** Several egg and body samples from the same animals, read the
   same way, would show whether egg cells keep the segments. No public data of that kind
   is known to us.
+- **More contacts.** A second library of the same clone, read more deeply, should give the
+  verdict on nuclei that this one could not.
 - **One cell at a time.** Reading single cells of one animal would show whether the
   segments sit together in a few of them.
 
@@ -258,7 +294,7 @@ rule out a difference between samples.
 Every step that decides the result ran in released Liatir 1.2.0, as a Plugin written
 for this study, on rented servers. Liatir has no program that assembles genomes, so for
 the wild animals the Plugin started an outside one, hifiasm. The checks with separate
-code and the figures used the saved outputs. The [technical package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
+code and most figures used the saved outputs. The [technical package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
 has the rules, code, file checksums, counts at every place and run logs.
 [Earlier tests](https://github.com/Liatir/liatir-app/blob/main/showcases/claude-conjectures/report/60.md),
 including the failed one, are kept beside it.

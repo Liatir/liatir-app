@@ -1,0 +1,39 @@
+# Released Liatir 1.2.0, times in UTC. The rules were pushed at 2026-12-26T15:36:13Z (b3bfd515).
+# Lists, then the trial without the words of the rare segments
+2026-12-26T14:48:22Z find-7 exit 0 in 47 s
+2026-12-26T14:48:23Z find-8 exit 0 in 48 s
+2026-12-26T14:48:23Z find-2 exit 0 in 48 s
+2026-12-26T14:48:24Z find-3 exit 0 in 49 s
+2026-12-26T14:48:25Z find-6 exit 0 in 50 s
+2026-12-26T14:48:27Z find-5 exit 0 in 52 s
+2026-12-26T14:48:27Z find-1 exit 0 in 52 s
+2026-12-26T14:48:28Z find-4 exit 0 in 53 s
+2026-12-26T14:55:01Z where-7 exit 0 in 393 s
+2026-12-26T14:55:23Z where-6 exit 0 in 415 s
+2026-12-26T14:55:30Z where-2 exit 0 in 422 s
+2026-12-26T14:55:41Z where-3 exit 0 in 433 s
+2026-12-26T14:55:51Z where-4 exit 0 in 443 s
+2026-12-26T14:55:53Z where-5 exit 0 in 445 s
+2026-12-26T14:55:58Z where-1 exit 0 in 450 s
+2026-12-26T14:56:36Z where-8 exit 0 in 488 s
+2026-12-26T14:57:33Z lock exit 0 in 57 s
+2026-12-26T15:30:08Z trial exit 0 in 851 s
+2026-12-26T15:30:39Z foresee exit 0 in 31 s
+# The library with the segments, and the verdict
+2026-12-26T15:57:35Z contacts exit 0 in 1281 s
+2026-12-26T15:58:08Z decide exit 0 in 31 s
+# Side numbers
+2026-12-26T16:14:58Z pairs exit 0 in 111 s
+# Separate code, outside Liatir (recheck.py)
+{'placed': 51983615, 'near': 11892135, 'far': 4207454, 'other': 5017437, 'copies': 7644520}
+sites with a second home: {'ordinary': 35, 'segment': 8}
+segment-segment: 20 met, 3.61 by chance, reached in 0 of 10000 shuffles
+segment-ordinary: 40 met, 29.98 by chance, reached in 449 of 10000 shuffles
+ordinary-ordinary: 77 met, 61.91 by chance, reached in 350 of 10000 shuffles
+# SHA-256 of the full records, before compression
+6dd4c2d0900fc9d57f926c5b030f0a797b20e8fca6938aa4ac7598f3b30b1410  lock.json
+719f9bc8575254778eec1143ce78501d02edc3eca8a28e8d60db796516f9a3f4  trial.json
+cb4f30e07e1a7b332c132ca5f425ba593d70751744a2e3a636ca55f6d4388527  foresee.json
+bde7ce2ba8f7b593eb652eabc974ef7a5cbddb3609f3bddce0ff3c98ccbd580e  contacts.json
+add0fbe1da6a795a8ec018a561441969b7bb3c640b838b567938774a66e22b11  decide.json
+a2d9322fb093fe5add02fa2ab13cb777052ebc83307d878fb84e80e05e2e01ff  pairs.json

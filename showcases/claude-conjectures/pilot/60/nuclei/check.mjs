@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { Places, Seen, K } from './src/places.js';
 import { binsOf } from './src/genome.js';
-import { tail, limits, meetings, decide, heldBy, clean } from './src/decide.js';
+import { tail, limits, meetings, decide, heldBy, clean, listMeetings, splitMeetings } from './src/decide.js';
 
 let state = 1;
 const random = () => { state = Math.imul(state, 48271) % 2147483647; return Math.abs(state) / 2147483647; };
@@ -75,6 +75,13 @@ assert.equal(verdict(Math.round(expected), big), 'the segments do not share thei
 assert.equal(verdict(Math.round(expected + 0.4 * (together - expected)), big), 'the segments share their nuclei in part');
 assert.equal(verdict(Math.round(together), { ...big, controls: 5 * big.controls }), 'unresolved: ordinary insertions do not meet as often as their places');
 assert.equal(verdict(0, { scale: 1, controls: 0 }), 'unresolved: too few contacts');
+// The parts of the list add up to the whole
+const mixed = library(12, { scale: 4 });
+mixed.sites.forEach((s, i) => Object.assign(s, { share: 0.02 + 0.002 * ((i * 7) % 40), len: 25 * (i + 1), contig: 'c', pos: i }));
+const whole = decide(mixed).other['segment-segment'];
+const parts = splitMeetings(mixed);
+for (const what of ['met', 'expected']) assert.ok(Math.abs(['rarer-rarer', 'rarer-commoner', 'commoner-commoner'].reduce((n, k) => n + parts[k][what], 0) - whole[what]) < 1e-9);
+assert.deepEqual([parts['with second homes'].met, parts['under 1,000 letters'].met, listMeetings(mixed).length, whole.met], [12, 12, 12, 12]);
 console.log('counting and rules: ok');
 
 const [truthFile, records] = process.argv.slice(2);

@@ -5,6 +5,7 @@
 #        run.sh contacts [library ...] contacts with them, only after the rules are public
 #        run.sh foresee [library ...]  from the trial: how many meetings of segments to expect
 #        run.sh decide [library ...]   the verdict
+#        run.sh pairs [library ...]    where the two segments of every meeting lie, and the count for parts of the list
 title="60 Nuclei"
 . "$(dirname "$0")/../single-animals/server/stages.sh"
 parts=${PARTS:-8}; jobs=${JOBS:-3}
@@ -16,11 +17,12 @@ trial() { walk "$1" trial "$2"; }
 contacts() { walk "$1" contacts "$2"; }
 foresee() { one "$1" "foresee${2:+-$2}" --input stage=foresee --input label="$2"; }
 decide() { one "$1" "decide${2:+-$2}" --input stage=decide --input label="$2"; }
+pairs() { one "$1" "pairs${2:+-$2}" --input stage=pairs --input label="$2"; }
 stage=$1; more=(); shift
 case $stage in
   lists) ready "$ref" && { [ -e "$work/single-eggs/long.bam" ] || { ready "$long" && more=(--input longReads="$in/$long"); }; } &&
     one p0 long --input stage=long --input reference="$in/$ref" "${more[@]}" --input threads="$all" &&
     together "$parts" find $(seq "$parts") && together "$parts" where $(seq "$parts") && one p0 lock --input stage=lock --input parts="$parts" ;;
-  trial | foresee | contacts | decide) together "$jobs" "$stage" "${@:-}" ;;
+  trial | foresee | contacts | decide | pairs) together "$jobs" "$stage" "${@:-}" ;;
 esac
 echo "END $stage $* $?"

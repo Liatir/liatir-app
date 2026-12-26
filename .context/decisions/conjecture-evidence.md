@@ -153,3 +153,12 @@ The [test on single wild animals](../../showcases/claude-conjectures/pilot/60/si
 - **A last search** on 26 December found no paper that names PRJEB63369 in Europe PMC and no assembly of the project in the archive.
 - **The trial's numbers are public too**, with the two of its conditions that were not met as first planned: 40 molecules on each copy, and no third version of a place in any animal.
 - **The claim stays at "both forms inside one animal".** An adult can carry an egg or an embryo. Rejected: writing that the difference arises in the body, or that it is shown in several species without saying that two of the three groups are *Adineta* and the third rests on one animal.
+
+## 26 December 2026 · the test on nuclei stays unresolved
+
+The [test on contacts](../../showcases/claude-conjectures/pilot/60/nuclei/README.md) asked whether the same few nuclei hold all segments. Its rules were pushed at 15:36 UTC, before any segment was looked up. Two segments met 15 times against 0.7 by chance. The rules also required that one group of nuclei predict at least 10 meetings, and the library predicts 9.5.
+
+- **The verdict is unresolved, and every public text says so before it gives the count.** Rejected: lowering the limit, using the 19 meetings foreseen by the trial, and counting before second homes are taken out, where the prediction would have passed. The rules also exclude a second analysis of this library.
+- **The unexpected excess of the control is reported.** A segment and an ordinary insertion met twice as often as expected. The cause is unknown.
+- **Next time, set the minimum on the prediction made after every rule has been applied.** The trial could not see how many segments have a second home, so its estimate was twice as high as the final one.
+- **Side numbers and the figure are stages of the Plugin**, as the owner asked, and no longer loose scripts.

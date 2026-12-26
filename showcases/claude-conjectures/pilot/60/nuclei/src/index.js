@@ -11,12 +11,12 @@ import { REFERENCE, LONG_READS, CONTACTS } from './inputs.js';
 import { readGenome, binsOf } from './genome.js';
 import { findExtra, wordCounter, lockLists } from './lists.js';
 import { readContacts } from './contacts.js';
-import { foresee, decide } from './decide.js';
+import { foresee, decide, listMeetings, splitMeetings } from './decide.js';
 import { draw } from './figure.js';
 
 const PLUGIN = { name: 'liatir-60-nuclei', version: '1.0.0' };
 const inputs = {
-  stage: field.string({ label: 'Stage: long, find, where, lock, trial, foresee, contacts or decide', required: true }),
+  stage: field.string({ label: 'Stage: long, find, where, lock, trial, foresee, contacts, decide or pairs', required: true }),
   scratch: field.string({ label: 'Working directory for large intermediate files', required: true }),
   reference: field.file({ label: 'Reference genome (long stage)', accept: ['fasta.gz'] }),
   longReads: field.file({ label: 'Long reads of the founding culture (long stage). Without them it takes the alignment of the test on single eggs', accept: ['fastq.gz'] }),
@@ -148,6 +148,14 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
     table = stage === 'foresee' ? tsv(['contacts', 'expected', 'together'], [[summary.contacts, summary.expected, summary.together]])
       : tsv(['contacts', 'sites', 'met', 'expected', 'together', 'p', 'ratio', 'amount', 'low', 'high'], ['other', 'far'].flatMap((where) => Object.entries(summary[where]).map(([sites, c]) =>
         [where, sites, c.met, ...[c.expected, c.together].map((x) => x.toFixed(2)), c.p.toExponential(1), ...[c.ratio, c.amount, ...c.amountLimits].map((x) => x.toFixed(2))])));
+  } else if (stage === 'pairs') {
+    // Reported beside the decision: where the two segments of every meeting lie, and the count for parts of the list
+    if (synthetic) name = `${stage}-${input.label}`;
+    const library = await desk({ ...LISTS, contact: CONTACT }).load(name.replace(stage, 'contacts'));
+    rules = { ...LISTS, contact: CONTACT, decision: DECISION };
+    summary = { run: library.run, pairs: listMeetings(library), parts: splitMeetings(library) };
+    table = tsv(['contacts', ...['one', 'two'].flatMap((x) => ['contig', 'position', 'length', 'share', 'ends', 'near_the_other'].map((h) => `${x}_${h}`))],
+      summary.pairs.map((p) => [p.contacts, ...[p.one, p.two].flatMap((s) => [s.contig, s.pos, s.len, s.share.toFixed(3), s.ends, s.near])]));
   } else {
     throw new Guard(`Unknown stage ${stage}`);
   }

@@ -45,8 +45,9 @@ generation came from a single egg, the proportions of the two versions stayed cl
 those of the founding animals. And in six of six single wild animals of other species, one
 animal holds both versions on the same chromosome copy.
 
-The study is exploratory. A first test failed, two planned tests and half of another
-ended unresolved, and the cause of the two versions is still unknown.
+The study is exploratory. A first test failed. Two planned tests, half of another and the
+latest one, on cell nuclei, ended unresolved. The cause of the two versions is still
+unknown.
 
 - [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
 
