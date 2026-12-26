@@ -117,14 +117,20 @@ export function splitCopies(some, site) {
   return { markers: best.markers.map(({ pos, A, B }) => ({ pos, A, B })), copies };
 }
 
-/** Molecules of one copy that share at least two differences from the rest: a third version of the place. */
+/**
+ * Molecules of one copy that share at least two differences from the rest: a third version of the place. Reading errors that
+ * return at the same letter meet by chance on a few molecules of a deep pile, so most molecules with one must have the other.
+ */
 export function thirdVersion(some, site) {
   if (some.length < LIMITS.minCopy) return null;
   const odd = twoLetters(pile(some), site, { least: LIMITS.thirdMolecules, share: LIMITS.thirdShare, depth: LIMITS.minCopy, spacing: 50 });
   const seen = shown(some, odd);
   const holders = odd.map((_, m) => some.flatMap((_, i) => (seen[i][m] === -1 ? [i] : [])));
   let most = 0;
-  holders.forEach((one, i) => { for (const two of holders.slice(i + 1)) most = Math.max(most, one.filter((x) => two.includes(x)).length); });
+  holders.forEach((one, i) => { for (const two of holders.slice(i + 1)) {
+    const both = one.filter((x) => two.includes(x)).length;
+    if (both >= LIMITS.thirdHolders * Math.max(one.length, two.length)) most = Math.max(most, both);
+  } });
   return { differences: odd.length, molecules: most, found: most >= LIMITS.thirdMolecules };
 }
 
@@ -139,14 +145,11 @@ export function lookAt(all, pos) {
     third: third.length ? { found: third.some((t) => t.found), differences: third.reduce((t, x) => t + x.differences, 0) } : null };
 }
 
-/** Do the molecules of the rarer form go on beside the segment as far as the others? */
-export function equalReach(rare, common, site) {
-  if (!rare.length || !common.length) return null;
-  return [(m) => site.pos - m.rs, (m) => m.re - site.end].every((reach) => {
-    const [few, many] = [rare.map(reach), common.map(reach)];
-    return Math.max(...few) >= LIMITS.reachFar && median(few) >= LIMITS.reachShare * median(many);
-  });
-}
+/** Do the molecules of the rarer form go on beside the segment as far as the others? Those of a false neighbor end close to it. */
+export const equalReach = (rare, common, site) => rare.length > 0 && common.length > 0 && [(m) => site.pos - m.rs, (m) => m.re - site.end].every((reach) => {
+  const [few, many] = [rare.map(reach), common.map(reach)];
+  return Math.max(...few) >= LIMITS.reachFar && median(few) >= LIMITS.reachShare * median(many);
+});
 
 /** Differences that the molecules of the rarer form share and the others of the same copy lack. */
 function linkedDifferences(rare, common, site) {
@@ -161,11 +164,12 @@ export function readSite(all, site) {
   const words = wordsOf(site.segment, LIMITS.segmentWord);
   const some = crossing(all, site);
   const { markers, copies } = splitCopies(some, site);
-  let skipped = 0;
+  let [skipped, kept] = [0, 0];
   const rows = some.map((m, i) => {
     const forms = new Set([m, ...m.twins].map((x) => formOf(x, site, words)).filter((f) => f === '0' || f === '1'));
     // Copies of one molecule that disagree show that copying skipped the segment. They do not vote.
     if (forms.size === 2) skipped++;
+    else if (m.twins.length && forms.has('1')) kept++;
     return { name: m.name, start: m.rs, end: m.re, twins: m.twins.length, copy: copies[i], form: forms.size === 2 ? 's' : formOf(m, site, words), m };
   });
   const tally = Object.fromEntries(['A', 'B'].map((copy) => {
@@ -176,14 +180,13 @@ export function readSite(all, site) {
   const reach = {};
   const linked = {};
   const on = (copies, form) => rows.filter((r) => copies.includes(r.copy) && r.form === form).map((r) => r.m);
-  reach.both = equalReach(on('AB', '1'), on('AB', '0'), site);
   for (const copy of ['A', 'B']) {
     const [w, o] = [on(copy, '1'), on(copy, '0')];
     const [rare, common] = w.length <= o.length ? [w, o] : [o, w];
     reach[copy] = equalReach(rare, common, site);
-    linked[copy] = rare.length >= LIMITS.form.minMolecules && common.length ? linkedDifferences(rare, common, site) : null;
+    linked[copy] = rare.length >= RULES.minFormReads && common.length ? linkedDifferences(rare, common, site) : null;
   }
-  return { markers: markers.length, crossing: some.length, skipped, tally, reach, linked, rows: rows.map(({ m, ...r }) => r) };
+  return { markers: markers.length, crossing: some.length, skipped, kept, tally, reach, linked, rows: rows.map(({ m, ...r }) => r) };
 }
 
 /** The letters of a segment and of its surroundings, from the middle one of the molecules that carry it. */
@@ -231,6 +234,10 @@ export async function findSites({ all, region, typical, fasta }) {
     // The copy that makes it a candidate, or the deeper of two, is the one whose molecules must reach equally far.
     const copy = mixed.length ? (mixed.sort((x, y) => y.n - x.n)[0] === A ? 'A' : 'B') : null;
     if (copy && !seen.reach[copy]) reasons.push('unequal reach');
+    // Letters of their own beside the segment: the molecules come from a third version of the place, not from this copy.
+    if (copy && Math.max(seen.linked.A ?? 0, seen.linked.B ?? 0) > LIMITS.maxLinked) reasons.push('another version of the place');
+    // A segment that copying nearly always skips would leave the same rare form in every animal.
+    if (copy && share(seen.skipped, seen.skipped + seen.kept) > LIMITS.maxSkipped) reasons.push('lost by copying');
     found.push({ ...site, kind, copy, share: copy ? round(share(rarest(seen.tally[copy]), seen.tally[copy].n), 4) : null, pooled: share(A.with + B.with, A.n + B.n), ...seen, rows, reasons });
   }
   // A segment whose words also lie elsewhere in the genome could come from there.

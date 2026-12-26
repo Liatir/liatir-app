@@ -7,14 +7,18 @@ import { readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { readAll } from '../two-forms/src/reads.js';
 import { molecules, findSites, readSite } from './src/place.js';
-import { lock, judge } from './src/decide.js';
+import { lock, decide } from './src/decide.js';
 import { LIMITS } from './src/rules.js';
 
 if (process.argv[2] === 'sum') {
   const all = process.argv.slice(3).flatMap((f) => readFileSync(f, 'utf8').trim().split('\n').map((l) => JSON.parse(l)));
+  // All loci as one animal, and then as poorer animals that hold only a fiftieth of them each.
+  const animal = (label, sites) => ({ label, group: 'VAGA', role: 'trial', third: 0, density: 1, sites });
+  const { animals: [{ loci, ...whole }, ...poor] } = decide({ animals: [animal('all', all), ...Array.from({ length: 50 }, (_, i) => animal(`${i}`, all.filter((_, j) => j % 50 === i)))] });
+  console.log(whole);
   const n = {};
-  for (const { kind, call } of all) n[`${kind}: ${call}`] = (n[`${kind}: ${call}`] ?? 0) + 1;
-  console.log(n);
+  for (const { result } of poor) n[result] = (n[result] ?? 0) + 1;
+  console.log('fiftieths:', n);
 } else {
   const [samtools, dir, group, find, decide, part] = process.argv.slice(2);
   const [mine, of] = part.split('/').map(Number);
@@ -33,7 +37,7 @@ if (process.argv[2] === 'sum') {
     const sites = lock(await findSites({ all: first, region, typical: typical * toFind, fasta: join(dir, `${group}.fa`) }));
     for (const site of sites) {
       const seen = readSite(second, site);
-      console.log(JSON.stringify({ kind: site.kind, contig: site.contig, pos: site.pos, len: site.len, found: site.tally, pooled: site.pooled, seen: seen.tally, reach: seen.reach.both, ...judge(site, seen) }));
+      console.log(JSON.stringify({ site: { kind: site.kind, contig: site.contig, pos: site.pos, end: site.end, len: site.len, pooled: site.pooled, tally: site.tally }, seen: { tally: seen.tally, linked: seen.linked } }));
     }
   }
 }

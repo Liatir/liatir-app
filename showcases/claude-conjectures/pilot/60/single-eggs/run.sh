@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Run the stages in released Liatir on rented servers, after ../other-lines/server/setup.sh.
-# usage: run.sh sites                    find the sites in the founding long reads, lock them and confirm them in its short reads
+# usage: run.sh long                     align the founding long reads to the published genome
+#        run.sh sites                    the same, then find the sites, lock them and confirm them in the founding short reads
 #        run.sh screen <library ...>     markers only, never segments. JOBS libraries at once
 #        run.sh count <library ...>      the locked and confirmed sites. JOBS libraries at once
 #        run.sh regions | decide
@@ -15,10 +16,11 @@ library() { local r; r=$(file "$3"); ready "${r}_1.fastq.gz" && ready "${r}_2.fa
 screen() { library screen "$@"; }
 count() { library count "$@"; }
 sites() { one "$1" "sites-$2" --input stage=sites --input "part=$2/$parts" --input threads=2; }
+align() { ready "$ref" && ready "$long" && one p0 long --input stage=long --input reference="$in/$ref" --input longReads="$in/$long" --input threads="$all"; }
 stage=$1; shift
 case $stage in
-  sites) ready "$ref" && ready "$long" && one p0 long --input stage=long --input reference="$in/$ref" --input longReads="$in/$long" --input threads="$all" &&
-    together "$parts" sites $(seq "$parts") && one p0 lock --input stage=lock --input parts="$parts" && count p0 ancestor && one p0 confirm --input stage=confirm ;;
+  long) align ;;
+  sites) align && together "$parts" sites $(seq "$parts") && one p0 lock --input stage=lock --input parts="$parts" && count p0 ancestor && one p0 confirm --input stage=confirm ;;
   screen | count) together "$jobs" "$stage" "$@" ;;
   regions | decide) one p0 "$stage" --input stage="$stage" ;;
 esac

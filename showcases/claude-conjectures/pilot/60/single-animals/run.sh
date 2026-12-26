@@ -3,7 +3,7 @@
 # usage: run.sh assemble <group ...>  build the genome from the first animal of each group, and align its reads
 #        run.sh genome <group>        the same, then find its sites and lock them. PARTS searches it in that many pieces at once
 #        run.sh look <animal ...>     depth, copies and relatedness only, never segments
-#        run.sh read <animal ...>     the locked sites in other animals
+#        run.sh read <animal ...>     the same, then the locked sites in other animals
 #        run.sh decide <animal,...>
 title="60 Single animals"
 . "$(dirname "$0")/server/stages.sh"
@@ -19,7 +19,7 @@ case $1 in
     assemble "$a" && look "$a" && together "$parts" sites $(seq "$parts") &&
     one p0 "lock-$a" --input stage=lock --input "animal=$a" --input "parts=$parts" ;;
   look) shift; for a in "$@"; do look "$a" || break; done ;;
-  read) shift; for a in "$@"; do map "$a" && one p0 "read-$a" --input stage=read --input "animal=$a" --input threads="$all" || break; done ;;
+  read) shift; for a in "$@"; do look "$a" && one p0 "read-$a" --input stage=read --input "animal=$a" --input threads="$all" || break; done ;;
   decide) one p0 decide --input stage=decide --input "animal=$2" ;;
 esac
 echo "END $* $?"

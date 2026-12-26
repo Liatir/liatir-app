@@ -1,12 +1,12 @@
 """Repeat the decision of the test on single animals from its saved records, with separate code.
-usage: recheck.py <directory with lock-*.json and read-*.json> <animal,...> [<animal>=<reads.sam> ...]
+usage: recheck.py <directory with look-*.json, lock-*.json and read-*.json> <animal,...> [<animal>=<reads.sam> ...]
 With a SAM file of the reads at the locked sites: molecules said to carry a segment must hold its words and the others must not,
 and each molecule must agree with its chromosome copy at letters found again here. Run with python -I."""
 import gzip, json, os, re, sys
 from collections import Counter, defaultdict
-from math import comb, prod
+from math import comb, exp, prod
 
-L = dict(each=8, minor=6, control=20, other=0.2, molecules=3, share=0.02, rare=0.25, far=2000, half=0.5, need=5, animals=5, species=2, most=0.75, few=0.1, controls=0.2)
+L = dict(each=8, other=0.2, third=0.5, loci=10, expected=30, both=0.25, one=0.1, spread=0.5, controls=0.2, alike=0.2, animals=5, species=2, most=0.75)
 where, names, sams = sys.argv[1], sys.argv[2].split(','), dict(a.split('=', 1) for a in sys.argv[3:])
 art = names[0].startswith('ART')
 if art: L.update(animals=1, species=1)
@@ -33,45 +33,45 @@ def chance(tables):
     return sum(w for t, w in ways.items() if t >= sum(t[0] for t in tables)) / prod(comb(n + m, a + c) for a, n, c, m in tables)
 
 
-def call(site, rows):
-    """One locus in one animal, from its list of molecules."""
+def count(site, rows, linked):
+    """One locus in one animal, from its list of molecules: those with a segment on a copy that mostly lacks it, and the number expected."""
     n = Counter((r['copy'], r['form']) for r in rows)
-    depth = [n[c, '1'] + n[c, '0'] for c in 'AB']
-    odd, all_ = n['A', 'x'] + n['B', 'x'], sum(depth)
-    first = site['tally']
-    known = (first['A']['with'] + first['B']['with']) / (first['A']['n'] + first['B']['n'])
-    if min(depth) < L['each'] or odd > L['other'] * (all_ + odd) or (all_ * known < L['minor'] if site['kind'] == 'candidate' else all_ < L['control']):
-        return None
-    rare = sum(min(n[c, '1'], n[c, '0']) for c in 'AB')
-    if rare < L['molecules'] or rare < L['share'] * all_: return 'one form'
-    if site['kind'] == 'control': return 'both forms'
-    ends = {f: [(site['pos'] - r['start'], r['end'] - site['end']) for r in rows if r['copy'] in 'AB' and r['form'] == f] for f in '10'}
-    even = ends['0'] and all(max(e[i] for e in ends['1']) >= L['far'] and middle([e[i] for e in ends['1']]) >= L['half'] * middle([e[i] for e in ends['0']]) for i in (0, 1))
-    return 'both forms' if even and all(n[c, '1'] <= L['rare'] * d for c, d in zip('AB', depth)) else 'unclear'
+    depth = {c: n[c, '1'] + n[c, '0'] for c in 'AB'}
+    odd, total = n['A', 'x'] + n['B', 'x'], sum(depth.values())
+    if min(depth.values()) < L['each'] or odd > L['other'] * (total + odd): return None
+    first = [site['tally'][c] for c in 'AB']
+    own = any((x or 0) > 1 for x in linked.values())      # letters of their own: a third version of the place
+    return 0 if own else sum(n[c, '1'] for c in 'AB' if 2 * n[c, '1'] < depth[c]), total * sum(t['with'] for t in first) / sum(t['n'] for t in first)
 
 
+OUT = ('too few loci', 'more than one animal')
 results, tables = {}, []
 for name in names:
     group = name.split('-')[0]
-    sites, read = record(f'lock-{group}-a')['sites'], record(f'read-{name}')['sites']
-    calls = [(s['kind'], call(s, r['rows'])) for s, r in zip(sites, read)]
-    n = Counter(c for c in calls if c[1])
-    cand, ctrl = (sum(v for (k, _), v in n.items() if k == kind) for kind in ('candidate', 'control'))
-    both, bad = n['candidate', 'both forms'], n['control', 'both forms']
-    if cand < L['need'] or ctrl < L['need']: result = 'too few loci'
-    elif bad > L['controls'] * ctrl: result = 'controls failed'
-    elif both >= L['most'] * cand: result = 'both forms'
-    elif cand - n['candidate', 'one form'] <= L['few'] * cand: result = 'one form'
+    locked, read = record(f'lock-{group}-a'), record(f'read-{name}')['sites']
+    sites = locked['sites']
+    density = sum(s['kind'] == 'candidate' for s in sites) / locked['searched']
+    seen = [(s['kind'], count(s, r['rows'], r['linked'])) for s, r in zip(sites, read)]
+    cand, ctrl = ([c for kind, c in seen if kind == k and c] for k in ('candidate', 'control'))
+    found, expected = sum(c[0] for c in cand), sum(c[1] for c in cand)
+    show, bad = sum(c[0] > 0 for c in cand), sum(c[0] > 0 for c in ctrl)
+    amount = found / expected if expected else 0
+    spread = show / sum(1 - exp(-amount * c[1]) for c in cand) if found else 0
+    if record(f'look-{name}')['third'] > L['third']: result = 'more than one animal'
+    elif min(len(cand), len(ctrl)) < L['loci'] or expected < L['expected']: result = 'too few loci'
+    elif bad > L['controls'] * len(ctrl): result = 'controls failed'
+    elif amount >= L['both'] and spread >= L['spread']: result = 'both forms'
+    elif amount <= L['one']: result = 'one form'
     else: result = 'mixed'
-    results[name] = (group, result, both, cand)
-    print(f'{name}: candidates {both} of {cand}, controls {bad} of {ctrl}: {result}')
-    if result != 'too few loci' and group != 'TARDI': tables.append((both, cand, bad, ctrl))
+    results[name] = (group, result, amount, density)
+    print(f'{name}: molecules with a segment {found} of {expected:.0f}, candidates {show} of {len(cand)}, spread {spread:.2f}, controls {bad} of {len(ctrl)}: {result}')
+    if result not in OUT and group != 'TARDI': tables.append((show, len(cand), bad, len(ctrl)))
 
-deciding = [r for r in results.values() if r[1] != 'too few loci' and r[0] != 'TARDI']
+deciding = [r for r in results.values() if r[1] not in OUT and r[0] != 'TARDI']
 p, n = chance(tables) if tables else 1, len(deciding)
 agree = lambda what: sum(r[1] == what for r in deciding) >= L['most'] * n
 if n < L['animals'] or len({r[0] for r in deciding}) < L['species']: verdict = 'unresolved: too few animals'
-elif any(r[0] == 'TARDI' and r[3] >= L['need'] and r[2] > L['controls'] * r[3] for r in results.values()): verdict = 'unresolved: the comparison animals show both forms too'
+elif any(r[0] == 'TARDI' and (r[1] not in OUT and r[2] > L['one'] or r[3] > L['alike'] * min(d[3] for d in deciding)) for r in results.values()): verdict = 'unresolved: the comparison animals show both forms too'
 elif agree('both forms') and p < 0.01: verdict = 'one animal holds both forms on one chromosome copy'
 elif agree('one form'): verdict = 'one animal holds one form on each chromosome copy'
 else: verdict = 'unresolved: mixed result'

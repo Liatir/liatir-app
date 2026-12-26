@@ -5,7 +5,7 @@ import { Guard, checkFile } from '../../plugin/src/tools.js';
 import { readAll } from '../../two-forms/src/reads.js';
 import { openDesk } from '../../other-lines/src/desk.js';
 import { median } from '../../other-lines/src/markers.js';
-import { GENOME, LIMITS } from './rules.js';
+import { GENOME, LIMITS, DECISION } from './rules.js';
 import { animalOf } from './inputs.js';
 import { firstLetters, piecesOf } from './genome.js';
 import { molecules, lookAt, findSites, readSite } from './place.js';
@@ -141,8 +141,8 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
     const sites = [];
     for (const region of chunks) sites.push(...await findSites({ all: (await moleculesAt({ region })).at(region.contig), region, typical, fasta }));
     summary = { animal: label, part: input.part, searched: sum(chunks, (c) => c.stop - c.start), sites };
-    table = tsv(['contig', 'start', 'end', 'type', 'length', 'kind', 'A_with', 'A_without', 'B_with', 'B_without', 'skipped', 'elsewhere', 'reasons'],
-      sites.map((s) => [s.contig, s.pos, s.end, s.type, s.len, s.kind, s.tally.A.with, s.tally.A.without, s.tally.B.with, s.tally.B.without, s.skipped, s.elsewhere, s.reasons.join('; ')]));
+    table = tsv(['contig', 'start', 'end', 'type', 'length', 'kind', 'A_with', 'A_without', 'B_with', 'B_without', 'skipped', 'kept', 'elsewhere', 'reasons'],
+      sites.map((s) => [s.contig, s.pos, s.end, s.type, s.len, s.kind, s.tally.A.with, s.tally.A.without, s.tally.B.with, s.tally.B.without, s.skipped, s.kept, s.elsewhere, s.reasons.join('; ')]));
   } else if (stage === 'lock') {
     const parts = [];
     for (let i = 1; i <= input.parts; i++) parts.push(await load(`sites-${label}-${i}`));
@@ -161,15 +161,16 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
     table = tsv(['contig', 'position', 'kind', 'molecule', 'start', 'end', 'copy', 'form'], seen.flatMap((s) => s.rows.map((r) => [s.contig, s.pos, s.kind, r.name, r.start, r.end, r.copy, r.form])));
   } else if (stage === 'decide') {
     name = 'decide';
+    rules = { ...LIMITS, decision: DECISION };
     const animals = [];
     for (const one of label.split(',')) {
       const { group, role } = animalOf(one, synthetic);
-      const [{ sites }, read] = [await load(`lock-${group}-a`), await load(`read-${one}`)];
-      animals.push({ label: one, group, role, sites: sites.map((site, i) => ({ site, seen: read.sites[i] })) });
+      const [{ sites, searched }, { third }, read] = [await load(`lock-${group}-a`), await load(`look-${one}`), await load(`read-${one}`)];
+      animals.push({ label: one, group, role, third, density: sites.filter((s) => s.kind === 'candidate').length / searched * 1e6, sites: sites.map((site, i) => ({ site, seen: read.sites[i] })) });
     }
     summary = decide({ animals, ...(synthetic ? { minAnimals: 1, minSpecies: 1 } : {}) });
-    table = tsv(['animal', 'contig', 'start', 'end', 'length', 'kind', 'share', 'A_with', 'A_without', 'B_with', 'B_without', 'call'], summary.animals.flatMap((a) =>
-      a.loci.map((l) => [a.label, l.contig, l.pos, l.end, l.length, l.kind, l.share ?? '', l.A.with, l.A.without, l.B.with, l.B.without, l.call])));
+    table = tsv(['animal', 'contig', 'start', 'end', 'length', 'kind', 'share', 'A_with', 'A_without', 'B_with', 'B_without', 'counts', 'found', 'expected'], summary.animals.flatMap((a) =>
+      a.loci.map((l) => [a.label, l.contig, l.pos, l.end, l.length, l.kind, l.share ?? '', l.A.with, l.A.without, l.B.with, l.B.without, Number(l.counts), l.found, l.expected.toFixed(2)])));
   } else {
     throw new Guard(`Unknown stage ${stage}`);
   }
