@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-single-animals",
+  "description": "Ask whether one adult rotifer holds DNA molecules with and without a segment on the same chromosome copy.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Single animals", "category": "Alignment" }
+}

@@ -9,18 +9,18 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Step | State | Date | Proof | Spent |
 | --- | --- | --- | --- | ---: |
 | Plan written | Done | 26 December 2026 | This document | $0 |
-| Test 6: Plugin and artificial animals | Running: code written, artificial animals from end to end on a server | 26 December 2026 | `single-animals/check.mjs` passes on invented molecules | |
-| Test 6, step A: trial | Running: downloads and assembly only | 26 December 2026 | | |
+| Test 6: Plugin and artificial animals | Done | 26 December 2026 | [Checks before the data](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#checks-before-the-data): five artificial animals called right in Liatir 1.2.0, `recheck.py` agrees | about $0.60 |
+| Test 6, step A: trial | Running: genomes being assembled, no deciding animal opened for segments | 26 December 2026 | | |
 | Test 6, step B: rules published | Not started | | | |
 | Test 6: run and separate recount | Not started | | | |
 | Test 6: shown to the owner | Not started | | | |
-| Test 7: rules published | Started: Plugin written, not yet run on artificial lines | 26 December 2026 | `single-eggs/check.mjs` passes on invented lines | |
+| Test 7: rules published | Started: Plugin right on artificial lines, limits provisional, files downloading | 26 December 2026 | [Checks before the data](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#checks-before-the-data) | |
 | Test 7: run and separate recount | Not started | | | |
 | Living report, decisions and status updated | Not started | | | |
 
-- **Servers and disks on now** (both in EUR-IS-1, no network disk): `liatir-60-dev`, id `hrnl7js2lu4tak`, 8 processors, $0.368 an hour, since 01:23 UTC on 26 December; `liatir-60-trial`, id `2x79frh1yc5fni`, 32 processors, $1.472 an hour, since 01:31 UTC.
-- **Spent so far:** under $0.50 of $40, estimated from the hourly prices.
-- **Next action:** pass the artificial animals, publish the Plugin code of test 6, then the trial on SVEN1, AUS9 and *A. vaga*.
+- **Servers and disks on now** (EUR-IS-1, no network disk): `liatir-60-trial`, id `2x79frh1yc5fni`, 32 processors, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, 16 processors, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, 16 processors, $0.736. The account allows 64 processors at once.
+- **Spent so far:** $1.18 of $40, from the account balance at 02:09 UTC.
+- **Next action:** finish the trial (*A. vaga*, SVEN1, AUS9; depth only in the others), fix the limits in `single-animals/src/rules.js`, publish them, then open NORD6-a, LONGA1-a, AUS7-a and TARDI-a.
 
 ## Start here
 

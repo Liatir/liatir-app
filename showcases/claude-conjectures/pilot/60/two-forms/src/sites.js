@@ -37,7 +37,7 @@ export function readMarkers(text) {
 }
 
 /** Group matching events seen in different reads into sites. */
-function cluster(reads, region) {
+export function cluster(reads, region) {
   const all = reads.flatMap((read) => read.events.filter((e) => e.len >= RULES.minEvent && e.len <= RULES.maxEvent
     && e.pos >= region.start && e.pos + (e.type === 'D' ? e.len : 0) <= region.stop));
   const sites = [];
@@ -100,7 +100,7 @@ function commonWords(texts, share) {
 }
 
 /** Segment made of repeats of itself or of its surroundings: a repeat-length change, not a segment. */
-function repeatShare(segment, around) {
+export function repeatShare(segment, around) {
   const k = 15;
   const near = wordsOf(around, k);
   const seen = new Set();
@@ -117,7 +117,7 @@ function repeatShare(segment, around) {
 }
 
 /** Exact words that identify each junction, and the letters of each chromosome copy beside the site. */
-function describe(site, observations) {
+export function describe(site, observations) {
   const reach = RULES.junctionReach;
   // A form is described from the retained copy when it is there, otherwise (controls) from the lost copy.
   const readsOf = (carries) => {

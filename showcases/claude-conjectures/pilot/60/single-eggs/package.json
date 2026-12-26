@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-single-eggs",
+  "description": "Ask whether rotifer lines grown from one egg keep the founding culture's share of each DNA form, on one inherited genome.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Single eggs", "category": "Alignment" }
+}

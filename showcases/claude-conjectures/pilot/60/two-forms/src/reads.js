@@ -78,28 +78,35 @@ export function queryAt(read, pos) {
   return null;
 }
 
-/** Load the long reads of the test stretch. Reads with identical ends are copies of one molecule. */
-export async function loadReads(samPath, contig = RULES.contig) {
+/** Every long read of a SAM file, joined and grouped by contig. */
+export async function readAll(samPath, contig = null) {
   const groups = new Map();
   for await (const line of createInterface({ input: createReadStream(samPath, { highWaterMark: 4 << 20 }), crlfDelay: Infinity })) {
     if (!line || line[0] === '@') continue;
     const cols = line.split('\t', 11);
-    if (cols[2] !== contig || cols[9] === '*') continue;
+    if ((contig && cols[2] !== contig) || cols[9] === '*') continue;
     const strand = Number(cols[1]) & 16 ? '-' : '+';
-    const key = `${cols[0]}${strand}`;
+    const key = `${cols[0]}${strand}${cols[2]}`;
     let group = groups.get(key);
-    if (!group) groups.set(key, group = { name: cols[0], seq: Buffer.from(cols[9], 'latin1'), pieces: [] });
+    if (!group) groups.set(key, group = { name: cols[0], contig: cols[2], seq: Buffer.from(cols[9], 'latin1'), pieces: [] });
     group.pieces.push(parsePiece(cols));
   }
-  const byName = new Map();
-  for (const { name, seq, pieces } of groups.values()) {
+  const byContig = new Map();
+  for (const { name, contig: on, seq, pieces } of groups.values()) {
+    if (!byContig.has(on)) byContig.set(on, new Map());
+    const byName = byContig.get(on);
     const read = { name, seq, ...joinPieces(pieces) };
     if (!(byName.get(name)?.aligned >= read.aligned)) byName.set(name, read);
   }
+  return new Map([...byContig].map(([on, byName]) => [on, [...byName.values()]]));
+}
+
+/** Load the long reads of the test stretch. Reads with identical ends are copies of one molecule. */
+export async function loadReads(samPath, contig = RULES.contig) {
   const reads = [];
   const ends = new Set();
   let copies = 0;
-  for (const read of byName.values()) {
+  for (const read of (await readAll(samPath, contig)).get(contig) ?? []) {
     const key = `${read.rs}:${read.re}`;
     if (ends.has(key)) { copies++; continue; }
     ends.add(key);
