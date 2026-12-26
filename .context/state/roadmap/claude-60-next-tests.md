@@ -19,7 +19,7 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Public page, living report, decisions and status updated | Done for test 7. Test 6 is only named as finished and waiting | 26 December 2026 | The same commit, `syngraphe check --strict` without problems | |
 | Servers, disks and temporary key deleted | Done | 26 December 2026 | A fresh list of the account shows only the seven stopped CellGemma Pods | |
 
-- **Servers and disks on now:** none. The three of this plan, all in EUR-IS-1 and without a network disk, are deleted: `liatir-60-trial`, id `2x79frh1yc5fni`, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, $0.736.
+- **Servers and disks on now:** none. The four of this plan, all in EUR-IS-1 and without a network disk, are deleted: `liatir-60-dev`, id `hrnl7js2lu4tak`, $0.368 an hour; `liatir-60-trial`, id `2x79frh1yc5fni`, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, $0.736.
 - **Spent:** $15.39 of $40, from the account balance at 06:51 UTC.
 - **Next action:** the owner decides whether test 6 is published. If they agree, publish only the answer to our question, credit the Sanger Institute and give the accession numbers, then update the public page and move this plan to `history/`. If they do not, move the plan and leave the records in `E:/liatir-60/private/single-animals`. Neither needs a server.
 
