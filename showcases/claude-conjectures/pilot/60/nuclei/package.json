@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-nuclei",
+  "description": "Ask whether the rare DNA segments of Adineta vaga sit together in the same few nuclei, from DNA contacts.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Nuclei", "category": "Alignment" }
+}

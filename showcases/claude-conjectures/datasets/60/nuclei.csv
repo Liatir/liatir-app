@@ -1,0 +1,5 @@
+role,run,file,url,md5,bytes,read_pairs
+reference genome,GCA_021613535.1,GCA_021613535.1_ASM2161353v1_genomic.fna.gz,https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/613/535/GCA_021613535.1_ASM2161353v1/GCA_021613535.1_ASM2161353v1_genomic.fna.gz,8226804dded0313675c63ca95de04330,31640135,
+long reads of the founding culture,SRR35653256,SRR35653256_subreads.fastq.gz,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR356/056/SRR35653256/SRR35653256_subreads.fastq.gz,fa3268d0c5e4f590cef29e68f6bf1c44,26905274098,
+contacts in the nuclei of the founding clone (Hi-C),SRR13348925,SRR13348925_1.fastq.gz,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/025/SRR13348925/SRR13348925_1.fastq.gz,74a543cfa60b5c495479ba355f8f4e5a,2436028463,55462178
+contacts in the nuclei of the founding clone (Hi-C),SRR13348925,SRR13348925_2.fastq.gz,https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/025/SRR13348925/SRR13348925_2.fastq.gz,1b531ef7b55b59ee682cbdb774f45ddd,2401670758,55462178
