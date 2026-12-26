@@ -15,12 +15,13 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Test 6: run and separate recount | Done. All 13 animals were read, the decision ran once in Liatir and `recheck.py` agrees | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/single-animals/records`, checks in `logs-private` | about $2 |
 | Test 6: shown to the owner | **Waits for the owner.** Shown in chat. Nothing is published until they answer | 26 December 2026 | | |
 | Test 7: rules published | Done, before any line was opened for segments. The first question cannot be decided: one new place is left where 3 lines are needed. The second can: 19 lines are deep enough, 15 needed | 26 December 2026 | [What depth and markers already tell](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#what-depth-and-markers-already-tell), in the commit that added this line. Bundle SHA-256 `1ecff277…4877de` | |
-| Test 7: run and separate recount | Running: counting both forms in 38 libraries on three servers | 26 December 2026 | | |
-| Living report, decisions and status updated | Not started | | | |
+| Test 7: run and separate recount | Done. The share of the segments is kept in 20 of 20 lines. Two genomes in each egg: unresolved, as announced | 26 December 2026 | [Result](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#result), in the commit that added this line. 38 of 38 libraries without errors, `recheck.py` agrees ([log](../../../showcases/claude-conjectures/pilot/60/single-eggs/results/run.txt)) | about $6 |
+| Public page, living report, decisions and status updated | Done for test 7. Test 6 is only named as finished and waiting | 26 December 2026 | The same commit, `syngraphe check --strict` without problems | |
+| Servers, disks and temporary key deleted | Done | 26 December 2026 | A fresh list of the account shows only the seven stopped CellGemma Pods | |
 
-- **Servers and disks on now** (EUR-IS-1, no network disk): `liatir-60-trial`, id `2x79frh1yc5fni`, 32 processors, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, 16 processors, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, 16 processors, $0.736. The account allows 64 processors at once.
-- **Spent so far:** $9.87 of $40, from the account balance at 04:55 UTC.
-- **Next action:** for test 7, `run.sh count` for every library, gather the counts on one server, `run.sh decide`, `recheck.py`, figure, publish. For test 6, wait for the owner.
+- **Servers and disks on now:** none. The three of this plan, all in EUR-IS-1 and without a network disk, are deleted: `liatir-60-trial`, id `2x79frh1yc5fni`, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, $0.736.
+- **Spent:** $15.39 of $40, from the account balance at 06:51 UTC.
+- **Next action:** the owner decides whether test 6 is published. If they agree, publish only the answer to our question, credit the Sanger Institute and give the accession numbers, then update the public page and move this plan to `history/`. If they do not, move the plan and leave the records in `E:/liatir-60/private/single-animals`. Neither needs a server.
 
 ## Start here
 

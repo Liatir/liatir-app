@@ -1,11 +1,11 @@
 ---
 title: Do rotifers remove segments of their own DNA?
-description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, even in a line grown from a single egg.
+description: An exploratory Liatir study of a microscopic animal. Two versions of the same DNA remain after one chromosome copy is lost, and keep their proportions in lines grown from a single egg.
 ---
 
 # Do rotifers remove segments of their own DNA?
 
-**A Liatir Scientific Showcase · 25 December 2026 · exploratory, not peer reviewed**
+**A Liatir Scientific Showcase · 26 December 2026 · exploratory, not peer reviewed**
 
 *Adineta vaga* is a rotifer, a microscopic freshwater animal that reproduces
 without males. Some of its DNA molecules carry short segments that other
@@ -21,14 +21,18 @@ Those lines had doubled the copy they kept. We then looked where **a single copy
 left**, so that a cell can inherit only one version. Both versions remained at
 **12 of 12** candidates and at **1 of 23** controls.
 
-Last, we read one of those lines in **long molecules**. It grew from a single egg.
+We also read one of those lines in **long molecules**. It grew from a single egg.
 Both versions sit whole on the one copy left, at **8 of 8** candidates and **0 of 11**
 controls, and at most places in about the same proportion as in the original strain.
+
+Last, we checked those proportions in 22 other lines, where every generation came from
+a **single egg**. In all **20 lines** with enough data they are kept, across 543 places.
 Simple inheritance does not explain these results. None of them shows what does.
 
 Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines),
-[single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy)
-and [long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules).
+[single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy),
+[long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules)
+and [single eggs](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-eggs).
 
 ## Whose idea this is
 
@@ -42,8 +46,9 @@ and [long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/cl
   It concerns large regions near chromosome ends, mainly in *Adineta ricciae*. The
   thesis asks why *A. vaga* does not show the same signs, and does not describe short
   segments inside chromosomes.
-- **This study** adds one measurement. It counts both versions, place by place, on
+- **This study** adds two measurements. It counts both versions, place by place, on
   the chromosome copy that remains, beside ordinary differences that must disappear.
+  And it compares their proportions with those of the founding animals.
 
 ## What we did
 
@@ -131,6 +136,33 @@ segment and thousands of letters around it. We fixed the rules before searching 
 In these stretches, one inherited genome appears to give rise to both versions. That
 fits Anthropic's idea. It is still not proof that the segments are cut out.
 
+## Result after single eggs, in 22 other lines
+
+The proportions of the last test were noticed by chance, in one line. So we asked again
+as a plan, in the other 22 lines, with rules published before reading them. Each
+generation of these lines came from one egg. If a segment were an ordinary inherited
+difference, the egg would leave it in none, half or all of the molecules.
+
+- **The proportions are kept**, in 20 of 20 lines with enough data. Of 8,617 comparisons
+  with the founding animals, 96% are within 2.5 times of the old share. The segment
+  disappeared at none of them.
+- **All segments of a sample rise or fall together.** In one sample every one of 462
+  places rose, by about 2.7 times. In another sample of the same line, taken later, the
+  amounts were back to the old level.
+- **Ordinary differences stay still.** Their typical proportion is the same as in the
+  founding animals in all 34 samples, within 1%. A general effect of the way the DNA was
+  prepared would have moved them too. We added this comparison after seeing the result.
+
+![Dot plot of 34 samples. In each, the typical segment lies between 0.8 and 2.7 times its share in the founding animals. Ordinary differences lie at one in every sample.](/showcases/rotifer-dna-segments/amounts.svg)
+
+Something seems to set the amount of all segments at once, as a changing number of one
+kind of cell would. Eggs or embryos are one possibility. This test cannot tell.
+
+We also asked whether molecules with the segments ever come from a chromosome copy
+that a line has lost. **That stays unresolved.** We had announced it before reading the
+lines, because only one place was new. No such molecule was found there, where two
+separate genomes in each egg predict about 31.
+
 ## What did not work
 
 - **The first test failed.** It looked for a loss of variation starting at the ends
@@ -143,6 +175,8 @@ fits Anthropic's idea. It is still not proof that the segments are cut out.
   within our limits.
 - **The long molecules added no new place.** We named five that had never been tested.
   Four had lost too little DNA for our limits and one held no candidate.
+- **Half of the last test could not be decided.** It asked for three lines with new places
+  where a chromosome copy is lost, and only one was left.
 - **One place counted by our rules was false.** The rules gave 9 of 9 on long molecules.
   At one place the reads belonged to another piece of DNA, so we report 8 of 8.
 - **The first two results come from second analyses.** They accept two lines and require
@@ -156,8 +190,10 @@ fits Anthropic's idea. It is still not proof that the segments are cut out.
   insertion at the same places would also leave two versions. Anthropic reports
   that water fleas, used as a comparison, also kept two forms.
 - **One clone, one laboratory.** The candidates come from one long-read culture.
-  Every deciding line was read in one sample after the loss, except P500_C18_E3, which
-  was read twice.
+  Where a copy was lost, every deciding line was read in one sample after the loss,
+  except P500_C18_E3, which was read twice.
+- **"The same proportion" is a wide measure.** It allows 2.5 times either way. In three
+  of the 20 lines the segments are about twice as common as in the founding animals.
 - **Extra copies are possible in places.** At two of the 23 candidates, a third or
   more of the molecules carry the segment. At one of the 12, the rarer version has 40%.
   Another copy elsewhere in the genome could explain those.
@@ -172,12 +208,12 @@ rule out a difference between samples.
 
 ## What would test it next
 
-Neither of these has started.
-
-- **Other animals.** Thirteen samples from five wild rotifer populations have
-  [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369) from another
-  laboratory. The same places with both versions there would show that the pattern is
-  not special to one clone.
+- **Single animals of other species.** Wild rotifers and tardigrades from another
+  laboratory have [public long reads](https://www.ebi.ac.uk/ena/browser/view/PRJEB63369),
+  one animal at a time. They can show whether both versions exist inside one animal, and
+  whether the pattern is special to one clone. The
+  [rules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-animals)
+  of this test are public. No result has been published.
 - **Eggs against bodies.** Several egg and body samples from the same animals, read the
   same way, would show whether egg cells keep the segments. No public data of that kind
   is known to us.
@@ -185,7 +221,7 @@ Neither of these has started.
 ## What Liatir handled
 
 Every step that decides the result ran in released Liatir 1.2.0, as a Plugin written
-for this study, on rented servers. The checks with separate code and the figure used
+for this study, on rented servers. The checks with separate code and the figures used
 its saved outputs. The [technical package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
 has the rules, code, file checksums, counts at every place and run logs.
 [Earlier tests](https://github.com/Liatir/liatir-app/blob/main/showcases/claude-conjectures/report/60.md),

@@ -135,3 +135,12 @@ The owner approved a [plan for two more tests](../state/roadmap/claude-60-next-t
 - **All computing goes to RunPod, even small jobs.** The owner wants results as soon as possible. This replaces the earlier habit of trying things locally first.
 
 Rejected: eggs against whole animals, a search for free cut pieces, and a repeat on *Macrotrachela quadricornifera*, because Anthropic already did each of them on the same public data. Also rejected: looking for the cutting enzyme, where most of Anthropic's predictions about mechanism failed.
+
+## 26 December 2026 · the shares after single eggs, and a question announced as unresolved
+
+The [test on lines grown from single eggs](../../showcases/claude-conjectures/pilot/60/single-eggs/README.md) turned the two unplanned findings of the long-molecule test into a plan. Its rules were pushed at 05:09 UTC, before any line was opened for segments. One answer is positive and one is unresolved.
+
+- **Depth and markers were read before the rules were final.** They showed that 19 lines could decide the question of the shares, so its minimum was raised from 10 lines to 15. They also showed that the question of the lost copy could not be decided, and the page said so before the run. Rejected: lowering that minimum to one line, and letting the 56 places read by earlier tests decide, because their counts were already known to us.
+- **The common factor of each sample is reported, not decided.** All places of a sample move together while ordinary differences stay still. The rules had named this in advance as something to report. The comparison with ordinary differences was added after the result, and every page says so.
+- **Eggs and embryos are named as one possibility and nothing more.** The archive does not say how many each sample held. A test needs samples of the same clone with a known number of eggs, and we know of no public ones.
+- **Two tests that share a server need separate record directories.** Both have a step called `decide`, and the second was at first skipped as already done. No record was used from the wrong test.

@@ -1,5 +1,6 @@
 # Shared by the run.sh of single-animals and single-eggs. Source it after setting title, and IN, OUT, WORK and
 # EXTRA="--input synthetic=true" for artificial data. HOMES holds the profiles, p0 first.
+# Two tests on one server need a different OUT each, or a step whose name both use is taken for finished.
 # Each step starts when its files are verified by fetch.py. A refusal ends the run, and a finished step is not repeated.
 set -uo pipefail
 export NODE_OPTIONS=--max-old-space-size=48000    # the reads of one stretch need more than the 4 GB Node allows
