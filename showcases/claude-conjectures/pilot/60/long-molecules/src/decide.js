@@ -27,7 +27,7 @@ function judge(site, column) {
 }
 
 /** Two neighbouring candidate sites on the same molecules. */
-function judgePair(first, second, rows, i, j) {
+export function judgePair(first, second, rows, i, j) {
   const seen = { both: 0, first: 0, second: 0, none: 0 };
   for (const { forms } of rows) {
     if (!'01'.includes(forms[i]) || !'01'.includes(forms[j])) continue;

@@ -12,15 +12,15 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Test 6: Plugin and artificial animals | Done | 26 December 2026 | [Checks before the data](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#checks-before-the-data): five artificial animals called right in Liatir 1.2.0, `recheck.py` agrees | about $0.60 |
 | Test 6, step A: trial | Done: go on. Too few molecules for single sites, so all sites of an animal are counted together, as this plan foresees | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/single-animals/trial` | about $6, with the genomes of the other animals |
 | Test 6, step B: rules published | Done, before any animal that finds or decides was opened for segments | 26 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#rules), in the commit that added this line. Bundle SHA-256 `ea51cafa…c715a` | |
-| Test 6: run and separate recount | Running: finding the sites in the first animal of each group | 26 December 2026 | | |
-| Test 6: shown to the owner | Not started | | | |
-| Test 7: rules published | Started: Plugin right on artificial lines, sites found in the founding culture, markers of the lines being read, limits provisional | 26 December 2026 | [Checks before the data](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#checks-before-the-data) | |
+| Test 6: run and separate recount | Done. All 13 animals were read, the decision ran once in Liatir and `recheck.py` agrees | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/single-animals/records`, checks in `logs-private` | about $2 |
+| Test 6: shown to the owner | **Waits for the owner.** Shown in chat. Nothing is published until they answer | 26 December 2026 | | |
+| Test 7: rules published | Started: Plugin right on artificial lines, 543 places and 600 controls locked and confirmed in the founding culture, limits provisional until the markers of all lines are read. No line opened for segments | 26 December 2026 | [Checks before the data](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#checks-before-the-data) | |
 | Test 7: run and separate recount | Not started | | | |
 | Living report, decisions and status updated | Not started | | | |
 
 - **Servers and disks on now** (EUR-IS-1, no network disk): `liatir-60-trial`, id `2x79frh1yc5fni`, 32 processors, $1.472 an hour; `liatir-60-nord`, id `1ut78qr45s1snu`, 16 processors, $0.736; `liatir-60-longa`, id `y2o3yf85bxub3s`, 16 processors, $0.736. The account allows 64 processors at once.
-- **Spent so far:** $7.56 of $40, from the account balance at 04:10 UTC.
-- **Next action:** run `run.sh genome` for NORD6, LONGA1, AUS7 and TARDI, then `run.sh read` for the other animals and `decide`. Read the markers of the lines for test 7 (`run.sh screen`), fix its decision limits from them and publish.
+- **Spent so far:** $9.87 of $40, from the account balance at 04:55 UTC.
+- **Next action:** for test 7, `run.sh regions` with the markers of all lines, `estimate.mjs`, fix the decision limits and publish them. Then `run.sh count` for every library, `decide` and `recheck.py`. For test 6, wait for the owner.
 
 ## Start here
 

@@ -2,6 +2,8 @@
 // Every library of PRJNA929432, except H2B4 at generation 62, which its authors excluded for uneven coverage.
 import { library } from '../../other-lines/src/inputs.js';
 import { LIBRARIES as FIRST } from '../../two-forms/src/inputs.js';
+import { EVENTS as OTHER } from '../../other-lines/src/inputs.js';
+import { EVENTS as SINGLE } from '../../one-copy/src/inputs.js';
 
 export { LONG_READS } from '../../two-forms/src/inputs.js';
 export const LIBRARIES = {
@@ -47,3 +49,5 @@ export const LIBRARIES = {
 };
 export const CHROMOSOMES = ['CP075492.1', 'CP075493.1', 'CP075494.1', 'CP075495.1', 'CP075496.1', 'CP075497.1'];
 export const lineOf = (label) => label.split('-')[0];
+/** Did an earlier test read the segments of this line at this place? */
+export const readBefore = (line, site) => [...OTHER, ...SINGLE].some((e) => e.line === line && e.contig === site.contig && site.pos >= e.start && site.pos < e.stop);

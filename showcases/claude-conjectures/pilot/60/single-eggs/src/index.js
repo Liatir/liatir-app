@@ -10,12 +10,10 @@ import { openDesk } from '../../other-lines/src/desk.js';
 import { keepUnique, median } from '../../other-lines/src/markers.js';
 import { screenLibrary } from '../../other-lines/src/screen.js';
 import { qualify } from '../../other-lines/src/regions.js';
-import { EVENTS as OTHER } from '../../other-lines/src/inputs.js';
-import { EVENTS as SINGLE } from '../../one-copy/src/inputs.js';
 import { molecules, depthAt } from '../../single-animals/src/place.js';
 import { lock } from '../../single-animals/src/decide.js';
 import { GENOME, LIMITS, DECISION } from './rules.js';
-import { LIBRARIES, LONG_READS, CHROMOSOMES, lineOf } from './inputs.js';
+import { LIBRARIES, LONG_READS, CHROMOSOMES, lineOf, readBefore } from './inputs.js';
 import { searchStretch, keepReadable } from './sites.js';
 import { addUp, compare, confirm, lostCopy, oneGenome, sameShare } from './decide.js';
 
@@ -144,7 +142,6 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
     const { stretches } = await desk(ALL).load('regions');
     const counts = {};
     for (const label of labels.filter((l) => l !== 'ancestor')) counts[label] = (await load(`count-${label}`)).counts;
-    const wasRead = (line, s) => [...OTHER, ...SINGLE].some((e) => e.line === line && e.contig === s.contig && s.pos >= e.start && s.pos < e.stop);
     const result = lines.map((line) => {
       const mine = labels.filter((l) => l !== 'ancestor' && lineOf(l) === line);
       return { line, sites: sites.map((site, i) => {
@@ -152,7 +149,7 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
         const lost = lostCopy(site, stretch);
         // Where a copy is lost, only the samples that lost it are read.
         const { words, segment, ...about } = site;
-        return { ...about, lost, read: wasRead(line, site), now: addUp((lost ? stretch.used : mine).map((l) => counts[l][i])) };
+        return { ...about, lost, read: readBefore(line, site), now: addUp((lost ? stretch.used : mine).map((l) => counts[l][i])) };
       }) };
     });
     const few = synthetic ? { minLines: 1 } : {};
