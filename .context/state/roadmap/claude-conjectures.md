@@ -1,6 +1,6 @@
 # Claude Conjectures research roadmap
 
-**Living research report · 25 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
+**Living research report · 26 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
 
 [Decisions and evidence standards](../../decisions/conjecture-evidence.md) · [#60 experiment](../../../showcases/claude-conjectures/report/60.md) · [Candidate history](#candidate-history) · [Detailed record to 22 December](../../history/claude-conjectures-2026-12-22/README.md) · [Scientific Showcase](../../../showcases/claude-conjectures/README.md) · [Original review](../../history/claude-conjectures-2026-12-19/README.md)
 
@@ -19,11 +19,12 @@
 - **Public report.** The owner approved it on 25 December: [Do rotifers remove segments of their own DNA?](https://liatir.com/showcases/rotifer-dna-segments), source in [docs](../../../docs/showcases/rotifer-dna-segments.md).
 - **The fifth test was positive on 25 December, under the rules published before it.** It needed no second analysis. It read line P500_C18_E3 in long molecules, where one chromosome copy is left. Both forms are there whole at 8 of 8 places, against 0 of 11 controls. Our rules counted a ninth place, which turned out to be another piece of DNA. Neighboring segments are kept or missing together in 4 of 5 pairs. All eight places had already been positive in the short reads, and the five new places named in advance gave nothing. So it makes one line much firmer and does not widen the pattern. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/long-molecules/README.md#result).
 - **The most useful finding was not planned.** This line grew from one egg. One egg with one copy should pass on one form, so the line should hold it in all molecules or in none. Instead, at 10 of 12 sites the share is the same as in another culture of the strain, mostly 3–7%. And no molecule with the segments comes from the lost copy, 308 against 0. This speaks against each egg carrying two separate genomes, the inherited explanation that Anthropic had left open. Both forms seem to be made again from one genome. [Numbers and caveats](../../../showcases/claude-conjectures/pilot/60/long-molecules/README.md#seen-while-checking-not-planned).
-- **Next, proposed and not started.** The public archives were searched again on 25 December (ENA, all 474 bdelloid runs, 302 of them *A. vaga*). In order of value for cost:
-  1. **Other animals from another laboratory.** PRJEB63369 has long reads of 13 samples from five wild populations (*Adineta*, *Macrotrachela*, *Philodina*), public since September 2025 and absent from Anthropic's list of inputs. This would show whether the pattern goes beyond one clone. It needs a new method, because there is no founding clone or reference genome. The project page calls the data a pre-publication release, so read the Sanger Institute's conditions before publishing on it. How the DNA was prepared is not stated.
-  2. **Eggs against whole animals.** Egg DNA is public (PRJNA558051, line L1), but it is one library and Anthropic already used most of it. Repeating it adds little.
+- **Next: [the plan for tests 6 and 7](claude-60-next-tests.md), approved on 26 December.** Its *Progress* table says where the work stands.
+  1. **Single wild animals from another laboratory** (PRJEB63369). The archive registers each sample as a whole adult with its own specimen number, which the test checks. If one animal holds both forms on the same chromosome copy, the difference arises inside the animal and not between animals. These data are also from other species. Anthropic did not use them. Results stay off `main` until the owner has seen them.
+  2. **The other lines grown from one egg.** They turn the unplanned findings above into a planned test, in the same clone.
+  - **Eggs against whole animals: not planned.** Egg DNA is public (PRJNA558051, line L1), but it is one library and Anthropic already compared it.
   - **Not usable as they are: the 11 wild clones called *A. vaga* L1 to L11 (PRJNA498886).** Only 12–15% of their reads match our reference, against 95% for our clone. They are probably another species, as Anthropic also says, so our places cannot be looked up there.
-- **Money.** On RunPod the second test cost about $2.80, the third about $2.15, the fourth about $2.10 and the fifth about $1.25. $42.27 is left. All servers and disks are deleted.
+- **Money.** On RunPod the second test cost about $2.80, the third about $2.15, the fourth about $2.10 and the fifth about $1.25. $42.27 is left. All servers and disks are deleted. The owner approved up to $40 for tests 6 and 7.
 
 **What we learned.** In the tiny freshwater animal *Adineta vaga*, line D5C3 showed a strong drop in DNA variation farther inside chromosome 6 at generations 45 and 81. A [second measurement](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#four-library-measurement) on the same files supports this regional pattern. [The published study](../../../showcases/claude-conjectures/pilot/60/paired-check/README.md#what-the-published-boundary-means) used a different comparison. Neither of those two results looked at the segments.
 
@@ -35,9 +36,10 @@
 
 ## Owner priorities and working rules
 
-- Scientific value and a credible original publication come before cost. External spending is possible if justified. The approved spending is the $50 RunPod ceiling of 24 December for #60. The $5 approved for the one-copy test and the $5 for the long-molecule test ended with them. Any new test needs approval.
+- Scientific value and a credible original publication come before cost. External spending is possible if justified. The approved spending is the $50 RunPod ceiling of 24 December for #60. The $5 approved for the one-copy test and the $5 for the long-molecule test ended with them. On 26 December the owner approved up to $40 for the [next two tests](claude-60-next-tests.md). Anything beyond them needs approval.
 - Prefer a decisive test on raw sequencing data with a useful result within three weeks. Competition alone does not disqualify an idea. Liatir's advantage is depth on raw data, not speed.
 - Do not contact researchers or data holders. Choose questions that public data alone can decide.
+- All computing runs on RunPod, even small jobs, with several servers at once when that finishes sooner (owner, 26 December). Only editing, commits and repository checks run on the owner's computer.
 - All scientific processing runs inside Liatir, including study-specific .lia Plugins. Shared cases are useful for validation. State separately when an observation comes from a genuinely new event or family.
 - Keep this page short. **Resume here** is the owner's status: plain words, every technical term explained. Evidence goes in the Showcase. A closed stage moves to a dated history file.
 - Spend verification on the data and results an experiment depends on. Do not repeat checks of records whose sources have not changed.

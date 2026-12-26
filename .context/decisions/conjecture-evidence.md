@@ -123,3 +123,15 @@ The owner approved up to $5 and supplied Houtain's thesis. The [test](../../show
 - **The shares after a single egg and the absence of the lost copy are reported as unplanned.** They are the strongest argument so far against inheritance, but they were noticed after the result. A next test that uses them must fix the rule first, on other lines.
 - **Rejected: a search for removed pieces as DNA circles.** These libraries were treated to remove short fragments, and most segments are under 700 letters. Finding none would say nothing.
 - **Selected alignments were copied home while the server ran** (1.5 GB instead of 152 GB). Later checks then needed no server. Do the same next time.
+
+## 26 December 2026 · single wild animals next, on rented servers only
+
+The owner approved a [plan for two more tests](../state/roadmap/claude-60-next-tests.md) and up to $40 on RunPod for both.
+
+- **Single animals first.** Every sample so far is a culture, so a difference between animals and one inside an animal look the same. The archive registers the 13 wild rotifers of PRJEB63369 as whole adults, each with its own specimen number. The test checks that a sample is one animal. This is a better reason to use them than being from another place.
+- **Find the sites in one animal and decide in others of the same species.** Without a founding clone, this keeps finding and testing apart. A mistake of copying or assembly would not repeat in another animal.
+- **Tardigrades of the same project check the laboratory method.** They are not proof that tardigrades never remove DNA.
+- **Results on these data stay off `main` until the owner has seen them.** The archive calls them a pre-publication release. The rules are still published first.
+- **All computing goes to RunPod, even small jobs.** The owner wants results as soon as possible. This replaces the earlier habit of trying things locally first.
+
+Rejected: eggs against whole animals, a search for free cut pieces, and a repeat on *Macrotrachela quadricornifera*, because Anthropic already did each of them on the same public data. Also rejected: looking for the cutting enzyme, where most of Anthropic's predictions about mechanism failed.
