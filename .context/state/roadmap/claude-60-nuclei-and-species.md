@@ -16,11 +16,11 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Test 9: rules published | Done | 26 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/species/README.md#rules), in the commit that adds them | |
 | Test 9: run, separate recount, shown to the owner | Finished and recounted. Waiting for the owner, nothing published | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/species` | |
 | Servers and temporary key deleted | Done. Only the seven stopped CellGemma Pods and no network disk are left | 26 December 2026 | Fresh lists from RunPod | $1.60 for tests 8 and 9 together |
-| Draft of the scientific article, for the owner to read | | | | |
+| Draft of the scientific article, for the owner to read | Done. Given to the owner on 26 December | 26 December 2026 | `E:/liatir-60/private/article/draft.pdf`, not public | |
 
 - **Servers on now:** none. `liatir-60-hic` (`qsbm2ykwu1nl7r`, 16 processors, $0.736 an hour, from 14:23 UTC) and `liatir-60-parts` (`1obdaoob5zf9wc`, 4 processors, $0.184 an hour, for the side numbers of test 8) are deleted.
 - **Balance before the first server:** $26.84.
-- **Next action:** finish the draft of the article, which the owner reads first, and ask whether test 9 may be published. Do not commit anything about the result of test 9, nor the changed files in `pilot/60/species`, before the owner agrees.
+- **Next action:** wait for the owner's answer on two points: may test 9 be published, and may the article. If test 9 may, `E:/liatir-60/private/species/result.md` holds the text for its page. Do not commit anything about the result of test 9, nor the changed files in `pilot/60/species`, before the owner agrees.
 
 ## Start here
 
