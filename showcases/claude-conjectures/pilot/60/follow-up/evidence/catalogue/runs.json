@@ -1,0 +1,90 @@
+{
+  "accessions": {
+    "id": "d218fe95-3be6-4860-93fe-ed803c239dd6",
+    "status": "done"
+  },
+  "animal-links": {
+    "id": "f7078c29-5348-446b-9a6a-213e012f24b7",
+    "status": "done"
+  },
+  "animals-archive": {
+    "id": "9dfc3f59-85f7-4abb-adb6-a953d104484c",
+    "status": "done"
+  },
+  "animals": {
+    "id": "3925eb6b-bf4c-4a0f-96dd-cc202b71f445",
+    "status": "done"
+  },
+  "common": {
+    "id": "3a3d432a-0fed-4e52-a399-93a5dafff843",
+    "status": "done"
+  },
+  "enzymes-archive": {
+    "id": "025d22f4-2f7d-4f5b-abc8-ceee47af3aa3",
+    "status": "done"
+  },
+  "enzymes": {
+    "id": "44641ab9-f594-4b33-96d7-e44122181cf9",
+    "status": "done"
+  },
+  "gaps": {
+    "id": "1ebc2e11-72a1-4f00-a1ac-c9ef9c3ccc5b",
+    "status": "done"
+  },
+  "identities": {
+    "id": "ed081c6f-97ee-42c3-a2dd-a51130d6d31e",
+    "status": "done"
+  },
+  "mapping": {
+    "id": "a1aaaab2-070d-4a1e-b958-1b9ce4f2822e",
+    "status": "done"
+  },
+  "prior-details": {
+    "id": "a02d4419-057a-48de-bde6-859129a319e1",
+    "status": "done"
+  },
+  "references": {
+    "id": "0aeedb24-78fb-4009-a3d0-963157d18d3b",
+    "status": "done"
+  },
+  "review": {
+    "id": "c08bdf33-5db8-4df9-b2da-c6943aabde36",
+    "status": "done"
+  },
+  "rna-archive": {
+    "id": "f9cbe85f-903c-45b6-bf79-ad40b16ff243",
+    "status": "done"
+  },
+  "rna-links": {
+    "id": "a0054ebb-a335-4ccc-893a-3b563a82818f",
+    "status": "done"
+  },
+  "rna": {
+    "id": "eacd706c-0339-46d5-8bd4-4af99f4656d4",
+    "status": "done"
+  },
+  "screen": {
+    "id": "98f8d95b-8b38-4aba-9365-a7b97c34b45c",
+    "status": "done"
+  },
+  "screening": {
+    "id": "6ee694a0-f98c-43bd-98ba-09c30af5df6b",
+    "status": "done"
+  },
+  "sizes": {
+    "id": "9e6ea770-6157-484f-967d-4b791ef41559",
+    "status": "done"
+  },
+  "specimens": {
+    "id": "774de273-c2c0-4cb0-8baa-2768d6a68de3",
+    "status": "done"
+  },
+  "versions-check": {
+    "id": "fe6acf26-ac0a-46c9-ad62-4d1315017c8f",
+    "status": "done"
+  },
+  "versions": {
+    "id": "6ebbeaaf-e0cb-4ebb-b0c0-b0b6adf95c68",
+    "status": "done"
+  }
+}

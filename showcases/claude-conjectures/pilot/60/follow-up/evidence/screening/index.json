@@ -1,0 +1,99 @@
+{
+  "whole": 677,
+  "fiveGb": 646,
+  "eligible": 338,
+  "pairs": 46,
+  "clades": {
+    "Arthropoda": 281,
+    "Chordata": 14,
+    "Cnidaria": 9,
+    "Gastrotricha": 1,
+    "Platyhelminthes": 7,
+    "Nematoda": 17,
+    "Mollusca": 4,
+    "Porifera": 2,
+    "Ctenophora": 1,
+    "Brachiopoda": 1,
+    "Annelida": 1
+  },
+  "other": [
+    [
+      "2732015",
+      "Cladorhizidae sp. MBARI D1340-BT2",
+      "Porifera"
+    ],
+    [
+      "2820187",
+      "Bolinopsis microptera",
+      "Ctenophora"
+    ],
+    [
+      "2996061",
+      "Hexactinellida sp. DTS-2022",
+      "Porifera"
+    ],
+    [
+      "3273461",
+      "Discradisca antillarum",
+      "Brachiopoda"
+    ],
+    [
+      "6446",
+      "Sipunculus nudus",
+      "Annelida"
+    ]
+  ],
+  "unmatched": [],
+  "missingSize": 0,
+  "trials": {
+    "3020902": [
+      "Perdita meconis",
+      "Arthropoda",
+      489000000,
+      [
+        "ancestor"
+      ],
+      326798149,
+      1
+    ],
+    "85468": [
+      "Daphnia longicephala",
+      "Arthropoda",
+      325185000,
+      [
+        "ancestor"
+      ],
+      125035084,
+      2
+    ],
+    "1294199": [
+      "Eurytemora carolleeae",
+      "Arthropoda",
+      616140000,
+      [
+        "ancestor"
+      ],
+      389032277,
+      2
+    ],
+    "473160": [
+      "Auanema rhodense",
+      "Nematoda",
+      166260000,
+      [
+        "ancestor"
+      ],
+      180895486,
+      2
+    ]
+  },
+  "copepodPerCopy": 5.765750647580095,
+  "rob1": {
+    "ground": 8,
+    "flight": 8
+  },
+  "rob1PublishedDesign": true,
+  "agree": true,
+  "difference": [],
+  "exposuresAgree": true
+}

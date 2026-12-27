@@ -12,6 +12,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | Owner approves A and B | Done, $20 total including cleanup | 27 December 2026 | [Scope](../../decisions/conjecture-evidence.md#27-december-2026--controls-and-trials-approved) | $0 |
 | Initial source requests for all three points | Retrieved, review and additional pages pending | 27 December 2026 | Rules fcf74518 verified at 21:59 UTC. [Runs](claude-conjectures.md#source-checks) | Open rental, charged once below |
 | Archive queries and prior-work details | Retrieved, linkage check pending | 27 December 2026 | [Run identifiers](claude-conjectures.md#source-checks), source 4b0d842a | Shared rental |
+| Source evidence copied, first server removed | Done, cost shared across A1–A3 | 27 December 2026 | [Request log](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/catalogue/sources.tsv), checked copy and 404 for mnwm5tj8uixhf3 | $0.1913 balance change |
 | A1 · Prior work, specimens and known joins | Fresh register checked, original ten unresolved | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
 | A2 · Publish the ranking and test it on known enzymes | PiggyMac missing in first release, check other complete annotations | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
@@ -28,7 +29,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Both RNA questions scored once and recounted | Planned | | | |
 | Reports, costs and verified removal of all study resources | Planned | | | |
 
-**Next action.** Check changed sources and specific gaps through the [Source checks Plugin](../../../showcases/claude-conjectures/pilot/60/follow-up/src/index.js). The owner approved **A and B only, up to $20 in total** including storage, transfers and cleanup. Stop before C. The earlier estimate was $9–17.
+**Next action.** Run the [founding DNA controls](../../../showcases/claude-conjectures/pilot/60/follow-up/dna.sh) and resolve remaining accessions. The owner approved **A and B only, up to $20 in total** including storage, transfers and cleanup. Stop before C. The earlier estimate was $9–17.
 
 **Recommendation.** Start with the controls for point 1. In parallel check whether we can recognize known cutters and whether the RNA can distinguish the rare pieces from the rest of the genome. Stop after the small trials. The best first expansion would be species with a second animal to check the first.
 

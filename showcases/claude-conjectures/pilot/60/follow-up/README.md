@@ -38,3 +38,25 @@ Keep repair and cutter panels separate. Rank by descending score with ties at th
 Reconcile both inventories and the eight named collections including all 16 Rob1 records. Unknown independence or exposure excludes a contrast. Rebuild the 543 confirmed and 600 ordinary places with the founding long reads and initial short reads, retaining both forms. Require exact agreement on identities as well as counts. No gene call from an open reading frame alone. Separate complete interior, edge, spliced-around, DNA carryover, read-through, repeated and short-end controls. Require all unambiguous high-abundance positives in the correct class, no false interior or end call on the respective negative controls, and recovery of known expressed and short-RNA controls. A failed class stops the corresponding test.
 
 B3 uses SRR7962068 and SRR27129953 only, permanently excluded with their duplicates. Blind the intervals and suppress locus-level outputs from real libraries. The two short libraries are reserved, use only simulated reads at their published lengths and volumes. Measure recovery at 1, 2, 4, 8, 16, 32, 64 and 128 planted fragments per class in 100 replicates each. Report the lowest level with at least 95 correct replicates there and at all higher levels after all exclusions. Report false matches separately. Count fragments once and keep matched, shuffled and ordinary controls separate. No usable complete genes stops the gene question independently of the short-RNA question.
+
+## Source review on 27 December
+
+Read [the run register](evidence/catalogue/runs.json), [requests and response hashes](evidence/catalogue/sources.tsv), [specimen screen](evidence/screening/index.json), [Rob1 aliases](evidence/screening/rob1-roles.tsv) and [shared RNA records](evidence/review/rna-shared.tsv). The requests include errors and a challenge page from Edmond. A successful HTTP transfer alone is insufficient. The [control membership](evidence/accessions/index.json) and [version comparison](evidence/versions-check/index.json) are checks of identity. [Catalogue links](evidence/catalogue/index.json) cover six reference sets, excluding A. vaga. The 13,153 entries without a model link out of 326,217 entries are an estimate of the catalogue gap. Cross-references cannot establish usable confidence or the need for a new prediction.
+
+No matching report was identified in the targeted searches for our precise single-copy comparison, our locked ranking or the transcription of genes entirely within those rare segments. This cannot establish priority. Anthropic already reports two forms, lists RNA and discusses possible cutters. The independent audit reports 760 events at 756 positions. The inspected public summary does not identify those sites or give the inputs needed to compute overlap. The water flea lines are unspecified in the conjecture. The proposed Daphnia pair has conflicting labels, Auanema and Eurytemora come from pools and the bees are male with no evidence of two distinguishable copies. No new animal reads selected.
+
+The source stages run in an exported build copy on Linux. Use the groups in order, waiting for each row before the next. The first four groups run from [run.sh](run.sh). Use [groups.sh](groups.sh) with the same evidence directory, the absolute path to the imported bundle and the group names for the remaining rows. Give a fresh profile to each run. Historical bundle revisions and times are in the [research report](../../../../../.context/state/roadmap/claude-conjectures.md#source-checks).
+
+1. common animals enzymes rna
+2. prior-details animals-archive enzymes-archive rna-archive
+3. animal-links rna-links
+4. review identities screen
+5. versions specimens
+6. sizes
+7. screening mapping
+8. accessions
+9. versions-check references
+10. gaps
+11. coverage
+
+The [founding controls](dna.sh) use the previously published Single animals and Single eggs Plugins. Fetch only the four locked founding files and the versioned gene annotation. Check the original 58-place denominator with two implementations. Check the identities of the 543 candidate and 600 control sites against the published locks and independently reconstruct eligibility. No trial or deciding RNA is read in these stages.

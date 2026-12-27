@@ -1,0 +1,45 @@
+{
+  "Paramecium": {
+    "proteome": "UP000000600",
+    "records": 39349,
+    "fasta": 39349,
+    "mismatch": 0,
+    "controls": {
+      "PiggyMac": {
+        "id": "XP_001449211.1",
+        "length": 1065,
+        "sha256": "676ffe03e66d50ad1f4afd27be817748c32a428b5f48340d1247157d37a394f0",
+        "exact": [],
+        "named": []
+      }
+    },
+    "lengthMismatch": 0,
+    "agree": true
+  },
+  "Tetrahymena": {
+    "proteome": "UP000009168",
+    "records": 26878,
+    "fasta": 26878,
+    "mismatch": 0,
+    "controls": {
+      "Tpb1": {
+        "id": "BAI68043.1",
+        "length": 1363,
+        "sha256": "db25a0aef7521e4602747894b1a7aa4a31307846b78bd661a9fff750f7f2e959",
+        "exact": [],
+        "named": []
+      },
+      "Tpb2": {
+        "id": "BAI68044.1",
+        "length": 1220,
+        "sha256": "5908a440f2dae93b3249cd31e1253ff52a050ac934cebf1fd142c3eb25277990",
+        "exact": [
+          "Q22BD4"
+        ],
+        "named": []
+      }
+    },
+    "lengthMismatch": 0,
+    "agree": true
+  }
+}

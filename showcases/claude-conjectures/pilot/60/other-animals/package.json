@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-other-animals",
+  "description": "Recheck the original rotifer controls and count exact joins on independent molecules.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Other animals", "category": "Alignment" }
+}

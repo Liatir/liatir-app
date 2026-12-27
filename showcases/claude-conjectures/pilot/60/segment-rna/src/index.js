@@ -1,0 +1,51 @@
+import { definePlugin, field, output } from '@liatir/api';
+import { promises as fs } from 'node:fs';
+import { isAbsolute, join } from 'node:path';
+import { gunzipSync } from 'node:zlib';
+import { fetchOne } from './inputs.js';
+import { confirm } from '../../single-eggs/src/decide.js';
+
+const inputs = {
+  stage:field.string({ label:'Stage (fetch or check)', required:true }),
+  scratch:field.string({ label:'Study directory', required:true }),
+  filename:field.string({ label:'Locked input for fetch' }),
+  publication:field.string({ label:'Published single-eggs results directory' })
+};
+const outputs = { record:output.file({label:'Stage evidence',ext:['json']}) };
+const key=s=>[s.contig,s.pos,s.end,s.kind,s.type,s.segment].join('|');
+const same=(a,b)=>a.length===b.length && a.every((k,i)=>k===b[i]);
+
+async function check(dir, publication) {
+  const read=async n=>JSON.parse(await fs.readFile(join(dir,'single-eggs',n+'.json'),'utf8'));
+  const published=async n=>JSON.parse(gunzipSync(await fs.readFile(join(publication,n+'.json.gz'))));
+  const lock=await read('lock'), count=await read('count-ancestor'), live=await read('confirm');
+  const original=await published('lock'), oldCounts=await published('count-ancestor');
+  for (const r of [lock,count,live,original,oldCounts]) if (r.synthetic) throw Error('Artificial records');
+  if (lock.sites.length!==count.counts.length || original.sites.length!==oldCounts.counts.length) throw Error('Missing counts');
+  const expected=confirm({sites:original.sites,ancestor:oldCounts.counts}).map(key).sort();
+  const actual=live.sites.map(key).sort();
+  // Independent of the single-eggs confirmation helper, use integer arithmetic on raw fragment counts.
+  const recounted=lock.sites.filter((s,i)=>{
+    const {joined:j,left:l,right:r,retained:k}=count.counts[i];
+    const total=2*j+l+r;
+    return j>=3 && k>=3 && l>=2 && r>=2 && 50*Math.min(2*j,l+r)>=total && (s.kind==='control'||4*(l+r)<=total);
+  }).map(key).sort();
+  const candidates=live.sites.filter(s=>s.kind==='candidate').length;
+  const controls=live.sites.filter(s=>s.kind==='control').length;
+  const unique=new Set(actual).size===actual.length;
+  const identity=same(expected,actual), independent=same(actual,recounted);
+  return {candidates,controls,unique,identity,independent,pass:identity&&independent&&unique&&candidates===543&&controls===600};
+}
+
+export default definePlugin({inputs,outputs}).main(async ({input})=>{
+  if (!isAbsolute(input.scratch)) throw Error('Absolute working directory required');
+  const {stage,scratch,filename,publication}=input;
+  let record;
+  if (stage==='fetch') record=await fetchOne(join(scratch,'inputs'),filename);
+  else if (stage==='check') record=await check(scratch,publication);
+  else throw Error('Unknown stage');
+  const fileName=(stage==='fetch'?filename:stage)+'.json';
+  const content=JSON.stringify(record,null,2)+'\n';
+  await fs.writeFile(join(scratch,fileName),content,{flag:'wx'});
+  return {record:{fileName,content}};
+});

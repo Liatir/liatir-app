@@ -1,0 +1,37 @@
+{
+  "UP000663828": {
+    "proteins": 64111,
+    "linked": 61713,
+    "noLink": 2398
+  },
+  "UP000663832": {
+    "proteins": 58276,
+    "linked": 54727,
+    "noLink": 3549
+  },
+  "UP000663829": {
+    "proteins": 46721,
+    "linked": 45138,
+    "noLink": 1583
+  },
+  "UP000663866": {
+    "proteins": 50840,
+    "linked": 49423,
+    "noLink": 1417
+  },
+  "UP000663870": {
+    "proteins": 56912,
+    "linked": 54088,
+    "noLink": 2824
+  },
+  "UP000663873": {
+    "proteins": 49357,
+    "linked": 47975,
+    "noLink": 1382
+  },
+  "total": {
+    "proteins": 326217,
+    "linked": 313064,
+    "noLink": 13153
+  }
+}
