@@ -3,9 +3,11 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { definePlugin, field, output } from '@liatir/api';
 import { collect, url } from './request.js';
 import { expand } from './records.js';
+import { execFileSync } from 'node:child_process';
+import analysis from './review.json' with { type: 'json' };
 
 const inputs = {
-  point: field.string({ label: 'Review group (common, animals, enzymes, rna)', required: true }),
+  point: field.string({ label: 'Named source group or review', required: true }),
   scratch: field.string({ label: 'Absolute evidence directory for this run', required: true })
 };
 const outputs = { record: output.file({ label: 'Request record and overlap review index', ext: ['json'] }) };
@@ -34,6 +36,17 @@ function requests(point) {
 export default definePlugin({ inputs, outputs }).main(async ({ input }) => {
   const { point, scratch } = input;
   if (!isAbsolute(scratch)) throw Error('Absolute scratch required');
+  if (point === 'review') {
+    const dir = join(scratch,point);
+    await mkdir(dir);
+    for (const [file,code] of Object.entries(analysis)) {
+      const path = join(dir,file);
+      await writeFile(path,code);
+      execFileSync('python3',['-I', path], { cwd: dir, timeout: 240000 });
+    }
+    const content = await readFile(join(dir,'index.json'),'utf8');
+    return { record: { fileName: 'review.json', content } };
+  }
   const read = (group,file) => readFile(join(scratch,group,file),'utf8');
   const extra = await expand(point,read);
   const batch = extra.length ? extra : requests(point);

@@ -194,3 +194,7 @@ The [control protocol](../../showcases/claude-conjectures/pilot/60/follow-up/REA
 ## 27 December 2026 · archive access
 
 A Windows export failed the source hash check. Compare the canonical line endings with the pinned Git object before building the API Connector. Keep the four [initial runs](../state/roadmap/claude-conjectures.md#source-checks) separate from the missing pages and archive queries. An archive entry alone does not establish an independent specimen.
+
+## 27 December 2026 · identify specimens before using reads
+
+The [Auanema paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13896753/) describes pooled worms. The SRR32862142 title names Daphnia hispanica PT-GA-1 while the sample names D. longicephala AUS-LP1. Both proposed Perdita runs are labelled male adult. None establishes a pair of distinguishable copies in two verified animals. Keep them out of a deciding comparison without independent resolution. Check original protein accessions against the actual whole-proteome releases. A name search alone misses PiggyMac and Ku80c.

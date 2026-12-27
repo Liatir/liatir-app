@@ -9,7 +9,7 @@ mkdir "$out"
 exec > >(tee "$out/setup.log") 2>&1
 date -u
 apt-get update -qq
-apt-get install -y -qq curl ca-certificates xz-utils git build-essential xvfb psmisc time > "$out/packages.log"
+apt-get install -y -qq curl ca-certificates xz-utils git build-essential python3 xvfb psmisc time > "$out/packages.log"
 cd /opt
 curl -fsSL --retry 3 https://updates.liatir.com/apt/pool/liatir_1.2.0_amd64.deb -o liatir.deb &
 app=$!
@@ -26,7 +26,7 @@ bash "$src/connector.sh" "$base/src-tauri/src/bridge/network.rs" &
 rust=$!
 cd "$src"
 npm install --ignore-scripts --no-audit --no-fund @liatir/cli@2.0.1 @liatir/api@2.0.1
-node node_modules/@liatir/cli/dist/cli.js build
+bash pack.sh
 bundle=$src/.liatir/liatir-60-source-checks.lia
 sha256sum "$bundle" node_modules/@liatir/{api/dist/index,cli/dist/cli}.js
 cp "$bundle" package-lock.json "$out/"

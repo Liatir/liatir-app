@@ -94,3 +94,32 @@ export async function expand(point, read) {
   }
   return [...(batches[point]||[]), ...batch];
 }
+
+const uniprot = query => url('https://rest.uniprot.org/uniprotkb/search',{
+  query,format:'tsv',fields:'accession,id,gene_names,protein_name,organism_name,length,version,sequence_version,xref_refseq,xref_embl,xref_proteomes',size:500
+});
+const enaGenome = {
+  ...reads, fields:'run_accession,study_accession,sample_accession,secondary_sample_accession,sample_alias,scientific_name,tax_id,sample_title,experiment_title,library_name,instrument_model,base_count,read_count,library_selection,fastq_md5'
+};
+const models = ['Sequel II','Sequel IIe','Revio','Vega'];
+const queryTaxon = 'tax_tree(33208) AND library_source="GENOMIC" AND library_strategy="WGS" AND ';
+const europe = 'https://www.ebi.ac.uk/europepmc/webservices/rest/';
+batches['identities'] = [
+  ['pgm',uniprot('taxonomy_id:5888 AND (gene:PGM OR gene:PIGGYMAC OR protein_name:piggybac OR gene:PTETG*140146 OR P1140146)')],
+  ['ku',uniprot('taxonomy_id:5888 AND (gene:KU80* OR protein_name:ku80 OR protein_name:"DNA end binding" OR PTET.51.1.P1140146)')],
+  ['tpb',uniprot('proteome:UP000009168 AND (gene:TPB* OR protein_name:piggybac OR xref:embl-AB544065 OR xref:embl-AB544066)')],
+  ...['D2Z1K5','D2Z1K6'].map(id=>[id,'https://rest.uniprot.org/uniprotkb/'+id+'.json']),
+  ...['PMC2779751','PMC12220480'].map(id=>[id,europe+id+'/fullTextXML']),
+  ...['AB544065','AB544066'].map(id=>[id,'https://www.ebi.ac.uk/ena/browser/api/embl/'+id]),
+  ['tet',url(eutils+'esearch.fcgi',{db:'protein',term:'"Tetrahymena thermophila"[Organism] AND (TPB1 OR TPB2 OR piggybac)',retmode:'json'})],
+  ['para',url(eutils+'esearch.fcgi',{db:'protein',term:'"Paramecium tetraurelia"[Organism] AND (piggyMac OR PGM OR Ku80c OR P1140146)',retmode:'json'})],
+  ['rob1',url(eutils+'esearch.fcgi',{db:'biosample',term:'PRJNA1142504[BioProject]',retmode:'json',retmax:100})],
+  ['goat',url('https://goat.genomehubs.org/api/v2/search',{query:'tax_name(Eurytemora carolleeae)',result:'taxon',fields:'genome_size,ploidy,assembly_span',taxonomy:'ncbi',includeEstimates:true})],
+  ['assembly',assembly('GCA_964057225.1')[1]],
+  ...['SAMN45124344','SAMN47579241','SAMN43906909','SAMN43079796','SAMN39911976','SAMEA110398459','SAMN39335572'].map(id=>[id,'https://www.ebi.ac.uk/biosamples/samples/'+id]),
+  ...['Blepharisma stoltei IES','Pilatobius PRJEB63369','PRJEB41162 genomics','Eurytemora carolleeae genome','Daphnia longicephala PT-GA-1','Perdita meconis genome','SRR15687574','ERR15934781'].map((q,i)=>['article-'+i,url(europe+'search',{query:q,format:'json',pageSize:15,resultType:'core'})])
+];
+batches['screen'] = [
+  ['fields',ena+'returnFields?result=read_run'],
+  ...models.map((model,i)=>['pacbio-'+i,url(ena+'search',{...enaGenome,query:queryTaxon+'instrument_model="'+model+'"',limit:0})])
+];

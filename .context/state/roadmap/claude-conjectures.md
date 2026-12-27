@@ -104,3 +104,5 @@ Update this report in the same change as any new finding, failed test, revised i
 | RNA | eacd706c-0339-46d5-8bd4-4af99f4656d4 |
 
 The conjecture names water flea lines without mapping them to individual accessions in the test description. No substitute. Review additional pages, the audit and the archive records before any comparison.
+
+Follow-up requests in 4b0d842a finished at 22:08 UTC. Bundle SHA-256 `d667353e4e5fb8c703da2af5e9a8083a4809e5b5cdf635f00c7db9425430282c`. Further papers and audit a02d4419-057a-48de-bde6-859129a319e1, animals 9dfc3f59-85f7-4abb-adb6-a953d104484c, enzymes 025d22f4-2f7d-4f5b-abc8-ceee47af3aa3, RNA f9cbe85f-903c-45b6-bf79-ad40b16ff243, animal links f7078c29-5348-446b-9a6a-213e012f24b7 and RNA links a0054ebb-a335-4ccc-893a-3b563a82818f. The [audit](https://github.com/rpinho/claude-conjectures/blob/905c061a6f5234bacbef154f7b57024ae833e6a9/leaderboard_100.json) distinguishes 760 events from 756 positions and reports 265 supported on two platforms. Its summary gives no site list for an overlap count. Keep the claim outside our denominators.
