@@ -186,3 +186,7 @@ Only the plan is authorized. The owner must approve a budget before controls or 
 ## 27 December 2026 · controls and trials approved
 
 The owner approved [A and B for all three questions](../state/roadmap/claude-60-animals-enzymes-and-rna.md), with one $20 ceiling including cleanup. Publish rules before opening data, quote each hourly price before renting and run all scientific work in Liatir on RunPod. Use independent checks and verify copies before deleting each new resource. Keep restricted material out of public commits. Stop before C and report measured costs, time estimates and a recommendation.
+
+## 27 December 2026 · control rules before archive access
+
+The [control protocol](../../showcases/claude-conjectures/pilot/60/follow-up/README.md) keeps the published animal filters, fixes an exact raw join and separates the two RNA tests. The enzyme score precedes the control accession lock. No control ranking until both are public. The released Plugin bridge lacks a dispatcher for the native API Connector. Compile its pinned request implementation unchanged, replacing desktop registration with standard input and output, for use by a Liatir Plugin on the rented machine.

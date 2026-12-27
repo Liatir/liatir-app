@@ -1,0 +1,40 @@
+# Study 60 · controls and timing only
+
+27 December 2026. [Plan and progress](../../../../../.context/state/roadmap/claude-60-animals-enzymes-and-rna.md).
+The controls, denominators, timing runs and stopping rules in that plan apply in full. These additional choices are fixed before requests. The first stage can read publications and archive descriptions only. It cannot run any of the later tests.
+
+## Shared order
+
+1. Check changes since the 27 December review and its gaps. Archive Europe PMC and OpenAlex responses to targeted queries, the current conjecture, the public audit revision and relevant original reports. Compare organisms, datasets, question and event definition. A matching answer on the same material stops that discovery before any replay. A failed retrieval never counts as an empty search. Keep non-public results out of the repository.
+2. Resolve record versions, specimen and strain aliases, releases and overlaps. Freeze lists before opening sequence data. Missing or conflicting identity excludes an observation from independent evidence. Keep trials out of C even when the trial fails. Do not rank any bdelloid or count RNA at target places. No prediction jobs.
+3. For each point, keep the evidence by run, including failed requests. Check every retrieved file against the archive checksum when available, record SHA-256 and independently recount the deciding numbers. Never proceed from a failed control to its trial. For each timing run report elapsed time, memory, disk, successful and excluded inputs and cost including overhead. Never use a trial to make a species, enzyme or expression claim.
+
+## Other animals
+
+Use the four worm projects, the published ciliate and capped-break material, SRR35653256, SRR27483171, both named Pilatobius controls and the original water fleas in the plan. No substitute species. Audit the original 411-species denominator separately from any refreshed list. A new search with a similar total cannot identify the original ten by subtraction. Require explicit physical specimen, life stage, copy number and usable independent coverage. Pools, duplicate releases, inseparable copies and uncertain specimens are technical material only.
+
+Keep the published [single-animal filters](../single-animals/README.md#rules). A control pass requires at least 47 of the original 58 under the old detector, both forms at each unambiguous positive reference pair in the labelled mixture, no false full calls in any planted trap or documented capped break and no unexplained full control signal. Report every unavailable control. For the added rule normalize identical boundary letters to the leftmost equivalent deletion. Lock 35 bases outside each end on the same copy. Both anchors must be unique in the relevant assembly, in either orientation. Require the uninterrupted 70 bases in the original short-form molecules and the same anchors enclosing the fixed piece in the intact ones. Reject ambiguity including competing non-equivalent boundaries, non-ACGT letters, gaps, unmatched bases or clipping at the junction. Count original molecules once and reapply all copy, reach, support and proportion filters. Report exact retention separately.
+
+B1 order is ERR12033965, SRR32862142 with SRR31644288, SRR30785884 with SRR30172105. Check SRR27957044 for depth only first. Require the plan's specimen and copy checks. Use the existing rotifer benchmark if no new pair qualifies. Report planted recovery at each observed depth and error level, after every filter, with missed sites included. No expansion without a powered pair and passing controls.
+
+## Candidate enzymes
+
+Before the benchmark, issue the accession and version lock separately, including reference proteins, families, structures, relatives, ordinary mobile elements, incomplete copies, length-matched unrelated and repair controls. Resolve the control identities from primary reports and UniProt. The scorer sees anonymous gene IDs, sequences, coordinates and structures only. Withhold the answers from reference selection, remove the tested species and any reference at least 90% identical over at least 80% of either sequence. One longest complete isoform per gene, then lowest stable accession. Retain the longest fragment if none is complete. List alternatives.
+
+For each family in the lock, add the following points. Use the highest family score in each list. Missing evidence scores zero and is explicitly flagged. No imputation or renormalization.
+
+| Evidence | Points |
+| --- | ---: |
+| HMMER independent domain E value at most 1e-5, covering at least 60% of the locked core profile | 3 |
+| At least 80% profile coverage and all required domains in reference order, no internal stops or truncated required domain | 2 |
+| Foldseek search of every available structure, independent of sequence hits. E value at most 1e-4, both aligned fractions at least 0.6, mean predicted confidence at least 70 in the aligned model region, or experimental reference | 3 |
+| Reciprocal best hit in two different listed relatives, at least 60% coverage both ways and retained domain order | 2 |
+| Over half the coding bases inside a Dfam mobile element on the same contig | −2 |
+
+Keep repair and cutter panels separate. Rank by descending score with ties at the last position, including all genes in the denominator. Require all three cutters in the first five of their respective whole proteomes, with a positive score, and report Ku80c separately. Publish failures and false leads. Missing fair comparison, a missed cutter or a recount disagreement closes the ranking. Never tune on these controls. For B2 fix two disjoint panels of 100 by accession order before timing. Use one confident existing model per gene for the first, 50 missing and 50 low confidence for the second. Insufficient controls stop that comparison. Count failures in the denominator. Estimate gaps only by catalogue coverage.
+
+## Segment RNA
+
+Reconcile both inventories and the eight named collections including all 16 Rob1 records. Unknown independence or exposure excludes a contrast. Rebuild the 543 confirmed and 600 ordinary places with the founding long reads and initial short reads, retaining both forms. Require exact agreement on identities as well as counts. No gene call from an open reading frame alone. Separate complete interior, edge, spliced-around, DNA carryover, read-through, repeated and short-end controls. Require all unambiguous high-abundance positives in the correct class, no false interior or end call on the respective negative controls, and recovery of known expressed and short-RNA controls. A failed class stops the corresponding test.
+
+B3 uses SRR7962068 and SRR27129953 only, permanently excluded with their duplicates. Blind the intervals and suppress locus-level outputs from real libraries. The two short libraries are reserved, use only simulated reads at their published lengths and volumes. Measure recovery at 1, 2, 4, 8, 16, 32, 64 and 128 planted fragments per class in 100 replicates each. Report the lowest level with at least 95 correct replicates there and at all higher levels after all exclusions. Report false matches separately. Count fragments once and keep matched, shuffled and ordinary controls separate. No usable complete genes stops the gene question independently of the short-RNA question.

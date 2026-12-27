@@ -10,9 +10,9 @@ Update this table, commit and push after each finished step. Give the public rev
 | --- | --- | --- | --- | ---: |
 | Plan written | Done | 27 December 2026 | This document | $0 |
 | Owner approves A and B | Done, $20 total including cleanup | 27 December 2026 | [Scope](../../decisions/conjecture-evidence.md#27-december-2026--controls-and-trials-approved) | $0 |
-| A1 · Prior work, specimens and known joins | Planned | | | |
-| A2 · Publish the ranking and test it on known enzymes | Planned | | | |
-| A3 · Reconcile the RNA archives and check detection | Planned | | | |
+| A1 · Prior work, specimens and known joins | Rules fixed, source review pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
+| A2 · Publish the ranking and test it on known enzymes | Score fixed, accession lock and test pending | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
+| A3 · Reconcile the RNA archives and check detection | Rules fixed, source review pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
@@ -25,7 +25,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Both RNA questions scored once and recounted | Planned | | | |
 | Reports, costs and verified removal of all study resources | Planned | | | |
 
-**Next action.** Publish the control and trial rules for all three points. The owner approved **A and B only, up to $20 in total** including storage, transfers and cleanup. Stop before C. The earlier estimate was $9–17.
+**Next action.** Check changed sources and specific gaps through the [Source checks Plugin](../../../showcases/claude-conjectures/pilot/60/follow-up/src/index.js). The owner approved **A and B only, up to $20 in total** including storage, transfers and cleanup. Stop before C. The earlier estimate was $9–17.
 
 **Recommendation.** Start with the controls for point 1. In parallel check whether we can recognize known cutters and whether the RNA can distinguish the rare pieces from the rest of the genome. Stop after the small trials. The best first expansion would be species with a second animal to check the first.
 
