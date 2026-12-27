@@ -185,3 +185,17 @@ batches.mapping = [
   ['oldref', 'https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/513/175/GCA_000513175.1_ASM51317v1/md5checksums.txt'],
   ['related',url(europe+'search',{query:'"Paramecium" AND "PTET.51.1.P1140146"',format:'json',resultType:'core'})]
 ];
+
+batches.references = [
+  ['oldref','https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/513/175/GCA_000513175.1_AMS_PRJEB1171_v1/md5checksums.txt'],
+  ['edmond',url('https://edmond.mpg.de/api/datasets/:persistentId/',{persistentId:'doi:10.17617/3.83'})],
+  ['worm',europe+'PMC9729473/fullTextXML'],
+  ['mic','https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/914/767/885/GCA_914767885.1_Bstoltei_ATCC30299_MIC_1.0/md5checksums.txt'],
+  ['mac','https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/603/825/GCA_965603825.1_Bstoltei_ATCC30299_MAC_1.00/md5checksums.txt'],
+  ['ku80-study',url(europe+'search',{query:'"Ku80c" AND "Pgm" AND "Paramecium"',format:'json',resultType:'core',pageSize:20})],
+  ['ku80-map',uniprot('taxonomy_id:5888 AND (xref:pfam-PF02735 OR xref:interpro-IPR014893)')],
+  ['proteomes-ncbi',url(eutils+'esearch.fcgi',{db:'assembly',term:'(Paramecium tetraurelia[Organism] OR Tetrahymena thermophila[Organism]) AND latest[filter]',retmode:'json',retmax:100})],
+  ['animals-article',url(europe+'search',{query:'"programmed DNA elimination" AND ("lamprey" OR "birds" OR "copepods" OR "Caenorhabditis")',format:'json',pageSize:90,resultType:'core'})],
+  ['short-rna-article',url(europe+'search',{query:'TITLE:"Multitasking of the piRNA Silencing Machinery"',format:'json',resultType:'core'})],
+  ...['UP000663828','UP000663832','UP000663829','UP000663866','UP000663870','UP000663873'].map(p=>[p,url('https://rest.uniprot.org/uniprotkb/stream',{query:'proteome:'+p,format:'tsv',fields:'accession,gene_names,xref_alphafolddb'})])
+];

@@ -9,7 +9,7 @@ mkdir "$out"
 exec > >(tee "$out/setup.log") 2>&1
 date -u
 apt-get update -qq
-apt-get install -y -qq curl ca-certificates xz-utils git build-essential python3 xvfb psmisc time > "$out/packages.log"
+apt-get install -y -qq curl ca-certificates xz-utils git build-essential python3 ncbi-blast+ xvfb psmisc time > "$out/packages.log"
 cd /opt
 curl -fsSL --retry 3 https://updates.liatir.com/apt/pool/liatir_1.2.0_amd64.deb -o liatir.deb &
 app=$!

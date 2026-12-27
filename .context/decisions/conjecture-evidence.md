@@ -206,3 +206,7 @@ Keep the [155 RNA runs](../state/roadmap/claude-conjectures.md#archive-union) se
 ## 27 December 2026 · check whole releases before scoring
 
 The [admission check](../../showcases/claude-conjectures/pilot/60/follow-up/accessions.py) tests exact control sequence membership and release consistency. Check version differences where exact matches fail. Do not insert held-out proteins into a denominator lacking their genes. Separately, retain genome-size estimates from relatives with their source. A species total is unsuitable for a negative result in an individual.
+
+## 27 December 2026 · retain both screening denominators
+
+The [refreshed inventory](../state/roadmap/claude-conjectures.md#archive-union) cannot identify the ten missing names from the earlier screen. Preserve both counts and all differences. Genome size from relatives, a shared laboratory code and an archive ID cannot certify specimen identity or usable depth.
