@@ -1,0 +1,96 @@
+import { url } from './request.js';
+
+const project = ['PRJNA962496','PRJNA680543','PRJNA494578','PRJNA588092','PRJEB39927','PRJNA1025930','PRJNA313073','PRJNA1142504'];
+const old = ['ERP123501','SRP228822','SRR7962068','SRR2429147','SRR2430028','SRR2430030','SRR2430032'];
+const accessions = ['PRJEB40642','PRJEB36817','PRJEB77269','PRJEB73705','PRJEB41162','ERR6548140','SRR15687574','ERR15934781','SRR27483171','ERR15551148','ERR15611237','ERR12033965','SRR32862142','SRR31644288','SRR30785884','SRR30172105','SRR27957044','SRR35653256'];
+const ena = 'https://www.ebi.ac.uk/ena/portal/api/';
+const eutils = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/';
+const reads = { result: 'read_run',format:'tsv',fields:'study_accession,secondary_study_accession,experiment_accession,run_accession,sample_accession,secondary_sample_accession,sample_alias,experiment_alias,library_name,scientific_name,tax_id,sample_title,experiment_title,library_source,library_strategy,library_selection,library_layout,instrument_model,base_count,read_count,fastq_ftp,fastq_md5,fastq_bytes,first_public,last_updated' };
+const report = accession => [accession, url(ena+'filereport',{...reads,accession})];
+const search = (label,term) => [label,url(eutils+'esearch.fcgi',{db:'sra',term,retmode:'json',retmax:10000})];
+const assembly = id => [id, 'https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/'+id+'/dataset_report'];
+
+export const batches = {
+  'animals-archive': [
+    ...accessions.map(report),
+    ...['GCA_914767885','GCA_965603825'].map(assembly),
+    ...accessions.filter(x=>!x.startsWith('PRJ')).map(id=>search('ncbi-'+id,id+'[ACCN]')),
+    ['au-animal','https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13896753/fullTextXML']
+  ],
+  'rna-archive': [
+    ...[...project,...old].map(report),
+    ['taxon','https://www.ebi.ac.uk/ena/taxonomy/rest/scientific-name/Bdelloidea'],
+    search('ncbi-bdelloid','Bdelloidea[Organism] AND (transcriptomic[Source] OR "RNA-Seq"[Strategy] OR "miRNA-Seq"[Strategy] OR "ncRNA-Seq"[Strategy] OR "small RNA"[All Fields])'),
+    ...project.map(id=>search('ncbi-'+id,id+'[BioProject]')),
+    ['geo-rob1',url(eutils+'esearch.fcgi',{db:'gds',term:'PRJNA1142504',retmode:'json'})],
+    assembly('GCA_021613535.1')
+  ],
+  'enzymes-archive': [
+    ...['GCA_025491095.1','GCA_019059635.1','GCA_021613535.1','GCA_000513175.1'].map(assembly),
+    ...['PiggyMac','Tpb1','Tpb2','Ku80c'].map(name=>[name,url('https://rest.uniprot.org/uniprotkb/search',{
+      query:'(organism_name:"'+(name.startsWith('Tpb')?'Tetrahymena thermophila':'Paramecium tetraurelia')+'") AND ('+name+')',
+      format:'tsv',fields:'accession,id,gene_names,protein_name,organism_name,length,version,sequence_version,xref_refseq,xref_embl',size:100})]),
+    ...['Paramecium tetraurelia','Tetrahymena thermophila'].map((name,i)=>['proteome-'+i,url('https://rest.uniprot.org/proteomes/search',{query:'organism_name:"'+name+'"',format:'json',size:25})]),
+    ['dfam','https://www.dfam.org/api/families/DF003575703'],
+    ['foldseek-catalogue','https://search.foldseek.com/api/databases']
+  ]
+};
+
+const auditBase = 'https://raw.githubusercontent.com/rpinho/claude-conjectures/905c061a6f5234bacbef154f7b57024ae833e6a9/';
+batches['prior-details'] = [
+  ...['README.md','docs/data.json','leaderboard_100.json','COMMUNITY_PRIOR_ART.md','specialist_audit/INDEPENDENT_EXTENSIONS.md'].map((path,i)=>['audit-'+i,auditBase+path]),
+  ...['PMC7161955','PMC5238731','PMC3861120'].map(id=>[id,'https://www.ebi.ac.uk/europepmc/webservices/rest/'+id+'/fullTextXML']),
+  ['papers',url('https://www.ebi.ac.uk/europepmc/webservices/rest/search',{
+    query:['10.1101/gad.547309','10.1091/mbc.e09-12-1079','10.1186/s12915-025-02272-1','10.64898/2026.12.16.774489','10.1101/2025.10.23.681605','10.1016/j.cub.2022.10.043','10.1073/pnas.2421883122','10.1101/2025.07.16.664580'].map(x=>'DOI:"'+x+'"').join(' OR '),format:'json',resultType:'core'})],
+  ['worm-control','https://api.crossref.org/works/10.21105/joss.07385'],
+  ['water-flea',url('https://api.openalex.org/works',{search:'"Daphnia" AND "water flea" AND "AD008"','per-page':25})]
+];
+
+export async function expand(point, read) {
+  const batch = [];
+  if (point === 'prior-details') {
+    for (const group of ['animals','enzymes','rna']) {
+      const { index, rows } = JSON.parse(await read(group, 'index.json'));
+      for (const [label,info] of Object.entries(index)) {
+        if (!info.more) continue;
+        const row = rows.findLast(r=>r.label===label);
+        const page = new URL(row.request.url);
+        if (label.startsWith('oa-')) {
+          for (let i=2;i<=Math.ceil(info.total/50);i++) {
+            page.searchParams.set('page',i);
+            batch.push([group+'-'+label+'-'+i,page.href]);
+          }
+        } else {
+          const cursor = JSON.parse(await read(group,row.file)).nextCursorMark;
+          if (!cursor || info.total>100) throw Error('Review pagination');
+          page.searchParams.set('cursorMark',cursor);
+          batch.push([group+'-'+label+'-2',page.href]);
+        }
+      }
+    }
+  }
+  if (point === 'rna-links' || point === 'animal-links') {
+    const isRNA=point==='rna-links';
+    const group=isRNA?'rna-archive':'animals-archive';
+    const ledger=JSON.parse(await read(group,'requests.json'));
+    const ids=new Set();
+    for (const row of ledger.filter(r=>r.label.startsWith('ncbi-') && r.status===200)) {
+      const hit=JSON.parse(await read(group,row.file)).esearchresult;
+      if (!hit || hit.idlist.length!==Number(hit.count)) throw Error('Incomplete SRA query');
+      for (const id of hit.idlist) ids.add(id);
+    }
+    const list=[...ids];
+    for (let i=0;i<list.length;i+=40) {
+      for (const format of ['runinfo','xml']) {
+        batch.push([format+'-'+i,url(eutils+'efetch.fcgi',{db:'sra',id:list.slice(i,i+40).join(','),rettype:format,retmode:format==='xml'?'xml':'text'})]);
+      }
+    }
+    if (isRNA) {
+      const taxa=JSON.parse(await read(group,'taxon-1.txt'));
+      const id=taxa.find(x=>x.scientificName==='Bdelloidea')?.taxId;
+      if (!id || !/^\d+$/.test(id)) throw Error('Bdelloidea identity');
+      batch.push(['ena-bdelloid',url(ena+'search',{...reads,limit:0,query:'tax_tree('+id+') AND (library_source="TRANSCRIPTOMIC" OR library_strategy="RNA-Seq" OR library_strategy="miRNA-Seq" OR library_strategy="ncRNA-Seq")'})]);
+    }
+  }
+  return [...(batches[point]||[]), ...batch];
+}

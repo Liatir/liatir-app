@@ -91,3 +91,16 @@ Reopen these only on the stated evidence, with no new candidate search or rankin
 ## Keeping this record current
 
 Update this report in the same change as any new finding, failed test, revised interpretation, cost approval or change of scope. Refresh the date, current decision, evidence links and [project status](../current.md). Append material changes of reasoning to the [decision record](../../decisions/conjecture-evidence.md). Keep stage-specific checklists, raw evidence and hashes at their linked locations. Preserve the eight files of the original review unchanged. A change in the public record requires a new dated snapshot. When the initiative closes, move this roadmap to history and update references.
+
+## Source checks
+
+27 December 2026. Rules fcf74518 verified on main at 21:59 UTC. RunPod mnwm5tj8uixhf3 started at 21:59:37 UTC, 8 cpu5g processors at $0.368/h plus 120 GB temporary disk. The first export changed line endings and failed the source fingerprint check before any request. The exact public file passed. Liatir 1.2.0 ran [Source checks](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md) 1.0.0, bundle SHA-256 `5c9201288c4785e06781b89ab9e7cc17c5e4cacde2b614238c5b5f47059f84c3`, from 22:03 to 22:04 UTC.
+
+| Group | Liatir run |
+| --- | --- |
+| Common | 3a3d432a-0fed-4e52-a399-93a5dafff843 |
+| Animals | 3925eb6b-bf4c-4a0f-96dd-cc202b71f445 |
+| Enzymes | 44641ab9-f594-4b33-96d7-e44122181cf9 |
+| RNA | eacd706c-0339-46d5-8bd4-4af99f4656d4 |
+
+The conjecture names water flea lines without mapping them to individual accessions in the test description. No substitute. Review additional pages, the audit and the archive records before any comparison.

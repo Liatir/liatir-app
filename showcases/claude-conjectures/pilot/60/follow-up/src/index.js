@@ -2,6 +2,7 @@ import { join, isAbsolute } from 'node:path';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { definePlugin, field, output } from '@liatir/api';
 import { collect, url } from './request.js';
+import { expand } from './records.js';
 
 const inputs = {
   point: field.string({ label: 'Review group (common, animals, enzymes, rna)', required: true }),
@@ -33,7 +34,9 @@ function requests(point) {
 export default definePlugin({ inputs, outputs }).main(async ({ input }) => {
   const { point, scratch } = input;
   if (!isAbsolute(scratch)) throw Error('Absolute scratch required');
-  const batch = requests(point);
+  const read = (group,file) => readFile(join(scratch,group,file),'utf8');
+  const extra = await expand(point,read);
+  const batch = extra.length ? extra : requests(point);
   await mkdir(scratch, { recursive: true });
   const dir = join(scratch, point);
   const rows = await collect(dir, batch);
@@ -42,7 +45,7 @@ export default definePlugin({ inputs, outputs }).main(async ({ input }) => {
     const row = rows.findLast(r => r.label === label);
     if (row.status !== 200 || !row.size) { index[label] = { unavailable: true }; continue; }
     const body = await readFile(join(dir, row.file), 'utf8');
-    if (label === 'conjecture') { index[label] = { review: row.file }; continue; }
+    if (label === 'conjecture' || extra.length) { index[label] = { review: row.file }; continue; }
     try {
       const v = JSON.parse(body);
       if (label === 'audit') index[label] = { commit: v.sha, tree: v.commit.tree.sha, at: v.commit.committer.date };

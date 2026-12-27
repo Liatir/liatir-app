@@ -3,8 +3,11 @@
 # API Connector with stdin/stdout in place of its desktop command registration.
 set -euo pipefail
 src=$1
-[ "$(git hash-object "$src")" = 72d1286ac7b5c4ece18cf54f9e59f6d1ea8972b6 ]
 mkdir -p connector/src
+# A Windows export may convert LF to CRLF. Verify the canonical Git blob.
+sed 's/\r$//' "$src" > connector/network.rs
+src=connector/network.rs
+[ "$(git hash-object "$src")" = 72d1286ac7b5c4ece18cf54f9e59f6d1ea8972b6 ] || { echo "Unexpected API Connector source" >&2; exit 1; }
 cat > connector/Cargo.toml <<'EOF'
 [package]
 name = "study-connector"

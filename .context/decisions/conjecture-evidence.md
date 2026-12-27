@@ -190,3 +190,7 @@ The owner approved [A and B for all three questions](../state/roadmap/claude-60-
 ## 27 December 2026 · control rules before archive access
 
 The [control protocol](../../showcases/claude-conjectures/pilot/60/follow-up/README.md) keeps the published animal filters, fixes an exact raw join and separates the two RNA tests. The enzyme score precedes the control accession lock. No control ranking until both are public. The released Plugin bridge lacks a dispatcher for the native API Connector. Compile its pinned request implementation unchanged, replacing desktop registration with standard input and output, for use by a Liatir Plugin on the rented machine.
+
+## 27 December 2026 · archive access
+
+A Windows export failed the source hash check. Compare the canonical line endings with the pinned Git object before building the API Connector. Keep the four [initial runs](../state/roadmap/claude-conjectures.md#source-checks) separate from the missing pages and archive queries. An archive entry alone does not establish an independent specimen.

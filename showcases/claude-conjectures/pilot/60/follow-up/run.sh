@@ -33,21 +33,4 @@ cp "$bundle" package-lock.json "$out/"
 wait "$rust"
 cp /opt/connector/Cargo.lock "$out/"
 date -u
-# Each profile owns one Plugin import and its own Liatir run.
-part() {
-  export HOME=/data/profile-$1
-  mkdir "$HOME"
-  liatir plugins import "$bundle" --install-xvfb --json > "$out/$1.import.json" || return 1
-  /usr/bin/time -v -o "$out/$1.time" liatir run '60 Source checks' --workspace "60 Sources $1" --install-xvfb --json \
-    --input "scratch=$out" --input "point=$1" > "$out/$1.run.json" || return 1
-  test -s "$out/$1/index.json"
-}
-pids=()
-for point in common animals enzymes rna; do
-  part "$point" 2> "$out/$point.err" &
-  pids+=("$!")
-done
-failed=0
-for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
-date -u
-exit "$failed"
+bash "$src/groups.sh" "$out" "$bundle" common animals enzymes rna
