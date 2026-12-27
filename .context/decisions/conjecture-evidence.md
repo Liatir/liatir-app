@@ -182,3 +182,7 @@ Use genome annotations for *A. vaga*, which lacks a UniProt reference proteome. 
 Search ENA **and** NCBI. For PRJNA1142504 (Rob1), NCBI listed 16 RNA records against three at ENA. The bdelloid inventory found 142 ENA runs and 13 additional records at NCBI. Reconcile aliases, shared samples and Anthropic's inputs before claiming independent evidence. Its page lists RNA data without resolving the question of active genes in the pieces. Keep genes wholly inside them separate from interrupted genes and from small RNAs matching the ends (PRJNA313073). The latter could also reflect suppression of mobile DNA.
 
 Only the plan is authorized. The owner must approve a budget before controls or trials, then approve any expansion from measured costs. The unlimited allowance for tests 8 and 9 does not carry forward.
+
+## 27 December 2026 · controls and trials approved
+
+The owner approved [A and B for all three questions](../state/roadmap/claude-60-animals-enzymes-and-rna.md), with one $20 ceiling including cleanup. Publish rules before opening data, quote each hourly price before renting and run all scientific work in Liatir on RunPod. Use independent checks and verify copies before deleting each new resource. Keep restricted material out of public commits. Stop before C and report measured costs, time estimates and a recommendation.

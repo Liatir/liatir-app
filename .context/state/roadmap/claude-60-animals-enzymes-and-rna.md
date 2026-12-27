@@ -9,7 +9,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | Step | State | Date | Proof | Spent |
 | --- | --- | --- | --- | ---: |
 | Plan written | Done | 27 December 2026 | This document | $0 |
-| Owner approves A and B | Waiting | | | |
+| Owner approves A and B | Done, $20 total including cleanup | 27 December 2026 | [Scope](../../decisions/conjecture-evidence.md#27-december-2026--controls-and-trials-approved) | $0 |
 | A1 · Prior work, specimens and known joins | Planned | | | |
 | A2 · Publish the ranking and test it on known enzymes | Planned | | | |
 | A3 · Reconcile the RNA archives and check detection | Planned | | | |
@@ -25,7 +25,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Both RNA questions scored once and recounted | Planned | | | |
 | Reports, costs and verified removal of all study resources | Planned | | | |
 
-**Next action.** Wait for the owner's answer. Will they approve **A and B only, up to $20 in total**, including storage and cleanup? Expected cost **$9–17**. The owner reported $25.248 on RunPod on 27 December. The unlimited approval covered tests 8 and 9 alone. No work on these three questions has been run under this plan. No server was created.
+**Next action.** Publish the control and trial rules for all three points. The owner approved **A and B only, up to $20 in total** including storage, transfers and cleanup. Stop before C. The earlier estimate was $9–17.
 
 **Recommendation.** Start with the controls for point 1. In parallel check whether we can recognize known cutters and whether the RNA can distinguish the rare pieces from the rest of the genome. Stop after the small trials. The best first expansion would be species with a second animal to check the first.
 
