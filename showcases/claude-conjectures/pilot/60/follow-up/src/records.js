@@ -92,6 +92,31 @@ export async function expand(point, read) {
       batch.push(['ena-bdelloid',url(ena+'search',{...reads,limit:0,query:'tax_tree('+id+') AND (library_source="TRANSCRIPTOMIC" OR library_strategy="RNA-Seq" OR library_strategy="miRNA-Seq" OR library_strategy="ncRNA-Seq")'})]);
     }
   }
+  if (point === 'versions') {
+    for (const key of ['para','tet']) {
+      const result = JSON.parse(await read('identities',key+'-1.txt')).esearchresult;
+      if (result.idlist.length!==Number(result.count)) throw Error('Missing protein accession');
+      batch.push([key+'-proteins',url(eutils+'esummary.fcgi',{db:'protein',id:result.idlist.join(','),retmode:'json'})]);
+    }
+    const {rob1} = JSON.parse(await read('review','index.json'));
+    batch.push(['sample-ids',url(eutils+'esearch.fcgi',{db:'biosample',retmode:'json',term:rob1.map(r=>r[1]+'[Accession]').join(' OR ')})]);
+  }
+  if (point==='sizes') {
+    const ids = new Set();
+    for (const model of [0,1,2,3]) {
+      const data = (await read('specimens','tissue-'+model+'-1.txt')).trimEnd().split('\n');
+      const header = data.shift().trim().split('\t');
+      if (!header.includes('tax_id')) throw Error('Screen fields');
+      for (const line of data) {
+        const r = Object.fromEntries(line.split('\t').map((v,i)=>[header[i],v]));
+        if (isWhole(r) && /^[0-9]+$/.test(r.tax_id)) ids.add(r.tax_id);
+      }
+    }
+    const sorted = [...ids].sort();
+    for (let i=0;i<sorted.length;i+=75) batch.push(['goat-'+i,goat(sorted.slice(i,i+75))]);
+    const search=JSON.parse(await read('versions','sample-ids-1.txt')).esearchresult;
+    if (Number(search.count)===16) batch.push(['biosamples',url(eutils+'efetch.fcgi',{db:'biosample',id:search.idlist.join(','),retmode:'xml'})]);
+  }
   return [...(batches[point]||[]), ...batch];
 }
 
@@ -122,4 +147,27 @@ batches['identities'] = [
 batches['screen'] = [
   ['fields',ena+'returnFields?result=read_run'],
   ...models.map((model,i)=>['pacbio-'+i,url(ena+'search',{...enaGenome,query:queryTaxon+'instrument_model="'+model+'"',limit:0})])
+];
+
+function goat(ids) {
+  return url('https://goat.genomehubs.org/api/v2/search',{query:'tax_eq('+ids.join(',')+')',result:'taxon',
+    fields:'genome_size,ploidy,assembly_span',taxonomy:'ncbi',includeEstimates:true,size:100}).replaceAll('+','%20');
+}
+function isWhole(r) {
+  return /\bwhole\b|\bentire\b/i.test([r.tissue_type,r.tissue_lib,r.sample_title,r.sample_alias].join(' ').replaceAll('_',' '));
+}
+batches.specimens = models.map((model,i)=>['tissue-'+i,url(ena+'search',{
+  fields:'run_accession,sample_accession,scientific_name,tax_id,sample_alias,sample_title,tissue_type,tissue_lib,sex,dev_stage,specimen_voucher,isolate,base_count',
+  result:'read_run',format:'tsv',query:queryTaxon+'instrument_model="'+model+'"',limit:0})]);
+batches.versions = [
+  ['goat',goat([1294199,473160,85468,3020902])],
+  ['pgm-pmc','https://pmc.ncbi.nlm.nih.gov/articles/PMC2779751/'],
+  ['pgm-crossref','https://api.crossref.org/works/10.1101/gad.547309'],
+  ['ku-names',uniprot('proteome:UP000000600 AND (xref:pfam-PF02735 OR xref:pfam-PF03730 OR protein_name:Ku)')],
+  ['pgm-names',uniprot('proteome:UP000000600 AND (xref:pfam-PF13843 OR protein_name:transposase)')],
+  ...['UP000000600','UP000009168'].map(p=>[p,url('https://rest.uniprot.org/uniprotkb/stream',{
+    query:'proteome:'+p,format:'tsv',fields:'accession,gene_names,length,version,sequence_version,xref_refseq,xref_embl,fragment'})]),
+  ...['SAMN45124344','SAMN47579241','SAMN43906909','SAMN43079796','SAMN39911976','SAMEA110398459','SAMN39335572'].map(id=>[id,'https://www.ebi.ac.uk/ena/browser/api/xml/'+id]),
+  ['ble',url(europe+'search',{query:'"Blepharisma" AND "internal eliminated sequences"',format:'json',resultType:'core'})],
+  ['cap',url(europe+'search',{query:'"Oscheius tipulae" AND "telomere" AND "elimination"',format:'json',resultType:'core'})]
 ];

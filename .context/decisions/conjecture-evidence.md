@@ -198,3 +198,7 @@ A Windows export failed the source hash check. Compare the canonical line ending
 ## 27 December 2026 · identify specimens before using reads
 
 The [Auanema paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13896753/) describes pooled worms. The SRR32862142 title names Daphnia hispanica PT-GA-1 while the sample names D. longicephala AUS-LP1. Both proposed Perdita runs are labelled male adult. None establishes a pair of distinguishable copies in two verified animals. Keep them out of a deciding comparison without independent resolution. Check original protein accessions against the actual whole-proteome releases. A name search alone misses PiggyMac and Ku80c.
+
+## 27 December 2026 · archive counts are not replication
+
+Keep the [155 RNA runs](../state/roadmap/claude-conjectures.md#archive-union) separate from the number of samples. Project-specific file reports close the apparent European gap for Rob1. Both small-RNA runs share a single BioSample. Sample aliases, content hashes and the published design take priority over a replicate number in a title.
