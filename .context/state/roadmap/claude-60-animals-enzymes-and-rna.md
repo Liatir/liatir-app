@@ -12,8 +12,8 @@ Update this table, commit and push after each finished step. Give the public rev
 | Owner approves A and B | Done, $20 total including cleanup | 27 December 2026 | [Scope](../../decisions/conjecture-evidence.md#27-december-2026--controls-and-trials-approved) | $0 |
 | Initial source requests for all three points | Retrieved, review and additional pages pending | 27 December 2026 | Rules fcf74518 verified at 21:59 UTC. [Runs](claude-conjectures.md#source-checks) | Open rental, charged once below |
 | Archive queries and prior-work details | Retrieved, linkage check pending | 27 December 2026 | [Run identifiers](claude-conjectures.md#source-checks), source 4b0d842a | Shared rental |
-| A1 · Prior work, specimens and known joins | Specimen checks in progress | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
-| A2 · Publish the ranking and test it on known enzymes | Control identification in progress, score fixed | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
+| A1 · Prior work, specimens and known joins | Physical sample register and independent size check pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
+| A2 · Publish the ranking and test it on known enzymes | Check whole-proteome inclusion before any ranking | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
 | A3 · Reconcile the RNA archives and check detection | Verify conditions and controls | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
 | B1 · Time the search in a few species | Planned | | | |

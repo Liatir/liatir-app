@@ -171,3 +171,17 @@ batches.versions = [
   ['ble',url(europe+'search',{query:'"Blepharisma" AND "internal eliminated sequences"',format:'json',resultType:'core'})],
   ['cap',url(europe+'search',{query:'"Oscheius tipulae" AND "telomere" AND "elimination"',format:'json',resultType:'core'})]
 ];
+
+batches.mapping = [
+  ['piggy',uniprot('GSPATT00016627001 OR GSPATG00016627001 OR XP_001449211.1')],
+  ['ku80',uniprot('P1140146 OR PTET.51.1.P1140146 OR PTET.51.1.G1140146 OR gene:KU80c')],
+  ['tpbrefs',uniprot('AB544065 OR AB544066 OR BAI68043.1 OR BAI68044.1')],
+  ['controls',url(eutils+'efetch.fcgi',{db:'protein',id:'XP_001449211.1,BAI68043.1,BAI68044.1',rettype:'fasta',retmode:'text'})],
+  ...['UP000000600','UP000009168'].map(p=>[p,url('https://rest.uniprot.org/uniprotkb/stream',{query:'proteome:'+p,format:'fasta'})]),
+  ['PMC9942856',europe+'PMC9942856/fullTextXML'],
+  ['worm',url(europe+'search',{query:'DOI:"10.1016/j.cub.2022.10.043"',format:'json',resultType:'core'})],
+  ['proteins',url(eutils+'efetch.fcgi',{db:'protein',id:'XP_001449211.1,BAI68043.1,BAI68044.1',rettype:'gp',retmode:'text'})],
+  ['ref', 'https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/613/535/GCA_021613535.1_ASM2161353v1/md5checksums.txt'],
+  ['oldref', 'https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/513/175/GCA_000513175.1_ASM51317v1/md5checksums.txt'],
+  ['related',url(europe+'search',{query:'"Paramecium" AND "PTET.51.1.P1140146"',format:'json',resultType:'core'})]
+];

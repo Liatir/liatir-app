@@ -2,7 +2,7 @@
   "name": "liatir-60-source-checks",
   "description": "Check changed sources and missing provenance for the three study 60 controls.",
   "private": true,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "type": "module",
   "dependencies": { "@liatir/api": "2.0.1" },
   "liatir": { "displayName": "60 Source checks", "category": "Alignment" }

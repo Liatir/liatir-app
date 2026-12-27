@@ -36,10 +36,13 @@ function requests(point) {
 export default definePlugin({ inputs, outputs }).main(async ({ input }) => {
   const { point, scratch } = input;
   if (!isAbsolute(scratch)) throw Error('Absolute scratch required');
-  if (point === 'review') {
+  if (['review','screening','accessions'].includes(point)) {
     const dir = join(scratch,point);
     await mkdir(dir);
-    for (const [file,code] of Object.entries(analysis)) {
+    const scripts = {review:['review','recount'], screening:['screening','check-screen'], accessions:['accessions','check-accessions']};
+    for (const script of scripts[point]) {
+      const file = script + '.py';
+      const code = analysis[file];
       const path = join(dir,file);
       await writeFile(path,code);
       execFileSync('python3',['-I', path], { cwd: dir, timeout: 240000 });

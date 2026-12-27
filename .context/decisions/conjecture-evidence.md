@@ -202,3 +202,7 @@ The [Auanema paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13896753/) describe
 ## 27 December 2026 · archive counts are not replication
 
 Keep the [155 RNA runs](../state/roadmap/claude-conjectures.md#archive-union) separate from the number of samples. Project-specific file reports close the apparent European gap for Rob1. Both small-RNA runs share a single BioSample. Sample aliases, content hashes and the published design take priority over a replicate number in a title.
+
+## 27 December 2026 · check whole releases before scoring
+
+The [admission check](../../showcases/claude-conjectures/pilot/60/follow-up/accessions.py) tests exact control sequence membership and release consistency. Check version differences where exact matches fail. Do not insert held-out proteins into a denominator lacking their genes. Separately, retain genome-size estimates from relatives with their source. A species total is unsuitable for a negative result in an individual.
