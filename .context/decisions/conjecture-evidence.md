@@ -210,3 +210,7 @@ The [admission check](../../showcases/claude-conjectures/pilot/60/follow-up/acce
 ## 27 December 2026 · retain both screening denominators
 
 The [refreshed inventory](../state/roadmap/claude-conjectures.md#archive-union) cannot identify the ten missing names from the earlier screen. Preserve both counts and all differences. Genome size from relatives, a shared laboratory code and an archive ID cannot certify specimen identity or usable depth.
+
+## 27 December 2026 · control identity before ranks
+
+Use [protein comparisons](../../showcases/claude-conjectures/pilot/60/follow-up/versions.py) only to resolve versions of the known ciliate controls. Keep the corresponding gene in the complete comparison list under its ordinary identifier. A short local alignment cannot establish an alias. No score was calculated.

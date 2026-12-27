@@ -92,6 +92,10 @@ export async function expand(point, read) {
       batch.push(['ena-bdelloid',url(ena+'search',{...reads,limit:0,query:'tax_tree('+id+') AND (library_source="TRANSCRIPTOMIC" OR library_strategy="RNA-Seq" OR library_strategy="miRNA-Seq" OR library_strategy="ncRNA-Seq")'})]);
     }
   }
+  if (point === 'gaps') {
+    const ids=JSON.parse(await read('references','proteomes-ncbi-1.txt')).esearchresult.idlist;
+    batch.push(['assemblies',url(eutils+'esummary.fcgi',{db:'assembly',id:ids.join(','),retmode:'json'})]);
+  }
   if (point === 'versions') {
     for (const key of ['para','tet']) {
       const result = JSON.parse(await read('identities',key+'-1.txt')).esearchresult;
@@ -198,4 +202,18 @@ batches.references = [
   ['animals-article',url(europe+'search',{query:'"programmed DNA elimination" AND ("lamprey" OR "birds" OR "copepods" OR "Caenorhabditis")',format:'json',pageSize:90,resultType:'core'})],
   ['short-rna-article',url(europe+'search',{query:'TITLE:"Multitasking of the piRNA Silencing Machinery"',format:'json',resultType:'core'})],
   ...['UP000663828','UP000663832','UP000663829','UP000663866','UP000663870','UP000663873'].map(p=>[p,url('https://rest.uniprot.org/uniprotkb/stream',{query:'proteome:'+p,format:'tsv',fields:'accession,gene_names,xref_alphafolddb'})])
+];
+
+batches.gaps = [
+  ['worm','https://pmc.ncbi.nlm.nih.gov/articles/PMC9729473/'],
+  ['edmond-doi','https://api.datacite.org/dois/10.17617/3.83'],
+  ['edmond-files',url('https://edmond.mpg.de/api/datasets/:persistentId/versions/:latest/files',{persistentId:'doi:10.17617/3.83'})],
+  ['short-rna',europe+'PMC4858778/fullTextXML'],
+  ['para-ncbi','https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5888/dataset_report'],
+  ['tet-ncbi','https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5911/dataset_report'],
+  ['protein-record',url(eutils+'esummary.fcgi',{db:'protein',id:'XP_001449211.1',retmode:'json'})],
+  ['old-paramecium','https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/5888/'],
+  ['rotifer-lengths',url(ena+'filereport',{...reads,accession:'PRJNA313073',fields:'run_accession,read_count,base_count,library_layout,library_selection,library_strategy,experiment_title'})],
+  ['old-daphnia',url('https://api.github.com/search/repositories',{q:'"Genome Gazing" "water flea" in:readme'})],
+  ...['Cyclops kolensis','Mesocyclops edax','Petromyzon marinus','Oscheius tipulae'].map((name,i)=>['known-'+i,url(ena+'search',{...enaGenome,query:'scientific_name="'+name+'" AND (instrument_platform="PACBIO_SMRT" OR instrument_platform="OXFORD_NANOPORE") AND library_strategy="WGS"',limit:0})])
 ];
