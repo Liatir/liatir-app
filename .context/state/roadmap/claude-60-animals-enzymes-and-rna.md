@@ -1,0 +1,214 @@
+# 60 · other animals, the cutting enzyme and genes inside the segments
+
+**Plan of 27 December 2026** · [Living report](claude-conjectures.md) · [Decisions](../../decisions/conjecture-evidence.md) · [Previous plan](claude-60-nuclei-and-species.md) · [Single animals](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md)
+
+## Progress
+
+Update this table, commit and push after each finished step. Give the public revision, file or check that proves it and the actual cost. Record a stop with its reason. Keep restricted results out of the table.
+
+| Step | State | Date | Proof | Spent |
+| --- | --- | --- | --- | ---: |
+| Plan written | Done | 27 December 2026 | This document | $0 |
+| Owner approves A and B | Waiting | | | |
+| A1 · Prior work, specimens and known joins | Planned | | | |
+| A2 · Publish the ranking and test it on known enzymes | Planned | | | |
+| A3 · Reconcile the RNA archives and check detection | Planned | | | |
+| B1 · Time the search in a few species | Planned | | | |
+| B2 · Time protein and structure searches on controls | Planned | | | |
+| B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
+| Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
+| C1 · Owner approves species and price, rules published | Waiting for B1 | | | |
+| C1 · Animals scored once and recounted | Planned | | | |
+| C2 · Owner approves protein sets and price, rules published | Waiting for B2 | | | |
+| C2 · Candidates ranked once and checked | Planned | | | |
+| C3 · Owner approves RNA collections and price, rules published | Waiting for B3 | | | |
+| C3 · Both RNA questions scored once and recounted | Planned | | | |
+| Reports, costs and verified removal of all study resources | Planned | | | |
+
+**Next action.** Wait for the owner's answer. Will they approve **A and B only, up to $20 in total**, including storage and cleanup? Expected cost **$9–17**. The owner reported $25.248 on RunPod on 27 December. The unlimited approval covered tests 8 and 9 alone. No work on these three questions has been run under this plan. No server was created.
+
+**Recommendation.** Start with the controls for point 1. In parallel check whether we can recognize known cutters and whether the RNA can distinguish the rare pieces from the rest of the genome. Stop after the small trials. The best first expansion would be species with a second animal to check the first.
+
+## Start here
+
+1. Use `liatir-conjectures`, branch `research/claude-conjectures`. Read [Resume here](claude-conjectures.md#resume-here). Publish only reviewed paths with `git push origin HEAD:main`. Leave the other checkouts alone. Answer the owner in short, plain Italian. Contact no researchers.
+2. Everything scientific runs **in Liatir on RunPod**, including archive lists, controls, artificial data, timing, independent checks, side counts and figures. Only editing, repository checks and commits run on the owner's computer. Keep new Plugins beside the [earlier tests](../../../showcases/claude-conjectures/pilot/60/README.md). Each is a repeatable `.lia` package. Give each point, sample and run its own records.
+3. **A starts with prior work.** Use the 27 December findings below. Check only gaps, changed sources and later work, including theses, preprints, software, public audits and the [conjecture](https://conjectures.claude.com/genome-gazing/60). Record dates, queries, versions and actual overlap through Europe PMC and OpenAlex API Connectors in Liatir. A connector reads a public service. An OpenAlex MCP connection, a second way to request records, is optional. Save its requests and responses through Liatir too. No outside analysis service is needed. If someone has answered the same question on the same material, stop that proposed discovery and report the overlap before spending on a replay.
+4. **Publish before looking.** For each point first push the controls, trial inputs, exclusions and pass conditions. B measures cost and what can be detected. It never selects a rule on a deciding result. After B give the owner the actual bill, usable samples, expected sensitivity after **all** filters, time and a new ceiling for each C. No automatic expansion.
+5. For each approved C, push the final rules, sample roles, denominators, minimum evidence, handling of missing data and multiple comparisons, code and package fingerprints. Verify the commit on public `main` and record its time **before** opening any deciding data. Run once. Never change published rules. A failed check, disagreement on independent recount or missed limit stops that part. Report failure, negative and unresolved outcomes as plainly as positives.
+6. Keep the public inputs, versions, archive checksums, Liatir records, reasons for every exclusion and a second implementation of each deciding count inside the workflow. Preserve credit and release restrictions. For pre-publication data, show results to the owner first. Never commit anything from `E:/liatir-60/private` or the pending changes in `pilot/60/species`. Nothing about the result of test 9 goes public without the owner's explicit permission.
+
+## 1 · Which other animals have both forms?
+
+**Why it matters.** A molecule can read left–piece–right and another left–right, with the two sides **rejoined exactly**. We want both on the same inherited chromosome copy in one animal. A chromosome that breaks and grows a protective end, a telomere, lacks that join. Even a perfect match to our signal leaves open whether the piece was removed or inserted, when, and in which cells.
+
+**Prior work.** The 27 December search found no survey across animal phyla using public long reads to test this exact internal join on one copy. That is a dated search result. [Duharcourt et al.](https://doi.org/10.1038/s41576-026-01004-7) reviewed DNA elimination. [Launay et al.](https://elifesciences.org/articles/111501) saw it under the microscope in 17 of 25 nematode species. [Stevens et al.](https://doi.org/10.1101/2025.10.23.681605) screened 30 species and reported three positive *Caenorhabditis* with [delfies](https://doi.org/10.21105/joss.07385), which detects telomere-capped breaks. ADFinder (Bioinformatics 36, 3632) uses short reads. BleTIES and SIGAR address ciliates, single-celled organisms with known internal excision.
+
+Start with those worms (PRJEB40642, PRJEB36817, PRJEB77269, PRJEB73705), [Letcher et al.](https://doi.org/10.64898/2026.12.16.774489), [*Auanema rhodense*](https://pmc.ncbi.nlm.nih.gov/articles/PMC13896753/), [*Oscheius tipulae*](https://doi.org/10.1016/j.cub.2022.10.043), [birds](https://doi.org/10.1101/2025.07.16.664580), [lamprey](https://doi.org/10.1073/pnas.2421883122) and the copepods *Cyclops kolensis* and *Mesocyclops edax*. Check the kind of loss, tissue and individual behind each record. The copepod search returned just eight long-read runs across the group. None in that list names either of those two species.
+
+The [independent public audit](https://github.com/rpinho/claude-conjectures) labels #60 `OVERSTATED_REVISED` and reports 760 candidate events in *A. vaga*. Check its version, inputs, event definitions and overlap with our own sites before using that count. It is a claim, outside the decision. Bulk molecules cannot count cells.
+
+### A · How many animals can decide?
+
+The 27 December archive screen used PacBio Sequel II, IIe, Revio and Vega whole-genome records and genome sizes from GoaT. A Gb is a billion DNA letters, an Mb a million. These totals describe the search list.
+
+| Screen | Species |
+| --- | ---: |
+| Whole-animal label and at least 5 Gb per species | 684 |
+| Genome up to 1,000 Mb and estimated depth at least 20 per chromosome copy | 411, with 30,373 Gb |
+| Of those, at least two apparent specimens | 57 |
+| With the genome limit lowered to 500 Mb at the same depth | 288 |
+
+The reported breakdown covers 401 of the 411 species. It lists 331 Arthropoda, 21 Chordata, 21 Nematoda, 13 Cnidaria, 9 Mollusca, 5 Platyhelminthes and one Gastrotricha. Account for the remaining ten by name in A.
+
+The first screen allowed pools, counted sample identifiers and estimated depth from **all runs of a species**. Rebuild the list by physical specimen. Check the paper, specimen code, life stage, preparation, number of copies, read accuracy and usable depth after duplicates. Two records can be one animal. A tube of many animals cannot answer this question. Keep large genomes and separate tissues in the known-elimination register even if they miss the broad screen.
+
+**Controls before the trial**
+
+- Recover published internal joins from *Blepharisma stoltei* germline nucleus (MIC, GCA_914767885) and working nucleus (MAC, GCA_965603825), with germline reads PRJEB46944 / ERR6548140. Other checks are *Tetrahymena* SRR15687574 and *Paramecium tetraurelia* PRJEB101472 / ERR15934781. Verify which form each source actually contains. Use known pairs and a labelled artificial mixture for join detection. Separate nuclei or pooled ciliates cannot validate the single-animal claim.
+- Require **zero internal calls** at documented telomere-capped worm breaks and artificial capped ends. Include ordinary inherited insertions, repeats, extra copies, switched chromosome copies, unequal reach, copied DNA that skips a piece, and mixed animals. Recover the [known *A. vaga* control](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#trial) in SRR35653256, at least 80% of 58 eligible places under the old detector (previously 50). Measure separately what the exact-join requirement retains.
+- Check *C. elegans* (e.g. SRR27483171) and the same-method tardigrades. The [actual earlier pair](../../../showcases/claude-conjectures/datasets/60/single-animals.csv) was *Pilatobius* ERR15551148 and ERR15611237 in **PRJEB63369**. The first gave zero candidates in 53 Mb, the second zero signals in 212 controls. Check the related methods project **PRJEB41162** separately for eligible long genomic reads. Contact libraries (Hi-C) cannot substitute. A sample with no way to tell its copies apart is uninformative.
+- **Explain the water fleas.** Anthropic's *Daphnia* controls also kept two forms. Trace the original lines and compare that weaker observation with the same-copy test. Check whether each form belongs to a different copy, a pool, a duplicate region or a copying error. If the strict signal survives, retain it as a lead requiring another animal. If the original records cannot be matched, say so. A different water flea cannot settle that example. An unexplained control artefact that mimics our full call blocks expansion.
+
+### B · Measure, then stop
+
+Time three small comparisons in order, subject to the specimen check. Start with *Auanema rhodense* ERR12033965, then *Daphnia longicephala* SRR32862142 and SRR31644288 (resting stage), then two adult *Perdita meconis* bees SRR30785884 and SRR30172105 if both have two distinguishable copies. Check the copepod *Eurytemora carolleeae* SRR27957044 for depth first. Its 7.1 Gb may be too shallow. Freeze the trial list before opening reads. Use ineligible material only for labelled technical controls. Use the existing rotifer benchmark if no new pair qualifies. Keep trial animals out of C.
+
+**Method.** Extend [60 Single animals](../../../showcases/claude-conjectures/pilot/60/single-animals/src/rules.js) in a proposed **60 Other animals** Plugin. Use API Connectors for ENA, NCBI SRA and BioSample (reads and specimens), NCBI Datasets (genomes) and GoaT (sizes). Reuse hifiasm for assembly and Minimap2 for placing molecules. Check genome completeness and memory before relying on the old first 8 Gb assembly limit for larger animals.
+
+1. Find sites in one animal. Use assembled stretches of at least 100,000 letters, at 0.5–1.5 times typical depth, with two copies distinguishable at half or more of 1,000 spaced checks. Collapse reads with both ends within 10 letters. Require at least 10 distinguishing differences, with at least two on each side agreeing at 90% on the copy. Reject switches and shared extra differences. A third version at more than half the places disqualifies a sample.
+2. Follow the [published rules](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#rules) for segments of 100–10,000 letters. Require at least 20 molecules on the copy, at least four and 3% for the rarer form, the piece present at most 25% on each copy. At most 10% of the piece’s 25-letter words may occur elsewhere. Require comparable reach (at least 2,000 letters either side and half the other median), retention in at least a third of copies when a molecule was duplicated, and one vote per 20,000 letters.
+3. Add a direct check on the raw letters. Lock the intact sequence, both outside anchors and the predicted short join in the first animal. In independent molecules require a continuous exact join between those same anchors, with no extra letters, terminal cap or unexplained gap. Predefine how identical boundary letters are represented. Leave ambiguous joins unscored. A split alignment alone is insufficient.
+4. Lock ordinary inherited differences alongside candidates. Test only these places in the other animal. Decide eligibility before seeing the count, with at least eight molecules per copy, at most 20% other forms, ten candidates, ten controls and 30 expected carriers from the first animal's shares. Compare carriers seen with expected (amount) and sites reached with those expected at that amount (spread). Both forms require amount ≥0.25, spread ≥0.5 and signals at ≤20% of controls. Amount ≤0.10 with passing controls supports one form. Intermediate counts stay unresolved.
+
+**Why measure first.** [At 20, 30 and 40 molecules per copy](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#tardigrades) the thinned culture yielded 78, 211 and 311 usable candidates. The earlier test found both forms at 1,164 of 1,435 places against 9 of 2,794 controls in six qualifying animals. Two more animals did not qualify. At depth 20 the four-molecule rule needs an observed share of 20%, far above a typical 4–7%. A nominal depth of 20 cannot guarantee a useful negative.
+
+Measure recovery of planted examples at each new depth and error level, usable genome fraction, time for download, assembly, search and recount, peak memory, disk and dollars per Gb and per usable pair. Stop if the controls fail or no adequately powered pair can be identified.
+
+### C · Which species repeat?
+
+Before searching any new animal for sites, publish the ordered species and specimens, minimum recovery after all filters, exact-join rule and species decision. Start with eligible known-elimination groups, then verified pairs in smaller genomes. Price singletons separately as leads only. For a positive species call, propose at least 75% agreement among eligible deciding animals and an excess over controls in an exact test stratified by animal. Correct for all species tested so the chance of any false positive stays below 1% under the null. Check this calibration on simulated whole genomes with linked sites before C. State how many animals support each name. The old overall minimum of five animals in two groups answered a different question.
+
+- **Positive.** The same internal joins and both forms on one copy repeat in another verified animal. An adult can carry eggs or embryos. This cannot identify the cells or prove cutting.
+- **Negative.** With enough informative sites and successful recovery controls, at least 75% of deciding animals show one form. This limits recurrence at those places and depths.
+- **Unresolved.** Too few sites, no second animal, uncertain identity, insufficient sensitivity, conflicting calls or failed controls. Report zero candidates with the searchable genome size and detection limit. It cannot exclude other forms of DNA loss.
+
+## 2 · What could be the scissors?
+
+**Why it matters.** A short list of proteins could point to a family of enzymes worth investigating. The owner reopened this question on 27 December after the [26 December decision](../../decisions/conjecture-evidence.md#26-december-2026--single-wild-animals-next-on-rented-servers-only). Every result here is a candidate at most.
+
+**Prior work.** Anthropic reports a variable pattern of about 24 letters at opposite ends in reverse orientations. The resemblance to Zator-like mobile DNA is distant. Zator usually duplicates three letters where the joins keep one or two. The 27 December UniProt search for its Pfam family PF07592 (transposase 36) returned **zero** matches in every bdelloid reference set, in animals overall and in *Brachionus*. A missing catalogue label cannot exclude a distant relative. Repeating that one search cannot answer the question.
+
+**Data.** The reconnaissance counted these protein annotations. A proteome is the set of proteins listed for an organism. These are starting counts, with no ranking implied.
+
+| Reference proteome | KDZ type (PF18758) | piggyBac-like | Ku |
+| --- | ---: | ---: | ---: |
+| *Adineta ricciae* UP000663828, 64,111 proteins | 5 | 70 | 8 |
+| *A. steineri* UP000663832 | 0 | 9 | 8 |
+| *Didymodactylos carnosus* UP000663829 | 6 | 71 | 3 |
+
+Include *Rotaria magnacalcarata* UP000663866, *R. sordida* UP000663870 and *R. socialis* UP000663873. For *A. vaga*, 199 UniProt entries and no reference proteome leave most proteins out. Take annotated proteins and gene coordinates from GCA_021613535.1. Check GCA_000513175.1 for gaps and aliases, keeping one entry per gene and reporting alternate versions. [Hecox-Lea and Mark Welch](https://doi.org/10.1186/s12862-018-1288-9) report 3–8 copies of end-joining genes. Rank repair partners separately from possible cutters.
+
+### A · Can the method find real scissors?
+
+**Publish the ranking before the benchmark.** Publish the reference lists, score and weights, handling of ties and missing structures, and the minimum rank required. Hold out the known answers. Resolve the exact control protein accessions and versions from the original reports and UniProt. Hide names and functional labels that give away the answer. Exclude the tested species and near-identical copies from the search references.
+
+1. For each whole proteome, compare protein families, the arrangement and completeness of their functional parts, similarity of confidently predicted three-dimensional shapes and conservation across relatives. Include a search by shape even when the sequence has no family label. Use Dfam records such as DF003575703 to flag proteins embedded in repeated mobile DNA. Report whether a candidate also occurs as a conserved host gene in relatives. Keep weak predictions and missing structures visible. Check against ordinary mobile elements, incomplete copies, unrelated proteins of similar length and common DNA repair proteins. Compare with *Brachionus* and *Proales* (GCA_025491095.1 and GCA_019059635.1, verify the species mapping).
+2. **Required pass.** With exactly the ranking intended for bdelloids, put PiggyMac in the top five cutters in *Paramecium* and Tpb1 and Tpb2 both in the top five in *Tetrahymena*. Count ties at the worst rank. Check Ku80c in the separate repair list. A repair hit cannot rescue a missed cutter. Publish ranks and false leads. If the cutter benchmark fails or cannot be scored fairly, stop before ranking bdelloids. Do not tune on these answers.
+
+### B · What does one comparison cost?
+
+Time two fixed batches of 100 control proteins, one with existing structures and one spanning the missing and low-confidence cases. Measure retrieval failures, usable structure coverage, search time and disk per batch. Estimate how many bdelloid proteins would need new predictions from catalogue coverage alone. No new predictions in B.
+
+**Liatir.** Proposed **60 Candidate enzymes** Plugin with UniProt REST, NCBI Datasets, InterPro/Pfam, Dfam and AlphaFold DB API Connectors for versioned public records. Compare sequences with HMMER profiles and structures with Foldseek on RunPod against frozen reference sets. The Foldseek API listed `afdb50`, `afdb_proteome` and `pdb100`. Use it for catalogue metadata only. Build the needed comparison sets locally on the rented server and record their scope. No remote search jobs. If existing models leave gaps, quote a separate, bounded prediction batch using a pinned model inside Liatir. Never discard an unmodelled protein as a negative.
+
+### C · Which candidates survive?
+
+After approval publish the target gene lists, comparison sets, maximum missing coverage, cutoff against matched controls and any prediction budget **before** scoring. Apply the benchmark ranking unchanged. Report the top group, evidence for and against each entry, alternative repair or mobile-element roles, and the next ranks. Expression from point 3 may be shown later beside the locked list. It cannot change the score.
+
+- **Positive.** One or more candidates clear the control threshold with reliable evidence. Neither a similar shape nor RNA proves cutting.
+- **Negative.** With adequate catalogue and structure coverage and a passed benchmark, no convincing relative of the tested families emerged.
+- **Unresolved.** Failed benchmark, too much missing annotation, uncertain shapes or indistinguishable controls. A different kind of enzyme remains possible in every case.
+
+## 3 · Do the pieces contain active genes?
+
+**Why it matters.** A gene wholly inside a rare piece could produce an RNA message only where the piece is present. A gene crossing an edge, a piece sitting inside a gene and a short RNA matching an end are three different observations. Give the gene and small-RNA questions separate verdicts.
+
+**Prior work.** Anthropic lists ERP123501, SRP228822, SRR7962068, SRR2429147, SRR2430028, SRR2430030 and SRR2430032, without reporting an answer about genes inside the pieces. Its account of spacers interrupting genes addresses a different question. Small RNAs can guide elimination in ciliates. In bdelloids they could also reflect ordinary suppression of mobile DNA.
+
+### A · Establish which samples and places are new
+
+The 27 December inventory found 142 transcriptomic runs in the European Nucleotide Archive (ENA) plus 13 additional records at the US National Center for Biotechnology Information (NCBI). Retrieve both inventories, including alternative labels for short RNA. Reconcile project aliases, experiment, run, sample, laboratory identifier and file contents. A record, a sequencing run and an independent sample can differ. Expand Anthropic's project aliases before assigning any data. Label reused or uncertain material as a replay, outside the new evidence.
+
+| Collection | Use and checks |
+| --- | --- |
+| PRJNA962496 | 41 *A. vaga* samples covering hydration, drying, recovery and irradiation. Preserve conditions and times. SRR27129953 is a hydrated control. |
+| PRJNA680543 | Hydrated *A. vaga*, including SRR14827010. Check for reuse of the same original samples in later releases. |
+| PRJNA494578 | DNA repair, including SRR7962067 and SRR7962069. Separate the previously used SRR7962068. |
+| PRJNA588092 | RNA data from the DNA modification study. Resolve SRP228822 and separate L1 from the founding strain. |
+| PRJEB39927 | Fungal infection, including *A. vaga* and *A. ricciae*. Resolve ERP123501 before claiming any new libraries. |
+| PRJNA1025930 | Temperature stress in *Rotaria rotatoria*. Use only with a matched genome and independently supported segments. |
+| PRJNA313073 | Both small-RNA libraries, SRR3185495 and SRR3187155, about 8.6 and 13.2 million reads. Reserve both for C. |
+| PRJNA1142504 | Rob1, ground and space flight. Account for all **16 NCBI RNA records**. ENA listed only SRR30056284, SRR30056285 and SRR30056288. Verify sample-level exposure and aliases before any comparison. The project title alone cannot assign flight. |
+
+Start from the [543 confirmed places and 600 ordinary differences](../../../showcases/claude-conjectures/pilot/60/single-eggs/README.md#what-depth-and-markers-already-tell) in *A. vaga*. Recreate them from GCA_021613535.1, SRR35653256 and SRR13348929. Build both DNA forms with unique outside sequence, including pieces absent from the reference. Check annotations on the intact form. Keep any new transcripts discovered in the deciding RNA separate from the predeclared genes. A short stretch that could encode protein alone is insufficient. Verify species, strain and place from DNA before using a library to argue absence. Keep unmatched strains and other species separate.
+
+**Controls.** Plant messages wholly inside a piece, crossing an edge or spliced around it, plus DNA contamination, read-through from nearby genes, repeated sequences and short RNAs at known ends. Require the correct class. Recover known expressed genes across a range of abundance and known small-RNA targets. Measure false matches at shuffled joins, ordinary insertions and regions matched for length, letter composition, repeats and uniqueness. Stop either analysis if it cannot tell its positive and negative controls apart.
+
+### B · Can we see a rare message?
+
+Time one previously used ordinary RNA library (SRR7962068) and one trial library from PRJNA962496 (SRR27129953), with target counts hidden. Exclude both and their duplicate releases from the deciding set. Use artificial reads of the lengths and volumes of the two short libraries for their trial. Measure throughput, usable reads, memory, false matches and the faintest signal recovered reliably after all exclusions. Estimate the number of eligible genes, places, independent samples and contrasts before fixing the rules. If no complete gene can be evaluated, say so and keep the short-RNA test separate.
+
+**Liatir.** Proposed **60 Segment RNA** Plugin with ENA Portal and file reports, NCBI SRA, BioSample, GEO and Datasets API Connectors, including retrieval of NCBI-only reads. Reuse the [two-form words](../../../showcases/claude-conjectures/pilot/60/two-forms/src/words.js). Run adapter removal, a splice-aware mapper such as STAR for messages and a short-read mapper such as Bowtie for small RNAs as versioned Plugin stages. Record which reads also fit the rest of the genome, food, microbes or repeats.
+
+### C · Two separate answers
+
+Publish the DNA list, gene boundaries, matched controls, samples by condition, unique-read and replicate minima, detection limits, end windows and correction for testing many genes and conditions before opening the reserved data. Propose at least two independent biological samples with reproducible support and a false discovery rate of at most 5% for enrichment tests. Report each collection separately before any combined estimate.
+
+1. **Genes.** Require a complete gene model wholly inside the piece and uniquely placed RNA fragments across its interior, covering the predicted transcript in the right direction where measurable. Check splice joins where available, DNA carryover and transcription from neighbours. Count each fragment once. Compare normalized counts with controls from the same study, strain and preparation, keeping time points separate. Show partial genes, unassigned transcription and joins explained by RNA splicing separately. A short-form RNA join cannot establish removal from DNA.
+2. **Small RNAs.** Trim adapters and check length and strand. Compare unique matches to interiors, both ends and adjacent DNA against matched regions and mobile elements, normalized by readable length and library size. Test agreement in both libraries and verify whether they represent independent samples. Show repeated matches separately. A pile of reads from one common repeat cannot decide.
+
+| Answer | Genes inside the pieces | Small RNAs |
+| --- | --- | --- |
+| Positive | Repeated RNA evidence for a complete internal gene in the named conditions. Protein production and function remain open. | Reproducible excess at the pieces or their ends. Guidance of cutting remains a hypothesis. |
+| Negative | No such message above the measured limit in informative samples. Other stages remain open. | No excess of the size the controls could detect in these libraries. |
+| Unresolved | Incomplete models, uncertain strain, low sensitivity, contamination or missing replication. | Too few unique matches, inadequate controls, disagreement or uncertain replication. |
+
+## Time, price and the two approvals
+
+**RunPod on 27 December.** The Pod catalogue (`list-cpu-types`, `list-gpu-types`) quoted Secure Cloud cpu5g at $0.046 per processor-hour, high stock in EUR-IS-1 for all three sizes. The optional NVIDIA A40 had low stock. [Temporary storage](https://docs.runpod.io/pods/pricing) costs $0.10 per GB per month. Estimates allow for the full disks below using a 720-hour month. No persistent or network disk is planned.
+
+| Server | Memory | Temporary disk | Compute per hour | With disk, about |
+| --- | ---: | ---: | ---: | ---: |
+| cpu5g, 8 processors | 32 GB | 120 GB | $0.368 | $0.385 |
+| cpu5g, 16 processors | 64 GB | 240 GB | $0.736 | $0.769 |
+| cpu5g, 32 processors | 128 GB | 480 GB | $1.472 | $1.539 |
+| One new A40, only if separately approved for C2 | 48 GB on the card | 120 GB | $0.59 | $0.607 |
+
+**First approval requested.** These are planning allowances including setup, transfers and checks. The [single-animal study](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#computing) cost about $9 with its trial. The other two methods have no measured runtime yet.
+
+| Point | A · controls | B · trial | A and B combined |
+| --- | --- | --- | ---: |
+| 1 · Animals | 2–4 h on 16 processors | 3–5 h on 32 processors | $6.15–10.77 |
+| 2 · Enzymes | 2–4 h on 8 processors | 1–2 h on 16 processors | $1.54–3.08 |
+| 3 · RNA | 1–2 h on 8 processors | 1–3 h on 16 processors | $1.15–3.08 |
+| **Total** | **5–10 server-hours** | **5–10 server-hours** | **about $9–17, proposed ceiling $20** |
+
+Finish writing each stage before renting. A1, A2 and A3 can run together. Each B waits for its own A. With three independent servers allow roughly 5–9 hours of elapsed computing, 10–20 hours in series, plus writing and review. Allow 2–4 working days for A and B. No server waits for a decision. If a stage cannot finish inside the ceiling, reserve time to copy and remove it, stop and give the owner the partial bill.
+
+**Second approval required.** These examples show why we need B. Replace them with measured costs before asking. Quote each point separately, with input sizes, missing records, overhead and a conservative upper bound. C1, C2 and C3 can run in parallel after their own approvals and public rules. Point 3 uses the published *A. vaga* data and can proceed even if point 1 stops.
+
+| Point | Illustrative scope and assumed time | Additional cost |
+| --- | --- | ---: |
+| C1 | First 10 eligible species, 1–3 h each on 32 processors, 10–30 server-hours | $15–46 |
+| C2 | Six reference sets and *A. vaga*, 6–14 h on 16 processors | $5–11 |
+| C2 optional | Missing structures only, 2–6 h on one new A40, with a fixed list and separate permission | $1–4 |
+| C3 | All eligible RNA collections including small RNAs and Rob1, 8–20 h on 16 processors | $6–15 |
+
+The first expansion would add roughly **$26–72** before optional predictions, about **$35–89 including A and B**. At the same assumed C1 rate, 57 species would take 57–171 server-hours (about $88–263) and 411 would take 411–1,233 (about $630–1,900). These are alternative scales. The true cost depends on each specimen's reads, genome size and assembly, and many species may never qualify. The reported balance cannot cover even that expansion. **No C spending is requested now.**
+
+**For every rental, including failed trials**
+
+1. Read the actual server definition, current price, disk and remaining credit. State the hourly cost in chat **before** creating any server. Wait for approval covering that price and scope. Check the returned identifier, configuration and charge immediately. Leave all seven stopped CellGemma Pods untouched.
+2. Keep the aggregate spend across parallel runs within the approved ceiling. Save checked copies of the records, logs and necessary evidence off the server. Verify their fingerprints before teardown.
+3. Delete every server, temporary disk and temporary key created for this work, even after a stop. Verify removal by a fresh read of each resource or full list. Report identifiers, rates, elapsed time, cost and cleanup evidence. Update this plan, the living report, decisions and [project status](../current.md). Run `syngraphe check --strict` before publishing.

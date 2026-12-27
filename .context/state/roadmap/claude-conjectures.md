@@ -1,12 +1,14 @@
 # Claude Conjectures research roadmap
 
-**Living research report · 26 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
+**Living research report · 27 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
 
 [Decisions and evidence standards](../../decisions/conjecture-evidence.md) · [#60 experiment](../../../showcases/claude-conjectures/report/60.md) · [Candidate history](#candidate-history) · [Detailed record to 22 December](../../history/claude-conjectures-2026-12-22/README.md) · [Scientific Showcase](../../../showcases/claude-conjectures/README.md) · [Original review](../../history/claude-conjectures-2026-12-19/README.md)
 
 ## Resume here
 
 **In plain words.** #60 is now positive in six lines of animals, one of them at a single place. Three of them have just one chromosome copy left there, which is the cleanest case so far, and one of these was confirmed on whole long molecules. In 20 lines grown from single eggs, the amount of each form stays close to that of the first animals. And six single wild animals, of other species and from another laboratory, each hold both forms on the same chromosome copy. The results are exploratory, so they support the conjecture without confirming it.
+
+**Next decision, 27 December.** [Plan and progress for the owner's three questions](claude-60-animals-enzymes-and-rna.md). Which other animals hold both forms on one copy? Which proteins could cut out the pieces? Do the pieces contain genes that are read, and do short RNA molecules match their ends? The owner reopened the enzyme search for candidates only. We recommend controls and a small trial first, estimated at $9–17 with a proposed $20 limit. **Waiting for approval.** Any expansion needs a second decision based on measured costs.
 
 - **The first test failed on 23 December** and stays failed. It required a loss of DNA differences starting at a chromosome end. Both ends kept two common DNA letters at every classifiable position in the outermost windows. [Result and figure](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome).
 - **The second test was positive on 24 December.** It asked the actual question of #60: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? They do, at 11 of 11 places with reads enough to judge. Ordinary inherited differences, used as controls, kept both forms at 1 of 28. Simple inheritance cannot explain that. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result).
@@ -28,11 +30,8 @@
   - **Tardigrades**, sequenced in the same way, have no such place. So the laboratory work does not create the pattern by itself.
   - **Limits.** An adult can carry an egg or an embryo, so we still do not know which cells differ. Two of eight animals did not fit, and one of the three groups rests on a single animal. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/single-animals/README.md#result).
 - **The eighth test is unresolved, on 26 December, with a strong count.** It asked whether the same few nuclei hold all segments, with a public library that records which pieces of DNA touched (Hi-C, SRR13348925). Two segments met 15 times, and chance gives 0.7. Our rules also asked that the library be large enough to predict at least 10 meetings for one group of nuclei, and it predicts 9.5. So the verdict is unresolved and stays so. The count points to a few nuclei that keep many segments at once. No other public library can repeat it. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/nuclei/README.md#result).
-- **One more test waits for the owner, then a scientific article.** On 26 December we listed all 474 public runs of these animals and read Anthropic's page again. The owner approved both tests the same day, with no ceiling on spending. [Plan and progress](claude-60-nuclei-and-species.md).
-  - **Removed or inserted?** Are the same segments at the same places in different species, and rare in each? A segment as old as the split between two species cannot be a new insertion, so most copies must lose it again and again. It would also check whether the segments of the wild animals end like those of *A. vaga*. The genomes are already in `E:/liatir-60/private/single-animals`. Its rules are public.
-  - **Do all the segments sit in the same few nuclei?** Finished, see above.
-  - **Weaker or later:** small RNAs that could guide the cut (PRJNA313073), genes inside the segments and when they are read (over 100 RNA runs), and the search for the enzyme by predicted structure. Anthropic's page gives no result for the first two.
-  - **Not public:** single cells, separate egg and body samples of one clone.
+- **[Test 9 and the article](claude-60-nuclei-and-species.md) await the owner's permission to publish.** Keep both private. The three new questions use public evidence only.
+- **Still unavailable.** Single cells and separate egg and body samples of one clone.
 - **Not planned**
   - **Eggs against whole animals.** Egg DNA is public (PRJNA558051, line L1), but it is one library and Anthropic already compared it.
   - **The 11 wild clones called *A. vaga* L1 to L11 (PRJNA498886).** Only 12–15% of their reads match our reference, against 95% for our clone. They are probably another species, as Anthropic also says, so our places cannot be looked up there.
@@ -48,7 +47,7 @@
 
 ## Owner priorities and working rules
 
-- Scientific value and a credible original publication come before cost. External spending is possible if justified. The approved spending is the $50 RunPod ceiling of 24 December for #60. The $5 approved for the one-copy test and the $5 for the long-molecule test ended with them. The $40 of 26 December for the [last two tests](../../history/claude-60-next-tests.md) ended with them. Tests 8 and 9 of the same day have [no ceiling](claude-60-nuclei-and-species.md). Anything beyond them needs approval.
+- Scientific value and a credible original publication come before cost. Previous budgets applied to the tests for which they were granted. Only [tests 8 and 9](claude-60-nuclei-and-species.md) had no ceiling. The owner reported $25.248 on RunPod on 27 December. No spending on the [new plan](claude-60-animals-enzymes-and-rna.md) is authorized.
 - Prefer a decisive test on raw sequencing data with a useful result within three weeks. Competition alone does not disqualify an idea. Liatir's advantage is depth on raw data, not speed.
 - Do not contact researchers or data holders. Choose questions that public data alone can decide.
 - All computing runs on RunPod, even small jobs, with several servers at once when that finishes sooner (owner, 26 December). Only editing, commits and repository checks run on the owner's computer.

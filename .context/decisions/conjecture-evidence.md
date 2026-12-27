@@ -162,3 +162,23 @@ The [test on contacts](../../showcases/claude-conjectures/pilot/60/nuclei/README
 - **The unexpected excess of the control is reported.** A segment and an ordinary insertion met twice as often as expected. The cause is unknown.
 - **Next time, set the minimum on the prediction made after every rule has been applied.** The trial could not see how many segments have a second home, so its estimate was twice as high as the final one.
 - **Side numbers and the figure are stages of the Plugin**, as the owner asked, and no longer loose scripts.
+
+## 27 December 2026 · what remains open in other animals
+
+The owner asked for [three follow-up questions](../state/roadmap/claude-60-animals-enzymes-and-rna.md). The 27 December review found no multi-phylum search of public long reads for a precise internal join and the intact form on the same chromosome copy in one animal. Keep that finding dated and check new work before spending. A negative search cannot establish priority.
+
+- [Duharcourt et al.](https://doi.org/10.1038/s41576-026-01004-7), 8 September 2026, reviewed DNA elimination. [Launay et al.](https://elifesciences.org/articles/111501) examined 25 nematode species by microscopy and found 17 positive. [Stevens et al.](https://doi.org/10.1101/2025.10.23.681605) screened 30 species and found three positive *Caenorhabditis* (PRJEB40642, PRJEB36817, PRJEB77269, PRJEB73705). Their [delfies](https://doi.org/10.21105/joss.07385) detects breaks capped by telomeres. Require the internal-join detector to reject those breaks. ADFinder (Bioinformatics 36, 3632) uses short reads. BleTIES and SIGAR concern ciliates.
+- Begin with the documented systems, including [Letcher et al.](https://doi.org/10.64898/2026.12.16.774489), [*Auanema*](https://pmc.ncbi.nlm.nih.gov/articles/PMC13896753/), [*Oscheius*](https://doi.org/10.1016/j.cub.2022.10.043), [birds](https://doi.org/10.1101/2025.07.16.664580), [lamprey](https://doi.org/10.1073/pnas.2421883122), *Cyclops kolensis* and *Mesocyclops edax*. Explain the two forms in Anthropic's water fleas. Treat the [public audit](https://github.com/rpinho/claude-conjectures) and its 760 proposed events as claims to check. Molecule counts cannot tell how many cells differ.
+- The screen suggests 411 species to check, 57 with a possible second animal. The screen included pools and used species totals for depth. Require individual identity and usable depth per chromosome copy before deciding. The [earlier tardigrades](../../showcases/claude-conjectures/datasets/60/single-animals.csv) are in PRJEB63369. Keep the methods project PRJEB41162 distinct.
+
+## 27 December 2026 · the owner reopened the enzyme question
+
+This supersedes only the 26 December rejection of a search for the scissors. The owner wants candidates from catalogued proteins and predicted structures. Anthropic's roughly 24-letter pattern at opposite ends resembles Zator ends only remotely. Zator duplicates three letters where the junctions keep one or two. The prior UniProt search returned zero PF07592 entries across animals, including bdelloids and *Brachionus*. A sequence-only repeat has little value.
+
+Use genome annotations for *A. vaga*, which lacks a UniProt reference proteome. Keep possible cutters distinct from repair partners given the [multiple copies of end-joining genes](https://doi.org/10.1186/s12862-018-1288-9). Require the same published ranking to put the known ciliate enzymes PiggyMac, Tpb1 and Tpb2 at the top before interpreting any bdelloid result. Similarity can nominate a candidate. It cannot prove cutting.
+
+## 27 December 2026 · use both RNA archives
+
+Search ENA **and** NCBI. For PRJNA1142504 (Rob1), NCBI listed 16 RNA records against three at ENA. The bdelloid inventory found 142 ENA runs and 13 additional records at NCBI. Reconcile aliases, shared samples and Anthropic's inputs before claiming independent evidence. Its page lists RNA data without resolving the question of active genes in the pieces. Keep genes wholly inside them separate from interrupted genes and from small RNAs matching the ends (PRJNA313073). The latter could also reflect suppression of mobile DNA.
+
+Only the plan is authorized. The owner must approve a budget before controls or trials, then approve any expansion from measured costs. The unlimited allowance for tests 8 and 9 does not carry forward.
