@@ -58,6 +58,7 @@ export default definePlugin({inputs,outputs}).main(async ({input})=>{
   const {stage,scratch,filename,publication}=input;
   if (['resume','resume-ebi','resume-parts'].includes(stage)) return execute(scratch,stage,controls,['resume.py']);
   if (['mask','blind-old','blind-new'].includes(stage)) return execute(scratch,stage,controls,['blind.py']);
+  if (stage==='resample') return execute(scratch,stage,controls,['resample.py']);
   if (stage==='short-panel') return execute(scratch,stage,controls,['short-panel.py']);
   if (['short-one','short-two'].includes(stage)) {
     await execute(scratch,stage,controls,['short-trial.py']);
