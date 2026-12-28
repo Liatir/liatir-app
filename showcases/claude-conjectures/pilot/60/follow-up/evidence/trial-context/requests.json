@@ -1,0 +1,104 @@
+[
+  {
+    "label": "paper",
+    "attempt": 1,
+    "request": {
+      "requestId": "741b1057-bb0d-40b7-bf11-0f59eb922935",
+      "method": "GET",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:44:43.272Z",
+    "status": 200,
+    "durationMs": 711,
+    "file": "paper-1.txt",
+    "size": 243090,
+    "sha256": "5a9e4914bb069439d1cfd0f996187204f3ec15d9f31997693341614266e0b2ad",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "attachments",
+    "attempt": 1,
+    "request": {
+      "requestId": "1bf5e7ce-2850-4402-9ca2-a9e7e5779acc",
+      "method": "GET",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC4858778.",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:44:44.515Z",
+    "status": 200,
+    "durationMs": 543,
+    "file": "attachments-1.txt",
+    "size": 257,
+    "sha256": "35dbec4c22d01d6b4255ac118e8b11c5391092e5c227ed55815033abbf14d273",
+    "type": "application/xml"
+  },
+  {
+    "label": "study-samples",
+    "attempt": 1,
+    "request": {
+      "requestId": "61e3fc1a-682b-4d2c-b2c5-ff500143922e",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=biosample&term=PRJNA962496%5BBioProject%5D&retmode=json&retmax=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:44:45.575Z",
+    "status": 200,
+    "durationMs": 374,
+    "file": "study-samples-1.txt",
+    "size": 363,
+    "sha256": "b3e8409e9978c53e58b20ce6d21bc098eeca91efbabc02d869a6d912e02ab897",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "conditions",
+    "attempt": 1,
+    "request": {
+      "requestId": "ec0dd358-5f55-4254-b426-b1ec5b51be97",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA962496%22+OR+%22PRJNA680543%22&format=json&resultType=core&pageSize=20",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:44:46.465Z",
+    "status": 200,
+    "durationMs": 553,
+    "file": "conditions-1.txt",
+    "size": 44767,
+    "sha256": "077a0491421c8cd65e057ff65d985ae7153e727bbc3ba765a73e8085d545a3db",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "project",
+    "attempt": 1,
+    "request": {
+      "requestId": "2081b053-62b1-40db-ae31-83e74b7f29bf",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=bioproject&id=962496&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:44:47.531Z",
+    "status": 200,
+    "durationMs": 487,
+    "file": "project-1.txt",
+    "size": 2536,
+    "sha256": "e9195bfc792e2127a4dad70b71989237a2b3df8be9a5732be9f789c397822080",
+    "type": "text/xml; charset=UTF-8"
+  },
+  {
+    "label": "series",
+    "attempt": 1,
+    "request": {
+      "requestId": "28aec53e-1f11-4ecd-b98b-931d994351d4",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&term=PRJNA962496&retmode=json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:44:48.533Z",
+    "status": 200,
+    "durationMs": 342,
+    "file": "series-1.txt",
+    "size": 351,
+    "sha256": "181c7c20aedccc56865c3282ced8a658a66e9023c46d2d2c922270b4c851863b",
+    "type": "application/json; charset=UTF-8"
+  }
+]

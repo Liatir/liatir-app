@@ -1,0 +1,38 @@
+{
+  "ERR6548140": {
+    "ERR6548140.fastq.gz": {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR654/000/ERR6548140/ERR6548140.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/ERR654/000/ERR6548140/ERR6548140.fastq.gz",
+      "size": 71168303039,
+      "md5": "5b29ececd7d53ee52ac5e270a142f60f",
+      "sha256": "7d10eac07d27dc0e3453362e1f8e8043ae3af61821cd98bfd69dfe2e3eaaba2c",
+      "ranges": 2121,
+      "reused": 0,
+      "seconds": 1368.333
+    }
+  },
+  "SRR15687574": {
+    "SRR15687574_subreads.fastq.gz": {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR156/074/SRR15687574/SRR15687574_subreads.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR156/074/SRR15687574/SRR15687574_subreads.fastq.gz",
+      "size": 21675815925,
+      "md5": "bf105adca9a7b0c19e06cd5ca01a1ffc",
+      "sha256": "de4a799f6a0838f1e379e32bd16f3fa7f0d89bda520ab2e923b6aa89d76f3fc8",
+      "ranges": 646,
+      "reused": 0,
+      "seconds": 1261.627
+    }
+  },
+  "ERR15934781": {
+    "ERR15934781.fastq.gz": {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR159/081/ERR15934781/ERR15934781.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/ERR159/081/ERR15934781/ERR15934781.fastq.gz",
+      "size": 8734344925,
+      "md5": "07fe2763d56a7816ab2b9c1e35815762",
+      "sha256": "d2bc5cae9480120c42d2dfd658baae51ee9406fb7d5b93355899c94c9278096f",
+      "ranges": 261,
+      "reused": 0,
+      "seconds": 511.674
+    }
+  }
+}

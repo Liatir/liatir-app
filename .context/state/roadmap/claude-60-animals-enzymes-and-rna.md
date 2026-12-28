@@ -40,6 +40,8 @@ Update this table, commit and push after each finished step. Give the public rev
 | A3 · Deposited messenger controls | 13 retrieved, placement still required | 28 December 2026 | 2cb40dab, [public records](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/transcripts/requests.json) | Shared rental |
 | A1 · Capped worm breaks | 12/12 terminal sides recovered, 0 exact internal bridges, counts agree | 28 December 2026 | 015c4362 [Oscheius](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/caps.json) | Shared rental |
 | A3 · Specimen labels and preliminary transcript placement | 155 roles checked. First three deposited controls pass initial placement | 28 December 2026 | 3812f1f3 [roles](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/roles.tsv) | Shared rental |
+| A1 · Ciliate reads | Three file checks passed before testing the joins | 28 December 2026 | 015c4362, [receipts](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/ciliate-files.json) | Shared rental |
+| A3 · Condition metadata | Project counts differ from archive identifiers, keep labels separate | 28 December 2026 | 3e57dcc6 [records](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/trial-context/requests.json) | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

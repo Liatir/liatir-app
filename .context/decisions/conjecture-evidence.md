@@ -276,3 +276,5 @@ Keep original deposited transcripts for technical positive controls distinct fro
 Count the twelve capped ends as a successful negative control for these breaks only. No animal expansion follows from one control. [Evidence](../state/roadmap/claude-conjectures.md#capped-worm-breaks).
 
 Retain the archive expansion with the actual sample aliases and separately verify conditions. Shared specimens and trial-linked releases cannot count as new independent material. [Evidence](../state/roadmap/claude-conjectures.md#rna-placement-and-roles).
+
+Do not manufacture condition assignments from the project totals. Synthetic RNA tails can test trimming but cannot validate the original adapter without the reserved samples. [Evidence](../state/roadmap/claude-conjectures.md#rna-design-and-ciliate-receipts).
