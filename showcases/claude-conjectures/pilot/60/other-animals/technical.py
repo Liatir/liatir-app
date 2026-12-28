@@ -30,5 +30,5 @@ for code in ['PRJEB41162','PRJEB40642','PRJEB36817','PRJEB77269','PRJEB73705']:
     long=[r['run_accession'] for r in rows if r['library_strategy']=='WGS' and r['library_source']=='GENOMIC'
           and any(s.lower() in r['instrument_model'].lower() for s in ('sequel','pacbio','vega','revio','promethion','minion','gridion','rs ii'))]
     panels[code]={'records':len(rows),'kinds':panel,'long_wgs':long}
-    if not rows: raise ValueError(code)
+    if not rows: panels[code]['status']='empty ENA file report, check cross-references'
 Path('index.json').write_text(json.dumps({'tardigrade':result,'panels':panels},indent=2)+'\n')

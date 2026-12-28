@@ -281,3 +281,33 @@ batches['panel-links']=[
   ...['Paramecium','Tetrahymena'].map(p=>[p,url('https://rest.uniprot.org/proteomes/search',{query:'taxonomy_name:'+p,format:'json',size:100})]),
   ...['XP_001449211.1','XP_012654321.1','XP_001030237.2'].map(id=>[id,url(eutils+'elink.fcgi',{dbfrom:'protein',db:'gene',id,retmode:'json'})])
 ];
+
+batches['project-links']=['PRJEB40642','PRJEB36817','PRJEB77269','PRJEB73705','PRJEB41162'].flatMap(id=>[
+  [id,'https://www.ebi.ac.uk/ena/browser/api/xml/'+id],
+  search(id+'-sra',id+'[BioProject]'),
+  [id+'-ena',url(ena+'search',{...reads,limit:0,query:'study_accession="'+id+'"'})]
+]);
+batches['model-links']=[
+  ['tet-current','https://tet.ciliate.org/downloads.php'],
+  ['tet-genome-files','https://tet.ciliate.org/gne.php'],
+  ['pfam-info','https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/relnotes.txt'],
+  ['af-list','https://alphafold.ebi.ac.uk/api/proteomes'],
+  ['af-bulk','https://ftp.ebi.ac.uk/pub/databases/alphafold/'],
+  ['af-archive','https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/'],
+  ...['W7XIA7','Q22BD4','A0BLP5','D2Z1K5','D2Z1K6'].map(id=>[id,'https://alphafold.ebi.ac.uk/api/prediction/'+id]),
+  ['dfam-piggy','https://www.dfam.org/api/families/DF000002302/sequence'],
+  ['pfam-family',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'PiggyBac',page_size:50})],
+  ['pfam-tnp',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'Transposase',page_size:200})],
+  ['pfam-dde','https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/?annotation=hmm'],
+  ['foldseek-release','https://api.github.com/repos/steineggerlab/foldseek/releases/latest']
+];
+batches['rna-controls']=[
+  ['control-elements',url(eutils+'esearch.fcgi',{db:'nuccore',term:'"Adineta vaga"[Organism] AND (Athena[Title] OR Avmar[Title] OR AvPB[Title])',retmode:'json',retmax:100})],
+  ['rna-project',url(eutils+'esearch.fcgi',{db:'gds',term:'"Adineta vaga"[Organism] AND (piRNA OR sRNA)',retmode:'json'})],
+  ['growth',url(europe+'search',{query:'"Adineta vaga" AND ("housekeeping" OR "reference genes" OR "qPCR")',format:'json',pageSize:40,resultType:'core'})],
+  ['rna-geo','https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=PRJNA313073'],
+  ['short-project',url(eutils+'efetch.fcgi',{db:'sra',id:'SRR3185495,SRR3187155',retmode:'xml'})],
+  ['food',assembly('GCF_000005845.2')[1]],
+  ['algal',assembly('GCF_000147415.1')[1]],
+  ['v1-proteins',url(eutils+'esearch.fcgi',{db:'protein',term:'"Adineta vaga"[Organism] AND PRJEB1171[BioProject]',retmode:'json'})]
+];
