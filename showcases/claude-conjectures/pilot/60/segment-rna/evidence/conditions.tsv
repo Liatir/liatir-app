@@ -1,0 +1,156 @@
+project	run	sample	alias	submitted_title	collection	strain_field	condition_label	role
+PRJEB2907	ERR106424	SAMEA1570475	A_ricciae_cDNA_1	cDNA from a population of A ricciae				other species
+PRJEB2907	ERR106425	SAMEA1570475	A_ricciae_cDNA_1	cDNA from a population of A ricciae				other species
+PRJEB1794	ERR260376	SAMEA1878390	sample_AIG_104782					review linkage
+PRJEB1794	ERR260377	SAMEA1878390	sample_AIG_104782					review linkage
+PRJEB1794	ERR260378	SAMEA1878390	sample_AIG_104782					review linkage
+PRJEB39927	ERR4469891	SAMEA7195705	AD1Y24d	Bdelloid rotifer sample Adineta ricciae AD1Y24d				previous or linked
+PRJEB39927	ERR4469902	SAMEA7195697	AD1X24b	Bdelloid rotifer sample Adineta ricciae AD1X24b				previous or linked
+PRJEB39927	ERR4469903	SAMEA7195701	AD1X7b	Bdelloid rotifer sample Adineta ricciae AD1X7b				previous or linked
+PRJEB39927	ERR4469904	SAMEA7195699	AD1X24d	Bdelloid rotifer sample Adineta ricciae AD1X24d				previous or linked
+PRJEB39927	ERR4469905	SAMEA7195703	AD1Y24b	Bdelloid rotifer sample Adineta ricciae AD1Y24b				previous or linked
+PRJEB39927	ERR4469906	SAMEA7195707	AD1Y7c	Bdelloid rotifer sample Adineta ricciae AD1Y7c				previous or linked
+PRJEB39927	ERR4469907	SAMEA7195704	AD1Y24c	Bdelloid rotifer sample Adineta ricciae AD1Y24c				previous or linked
+PRJEB39927	ERR4469908	SAMEA7195702	AD1X7c	Bdelloid rotifer sample Adineta ricciae AD1X7c				previous or linked
+PRJEB39927	ERR4471099	SAMEA7195706	AD1Y7a	Bdelloid rotifer sample Adineta ricciae AD1Y7a				previous or linked
+PRJEB39927	ERR4471100	SAMEA7195708	AD1Y7d	Bdelloid rotifer sample Adineta ricciae AD1Y7d				previous or linked
+PRJEB39927	ERR4471101	SAMEA7195698	AD1X24c	Bdelloid rotifer sample Adineta ricciae AD1X24c				previous or linked
+PRJEB39927	ERR4471102	SAMEA7195700	AD1X7a	Bdelloid rotifer sample Adineta ricciae AD1X7a				previous or linked
+PRJEB39927	ERR4471104	SAMEA7195716	AD8Y24b	Bdelloid rotifer sample Adineta vaga AD8Y24b				previous or linked
+PRJEB39927	ERR4471105	SAMEA7195719	AD8Y7c	Bdelloid rotifer sample Adineta vaga AD8Y7c				previous or linked
+PRJEB39927	ERR4471106	SAMEA7195709	AD8X24b	Bdelloid rotifer sample Adineta vaga AD8X24b				previous or linked
+PRJEB39927	ERR4471107	SAMEA7195720	AD8Y7d	Bdelloid rotifer sample Adineta vaga AD8Y7d				previous or linked
+PRJEB39927	ERR4471108	SAMEA7195715	AD8Y24a	Bdelloid rotifer sample Adineta vaga AD8Y24a				previous or linked
+PRJEB39927	ERR4471109	SAMEA7195711	AD8X24d	Bdelloid rotifer sample Adineta vaga AD8X24d				previous or linked
+PRJEB39927	ERR4471110	SAMEA7195710	AD8X24c	Bdelloid rotifer sample Adineta vaga AD8X24c				previous or linked
+PRJEB39927	ERR4471111	SAMEA7195717	AD8Y24c	Bdelloid rotifer sample Adineta vaga AD8Y24c				previous or linked
+PRJEB39927	ERR4471113	SAMEA7195714	AD8X7c	Bdelloid rotifer sample Adineta vaga AD8X7c				previous or linked
+PRJEB39927	ERR4471114	SAMEA7195713	AD8X7b	Bdelloid rotifer sample Adineta vaga AD8X7b				previous or linked
+PRJEB39927	ERR4471115	SAMEA7195712	AD8X7a	Bdelloid rotifer sample Adineta vaga AD8X7a				previous or linked
+PRJEB39927	ERR4471116	SAMEA7195718	AD8Y7a	Bdelloid rotifer sample Adineta vaga AD8Y7a				previous or linked
+PRJEB5804	ERR454505	SAMEA2609937	Rro1	Rotaria rotatoria transcriptome				other species
+PRJNA588092	SRR10409016	SAMN13226621	GSM4152122	AvL1-RNA-Rep1				previous or linked
+PRJNA588092	SRR10409017	SAMN13226619	GSM4152123	AvL1-RNA-Rep2				previous or linked
+PRJNA588092	SRR10409018	SAMN13226618	GSM4152124	Av-RNA-Rep1				previous or linked
+PRJNA588092	SRR10409019	SAMN13226617	GSM4152125	Av-RNA-Rep2				previous or linked
+PRJNA588092	SRR10409020	SAMN13226633	GSM4152126	Av-RNA-Rep3				previous or linked
+PRJNA680543	SRR14827005	SAMN17103377	Avaga.GC067833	H.2018.rep3	2018	AD008	H.2018	review linkage
+PRJNA680543	SRR14827006	SAMN17103376	Avaga.GC067832	H.2018.rep2	2018	AD008	H.2018	review linkage
+PRJNA680543	SRR14827007	SAMN17103375	Avaga.GC067831	H.2018.rep1	2018	AD008	H.2018	review linkage
+PRJNA680543	SRR14827008	SAMN17103374	Avaga.GC067814	H.2017.rep4	2017	AD008	H.2017	review linkage
+PRJNA680543	SRR14827009	SAMN17103373	Avaga.GC067813	H.2017.rep3	2017	AD008	H.2017	review linkage
+PRJNA680543	SRR14827010	SAMN17103372	Avaga.GC067812	H.2017.rep2	2017	AD008	H.2017	check DNA identity
+PRJNA680543	SRR14827011	SAMN17103371	Avaga.GC067811	H.2017.rep1	2017	AD008	H.2017	review linkage
+PRJNA680543	SRR14827012	SAMN17103370	Avaga.VAOSW	H.2013.rep3	2013	AD008	H.2013	check DNA identity
+PRJNA680543	SRR14827013	SAMN17103378	Avaga.GC067834	H.2018.rep4	2018	AD008	H.2018	review linkage
+PRJNA680543	SRR14827014	SAMN17103369	Avaga.TAOSW	H.2013.rep2	2013	AD008	H.2013	check DNA identity
+PRJNA680543	SRR14827015	SAMN17103368	Avaga.AAAOSW	H.2013.rep1	2013	AD008	H.2013	check DNA identity
+PRJNA295486	SRR2429147	SAMN04074832	Saline MBR at operation day of 43	Invertebrate sample from Rotaria magnacalcarata	2011-09			previous or linked
+PRJNA295487	SRR2430028	SAMN04074833	Rsoc092011	Invertebrate sample from Rotaria socialis	2011-09			previous or linked
+PRJNA295488	SRR2430030	SAMN04074834	Rsor102012	Invertebrate sample from Rotaria sordida	2012-10			previous or linked
+PRJNA295489	SRR2430032	SAMN04074835	Rtar112012	Invertebrate sample from Rotaria tardigrada	2012-11			previous or linked
+PRJNA1025930	SRR26349669	SAMN37730394	ZJ_35_1	Invertebrate sample from Rotaria rotatoria	2013-10	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349670	SAMN37730393	ZJ_25_3	Invertebrate sample from Rotaria rotatoria	2013-10	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349671	SAMN37730392	ZJ_25_2	Invertebrate sample from Rotaria rotatoria	2013-10	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349672	SAMN37730391	ZJ_25_1	Invertebrate sample from Rotaria rotatoria	2013-10	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349673	SAMN37730390	HX_35_3	Invertebrate sample from Rotaria rotatoria	2013-09	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349674	SAMN37730389	HX_35_2	Invertebrate sample from Rotaria rotatoria	2013-09	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349675	SAMN37730388	HX_35_1	Invertebrate sample from Rotaria rotatoria	2013-09	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349676	SAMN37730387	HX_25_3	Invertebrate sample from Rotaria rotatoria	2013-09	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349677	SAMN37730396	ZJ_35_3	Invertebrate sample from Rotaria rotatoria	2013-10	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349678	SAMN37730395	ZJ_35_2	Invertebrate sample from Rotaria rotatoria	2013-10	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349679	SAMN37730386	HX_25_2	Invertebrate sample from Rotaria rotatoria	2013-09	Tetradesmus_obliquus		other species
+PRJNA1025930	SRR26349680	SAMN37730385	HX_25_1	Invertebrate sample from Rotaria rotatoria	2013-09	Tetradesmus_obliquus		other species
+PRJNA962496	SRR27129952	SAMN34396047	HE1_cDNA2	12	2012-10-25	not applicable	HE (submitted code)	check DNA identity
+PRJNA962496	SRR27129953	SAMN34396046	Ctl3_cDNA	11	2012-10-23	not applicable	Ctl (submitted code)	timing only
+PRJNA962496	SRR27129954	SAMN34396045	Ctl2_cDNA	10	2012-10-23	not applicable	Ctl (submitted code)	check DNA identity
+PRJNA962496	SRR27129955	SAMN34396044	Ctl1_cDNA	9	2012-10-23	not applicable	Ctl (submitted code)	check DNA identity
+PRJNA962496	SRR27129956	SAMN34396043	HydX-8H-4	846	2017-09-06	not applicable	HydX-8H	check DNA identity
+PRJNA962496	SRR27129957	SAMN34396042	HydX-8H-3	845	2017-09-06	not applicable	HydX-8H	check DNA identity
+PRJNA962496	SRR27129958	SAMN34396041	HydX-8H-2	844	2017-08-22	not applicable	HydX-8H	check DNA identity
+PRJNA962496	SRR27129959	SAMN34396040	HydX-8H-1	843	2017-08-22	not applicable	HydX-8H	check DNA identity
+PRJNA962496	SRR27129960	SAMN34396039	HydX-2h30-4	842	2017-09-06	not applicable	HydX-2h30	check DNA identity
+PRJNA962496	SRR27129961	SAMN34396038	HydX-2h30-3	841	2017-09-06	not applicable	HydX-2h30	check DNA identity
+PRJNA962496	SRR27129962	SAMN34396011	DesX-Ctl-4	814	2017-06-27	not applicable	DesX-Ctl	review linkage
+PRJNA962496	SRR27129963	SAMN34396037	HydX-2h30-2	840	2017-08-22	not applicable	HydX-2h30	check DNA identity
+PRJNA962496	SRR27129964	SAMN34396036	HydX-2h30-1	839	2017-08-22	not applicable	HydX-2h30	check DNA identity
+PRJNA962496	SRR27129965	SAMN34396035	HydX-0h-4	838	2017-09-06	not applicable	HydX-0h	check DNA identity
+PRJNA962496	SRR27129966	SAMN34396034	HydX-0h-3	837	2017-09-06	not applicable	HydX-0h	check DNA identity
+PRJNA962496	SRR27129967	SAMN34396033	HydX-0h-2	836	2017-08-22	not applicable	HydX-0h	check DNA identity
+PRJNA962496	SRR27129968	SAMN34396032	HydX-0h-1	835	2017-08-22	not applicable	HydX-0h	check DNA identity
+PRJNA962496	SRR27129969	SAMN34396031	HydX-Clt-4	834	2017-09-06	not applicable	HydX-Clt	review linkage
+PRJNA962496	SRR27129970	SAMN34396030	HydX-Clt-3	833	2017-09-06	not applicable	HydX-Clt	review linkage
+PRJNA962496	SRR27129971	SAMN34396029	HydX-Clt-2	832	2017-08-22	not applicable	HydX-Clt	review linkage
+PRJNA962496	SRR27129972	SAMN34396028	HydX-Clt-1	831	2017-08-22	not applicable	HydX-Clt	review linkage
+PRJNA962496	SRR27129973	SAMN34396010	DesX-Ctl-3	813	2017-06-27	not applicable	DesX-Ctl	review linkage
+PRJNA962496	SRR27129974	SAMN34396027	DesX-24hreh-4	830	2017-06-30	not applicable	DesX-24hreh	check DNA identity
+PRJNA962496	SRR27129975	SAMN34396026	DesX-24hreh-3	829	2017-06-30	not applicable	DesX-24hreh	check DNA identity
+PRJNA962496	SRR27129976	SAMN34396025	DesX-24hreh-2	828	2017-06-16	not applicable	DesX-24hreh	check DNA identity
+PRJNA962496	SRR27129977	SAMN34396023	DesX-8hreh-4	826	2017-06-29	not applicable	DesX-8hreh	check DNA identity
+PRJNA962496	SRR27129978	SAMN34396022	DesX-8hreh-3	825	2017-06-29	not applicable	DesX-8hreh	check DNA identity
+PRJNA962496	SRR27129979	SAMN34396021	DesX-8hreh-2	824	2017-06-15	not applicable	DesX-8hreh	check DNA identity
+PRJNA962496	SRR27129980	SAMN34396017	DesX-2h30reh-2	820	2017-06-15	not applicable	DesX-2h30reh	check DNA identity
+PRJNA962496	SRR27129981	SAMN34396020	DesX-8hreh-1	823	2017-06-15	not applicable	DesX-8hreh	check DNA identity
+PRJNA962496	SRR27129982	SAMN34396016	DesX-2h30reh-1	819	2017-06-15	not applicable	DesX-2h30reh	check DNA identity
+PRJNA962496	SRR27129983	SAMN34396015	DesX-Des-4	818	2017-06-29	not applicable	DesX-Des	check DNA identity
+PRJNA962496	SRR27129984	SAMN34396072	Fer-24hreh-4	78	2019-04-16	not applicable	Fer-24hreh	check DNA identity
+PRJNA962496	SRR27129985	SAMN34396068	Fer-8hreh-4	73	2019-04-15	not applicable	Fer-8hreh	check DNA identity
+PRJNA962496	SRR27129986	SAMN34396069	Fer-24hreh-1	74	2019-04-16	not applicable	Fer-24hreh	check DNA identity
+PRJNA962496	SRR27129987	SAMN34396014	DesX-Des-3	817	2017-06-29	not applicable	DesX-Des	check DNA identity
+PRJNA962496	SRR27129988	SAMN34396067	Fer-8hreh-3	72	2019-04-15	not applicable	Fer-8hreh	check DNA identity
+PRJNA962496	SRR27129989	SAMN34396066	Fer-8hreh-2	71	2019-04-15	not applicable	Fer-8hreh	check DNA identity
+PRJNA962496	SRR27129990	SAMN34396065	Fer-8hreh-1	70	2019-04-15	not applicable	Fer-8hreh	check DNA identity
+PRJNA962496	SRR27129991	SAMN34396064	Fer-2h30reh-4	69	2019-04-15	not applicable	Fer-2h30reh	check DNA identity
+PRJNA962496	SRR27129992	SAMN34396063	Fer-2h30reh-3	68	2019-04-15	not applicable	Fer-2h30reh	check DNA identity
+PRJNA962496	SRR27129993	SAMN34396062	Fer-2h30reh-2	67	2019-04-15	not applicable	Fer-2h30reh	check DNA identity
+PRJNA962496	SRR27129994	SAMN34396061	Fer-2h30reh-1	66	2019-04-15	not applicable	Fer-2h30reh	check DNA identity
+PRJNA962496	SRR27129995	SAMN34396060	Fer-Des-4	65	2019-04-10	not applicable	Fer-Des	check DNA identity
+PRJNA962496	SRR27129996	SAMN34396059	Fer-Des-3	64	2019-04-10	not applicable	Fer-Des	check DNA identity
+PRJNA962496	SRR27129997	SAMN34396058	Fer-Des-2	63	2019-04-10	not applicable	Fer-Des	check DNA identity
+PRJNA962496	SRR27129998	SAMN34396013	DesX-Des-2	816	2017-06-15	not applicable	DesX-Des	check DNA identity
+PRJNA962496	SRR27129999	SAMN34396057	Fer-Des-1	62	2019-04-10	not applicable	Fer-Des	check DNA identity
+PRJNA962496	SRR27130000	SAMN34396056	Fer-Ctl-4	61	2019-04-08	not applicable	Fer-Ctl	check DNA identity
+PRJNA962496	SRR27130001	SAMN34396055	Fer-Ctl-3	60	2019-04-08	not applicable	Fer-Ctl	check DNA identity
+PRJNA962496	SRR27130002	SAMN34396054	Fer-Ctl-2	59	2019-04-08	not applicable	Fer-Ctl	check DNA identity
+PRJNA962496	SRR27130003	SAMN34396053	Fer-Ctl-1	58	2019-04-08	not applicable	Fer-Ctl	check DNA identity
+PRJNA962496	SRR27130004	SAMN34396052	R3_cDNA	5	2012-11-07	not applicable	R (submitted code)	check DNA identity
+PRJNA962496	SRR27130005	SAMN34396051	R2_cDNA	4	2012-11-07	not applicable	R (submitted code)	check DNA identity
+PRJNA962496	SRR27130006	SAMN34396050	R1_cDNA2	3	2012-11-07	not applicable	R (submitted code)	check DNA identity
+PRJNA962496	SRR27130007	SAMN34396049	HE3_cDNA2	2	2012-10-25	not applicable	HE (submitted code)	check DNA identity
+PRJNA962496	SRR27130008	SAMN34396048	HE2_cDNA2	1	2012-10-25	not applicable	HE (submitted code)	check DNA identity
+PRJNA962496	SRR27130009	SAMN34396012	DesX-Des-1	815	2017-06-15	not applicable	DesX-Des	check DNA identity
+PRJNA962496	SRR27130010	SAMN34396019	DesX-2h30reh-4	822	2017-06-29	not applicable	DesX-2h30reh	check DNA identity
+PRJNA962496	SRR27130011	SAMN34396018	DesX-2h30reh-3	821	2017-06-29	not applicable	DesX-2h30reh	check DNA identity
+PRJNA962496	SRR27130012	SAMN34396008	DesX-Ctl-1	811	2017-06-13	not applicable	DesX-Ctl	review linkage
+PRJNA1142504	SRR30056273	SAMN42945164	ground 21_57		2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056274	SAMN42945163	ground 13_56		2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056275	SAMN42945162	flight 8_27		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056276	SAMN42945161	flight 2_24		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056277	SAMN42945160	flight 6_52		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056278	SAMN42945159	flight 4_51		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056279	SAMN42945158	flight 7_26		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056280	SAMN42945157	flight 3_25		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056281	SAMN42945170	ground 20_31		2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056282	SAMN42945169	ground 14_28		2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056283	SAMN42945168	ground 18_55		2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056284	SAMN42945167	ground 16_54	GC1002254	2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056285	SAMN42945166	ground 19_30	GC1002730	2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056286	SAMN42945165	ground 15_29		2020-01	not applicable	ground	check DNA identity
+PRJNA1142504	SRR30056287	SAMN42945156	flight 9_53		2020-01	not applicable	flight	check DNA identity
+PRJNA1142504	SRR30056288	SAMN42945155	flight 1_50	GC1002250	2020-01	not applicable	flight	check DNA identity
+PRJNA313073	SRR3185495	SAMN04514955	Adineta_vagaMBL	Model organism or animal sample from Adineta vaga				short reserved
+PRJNA313073	SRR3187155	SAMN04514955	Adineta_vagaMBL	Model organism or animal sample from Adineta vaga				short reserved
+PRJNA169047	SRR515236	SAMN01057205	Hr mtDNA	mitochondrial genome of the bdelloid rotifer Habrotrocha rosa collected for phylogenomics				other species
+PRJNA169045	SRR515238	SAMN01057207	Pa mtDNA	Transcripts from the mitochondrial genome of the bdelloid rotifer Philodina acuticornis collected for phylogenomics				other species
+PRJNA169044	SRR515239	SAMN01057208	Pr mtDNA	Transcriptome sequences from the mitochondrial genome of the bdelloid rotifer Philodina roseola collected for phylogenomics				other species
+PRJNA169043	SRR515240	SAMN01057209	Ar mtDNA	Transcripts from the mitochondrial genome of the bdelloid rotifer A. ricciaea collected for phylogenomics				other species
+PRJNA169047	SRR516048	SAMN01057205	Hr mtDNA	mitochondrial genome of the bdelloid rotifer Habrotrocha rosa collected for phylogenomics				other species
+PRJNA494578	SRR7962065	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962066	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962067	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962068	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				timing only
+PRJNA494578	SRR7962069	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962070	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962071	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962072	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked
+PRJNA494578	SRR7962073	SAMN01995737	Adineta_vagaMBL	Adineta vaga MBL				previous or linked

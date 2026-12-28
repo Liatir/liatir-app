@@ -304,3 +304,5 @@ Do not interpret the worm as a negative. The four-fragment limit is conditional 
 No C1 search. Even the most favourable trial recovered only six planted examples in eighty, with no known verified pair. [Evidence](../state/roadmap/claude-conjectures.md#measured-rotifer-sensitivity).
 
 Keep the two masked trials permanently excluded along with linked releases. [Evidence](../state/roadmap/claude-conjectures.md#first-masked-ordinary-timing).
+
+Library identifiers and different time codes cannot establish independent matched animals. [Evidence](../state/roadmap/claude-conjectures.md#rna-labels-and-conditional-fragment-sensitivity).

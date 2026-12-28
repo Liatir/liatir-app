@@ -276,3 +276,9 @@ Run e4991654-b1fc-4225-8d57-137d3b80a2a3 assigned one protein to each of 39,642 
 ## First masked ordinary timing
 
 SRR27129953, run 3aa7711a-111e-4a06-95f9-ea211a5cf747. The adapter step retained 16,608,740 pairs. STAR mapped 15,053,903 uniquely and 563,902 at multiple places. The full timing was 321.79 s including downloads, the mapping rate 87,779 pairs/s, the largest child 1,880,064 KiB. No per-locus output. These counts include the decoy panel and establish throughput only.
+
+## RNA labels and conditional fragment sensitivity
+
+Run 1186c6ad-c8b7-4e1e-a552-a408fe51509e. Resampling independently classified artificial fragments gave the 95/100 criterion at eight for EU643497.1 and four for EU643498.1 and EU643499.1. Four also sufficed for each synthetic splice class and the two mobile-family labels. No false internal calls. This only resamples measured classifications. It cannot provide a biological detection limit.
+
+The 155 records retain their individual sample aliases, condition strings, submitted titles, collection dates and strain fields. The maximum numbers of candidate sample IDs for identity checks are 4, 53 and 16 for PRJNA680543, PRJNA962496 and PRJNA1142504, respectively. Rob1 has eight flight and eight ground records. Keep all codes separate including hydrated years and the different recovery times. None establishes a contrast matched at the founding DNA sites. Two published short preparations share one archive sample ID. Treat preparation and strain as separate questions.

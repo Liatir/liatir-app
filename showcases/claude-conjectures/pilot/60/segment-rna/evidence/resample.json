@@ -1,0 +1,398 @@
+{
+  "records": 155,
+  "sample_upper_bounds": {
+    "PRJNA680543": 4,
+    "PRJNA962496": 53,
+    "PRJNA1142504": 16
+  },
+  "labels": {
+    "PRJNA1142504 flight": 8,
+    "PRJNA1142504 ground": 8,
+    "PRJNA680543 H.2013": 3,
+    "PRJNA680543 H.2017": 1,
+    "PRJNA962496 Ctl (submitted code)": 2,
+    "PRJNA962496 DesX-24hreh": 3,
+    "PRJNA962496 DesX-2h30reh": 4,
+    "PRJNA962496 DesX-8hreh": 4,
+    "PRJNA962496 DesX-Des": 4,
+    "PRJNA962496 Fer-24hreh": 2,
+    "PRJNA962496 Fer-2h30reh": 4,
+    "PRJNA962496 Fer-8hreh": 4,
+    "PRJNA962496 Fer-Ctl": 4,
+    "PRJNA962496 Fer-Des": 4,
+    "PRJNA962496 HE (submitted code)": 3,
+    "PRJNA962496 HydX-0h": 4,
+    "PRJNA962496 HydX-2h30": 4,
+    "PRJNA962496 HydX-8H": 4,
+    "PRJNA962496 R (submitted code)": 3
+  },
+  "verified_dna_matched_contrasts": 0,
+  "eligible_complete_genes": 0,
+  "known_short_preparations": 2,
+  "seed": 600356,
+  "replicates": 100,
+  "sizes": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "artificial": {
+    "EU643497.1": {
+      "group": "ordinary",
+      "expected": "known",
+      "hits": [
+        0,
+        0,
+        64,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 8
+    },
+    "EU643498.1": {
+      "group": "ordinary",
+      "expected": "known",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "EU643499.1": {
+      "group": "ordinary",
+      "expected": "known",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "around": {
+      "group": "ordinary",
+      "expected": "around",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "core": {
+      "group": "ordinary",
+      "expected": "core",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "dna": {
+      "group": "ordinary",
+      "expected": "unspliced",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "edge": {
+      "group": "ordinary",
+      "expected": "edge",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "matched": {
+      "group": "ordinary",
+      "expected": null,
+      "hits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": null
+    },
+    "ordinary": {
+      "group": "ordinary",
+      "expected": null,
+      "hits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": null
+    },
+    "readthrough": {
+      "group": "ordinary",
+      "expected": "readthrough",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "repeat": {
+      "group": "ordinary",
+      "expected": "multiple",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "shuffled": {
+      "group": "ordinary",
+      "expected": null,
+      "hits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": null
+    },
+    "Athena": {
+      "group": "short",
+      "expected": "Athena",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    },
+    "Avmar1": {
+      "group": "short",
+      "expected": "Avmar1",
+      "hits": [
+        0,
+        0,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "false_core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "threshold": 4
+    }
+  },
+  "independent": true,
+  "draws_digest": "fe51055619c1d0e9e760c7e7bcdf6cb3265ac49b7eefc06578c32a3ace7045d1"
+}
