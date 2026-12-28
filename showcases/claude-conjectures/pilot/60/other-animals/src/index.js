@@ -19,7 +19,7 @@ const inputs={
 const outputs={record:output.file({label:'Known places and independent counts',ext:['json']})};
 export default definePlugin({inputs,outputs}).main(async ({input})=>{
   const {scratch,pilot,parts}=input;
-  const steps={'near-case':['near.py'],near:['near.py'],specimens:['specimens.py','count-specimens.py'],pairs:['pairs.py','recover.py'], 'worm-files':['controls.py'], 'ciliate-files':['controls.py'], raw:['raw.py','recount-raw.py'],caps:['caps.py'],
+  const steps={'elegans-review':['review-sample.py'],'vaga-review':['review-sample.py'],'near-case':['near.py'],near:['near.py'],specimens:['specimens.py','count-specimens.py'],pairs:['pairs.py','recover.py'], 'worm-files':['controls.py'], 'ciliate-files':['controls.py'], raw:['raw.py','recount-raw.py'],caps:['caps.py'],
     'worm-files-resume':['controls.py'],'ciliate-files-resume':['controls.py'],technical:['technical.py'],'project-recount':['technical.py']};
   if (['traps','exact'].includes(input.stage)) return joins(scratch,input.stage,controls);
   if (input.stage) return execute(scratch,input.stage,controls,steps[input.stage]);
