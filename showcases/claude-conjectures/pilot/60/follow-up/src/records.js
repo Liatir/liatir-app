@@ -217,3 +217,26 @@ batches.gaps = [
   ['old-daphnia',url('https://api.github.com/search/repositories',{q:'"Genome Gazing" "water flea" in:readme'})],
   ...['Cyclops kolensis','Mesocyclops edax','Petromyzon marinus','Oscheius tipulae'].map((name,i)=>['known-'+i,url(ena+'search',{...enaGenome,query:'scientific_name="'+name+'" AND (instrument_platform="PACBIO_SMRT" OR instrument_platform="OXFORD_NANOPORE") AND library_strategy="WGS"',limit:0})])
 ];
+
+// Check complete reference releases and specific missing source records only.
+const refseq=['000/141/845/GCF_000141845.1_ASM14184v1','000/165/425/GCF_000165425.1_ASM16542v1',
+  '000/189/635/GCF_000189635.1_JCVI-TTA1-2.2'];
+batches.alternatives = [
+  ...refseq.map(path=>[path.split('/').pop(),'https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/'+path+'/md5checksums.txt']),
+  ['paramecium','https://paramecium.i2bc.paris-saclay.fr/download/'],
+  ['para-51','https://paramecium.i2bc.paris-saclay.fr/download/Paramecium/tetraurelia/51/'],
+  ['ku80-identifiers',url(eutils+'esearch.fcgi',{db:'protein',term:'"Paramecium tetraurelia"[Organism] AND (PTET.51.1.P1140146 OR PTET.51.1.G1140146 OR KU80C)',retmode:'json'})],
+  assembly('GCA_025491095.1'),assembly('GCA_019059635.1')
+];
+batches.landmarks = [
+  ['worm-files',url('https://pmc-oa-opendata.s3.amazonaws.com/',{'list-type':2,prefix:'PMC9729473.'})],
+  ['worm-geo',url('https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi',{acc:'GSE213886',targ:'all',form:'text',view:'brief'})],
+  ['worm-runs',url(ena+'filereport',{...reads,accession:'PRJNA882448'})],
+  ['worm-genome','https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Oscheius%20tipulae/dataset_report'],
+  ['small-rna','https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/'],
+  ['small-files',url('https://pmc-oa-opendata.s3.amazonaws.com/',{'list-type':2,prefix:'PMC4858778.'})],
+  ['bleph-files',url('https://pmc-oa-opendata.s3.amazonaws.com/',{'list-type':2,prefix:'PMC9942856.'})],
+  ['bleph-paper','https://pmc.ncbi.nlm.nih.gov/articles/PMC9942856/'],
+  ['bleph-index',url('https://edmond.mpg.de/api/search',{q:'10.17617/3.83',type:'file',per_page:100})],
+  ...['SRR7962068','SRR27129953','SRR3185495','SRR3187155'].map(report)
+];
