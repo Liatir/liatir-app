@@ -385,3 +385,13 @@ batches['trial-context']=[
   ['project',url(eutils+'efetch.fcgi',{db:'bioproject',id:'962496',retmode:'xml'})],
   ['series',url(eutils+'esearch.fcgi',{db:'gds',term:'PRJNA962496',retmode:'json'})]
 ];
+
+const shortlist=['SRR31402153','SRR28276970','SRR29644392','SRR29643407','SRR17965731','SRR16121629','SRR30130201','SRR20766634'];
+batches['specimen-detail']=[
+  ...shortlist.map(id=>[id,url(eutils+'efetch.fcgi',{db:'sra',id,retmode:'xml'})]),
+  ...['PRJNA1151129','PRJNA1085839','PRJNA1129552','PRJNA1129553','PRJNA1144221','PRJNA857919','PRJNA767434','PRJNA804956'].flatMap(id=>[
+    ['pmc-'+id,url(europe+'search',{query:'"'+id+'"',format:'json',resultType:'core',pageSize:10})],
+    ['oa-'+id,url('https://api.openalex.org/works',{search:'"'+id+'"','per-page':10,select:'id,title,doi,publication_date'})]
+  ]),
+  ...['Ostrinia nubilalis','Lycorma delicatula'].map((name,i)=>['assembly-'+i,url(europe+'search',{query:'"'+name+'" AND ("genome assembly" OR "HiFi")',format:'json',resultType:'core',pageSize:25})])
+];
