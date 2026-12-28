@@ -48,6 +48,25 @@ batches['prior-details'] = [
 
 export async function expand(point, read) {
   const batch = [];
+  if (point==='retrieval') {
+    // Restore only the lost controls by exact URL from their previous receipts.
+    for (const [group,labels] of [
+      ['replication',['elements']],['panel-links',['mobile']],
+      ['rna-controls',['food','algal','growth']],['model-links',['af-archive','af-list']]
+    ]) {
+      const ledger=JSON.parse(await read('frozen/'+group,'requests.json'));
+      for (const label of labels) {
+        const old=ledger.findLast(r=>r.label===label&&r.status===200);
+        if (old) batch.push([label,old.request.url]);
+      }
+    }
+    batch.push(['af-help','https://alphafold.ebi.ac.uk/faq'],
+      ['af-cloud','https://raw.githubusercontent.com/google-deepmind/alphafold/main/afdb/README.md'],
+      ['af-access','https://alphafold.ebi.ac.uk/api/openapi.json'],
+      ['af-ftp','https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/README.txt'],
+      ['algal-check','https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/GCF_000147415.1_v1.0/md5checksums.txt'],
+      ['food-check','https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/md5checksums.txt']);
+  }
   if (point==='replication') {
     const ids=JSON.parse(await read('rna-controls','control-elements-1.txt')).esearchresult.idlist;
     batch.push(['elements',url(eutils+'efetch.fcgi',{db:'nuccore',id:ids.join(','),rettype:'gb',retmode:'text'})]);
