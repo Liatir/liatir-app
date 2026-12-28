@@ -194,3 +194,7 @@ Candidate enzymes e3e5fd1b-7b76-44a2-b2ff-272b2cb67845 on p3kgke1rdygpoh, bundle
 ## Deposited transcripts
 
 [Source queries](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/expressed/requests.json) and [deposit](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/transcripts/requests.json), 2cb40dab, 9f7eaa37-8a88-492e-9e16-900043b1d64a and 5e84e211-36e0-4c78-b580-27fc3c51fb92. Thirteen independently deposited messenger sequences were retrieved. Partial records are eligible for checking placement only. No library reads. The Europe PMC full text returned 500, so that request cannot add evidence to the article check. Verified source copy `05690020591f409f5d263ecfd14692ea3e05b96b652297475fbd7dbe5348f759`.
+
+## Capped worm breaks
+
+[Oscheius tipulae](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/caps.json) run dadaddbb-7243-4ab3-8a32-8fb15eb5d09a, bundle 0c0570f9. Both mates give 101,238,803 records each in SRR21641101. There were 50 attributable host anchors. The strongest qualifying anchor on each of the 12 chromosome sides gave no internal match of the required length, including reads lacking a cap. The positional recount agrees. The sites are reconstructed from the CEW1 assembly and cap evidence. This does not exhaust other possible breakpoints. Verified export `13e8ed583d895413a7eeef0bc1379104fd6119fb6448e0440bf3948990bf60d8`. The two-processor receiver test `46b28e472854766322461d58314e2a49c2afe516acef15f4d2ba2ff24b0caa3d` passed before the structure batches.

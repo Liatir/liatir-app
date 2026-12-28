@@ -272,3 +272,5 @@ Continue the same versioned files at the measured serial rate on a low-cost CPU 
 Use the small CPU server only for the already fixed model list. Preserve independent runs for the founding genome, published reference and worm. [Evidence](../state/roadmap/claude-conjectures.md#recovered-inputs).
 
 Keep original deposited transcripts for technical positive controls distinct from the question of a gene wholly inside a rare piece. [Evidence](../state/roadmap/claude-conjectures.md#deposited-transcripts).
+
+Count the twelve capped ends as a successful negative control for these breaks only. No animal expansion follows from one control. [Evidence](../state/roadmap/claude-conjectures.md#capped-worm-breaks).

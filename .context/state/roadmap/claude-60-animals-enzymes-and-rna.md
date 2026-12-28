@@ -38,6 +38,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1 and A3 · Founding and worm reads | Checksums verified. Both DNA alignments launched | 28 December 2026 | 015c4362 [worms](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/worm-files.json), [founders](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/reads.json) | Shared rental |
 | A2 · Model identities and confidence parser | Both parsers agree on all 128 saved files | 28 December 2026 | [7a84fa1f](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/prefix.json) | Shared rental |
 | A3 · Deposited messenger controls | 13 retrieved, placement still required | 28 December 2026 | 2cb40dab, [public records](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/transcripts/requests.json) | Shared rental |
+| A1 · Capped worm breaks | 12/12 terminal sides recovered, 0 exact internal bridges, counts agree | 28 December 2026 | 015c4362 [Oscheius](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/caps.json) | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

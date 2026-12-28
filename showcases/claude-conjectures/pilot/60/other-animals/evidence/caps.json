@@ -1,0 +1,109 @@
+{
+  "stage": "SRR21641101",
+  "mate_reads": [
+    101238803,
+    101238803
+  ],
+  "attributable_anchors": 50,
+  "ends": [
+    {
+      "contig": "CP059029.1",
+      "side": "left",
+      "distance": 25181,
+      "capped_reads": 293,
+      "host": "AAGGCTGTTTATAACTTTGGACTTTCGGCTTGGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059031.1",
+      "side": "right",
+      "distance": 5174,
+      "capped_reads": 253,
+      "host": "AATACTTAAGGCGCAGGATATAATTGGGTGCGGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059030.1",
+      "side": "right",
+      "distance": 39126,
+      "capped_reads": 325,
+      "host": "ACTTTTTCACAATTCCATTTTTTTGAGGCTTGGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059033.1",
+      "side": "left",
+      "distance": 51849,
+      "capped_reads": 316,
+      "host": "ATATGAGTCACTAAATTATGCGTGTTATTTGTGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059033.1",
+      "side": "right",
+      "distance": 147654,
+      "capped_reads": 240,
+      "host": "ATCGATTTTACAAAAACGTTTACTTAGGTTCAGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059032.1",
+      "side": "left",
+      "distance": 19139,
+      "capped_reads": 6,
+      "host": "CACCACGCGGGAGCTCAAAATAAGGGACGTGTCGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059029.1",
+      "side": "right",
+      "distance": 30214,
+      "capped_reads": 300,
+      "host": "CACTGTTTTTGAGTATGATAAAGTTAGGCCGAGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059028.1",
+      "side": "left",
+      "distance": 27185,
+      "capped_reads": 291,
+      "host": "GAGAAGACAGTTGACACATTTTTTTAGGTTTGGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059031.1",
+      "side": "left",
+      "distance": 39783,
+      "capped_reads": 205,
+      "host": "GAGGTCGTAAAAGGCCATATATATAAGGGTTGGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059030.1",
+      "side": "left",
+      "distance": 16299,
+      "capped_reads": 365,
+      "host": "GGCCGTTTTTGCTGCATTTTTGTTGTGGTATTGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059028.1",
+      "side": "right",
+      "distance": 55709,
+      "capped_reads": 272,
+      "host": "GTAGAAAAAAAAAGCACAGTTTTTGGGGTTTGGGC",
+      "bridges": []
+    },
+    {
+      "contig": "CP059032.1",
+      "side": "right",
+      "distance": 34028,
+      "capped_reads": 280,
+      "host": "TGTTGTCCGAGAGCCATATTTTTTTAGGTTTGGGC",
+      "bridges": []
+    }
+  ],
+  "agreed": true,
+  "all_ends": true,
+  "unexplained": []
+}
