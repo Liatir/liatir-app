@@ -1,0 +1,249 @@
+{
+  "checked": 8,
+  "exact": 2,
+  "independent": true,
+  "selected": 2,
+  "sites": [
+    {
+      "place": [
+        "intact",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 34,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "inherited",
+        60000,
+        60000
+      ],
+      "legacy": "control",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 40,
+          "without": 0,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "repeated",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [
+        "segment found elsewhere"
+      ],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 34,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "extra",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [
+        "segment not the rarer form"
+      ],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 16,
+          "without": 24,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "reach",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [
+        "unequal reach"
+      ],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 34,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "mixture",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [
+        "another version of the place"
+      ],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 34,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "gap",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 34,
+          "n": 34,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "shift",
+        60000,
+        60000
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 1,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 40,
+          "n": 40,
+          "other": 0
+        },
+        "B": {
+          "with": 6,
+          "without": 34,
+          "n": 40,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    }
+  ],
+  "labels": [
+    "intact",
+    "inherited",
+    "repeated",
+    "extra",
+    "switch",
+    "reach",
+    "copied",
+    "mixture",
+    "cap",
+    "gap",
+    "shift",
+    "duplicate"
+  ],
+  "missed": [],
+  "false": [],
+  "passed": true
+}

@@ -266,3 +266,5 @@ Use immutable archives for each completed group in [recovery](../state/roadmap/c
 Use version 6 throughout. Do not mix older structure archives or use unapproved cloud accounts. After the long pause, check ordinary single-file access at most once per second, serially, on up to the first 128 sorted linked accessions. Stop at the first new 429 or service block. No new series after a second service block. Access checks are part of A, never ranking or B timing. [Evidence](../state/roadmap/claude-conjectures.md#restored-reference-files).
 
 Do not count regenerated panels as independent biological replication. Verify the restored catalogue using the published TSV fingerprints before using the model links. [Evidence](../state/roadmap/claude-conjectures.md#restored-reference-panels).
+
+Continue the same versioned files at the measured serial rate on a low-cost CPU server. Reuse the initial 128, record per-file confidence and identity, retain missing entries, stop on service limits and check each batch off host. A2 only. [Evidence](../state/roadmap/claude-conjectures.md#local-traps-and-model-access).

@@ -178,3 +178,9 @@ Source checks b47d2052, run a0fd7216-b1f3-403a-9d55-987f4af7b0c2. The [ledger](.
 ## Restored reference panels
 
 Other animals 043c0332-ee5d-4a8c-a309-f83603f81dd7. The three 32-place controls pass again after checking all six assembly fingerprints. Archive `66080e14da16a33101427a2b832dc64310c873228e3e6fb5c5a1fc4f70a72efc`. Source checks 70ef4af0-fd5b-4106-9592-2c6a6b4c7288, revision 8de8bd1e. Both UniProt metadata tables returned. The original algal assembly directory is GCF_000147415.1_v_1.0. Its checksums are available. Archive `2fd959c8961cbbe680797e6fb67c695ee8577bd89088e1ab80d9ce965a12ceef`. Both verified off host.
+
+## Local traps and model access
+
+[Other animals](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/traps.json) 9c2562e7, bb6f5b1c-9778-44e4-a50d-1f3f509b5ef5. Eight of twelve challenges reached local site classification. The full method returned the two intended positives only. Recount agrees on locked sequence votes, support, reach and spacing conditional on the original copy assignments. A local control cannot test the genome-wide exclusion for mixed animals. Archive `82a23d50ae0d79e3296842fc9ba82b8977f4c9a690466e33f031e9bfbbb48d55`.
+
+[Candidate enzymes](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/access.json) 5bd08031, c246f1e7-982c-42ce-b73c-15507479ef1a. Both historical table hashes agree. The sorted accession and sequence hash list has 61,149 entries, SHA-256 `74a2635f3e98299d99263137513543f0e39ae96bf0ea0712bf736613b95ddbc4`. 128/128 responses in 134.707 seconds. Archive `7d3ad587f6721fed82ccde769c4e6e02c81f804fee1e2d207fc4af7a2a01ce81` verified off host together with the local trap archive. A complete retrieval at this rate needs about 18 hours on a small CPU server. Neither ranking nor B2 has started.
