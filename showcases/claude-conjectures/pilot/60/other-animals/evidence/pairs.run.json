@@ -1,0 +1,22 @@
+{
+  "status": 0,
+  "workspace": "60 Controls pairs",
+  "run": {
+    "id": "2840da0b-601a-4a93-b236-d7fc642d4f56",
+    "name": "60 Other animals",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Other animals",
+        "status": "done",
+        "durationMs": 180562
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Known places and independent counts",
+        "path": "/data/profile-pairs/.local/share/app.liatir.app/.liatir/.main/data/workspaces/cdb0c3db-2351-49a6-ade3-a80c58d76fa7/runs/e0450699-9a7e-4161-b482-4f5a5f17cadf/output/pairs.json"
+      }
+    ]
+  }
+}

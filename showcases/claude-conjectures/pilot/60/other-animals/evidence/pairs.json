@@ -1,0 +1,77 @@
+{
+  "bleph": {
+    "files": [
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/914/767/885/GCA_914767885.1_Bstoltei_ATCC30299_MIC_1.0/GCA_914767885.1_Bstoltei_ATCC30299_MIC_1.0_genomic.fna.gz",
+        "size": 17240926,
+        "md5": "2ec8edd87cb4f984bc02187366b52639",
+        "sha256": "9743104861b7e6abeb3b84879569aa7d883b307b4583e478e5e33ca8bec16529",
+        "seconds": 2.453
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/603/825/GCA_965603825.1_Bstoltei_ATCC30299_MAC_1.00/GCA_965603825.1_Bstoltei_ATCC30299_MAC_1.00_genomic.fna.gz",
+        "size": 13034856,
+        "md5": "6d18f034cbbdc2cc23f297e202bc7b62",
+        "sha256": "30403f1f5d1c3fad5b5c9e601d108a4de6902efc46d10328418967494fb11b5b",
+        "seconds": 4.275
+      }
+    ],
+    "raw": 31703,
+    "checked": 2048,
+    "locked": 32,
+    "verified": 32,
+    "found": 64,
+    "false": 0,
+    "pass_mixture": true
+  },
+  "para": {
+    "files": [
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/980/650/655/GCA_980650655.1_ptetraurelia_mic_51_v1.3/GCA_980650655.1_ptetraurelia_mic_51_v1.3_genomic.fna.gz",
+        "size": 31858591,
+        "md5": "303aa4b780c013540995cf707a666828",
+        "sha256": "a36396252cf37361fb6339f20f8484a46d7bf6b3592e3f13fa442b324be41825",
+        "seconds": 3.6
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/980/654/785/GCA_980654785.1_ptetraurelia_mac_51_v2.0/GCA_980654785.1_ptetraurelia_mac_51_v2.0_genomic.fna.gz",
+        "size": 25160434,
+        "md5": "e8d3fe6c54d06a233e8df0c35a68c26a",
+        "sha256": "01dd8055c4d5478f5c4f94c79debc94bbbec2c4c58fb793aba3a06cbd867103a",
+        "seconds": 3.041
+      }
+    ],
+    "raw": 8646,
+    "checked": 2048,
+    "locked": 32,
+    "verified": 32,
+    "found": 64,
+    "false": 0,
+    "pass_mixture": true
+  },
+  "tet": {
+    "files": [
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/584/475/GCA_016584475.1_JCVI_TeTherMIC_3/GCA_016584475.1_JCVI_TeTherMIC_3_genomic.fna.gz",
+        "size": 60375815,
+        "md5": "d9b010238e3eefc61882b05da08ac133",
+        "sha256": "eb595bd5c2b80bd6c8c2041236f1c64d3924d0f8db271bcb9151570ff545b799",
+        "seconds": 16.315
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_genomic.fna.gz",
+        "size": 30999047,
+        "md5": "f920e43d1df3c8489434cda8b0e00239",
+        "sha256": "75bf0ffb6283ff1687e82624f99471ed9f5bd2dcb95356577db71982c73d99bf",
+        "seconds": 5.754
+      }
+    ],
+    "raw": 10100,
+    "checked": 2048,
+    "locked": 32,
+    "verified": 32,
+    "found": 64,
+    "false": 0,
+    "pass_mixture": true
+  }
+}

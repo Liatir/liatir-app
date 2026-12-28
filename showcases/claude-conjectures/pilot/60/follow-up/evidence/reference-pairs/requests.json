@@ -1,0 +1,342 @@
+[
+  {
+    "label": "GCA_980654785.1_ptetraurelia_mac_51_v2.0",
+    "attempt": 1,
+    "request": {
+      "requestId": "7c031da2-b5c6-494f-9023-9d788e0de210",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/980/654/785/GCA_980654785.1_ptetraurelia_mac_51_v2.0/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:17.135Z",
+    "status": 200,
+    "durationMs": 2014,
+    "file": "GCA_980654785.1_ptetraurelia_mac_51_v2.0-1.txt",
+    "size": 723,
+    "sha256": "a29f42e8040ab11e14a3880864132859bc1e9d757deeb96e0f28fb43693718ad",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Mon, 27 Jul 2026 20:36:40 GMT"
+  },
+  {
+    "label": "GCA_980650655.1_ptetraurelia_mic_51_v1.3",
+    "attempt": 1,
+    "request": {
+      "requestId": "d14d45c9-82bb-43d6-9617-db461bee8c57",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/980/650/655/GCA_980650655.1_ptetraurelia_mic_51_v1.3/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:19.657Z",
+    "status": 200,
+    "durationMs": 410,
+    "file": "GCA_980650655.1_ptetraurelia_mic_51_v1.3-1.txt",
+    "size": 723,
+    "sha256": "ab35bbe10d20f0cf8c68043c8de526240217bc8c882c013667deab45b47efaa7",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Mon, 27 Jul 2026 20:37:47 GMT"
+  },
+  {
+    "label": "GCA_016584475.1_JCVI_TeTherMIC_3",
+    "attempt": 1,
+    "request": {
+      "requestId": "75a4b7a9-e57b-484e-9a3b-afbab0d04882",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/584/475/GCA_016584475.1_JCVI_TeTherMIC_3/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:20.576Z",
+    "status": 200,
+    "durationMs": 431,
+    "file": "GCA_016584475.1_JCVI_TeTherMIC_3-1.txt",
+    "size": 2904,
+    "sha256": "80e735822c5894705cffdd14a6c820acc891c0287bf1af0098aee33667acb449",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sun, 22 Jun 2025 21:47:28 GMT"
+  },
+  {
+    "label": "GCA_013425905.1_ASM1342590v1",
+    "attempt": 1,
+    "request": {
+      "requestId": "5347eb31-d9ab-4a51-859f-c11f57bb7245",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/425/905/GCA_013425905.1_ASM1342590v1/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:21.517Z",
+    "status": 200,
+    "durationMs": 2515,
+    "file": "GCA_013425905.1_ASM1342590v1-1.txt",
+    "size": 2888,
+    "sha256": "c2b4b3aea7771cde55897a6a2d3cc6172759f50c88035773ab3ea224728b13a4",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Wed, 25 Jun 2025 16:15:35 GMT"
+  },
+  {
+    "label": "ku-files",
+    "attempt": 1,
+    "request": {
+      "requestId": "41c194eb-273e-4fa0-87e1-9844cbbebdbc",
+      "method": "GET",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7161955.",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:24.542Z",
+    "status": 200,
+    "durationMs": 2835,
+    "file": "ku-files-1.txt",
+    "size": 10671,
+    "sha256": "523e4128a39105900eaeb869dcb1fa075efbf7da4a130e30c04d43ba5b46568c",
+    "type": "application/xml"
+  },
+  {
+    "label": "worm-assembly",
+    "attempt": 1,
+    "request": {
+      "requestId": "1413776a-bb1a-4d62-9140-311e0f3ced60",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&accession=PRJNA644888",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:27.886Z",
+    "status": 200,
+    "durationMs": 920,
+    "file": "worm-assembly-1.txt",
+    "size": 806,
+    "sha256": "c188003ff6692c628e76ba87d44781ea501d18bbf6e951ac47b3ac9ea6473cbd",
+    "type": "text/plain"
+  },
+  {
+    "label": "tet-annotation",
+    "attempt": 1,
+    "request": {
+      "requestId": "7d6185d7-c573-4385-b016-b7b332ab461b",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=XP_012654321.1%2CXP_001030237.2&rettype=gp&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:29.317Z",
+    "status": 200,
+    "durationMs": 441,
+    "file": "tet-annotation-1.txt",
+    "size": 9295,
+    "sha256": "a78a63c7bdc676440e688a22d1ac786aa92f70d5387852714ff9c92029756bea",
+    "type": "text/plain"
+  },
+  {
+    "label": "tpb-locus",
+    "attempt": 1,
+    "request": {
+      "requestId": "53ef95bb-c73a-4016-8de3-e939092d5565",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22TTHERM_000309879%22+OR+%28%22TPB1%22+AND+%22Tetrahymena%22+AND+%22annotation%22%29&resultType=core&format=json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:30.264Z",
+    "status": 200,
+    "durationMs": 490,
+    "file": "tpb-locus-1.txt",
+    "size": 46110,
+    "sha256": "d54eee41b327511f263776b1bfc6f098cec7ca20834a207f6000a18082785f7a",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "tgd",
+    "attempt": 1,
+    "request": {
+      "requestId": "d84e8d98-ab19-465d-8bd0-d09c94ab4f45",
+      "method": "GET",
+      "url": "https://tetrahymena.org/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:31.263Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://tetrahymena.org/)",
+    "file": "tgd-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "tgd",
+    "attempt": 2,
+    "request": {
+      "requestId": "d5cef4df-4420-4d48-9d19-2f27c7de708d",
+      "method": "GET",
+      "url": "https://tetrahymena.org/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:36.815Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://tetrahymena.org/)",
+    "file": "tgd-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "tet-release",
+    "attempt": 1,
+    "request": {
+      "requestId": "65d37b5a-031c-4c1d-9eb4-dc1b6269b88d",
+      "method": "GET",
+      "url": "https://www.ciliate.org/index.php/home/downloads",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:41.361Z",
+    "status": 200,
+    "durationMs": 3970,
+    "file": "tet-release-1.txt",
+    "size": 28581,
+    "sha256": "93a4aa06dd913813bde93dd25fe792197c68f5c4074d2e8e8f3bd84388dab3dc",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "label": "tet-uniprot",
+    "attempt": 1,
+    "request": {
+      "requestId": "c8b39091-6114-4ed0-a9a7-1f8f4b755c03",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=taxonomy_id%3A5911+AND+%28gene%3ATPB1+OR+gene%3ATTHERM_000309879+OR+gene%3ATPB2%29&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:45.840Z",
+    "status": 200,
+    "durationMs": 681,
+    "file": "tet-uniprot-1.txt",
+    "size": 481,
+    "sha256": "21082dc196e04d8a87d53065ed2a12bcef941b1d78cf303d1d9e5a6c6dbfc7c7",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "ku-paramecium",
+    "attempt": 1,
+    "request": {
+      "requestId": "b1568eee-5288-4c60-9c0a-0689fe11b942",
+      "method": "GET",
+      "url": "https://paramecium.i2bc.paris-saclay.fr/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:26:47.028Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://paramecium.i2bc.paris-saclay.fr/)",
+    "file": "ku-paramecium-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ku-paramecium",
+    "attempt": 2,
+    "request": {
+      "requestId": "a04a8366-4389-42ea-873f-ed96fe7ac51f",
+      "method": "GET",
+      "url": "https://paramecium.i2bc.paris-saclay.fr/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:06.540Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://paramecium.i2bc.paris-saclay.fr/)",
+    "file": "ku-paramecium-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ku-site",
+    "attempt": 1,
+    "request": {
+      "requestId": "c480dc78-cc55-4f4f-ac57-543953e89ad0",
+      "method": "GET",
+      "url": "https://parameciumdb.i2bc.paris-saclay.fr/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:22.050Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://parameciumdb.i2bc.paris-saclay.fr/)",
+    "file": "ku-site-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ku-site",
+    "attempt": 2,
+    "request": {
+      "requestId": "094bdd41-1a61-4acf-828e-6a6d98f5ce8e",
+      "method": "GET",
+      "url": "https://parameciumdb.i2bc.paris-saclay.fr/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:30.569Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://parameciumdb.i2bc.paris-saclay.fr/)",
+    "file": "ku-site-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "pfam",
+    "attempt": 1,
+    "request": {
+      "requestId": "2002d147-6324-4de2-a9c8-2cae97c82ca3",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/?search=piggybac&page_size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:35.116Z",
+    "status": 204,
+    "durationMs": 1512,
+    "file": "pfam-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "application/json"
+  },
+  {
+    "label": "ku-pfam",
+    "attempt": 1,
+    "request": {
+      "requestId": "cbe13268-b8fd-45aa-bfc2-b4299cb11001",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/?search=Ku70&page_size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:37.136Z",
+    "status": 200,
+    "durationMs": 1157,
+    "file": "ku-pfam-1.txt",
+    "size": 600,
+    "sha256": "26226f634082021030ba19f178ed232242f50d8aa20d86aad3566044ba87b810",
+    "type": "application/json"
+  },
+  {
+    "label": "dfam",
+    "attempt": 1,
+    "request": {
+      "requestId": "5ca3b871-6982-414b-bafa-18272aab6291",
+      "method": "GET",
+      "url": "https://www.dfam.org/api/families/DF003575703",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:38.804Z",
+    "status": 200,
+    "durationMs": 1859,
+    "file": "dfam-1.txt",
+    "size": 5089,
+    "sha256": "f96779c37dc19de32f021d7c9d2f91954a9106d6912e48dfc5988d0ea7797d59",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"13e1-96R2LJ9Vqz/Ja7rCwHsk3jQ7XNY\""
+  },
+  {
+    "label": "athena",
+    "attempt": 1,
+    "request": {
+      "requestId": "3d1654f5-b1d6-49ba-b0dd-ca887d965806",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=%22Adineta+vaga%22%5BOrganism%5D+AND+%28Athena+OR+retrotransposon+OR+transposon%29+AND+1000%3A30000%5BSLEN%5D&retmode=json&retmax=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:27:41.173Z",
+    "status": 200,
+    "durationMs": 802,
+    "file": "athena-1.txt",
+    "size": 2165,
+    "sha256": "4923b6e1ff8d846ee17fbffbb060e9c9c12decc0024ac8681c7c8664f620207e",
+    "type": "application/json; charset=UTF-8"
+  }
+]

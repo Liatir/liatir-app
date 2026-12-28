@@ -42,7 +42,7 @@ def assembly(name,group,release):
     [(md5,filename)]=matches
     return download(name+'.fa.gz',urljoin(location,filename),md5)
 
-def fastq(run):
+def fastq(run,workers=16):
     if run not in ('ERR6548140','SRR15687574','ERR15934781','SRR21641101','SRR27483171','ERR15551148','ERR15611237'):
         raise ValueError('Not a locked control')
     _,data=saved('landmarks','worm-runs') if run=='SRR21641101' else saved('animals-archive',run)
@@ -53,6 +53,6 @@ def fastq(run):
         if not name.startswith(run) or not name.endswith('.fastq.gz'): raise ValueError(name)
         import runpy
         transfer=runpy.run_path('ranges.py')['transfer']
-        out[name]=transfer(name,'https://'+url,md,size)
+        out[name]=transfer(name,'https://'+url,md,size,workers)
         Path(name+'.json').write_text(json.dumps(out[name],indent=2)+'\n')
     return out

@@ -18,7 +18,7 @@ const inputs={
 const outputs={record:output.file({label:'Known places and independent counts',ext:['json']})};
 export default definePlugin({inputs,outputs}).main(async ({input})=>{
   const {scratch,pilot,parts}=input;
-  const steps={pairs:['pairs.py','recover.py']};
+  const steps={pairs:['pairs.py','recover.py'], 'worm-files':['controls.py'], 'ciliate-files':['controls.py']};
   if (input.stage) return execute(scratch,input.stage,controls,steps[input.stage]);
   if (!isAbsolute(scratch)||!isAbsolute(pilot)||!Number.isInteger(parts)||parts<1) throw Error('Study inputs');
   const dir=join(scratch,'single-animals');
