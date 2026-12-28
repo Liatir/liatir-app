@@ -1,0 +1,29 @@
+{
+  "sets": {
+    "Paramecium": {
+      "assembly": "GCF_000165425.1_ASM16542v1",
+      "stats": {
+        "genes": 39642,
+        "partial": 293,
+        "linked": 37835,
+        "other_proteins": 0
+      },
+      "anonymous": "42513fd7e2d03cf3003bd45a744f1a57929dc9cb346b82978c1813e678036f0f",
+      "proteins": 39642
+    },
+    "Tetrahymena": {
+      "assembly": "GCF_000189635.1_JCVI-TTA1-2.2",
+      "stats": {
+        "genes": 26996,
+        "partial": 486,
+        "linked": 23625,
+        "other_proteins": 0
+      },
+      "anonymous": "e5fd9cf422ac8e4cd76149d88b2b620c6eb89e6d73fa57d2e15959e5ec75b65d",
+      "proteins": 26996
+    }
+  },
+  "table": "5eff18360f00adf7470d9e456fe34306d23908a44500a5e4b73d46e0f6fb780e",
+  "filter": "66b02840cfc480dd3cd4bd149d92aacefccaf55b8d7695fcf275024a7998abd2",
+  "agreed": true
+}
