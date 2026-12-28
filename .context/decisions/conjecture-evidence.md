@@ -270,3 +270,5 @@ Do not count regenerated panels as independent biological replication. Verify th
 Continue the same versioned files at the measured serial rate on a low-cost CPU server. Reuse the initial 128, record per-file confidence and identity, retain missing entries, stop on service limits and check each batch off host. A2 only. [Evidence](../state/roadmap/claude-conjectures.md#local-traps-and-model-access).
 
 Use the small CPU server only for the already fixed model list. Preserve independent runs for the founding genome, published reference and worm. [Evidence](../state/roadmap/claude-conjectures.md#recovered-inputs).
+
+Keep original deposited transcripts for technical positive controls distinct from the question of a gene wholly inside a rare piece. [Evidence](../state/roadmap/claude-conjectures.md#deposited-transcripts).

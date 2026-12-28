@@ -1,0 +1,70 @@
+[
+  {
+    "label": "messages",
+    "attempt": 1,
+    "request": {
+      "requestId": "336e6d58-d789-4ac8-ad27-55a6b1acdaed",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=%22Adineta+vaga%22%5BOrganism%5D+AND+biomol_mrna%5BPROP%5D+AND+400%3A8000%5BSLEN%5D+NOT+srcdb_refseq%5BPROP%5D&retmode=json&retmax=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:36:01.829Z",
+    "status": 200,
+    "durationMs": 943,
+    "file": "messages-1.txt",
+    "size": 935,
+    "sha256": "4aa5d00cd41a602c166cf12335498c6da5eacd2ede63c87de46709eb2dd41958",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "source-paper",
+    "attempt": 1,
+    "request": {
+      "requestId": "2ac2eaa6-d859-46cb-9cae-1cfb4c2fc318",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4858778/fullTextXML",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:36:03.304Z",
+    "status": 500,
+    "durationMs": 483,
+    "file": "source-paper-1.txt",
+    "size": 150,
+    "sha256": "a6fc2efb4aaa03fe6472edc4024ca94b3b38b1cd2dd6fb5ba46b0e517d29f16b",
+    "type": "application/json"
+  },
+  {
+    "label": "source-paper",
+    "attempt": 2,
+    "request": {
+      "requestId": "321dce4f-5e28-4f24-bbfb-7e06c6d261e3",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4858778/fullTextXML",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:36:08.301Z",
+    "status": 500,
+    "durationMs": 273,
+    "file": "source-paper-2.txt",
+    "size": 150,
+    "sha256": "cbf725d1ca6a3dc9af5bfff21ccd8ad0877eb189efaf8f8b4a00dc063e89197d",
+    "type": "application/json"
+  },
+  {
+    "label": "adapters",
+    "attempt": 1,
+    "request": {
+      "requestId": "93fb4e8b-b893-4506-9e00-7081e4938232",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR3185495%2CSRR3187155&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:36:09.102Z",
+    "status": 200,
+    "durationMs": 574,
+    "file": "adapters-1.txt",
+    "size": 16541,
+    "sha256": "96a411dc581a3362f1e3cd946f911d1bfce69d050808a610bd58507c01256edd",
+    "type": "text/xml"
+  }
+]

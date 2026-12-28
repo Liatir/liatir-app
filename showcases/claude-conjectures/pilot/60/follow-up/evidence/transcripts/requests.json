@@ -1,0 +1,19 @@
+[
+  {
+    "label": "messages",
+    "attempt": 1,
+    "request": {
+      "requestId": "45484d83-35d7-4e7f-a104-8c350d995062",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=1679387781%2C1657653709%2C1277394035%2C1277394033%2C1277393744%2C187233675%2C187233673%2C187233671%2C187233669%2C187233667%2C187233665%2C187233663%2C187233661&rettype=gb&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:36:36.146Z",
+    "status": 200,
+    "durationMs": 721,
+    "file": "messages-1.txt",
+    "size": 36698,
+    "sha256": "61a5e5d4a1ad35f3052436608f4c5db84cee7509a7183d471e534c8d5f921404",
+    "type": "text/plain"
+  }
+]
