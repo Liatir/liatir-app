@@ -3,7 +3,8 @@
 set -euo pipefail
 base=/data/dna
 pilot=$1
-test -s /data/resume/index.json
+receipt=/data/${2:-resume}
+test -s "$receipt/index.json"
 test ! -e "$base/records/animals/stages.log"
 test ! -e "$base/records/eggs/stages.log"
 for f in GCA_021613535.1_ASM2161353v1_genomic.fna.gz GCA_021613535.1_ASM2161353v1_genomic.gff.gz; do
@@ -11,8 +12,8 @@ for f in GCA_021613535.1_ASM2161353v1_genomic.fna.gz GCA_021613535.1_ASM2161353v
   echo "OK $f verified"
 done > "$base/ready"
 for f in SRR35653256_subreads.fastq.gz SRR13348929_1.fastq.gz SRR13348929_2.fastq.gz; do
-  test -s "/data/resume/$f.json"
-  cp "/data/resume/$f.json" "$base/"
+  test -s "$receipt/$f.json"
+  cp "$receipt/$f.json" "$base/"
   echo "OK $f verified" >> "$base/ready"
 done
 cp /root/fetch.log "$base/first-attempt.log"

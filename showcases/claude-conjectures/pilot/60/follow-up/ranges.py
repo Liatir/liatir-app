@@ -13,6 +13,11 @@ EBI='https://ftp.sra.ebi.ac.uk'
 GLOBUS='https://g-a8b222.dd271.03c0.data.globus.org'
 CHUNK=32<<20
 
+def check_reply(status,content,lo,hi,size):
+    # Globus returns a wildcard total. Offsets and final length still have to match.
+    span=f'bytes {lo}-{hi}/'
+    return status==206 and content in (span+str(size),span+'*')
+
 def completed(control,size):
     raw=control.read_bytes()
     start=10+struct.unpack('>I',raw[6:10])[0]
@@ -48,7 +53,7 @@ def transfer(dest,url,md5,size,workers=24):
             req=urllib.request.Request(url.replace(EBI,endpoint),headers={'Range':f'bytes={lo}-{hi}'})
             try:
                 with urllib.request.urlopen(req,timeout=60) as reply:
-                    if reply.status!=206 or reply.headers.get('Content-Range')!=f'bytes {lo}-{hi}/{size}':
+                    if not check_reply(reply.status,reply.headers.get('Content-Range'),lo,hi,size):
                         raise ValueError('not the requested range')
                     data=reply.read(CHUNK+1)
                 if len(data)!=hi-lo+1 or b'<Error><Code>' in data: raise ValueError('damaged range')

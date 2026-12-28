@@ -43,7 +43,7 @@ async function check(dir, publication) {
 export default definePlugin({inputs,outputs}).main(async ({input})=>{
   if (!isAbsolute(input.scratch)) throw Error('Absolute working directory required');
   const {stage,scratch,filename,publication}=input;
-  if (stage==='resume') return execute(scratch,stage,controls,['resume.py']);
+  if (stage==='resume'||stage==='resume-ebi') return execute(scratch,stage,controls,['resume.py']);
   let record;
   if (stage==='fetch') record=await fetchOne(join(scratch,'inputs'),filename);
   else if (stage==='check') record=await check(scratch,publication);

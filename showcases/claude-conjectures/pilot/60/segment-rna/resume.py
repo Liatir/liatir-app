@@ -4,7 +4,14 @@ import runpy
 import json
 import concurrent.futures
 
-transfer=runpy.run_path('ranges.py')['transfer']
+ranges=runpy.run_path('ranges.py')
+transfer=ranges['transfer']
+valid=ranges['check_reply']
+assert valid(206,'bytes 0-33554431/*',0,33554431,26905274098)
+assert valid(206,'bytes 12-55/56',12,55,56)
+assert not valid(206,'bytes 11-54/*',12,55,56)
+assert not valid(206,'bytes 12-55/57',12,55,56)
+assert not valid(200,'bytes 12-55/*',12,55,56)
 base=Path('../dna')
 jobs=[
  ('SRR356/056/SRR35653256/SRR35653256_subreads.fastq.gz','fa3268d0c5e4f590cef29e68f6bf1c44',26905274098),
