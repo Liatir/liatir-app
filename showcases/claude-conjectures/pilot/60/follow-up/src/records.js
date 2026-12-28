@@ -48,6 +48,11 @@ batches['prior-details'] = [
 
 export async function expand(point, read) {
   const batch = [];
+  if (point==='panel-links') {
+    const ids=JSON.parse(await read('reference-pairs','athena-1.txt')).esearchresult.idlist;
+    batch.push(['elements',url(eutils+'esummary.fcgi',{db:'nuccore',id:ids.join(','),retmode:'json'})]);
+    batch.push(['mobile',url(eutils+'efetch.fcgi',{db:'nuccore',id:ids.join(','),rettype:'fasta',retmode:'text'})]);
+  }
   if (point === 'prior-details') {
     for (const group of ['animals','enzymes','rna']) {
       const { index, rows } = JSON.parse(await read(group, 'index.json'));
@@ -259,4 +264,20 @@ batches['reference-pairs']=[
   ['ku-pfam',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'Ku70',page_size:100})],
   ['dfam','https://www.dfam.org/api/families/DF003575703'],
   ['athena',url(eutils+'esearch.fcgi',{db:'nuccore',term:'"Adineta vaga"[Organism] AND (Athena OR retrotransposon OR transposon) AND 1000:30000[SLEN]',retmode:'json',retmax:100})]
+];
+
+batches['panel-links']=[
+  ['tet-genome','https://tet.ciliate.org/index.php/home/downloads'],
+  ['tet-direct','https://tet.ciliate.org/index.php/feature/details/TTHERM_000309879'],
+  ...['PMC5238731','PMC5663188','PMC13809458'].map(p=>[p,europe+p+'/fullTextXML']),
+  ...['PF07592','PF18758','PF13843','PF02735','PF03730','PF14210'].map(p=>[p,'https://www.ebi.ac.uk/interpro/api/entry/pfam/'+p+'/']),
+  ['foldsets','https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/'],
+  ['dfam-families',url('https://www.dfam.org/api/families',{name:'Zator',limit:100})],
+  ['dfam-piggy',url('https://www.dfam.org/api/families',{name:'piggybac',limit:100})],
+  ['dfam-release','https://www.dfam.org/releases/current/families/'],
+  ['pfam-release','https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/'],
+  ['ku-reference','https://rest.uniprot.org/uniprotkb/P13010.json'],
+  ...['UP000000600','UP000009168'].map(p=>[p,url('https://rest.uniprot.org/uniprotkb/stream',{query:'proteome:'+p,format:'tsv',fields:'accession,gene_names,xref_alphafolddb,xref_refseq,fragment,version,sequence_version'})]),
+  ...['Paramecium','Tetrahymena'].map(p=>[p,url('https://rest.uniprot.org/proteomes/search',{query:'taxonomy_name:'+p,format:'json',size:100})]),
+  ...['XP_001449211.1','XP_012654321.1','XP_001030237.2'].map(id=>[id,url(eutils+'elink.fcgi',{dbfrom:'protein',db:'gene',id,retmode:'json'})])
 ];
