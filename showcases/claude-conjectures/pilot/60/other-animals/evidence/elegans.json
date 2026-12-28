@@ -1,0 +1,55 @@
+{
+  "animal": "ELEGANS-a",
+  "genome": 107673009,
+  "n50": 642520,
+  "assembled_bases": {
+    "reads": 564655,
+    "letters": 8000007107
+  },
+  "searched": 0,
+  "fraction": 0.0,
+  "typical": 87,
+  "places": 909,
+  "two_copies": 1,
+  "third_tested": 0,
+  "third": 0,
+  "per_copy": 0,
+  "candidates": 0,
+  "controls": 0,
+  "independent": true,
+  "timing": {
+    "assemble-ELEGANS-a": {
+      "seconds": 3834,
+      "run": "fb4cb150-59c9-4bf6-a49d-b712a6c78915"
+    },
+    "map-ELEGANS-a": {
+      "seconds": 526,
+      "run": "8f62df29-5594-4a70-8285-91a433062c00"
+    },
+    "look-ELEGANS-a": {
+      "seconds": 36,
+      "run": "17ddde3e-a8d6-4902-89f2-bd46774520e5"
+    },
+    "sites-ELEGANS-a-2": {
+      "seconds": 32,
+      "run": "0035cb30-9ed9-4522-b368-57fed3b0bb5f"
+    },
+    "sites-ELEGANS-a-3": {
+      "seconds": 32,
+      "run": "a17593af-a3ba-499f-a15f-ac73903e1b6d"
+    },
+    "sites-ELEGANS-a-4": {
+      "seconds": 32,
+      "run": "47f2370f-f443-4b2c-bf46-edc007bcaa60"
+    },
+    "sites-ELEGANS-a-1": {
+      "seconds": 32,
+      "run": "cfa67ae5-629a-4be5-992c-9ee1263192d1"
+    },
+    "lock-ELEGANS-a": {
+      "seconds": 31,
+      "run": "2ed33cd7-c32c-4877-8bd0-9f252fc9f689"
+    }
+  },
+  "lock_sha256": "9b3dbb92aa1e63489671a1497313887cbfde99225e045c1d19ec18e222a9bf51"
+}

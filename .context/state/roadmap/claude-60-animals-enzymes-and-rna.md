@@ -57,6 +57,8 @@ Update this table, commit and push after each finished step. Give the public rev
 | A3 · Founding DNA and genes | 543 + 600 exact. No complete annotated gene inside the candidates. Close this gene question | 29 December 2026 | [Lock](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/rebuilt.json), [annotation](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/annotation.json), 015c4362 | Shared rental |
 | A1 · Exact check | 15 of 58 after all filters. Independent count agrees | 29 December 2026 | [Frozen-vote audit](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/exact.json), 4368b46f | Shared rental |
 | A3 · Artificial messages and short ends | Both classes passed | 29 December 2026 | [Two readers](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/assay.json), acf9cf53. Trial code f494b166 | Shared rental |
+| A1 · C. elegans | One informative check out of 909. Zero searchable bases, uninformative | 29 December 2026 | [Independent review](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/elegans.json), e4faffac | Shared rental |
+| B3 · Artificial small RNAs | Four fragments in all three classes in both trials at the 95/100 criterion | 29 December 2026 | [8.6 million](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/short-one.json) and [13.2 million](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/short-two.json), f494b166 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

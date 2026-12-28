@@ -1,0 +1,185 @@
+{
+  "volume": 13152441,
+  "seed": 600353,
+  "planted": 204000,
+  "length": 50,
+  "trimmed": 13152441,
+  "background": {
+    "unique": 12160796,
+    "multiple": 787645
+  },
+  "matched": 100,
+  "samples": 100,
+  "sizes": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "states": {
+    "left": {
+      "correct": 25492,
+      "multiple": 8
+    },
+    "right": {
+      "correct": 25500
+    },
+    "interior": {
+      "correct": 25494,
+      "multiple": 6
+    },
+    "ordinary": {
+      "multiple": 1616,
+      "outside": 23854,
+      "ambiguous": 30
+    },
+    "matched": {
+      "outside": 25500
+    },
+    "shuffled": {
+      "unmapped": 25500
+    },
+    "repeat": {
+      "multiple": 25500
+    },
+    "flank": {
+      "ambiguous": 25299,
+      "multiple": 201
+    }
+  },
+  "recovery": {
+    "left": [
+      0,
+      0,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "right": [
+      0,
+      0,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "interior": [
+      0,
+      0,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  },
+  "threshold": {
+    "left": 4,
+    "right": 4,
+    "interior": 4
+  },
+  "false_calls": {
+    "left": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "right": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "interior": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ordinary": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "matched": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "shuffled": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "repeat": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flank": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "generation": 20.215,
+  "trim": {
+    "seconds": 3.976,
+    "peak_kib": 308932
+  },
+  "map": {
+    "seconds": 24.134,
+    "peak_kib": 594880
+  },
+  "reads_per_second": 544975.6,
+  "seconds": 48.874,
+  "independent": true
+}

@@ -298,3 +298,5 @@ A time-limited lease can roll over only between checked groups. Never skip or re
 Zero eligible complete genes closes the annotated-gene question. Timing, splicing controls and short RNA remain separate. [Evidence](../state/roadmap/claude-conjectures.md#founding-dna-and-gene-eligibility).
 
 Report strict retention on all 58 sites. High-abundance controls validate the artificial assay only. [Evidence](../state/roadmap/claude-conjectures.md#exact-retention-and-rna-controls).
+
+Do not interpret the worm as a negative. The four-fragment limit is conditional on error-free inserts and the synthetic background. [Evidence](../state/roadmap/claude-conjectures.md#worm-control-and-small-rna-sensitivity).

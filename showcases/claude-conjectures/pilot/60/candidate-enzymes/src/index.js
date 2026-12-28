@@ -10,6 +10,6 @@ const outputs={record:output.file({label:'Control evidence',ext:['json']})};
 export default definePlugin({inputs,outputs}).main(async ({input:{scratch,stage}})=>{
   if (/^v6-(0[0-5]\d|060)$/.test(stage)) return execute(scratch,stage,scripts,['serial.py','recount-serial.py']);
   if (['assembly-files','element-files','relative-files'].includes(stage)) return execute(scratch,stage,scripts,['materials.py']);
-  const steps={seeds:['seeds.py'],access:['access.py'],refseq:['refseq.py','verify.py'],locus:['locus.py'], 'check-locus':['check-locus.py'], catalogue:['catalogue.py','recount-catalogue.py'], models:['models.py']};
+  const steps={anonymous:['anonymous.py'],seeds:['seeds.py'],access:['access.py'],refseq:['refseq.py','verify.py'],locus:['locus.py'], 'check-locus':['check-locus.py'], catalogue:['catalogue.py','recount-catalogue.py'], models:['models.py']};
   return execute(scratch,stage,scripts,steps[stage]);
 });

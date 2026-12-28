@@ -1,0 +1,9 @@
+{
+  "masked": 1143,
+  "flank": 500,
+  "sha256": "acd12e35e362f163d2d13d29f2835d497c1d6a6efcd7c809f67cab1eea0cc313",
+  "build": {
+    "seconds": 110.03,
+    "peak_children_kib": 1604524
+  }
+}
