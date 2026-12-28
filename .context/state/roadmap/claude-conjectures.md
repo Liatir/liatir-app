@@ -174,3 +174,7 @@ Public 015c4362 verified on main at 22:12:38 UTC, before rental p3kgke1rdygpoh a
 ## Restored reference files
 
 Source checks b47d2052, run a0fd7216-b1f3-403a-9d55-987f4af7b0c2. The [ledger](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/retrieval/requests.json) identifies the nine GenBank controls and 88 mobile element records by the same SHA-256 values as before. The [provider's cloud instructions](https://github.com/google-deepmind/alphafold/blob/main/afdb/README.md) require a Google Cloud account and describe v4 proteome shards. The version 6 reference directory does not list the two required species. A URL for the algal assembly returned 404. Use the assembly directory listing to locate the exact name. Recovery bundle archive `23df039aa8537c7df0497a477d56dcb1471305f9b1a706fb554e7f579a2ea13f` and source archive `480c061b6bb61c5d3d1a695e214514879eaf73c8b249b033d4f7c280708db714` verified off host.
+
+## Restored reference panels
+
+Other animals 043c0332-ee5d-4a8c-a309-f83603f81dd7. The three 32-place controls pass again after checking all six assembly fingerprints. Archive `66080e14da16a33101427a2b832dc64310c873228e3e6fb5c5a1fc4f70a72efc`. Source checks 70ef4af0-fd5b-4106-9592-2c6a6b4c7288, revision 8de8bd1e. Both UniProt metadata tables returned. The original algal assembly directory is GCF_000147415.1_v_1.0. Its checksums are available. Archive `2fd959c8961cbbe680797e6fb67c695ee8577bd89088e1ab80d9ce965a12ceef`. Both verified off host.

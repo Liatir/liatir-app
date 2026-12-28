@@ -1,0 +1,73 @@
+[
+  {
+    "label": "UP000000600",
+    "attempt": 1,
+    "request": {
+      "requestId": "e6c72b18-1c06-423f-8f27-76c23625a068",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000000600&format=tsv&fields=accession%2Cgene_names%2Cxref_alphafolddb%2Cxref_refseq%2Cfragment%2Cversion%2Csequence_version",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:22:03.573Z",
+    "status": 200,
+    "durationMs": 11603,
+    "file": "UP000000600-1.txt",
+    "size": 2170250,
+    "sha256": "9edd084d03a6170f10c80b8cdb43e42cd347c9cfcdcb6e24c6b45b08cc3ddc98",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "UP000009168",
+    "attempt": 1,
+    "request": {
+      "requestId": "f5bde409-e0fa-4b40-81e4-65dd4cea533e",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000009168&format=tsv&fields=accession%2Cgene_names%2Cxref_alphafolddb%2Cxref_refseq%2Cfragment%2Cversion%2Csequence_version",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:22:15.767Z",
+    "status": 200,
+    "durationMs": 6391,
+    "file": "UP000009168-1.txt",
+    "size": 1412010,
+    "sha256": "6b6e622c96a04db392952e643f5bc34a9898f800d965ace920a0cc22cd0c7b9c",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "algae",
+    "attempt": 1,
+    "request": {
+      "requestId": "8488c733-f8f3-408f-b69e-13f0ff0c20e8",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:22:22.736Z",
+    "status": 200,
+    "durationMs": 473,
+    "file": "algae-1.txt",
+    "size": 547,
+    "sha256": "030bb869dc7bda336851d18fb62ed07fad026d6af9897c959490711976fde18c",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "algae-md5",
+    "attempt": 1,
+    "request": {
+      "requestId": "35817544-96e8-4432-aa56-9e4e48ec0459",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/GCF_000147415.1_v_1.0/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:22:23.724Z",
+    "status": 200,
+    "durationMs": 415,
+    "file": "algae-md5-1.txt",
+    "size": 1933,
+    "sha256": "52c48c0fdd5408b5f3df2554fa57a56c15e36b39b3a83c68716ac9c1911e4826",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sat, 19 Oct 2024 03:49:35 GMT"
+  }
+]

@@ -32,6 +32,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A3 · Reconcile the RNA archives and check detection | Rob1 exposures checked, controls pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
 | A1 and A3 · External copy test | Passed before restarting the controls | 28 December 2026 | 015c4362, [hash](claude-conjectures.md#receiver-check) | Shared rental, $1.472/hour plus temporary disk |
 | A2 and A3 · Restore RNA controls and check bulk models | Recovered control files match both original hashes. Cloud route needs an account and describes v4 | 28 December 2026 | b47d2052, [receipts](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/retrieval/requests.json) | Shared rental |
+| A1, A2, A3 · Verify restored references | Three mixtures repeat, enzyme link tables available, algal listing resolved | 28 December 2026 | 015c4362 and [8de8bd1e](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/panel-restore/requests.json) | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
