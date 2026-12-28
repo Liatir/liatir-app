@@ -60,3 +60,9 @@ The source stages run in an exported build copy on Linux. Use the groups in orde
 11. coverage
 
 The [founding controls](dna.sh) use the previously published Single animals and Single eggs Plugins. Fetch only the four locked founding files and the versioned gene annotation. Check the original 58-place denominator with two implementations. Check the identities of the 543 candidate and 600 control sites against the published locks and independently reconstruct eligibility. No trial or deciding RNA is read in these stages.
+
+## Complete control releases
+
+Use f3ece508 groups `landmarks alternatives` on the saved source records. [Candidate enzymes](../candidate-enzymes/src/index.js) stage `refseq` reads GCF_000141845.1, GCF_000165425.1 and GCF_000189635.1 and compares membership against the three original protein sequences with a [separate parser](../candidate-enzymes/verify.py). An organelle or partial list cannot represent the whole species. A near match requires 90% identity over 80% of the query for identity review only.
+
+For new controls, run [controls.sh](controls.sh) from the exported pilot/60 directory with the Plugin folder name and the dependencies installed by dna.sh. Then use [trial.sh](trial.sh) with the absolute bundle path, display name, directory containing the sources and stage. Install the packages in the version list accompanying the records. The additional output directory must be new.

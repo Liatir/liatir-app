@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-candidate-enzymes",
+  "description": "Check the identities and versions in complete control proteomes before any ranking.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Candidate enzymes", "category": "Alignment" }
+}

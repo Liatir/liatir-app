@@ -222,3 +222,7 @@ Use [protein comparisons](../../showcases/claude-conjectures/pilot/60/follow-up/
 ## 28 December 2026 · use settled charges
 
 The first [rental bill](../state/roadmap/claude-conjectures.md#archive-union) supersedes the immediate change in account balance. Use itemized charges by server, including temporary disk. Keep the $20 ceiling across all servers.
+
+## 28 December 2026 · release membership check
+
+Use [60 Candidate enzymes](../../showcases/claude-conjectures/pilot/60/candidate-enzymes/refseq.py) on all three RefSeq releases identified from the assembly reports. Test exact identity independently and retain the strongest local matches to assess alternative versions. No substitution of fragments for a known full-length control. The original top-five criterion remains in force.

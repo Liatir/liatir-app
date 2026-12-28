@@ -126,3 +126,5 @@ Additional metadata 1ebc2e11-72a1-4f00-a1ac-c9ef9c3ccc5b and catalogue check 7e2
 ## Founding DNA controls
 
 28 December 2026. Revision a7b192e5 on public main, archive SHA-256 `98112ac8ac8e455bb6b1d793c0604ea8f882244bd989b1a1caa280dcd57b1d23`. Shared server aqw2oe0xd8j9yb, EUR-IS-1, created 11:16:26 UTC. Verified 32 processors, 128 GB memory, 480 GB temporary disk only, $1.472 per hour before disk and automatic stop at 14:46 UTC. The [stage script](../../../showcases/claude-conjectures/pilot/60/follow-up/dna.sh) separates the two sets of records. The copied source archive verified again before reuse.
+
+Landmark requests e0725763-8366-4fda-90a3-af0871b51b8a, revision f3ece508, source bundle SHA-256 `71e274c830ef8eb6fd65f56ef3c275f8edfc27f2e3c77ab0a8b3430b306dea63`. Edmond search returned a challenge page. Its absence of usable coordinates cannot count as failure to recover a biological join. The worm GEO entry supplies processed tracks and PRJNA882448 supplies raw records.

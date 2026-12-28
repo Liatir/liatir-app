@@ -1,0 +1,13 @@
+import { definePlugin, field, output } from '@liatir/api';
+import { execute } from '../../follow-up/stage.js';
+import scripts from './controls.json' with { type: 'json' };
+
+const inputs={
+  scratch:field.string({label:'Control evidence directory',required:true}),
+  stage:field.string({label:'Control stage',required:true})
+};
+const outputs={record:output.file({label:'Control evidence',ext:['json']})};
+export default definePlugin({inputs,outputs}).main(async ({input:{scratch,stage}})=>{
+  const steps={refseq:['refseq.py','verify.py']};
+  return execute(scratch,stage,scripts,steps[stage]);
+});

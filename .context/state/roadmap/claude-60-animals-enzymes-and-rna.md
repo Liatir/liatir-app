@@ -14,6 +14,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | Archive queries and prior-work details | Retrieved, linkage check pending | 27 December 2026 | [Run identifiers](claude-conjectures.md#source-checks), source 4b0d842a | Shared rental |
 | Source evidence copied, first server removed | Done, cost shared across A1–A3 | 27 December 2026 | [Request log](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/catalogue/sources.tsv), checked copy and 404 for mnwm5tj8uixhf3 | $0.19799 billed |
 | Founding DNA checks for A1 and A3 | Started | 28 December 2026 | a7b192e5, aqw2oe0xd8j9yb | Shared rental, $1.472/hour plus temporary disk |
+| A1 and A3 · source records for controls | Retrieved, Edmond access challenge remains | 28 December 2026 | f3ece508, e0725763 | Shared rental |
 | A1 · Prior work, specimens and known joins | Fresh register checked, original ten unresolved | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
 | A2 · Publish the ranking and test it on known enzymes | PiggyMac missing in first release, check other complete annotations | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
