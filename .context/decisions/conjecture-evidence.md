@@ -218,3 +218,7 @@ Use [protein comparisons](../../showcases/claude-conjectures/pilot/60/follow-up/
 ## 27 December 2026 · share one founding DNA transfer
 
 [Run both founding controls](../../showcases/claude-conjectures/pilot/60/follow-up/dna.sh) on one 32-processor Pod to share the 26.9 GB long-read file. Keep separate profiles, logs, alignments and independent checks. No animal from a proposed new pair qualifies so far. Reserve the existing rotifer benchmark for B1 if the controls pass.
+
+## 28 December 2026 · use settled charges
+
+The first [rental bill](../state/roadmap/claude-conjectures.md#archive-union) supersedes the immediate change in account balance. Use itemized charges by server, including temporary disk. Keep the $20 ceiling across all servers.
