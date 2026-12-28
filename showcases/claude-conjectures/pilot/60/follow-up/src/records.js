@@ -48,6 +48,10 @@ batches['prior-details'] = [
 
 export async function expand(point, read) {
   const batch = [];
+  if (point==='replication') {
+    const ids=JSON.parse(await read('rna-controls','control-elements-1.txt')).esearchresult.idlist;
+    batch.push(['elements',url(eutils+'efetch.fcgi',{db:'nuccore',id:ids.join(','),rettype:'gb',retmode:'text'})]);
+  }
   if (point==='panel-links') {
     const ids=JSON.parse(await read('reference-pairs','athena-1.txt')).esearchresult.idlist;
     batch.push(['elements',url(eutils+'esummary.fcgi',{db:'nuccore',id:ids.join(','),retmode:'json'})]);
@@ -310,4 +314,26 @@ batches['rna-controls']=[
   ['food',assembly('GCF_000005845.2')[1]],
   ['algal',assembly('GCF_000147415.1')[1]],
   ['v1-proteins',url(eutils+'esearch.fcgi',{db:'protein',term:'"Adineta vaga"[Organism] AND PRJEB1171[BioProject]',retmode:'json'})]
+];
+
+batches.replication=[
+  ...['Caenorhabditis auricularia','Caenorhabditis parvicauda','Caenorhabditis monodelphis'].map((sp,i)=>['worm-'+i,
+    url(ena+'search',{...reads,limit:0,query:'scientific_name="'+sp+'" AND library_strategy="WGS"'})]),
+  ...['GCA_980654785.1','GCA_046463895.1','GCA_000513175.1'].map(assembly),
+  ['old-ftp','https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/513/175/GCA_000513175.1_AMS_PRJEB1171_v1/'],
+  ['genes',url(eutils+'esearch.fcgi',{db:'nuccore',term:'"Adineta vaga"[Organism] AND (actin OR hsp70 OR tubulin OR GAPDH OR "histone H3")',retmode:'json'})],
+  ['microrna','https://www.mirbase.org/download/CURRENT/mature.fa'],
+  ['pi-clusters','https://www.pirnadb.org/download/'],
+  ['small-index','https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA313073']
+];
+batches['family-links']=[
+  ...['W7XIA7','Q22BD4','D2Z1K5','D2Z1K6','A0BLP5','Q96EZ8','P10551'].map(id=>[id,'https://rest.uniprot.org/uniprotkb/'+id+'.json']),
+  ...['PF13843','PF18758','PF07592','PF02735','PF03730'].map(p=>[p,uniprot('xref:pfam-'+p+' AND reviewed:true')]),
+  ['tet-entries',url('https://rest.uniprot.org/uniprotkb/stream',{query:'taxonomy_id:5911 AND (gene:TPB* OR protein_name:piggybac)',format:'tsv',fields:'accession,gene_names,xref_pfam,xref_interpro,xref_alphafolddb,version,sequence_version'})],
+  ['piggybac',uniprot('protein_name:piggyBac AND reviewed:true')],
+  ['repair',uniprot('gene:XRCC5 AND reviewed:true')],
+  ['elements',url('https://www.dfam.org/api/families/DF003575703/sequence',{format:'fasta'})],
+  ['af-scope',url('https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold/o',{maxResults:10})],
+  ['af-download','https://alphafold.ebi.ac.uk/download'],
+  ['af-files','https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/README.txt']
 ];
