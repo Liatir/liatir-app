@@ -49,6 +49,7 @@ fetch() {
   test -s "$base/$f.json" || return 1
   echo "OK $f verified" >> /root/fetch.log
 }
+if [[ ${1:-} == recover ]]; then source "$pilot/follow-up/recover.sh"; exit; fi
 : > /root/fetch.log
 fetch animals SRR35653256_subreads.fastq.gz &
 left=$!

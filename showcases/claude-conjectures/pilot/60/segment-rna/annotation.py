@@ -11,19 +11,8 @@ import csv
 import re
 
 base=Path('../dna')
-if Path.cwd().name=='annotation-preview':
-    # The archived lock is a test of the reconstruction code only.
-    old=Path('../published-eggs')
-    lock=json.load(gzip.open(old/'lock.json.gz'))['sites']
-    counts=json.load(gzip.open(old/'count-ancestor.json.gz'))['counts']
-    sites=[]
-    for s,c in zip(lock,counts,strict=True):
-        x,y=c['joined']*2,c['left']+c['right']
-        if x>=6 and c['retained']>=3 and min(c['left'],c['right'])>=2 and 50*min(x,y)>=x+y:
-            if s['kind']=='control' or 4*y<=x+y: sites.append(s)
-else:
-    if not json.loads((base/'work/check.json').read_text())['pass']: raise ValueError('reconstruction has not passed')
-    sites=json.loads((base/'work/single-eggs/confirm.json').read_text())['sites']
+if not json.loads((base/'work/check.json').read_text())['pass']: raise ValueError('reconstruction has not passed')
+sites=json.loads((base/'work/single-eggs/confirm.json').read_text())['sites']
 assert Counter(s['kind'] for s in sites)=={'control':600,'candidate':543}
 def file(ext):
     path=base/'inputs'/('GCA_021613535.1_ASM2161353v1_genomic.'+ext+'.gz')
@@ -126,6 +115,6 @@ with open('pieces.bed','w') as bed,open('inventory.tsv','w') as tab,gzip.open('f
              internal=len(inside),complete=len(identified),eligible=len(usable),other_model=int(ambiguous),identical=int(same)))
         print(token,k,c,x,y,mode,len(piece),int(unique),','.join(edge),','.join(inside),','.join(identified),
               ','.join(usable),int(ambiguous),int(same),hashlib.sha256(piece.encode()).hexdigest(),sep='\t',file=tab)
-record={'preview':Path.cwd().name=='annotation-preview','genes':len(genes),'complete_genes':len(complete),
+record={'genes':len(genes),'complete_genes':len(complete),
         'summary':summary,'interior':sorted(interior),'annotation_sha256':hashlib.sha256(file('gff').read_bytes()).hexdigest()}
 Path('annotation.json').write_text(json.dumps(record,indent=2)+'\n')

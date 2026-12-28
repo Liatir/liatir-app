@@ -38,8 +38,5 @@ if counts!={'candidate':543,'control':600} or len(rebuilt)!=2*sum(counts.values(
 data['verified_forms']=len(rebuilt)
 data['containment_agrees']=True
 data['bedtools']=sp.check_output(['bedtools','--version'],text=True).strip()
-if not data['preview']:
-    preview=json.loads(Path('../annotation-preview/index.json').read_text())
-    data['published_agreement']=all(data[k]==preview[k] for k in ['summary','interior','genes','complete_genes','verified_forms'])
-    if not data['published_agreement']: raise ValueError('publication disagreement')
+
 Path('index.json').write_text(json.dumps(data,indent=2)+'\n')
