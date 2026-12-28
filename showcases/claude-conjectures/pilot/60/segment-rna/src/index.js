@@ -5,6 +5,9 @@ import { gunzipSync } from 'node:zlib';
 import { fetchOne } from './inputs.js';
 import { confirm } from '../../single-eggs/src/decide.js';
 
+import { execute } from '../../follow-up/stage.js';
+import controls from './controls.json' with { type: 'json' };
+
 const inputs = {
   stage:field.string({ label:'Stage (fetch or check)', required:true }),
   scratch:field.string({ label:'Study directory', required:true }),
@@ -40,6 +43,7 @@ async function check(dir, publication) {
 export default definePlugin({inputs,outputs}).main(async ({input})=>{
   if (!isAbsolute(input.scratch)) throw Error('Absolute working directory required');
   const {stage,scratch,filename,publication}=input;
+  if (stage==='resume') return execute(scratch,stage,controls,['resume.py']);
   let record;
   if (stage==='fetch') record=await fetchOne(join(scratch,'inputs'),filename);
   else if (stage==='check') record=await check(scratch,publication);

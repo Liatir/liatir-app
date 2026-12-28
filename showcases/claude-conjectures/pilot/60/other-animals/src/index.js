@@ -6,14 +6,20 @@ import { isDeepStrictEqual } from 'node:util';
 import { checkKnown } from './known.js';
 import scripts from './checks.json' with { type: 'json' };
 
+import { execute } from '../../follow-up/stage.js';
+import controls from './controls.json' with { type: 'json' };
+
 const inputs={
+  stage:field.string({label:'Control stage'}),
   scratch:field.string({label:'Working directory',required:true}),
-  pilot:field.string({label:'Published study 60 directory',required:true}),
-  parts:field.number({label:'Discovery parts',required:true})
+  pilot:field.string({label:'Published study 60 directory'}),
+  parts:field.number({label:'Discovery parts'})
 };
 const outputs={record:output.file({label:'Known places and independent counts',ext:['json']})};
 export default definePlugin({inputs,outputs}).main(async ({input})=>{
   const {scratch,pilot,parts}=input;
+  const steps={pairs:['pairs.py','recover.py']};
+  if (input.stage) return execute(scratch,input.stage,controls,steps[input.stage]);
   if (!isAbsolute(scratch)||!isAbsolute(pilot)||!Number.isInteger(parts)||parts<1) throw Error('Study inputs');
   const dir=join(scratch,'single-animals');
   const data=checkKnown(pilot,dir,parts);

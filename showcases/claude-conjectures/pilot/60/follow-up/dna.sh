@@ -24,9 +24,11 @@ cd "$pilot"
 printf '{"private":true}\n' > package.json
 npm install --ignore-scripts --no-audit --no-fund @liatir/cli@2.0.1 @liatir/api@2.0.1
 cp package-lock.json "$base/build/"
-node -e "const fs=require('node:fs'); fs.writeFileSync('other-animals/src/checks.json',JSON.stringify({recount:fs.readFileSync('other-animals/recount.py','utf8')}))"
 for plugin in segment-rna other-animals single-animals single-eggs; do
-  (cd "$plugin" && node ../node_modules/@liatir/cli/dist/cli.js build)
+  case "$plugin" in
+    single-*) (cd "$plugin" && node ../node_modules/@liatir/cli/dist/cli.js build) ;;
+    *) bash follow-up/controls.sh "$plugin" ;;
+  esac
   cp "$plugin"/.liatir/*.lia "$base/build/"
 done
 cd "$base"

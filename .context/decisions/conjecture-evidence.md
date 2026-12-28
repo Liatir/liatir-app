@@ -230,3 +230,7 @@ Use [60 Candidate enzymes](../../showcases/claude-conjectures/pilot/60/candidate
 ## 28 December 2026 · short RNA sample labels
 
 The [methods and archive descriptions](../state/roadmap/claude-conjectures.md#control-identities) support two reported biological preparations under one BioSample. The labels do not imply two independent studies or a treatment contrast. Do not infer independence from filenames alone.
+
+## 28 December 2026 · ciliate controls and transfer recovery
+
+Follow the [locked procedure](../../showcases/claude-conjectures/pilot/60/follow-up/README.md#ciliate-reference-check) for the assembly comparison and separate labelled controls. Keep inferred reference pairs distinct from published coordinates. Recover interrupted control downloads through the second EBI endpoint already used in Other lines. Check every byte range and the final file.
