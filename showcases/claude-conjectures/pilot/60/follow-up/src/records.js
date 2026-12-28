@@ -424,3 +424,15 @@ batches['reference-lock']=[
   ...familiesForLock.map(id=>[id,url('https://rest.uniprot.org/uniprotkb/search',{query:'xref:pfam-'+id+' AND fragment:false AND NOT taxonomy_id:5878 AND NOT taxonomy_id:5905 AND NOT taxonomy_id:10190',format:'tsv',fields:'accession,id,organism_id,length,xref_pfam,xref_alphafolddb,version,sequence_version',size:100})]),
   ...['UP000683925','UP000688137','UP001701489','UP001701514'].map(id=>[id,url('https://rest.uniprot.org/uniprotkb/stream',{query:'proteome:'+id,format:'fasta'})])
 ];
+
+batches['outgroup-files']=[
+  ...['025/491/095/GCA_025491095.1_ASM2549109v1','019/059/635/GCA_019059635.1_ASM1905963v1'].map((path,i)=>
+    ['manifest-'+i,'https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/'+path+'/md5checksums.txt']),
+  ...[1857775,360698].flatMap(id=>[
+    ['proteomes-'+id,url('https://rest.uniprot.org/proteomes/search',{query:'taxonomy_id:'+id,format:'json',size:50})],
+    ['protein-'+id,url(eutils+'esearch.fcgi',{db:'protein',term:'txid'+id+'[Organism:exp]',retmode:'json',retmax:5})]
+  ]),
+  ['ifp2',url(eutils+'efetch.fcgi',{db:'nuccore',id:'M67564.1',rettype:'gb',retmode:'text'})],
+  ['mobile',url(eutils+'esearch.fcgi',{db:'protein',term:'"Trichoplusia ni"[Organism] AND (IFP2 OR "piggyBac transposase")',retmode:'json',retmax:30})],
+  ['ifp2-paper',url(europe+'search',{query:'"IFP2" AND "piggyBac" AND "Trichoplusia"',format:'json',resultType:'core',pageSize:10})]
+];
