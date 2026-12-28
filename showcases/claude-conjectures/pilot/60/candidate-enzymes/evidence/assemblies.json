@@ -1,0 +1,59 @@
+{
+  "stage": "assembly-files",
+  "result": [
+    "GCF_000165425.1_ASM16542v1_genomic.gff.gz",
+    "GCF_000165425.1_ASM16542v1_genomic.fna.gz",
+    "GCF_000189635.1_JCVI-TTA1-2.2_genomic.gff.gz",
+    "GCF_000189635.1_JCVI-TTA1-2.2_genomic.fna.gz"
+  ],
+  "transfers": [
+    {
+      "file": "GCF_000165425.1_ASM16542v1.md5",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/425/GCF_000165425.1_ASM16542v1/md5checksums.txt",
+      "elapsed": 0.51,
+      "exit": 0,
+      "sha256": "c5944ed0b540b5b3f236130969fcba4c8fb52601fce2826ee79c6ac361618d0f",
+      "size": 2043
+    },
+    {
+      "file": "GCF_000165425.1_ASM16542v1_genomic.gff.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/425/GCF_000165425.1_ASM16542v1/GCF_000165425.1_ASM16542v1_genomic.gff.gz",
+      "elapsed": 1.48,
+      "exit": 0,
+      "sha256": "f0766f4a65e25b624f5a722dc05c6d36970adef8b3551c680e7023d63330cd20",
+      "size": 6795167
+    },
+    {
+      "file": "GCF_000165425.1_ASM16542v1_genomic.fna.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/425/GCF_000165425.1_ASM16542v1/GCF_000165425.1_ASM16542v1_genomic.fna.gz",
+      "elapsed": 1.73,
+      "exit": 0,
+      "sha256": "8a3332230d77acce50ec3c428e91cb200fbf62117e5a3442eff271e676e6355b",
+      "size": 22659849
+    },
+    {
+      "file": "GCF_000189635.1_JCVI-TTA1-2.2.md5",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/md5checksums.txt",
+      "elapsed": 0.46,
+      "exit": 0,
+      "sha256": "90b04b2b42065f78d9ab7b6f9948ee962b39bf5480eef720b5d0c7f055596ff7",
+      "size": 2109
+    },
+    {
+      "file": "GCF_000189635.1_JCVI-TTA1-2.2_genomic.gff.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_genomic.gff.gz",
+      "elapsed": 1.33,
+      "exit": 0,
+      "sha256": "95d89fb28d8e5f163d2160fef1f0bbe9935aed3f70da44b631bdca369d5adab4",
+      "size": 5608707
+    },
+    {
+      "file": "GCF_000189635.1_JCVI-TTA1-2.2_genomic.fna.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_genomic.fna.gz",
+      "elapsed": 2.04,
+      "exit": 0,
+      "sha256": "75bf0ffb6283ff1687e82624f99471ed9f5bd2dcb95356577db71982c73d99bf",
+      "size": 30999047
+    }
+  ]
+}

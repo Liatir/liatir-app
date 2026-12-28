@@ -288,3 +288,5 @@ Use 7a84fa1f on the two-processor server for acquisition only. A complete prefix
 Retain the four named relatives for the conservation rule. Remove tested species and near-identical references before profile construction. [Evidence](../state/roadmap/claude-conjectures.md#reference-organisms).
 
 A short transfer or a metadata link cannot stand in for the complete protein file. [Evidence](../state/roadmap/claude-conjectures.md#control-releases-before-scoring).
+
+Remove tested organisms and close copies from the family alignments before building reference profiles. [Evidence](../state/roadmap/claude-conjectures.md#control-genomes-and-unfiltered-profiles).

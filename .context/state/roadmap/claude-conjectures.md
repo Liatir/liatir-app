@@ -232,3 +232,7 @@ On 4v0brir2psdz7k, run 3f975e8c-78b8-49c0-ab20-0cd6e6210ef8 at 22:55 UTC with 7a
 ## Control releases before scoring
 
 The standard connector did not deliver the large UniProt streams for the comparison relatives within its body timeout. Retain the failed responses. Check the same releases with compressed streams and a longer file transfer limit, plus the reference coding coordinates and 52 mobile-element controls. No scores or target proteins.
+
+## Control genomes and unfiltered profiles
+
+Liatir a9c6062a-dea9-4a64-b2bb-4bdcd6a53621 verified the Pfam 39.0 and Foldseek 11-b853a93 release digests. Both parsers agree on 26, 16, 231, 172, 65 and 12 sequences for PF13843, PF07592, PF18758, PF02735, PF03730 and PF03731. The [unfiltered members](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/unfiltered.tsv) include Paramecium itself. The profiles are not ready for use. Run 96e744fc-abfa-4b42-b267-86d3c16c7c05 verified both genomic and coordinate files against the manifests of the same protein releases.

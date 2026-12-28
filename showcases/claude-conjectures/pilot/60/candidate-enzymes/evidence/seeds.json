@@ -1,0 +1,66 @@
+{
+  "release": "Pfam39.0",
+  "foldseek": "b853a934220a12e4a1815dbc7640b88dc9f17c75",
+  "inputs": [
+    {
+      "url": "https://github.com/steineggerlab/foldseek/releases/download/11-b853a93/foldseek-linux-avx2.tar.gz",
+      "bytes": 12342464,
+      "sha256": "322a33e62ac13b63b5f467b825c3c295b129deb4e0f0a445122478fee07859cf"
+    },
+    {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam39.0/Pfam-A.seed.gz",
+      "bytes": 234455300,
+      "sha256": "0b8404dccb85098f53f114e229374c1b6242e67d72557b60caf05e0ac88ebb4a"
+    }
+  ],
+  "families": {
+    "PF13843": {
+      "version": "PF13843.13",
+      "sequences": 26,
+      "identities": 26,
+      "accessions": 26,
+      "missing": [],
+      "sha256": "d102f2ace2e33f6c967e0286a8aed307a8a1ec28803c80958dce5940e7e57be3"
+    },
+    "PF07592": {
+      "version": "PF07592.19",
+      "sequences": 16,
+      "identities": 16,
+      "accessions": 16,
+      "missing": [],
+      "sha256": "344af32104491d37c5bd3856af1a4356f697a3dd6b32ffd86c3e1c57867e8488"
+    },
+    "PF18758": {
+      "version": "PF18758.9",
+      "sequences": 231,
+      "identities": 231,
+      "accessions": 231,
+      "missing": [],
+      "sha256": "b56ea8035f2161d5ce1649b0182838ad7f567f31c3ecdb6fce78e4f5dcc4cba1"
+    },
+    "PF02735": {
+      "version": "PF02735.24",
+      "sequences": 172,
+      "identities": 172,
+      "accessions": 172,
+      "missing": [],
+      "sha256": "cef3f423bee87cfe5a085e5fbccf4d7f133d7bbf5faaa253025e81eb2ce16e70"
+    },
+    "PF03730": {
+      "version": "PF03730.21",
+      "sequences": 65,
+      "identities": 65,
+      "accessions": 65,
+      "missing": [],
+      "sha256": "a8194aabd4212a558a08db9f9e81f82895ba17f23ee69610d5c59fbc1a4434de"
+    },
+    "PF03731": {
+      "version": "PF03731.22",
+      "sequences": 12,
+      "identities": 12,
+      "accessions": 12,
+      "missing": [],
+      "sha256": "f78dbc4459fac7f3a00c321d7927823a1ad882084e75a2d5436424e2d576d336"
+    }
+  }
+}
