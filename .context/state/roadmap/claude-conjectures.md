@@ -240,3 +240,7 @@ Liatir a9c6062a-dea9-4a64-b2bb-4bdcd6a53621 verified the Pfam 39.0 and Foldseek 
 ## Mobile elements for the control panel
 
 The [final reference requests](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/reference-lock/requests.json), Liatir e5f8b2a9-17bc-4ec9-bb46-20f8a352e903, include an eventual successful response for UP001701514 and failed uncompressed transfers for the others. Run 546023ef-f096-46f0-b107-7748692ab71d, bundle 884dd952af4ec9d22ac44bae9270aa3527065885fc4ade24b0025a740a6a0aba, retrieved 51 piggyBac search results and DF003575703.2 with matching lengths and versions. Matching this limited panel cannot exclude other elements.
+
+## First serial model timing
+
+Run db21690d-5547-4653-a61b-faf01c8a404f took 1,258.253 s in the Plugin, including 1,173.378 s in the first reader. Version, coordinates and confidence agreed in the separate reader. From 22:56:52 to 23:18:54 UTC including a verified 69 MiB compressed archive, or about 22 h for 60 groups at the observed rate. Data access only. This exceeds the current lease. Stop between complete archives using the existing fresh-directory guard before group 049. A subsequent lease may use the checked previous group and resume in order at the first missing group. Preserve block and failure conditions.

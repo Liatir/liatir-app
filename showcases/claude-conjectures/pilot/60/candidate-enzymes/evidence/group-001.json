@@ -1,0 +1,13 @@
+{
+  "batch": 1,
+  "start": 128,
+  "end": 1152,
+  "states": {
+    "matched": 1024
+  },
+  "seconds": 1173.378,
+  "stop": null,
+  "complete": true,
+  "receipt": "111a974cbfe414830805a3f6d2079b86a38b2400a00272a6449e7960b1941f89",
+  "independent": true
+}

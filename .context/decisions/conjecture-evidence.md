@@ -292,3 +292,5 @@ A short transfer or a metadata link cannot stand in for the complete protein fil
 Remove tested organisms and close copies from the family alignments before building reference profiles. [Evidence](../state/roadmap/claude-conjectures.md#control-genomes-and-unfiltered-profiles).
 
 Use coordinates in the same assembly to evaluate overlap with these versioned mobile sequences. [Evidence](../state/roadmap/claude-conjectures.md#mobile-elements-for-the-control-panel).
+
+A time-limited lease can roll over only between checked groups. Never skip or resubmit a blocked group. [Evidence](../state/roadmap/claude-conjectures.md#first-serial-model-timing).
