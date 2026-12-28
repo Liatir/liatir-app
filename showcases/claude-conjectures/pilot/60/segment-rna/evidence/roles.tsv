@@ -1,0 +1,156 @@
+run	project	sample	label	role	flags
+ERR106424	PRJEB2907	SAMEA1570475	A_ricciae_cDNA_1	other species	shared sample; shared submitted ID
+ERR106425	PRJEB2907	SAMEA1570475	A_ricciae_cDNA_1	other species	shared sample; shared submitted ID
+ERR260376	PRJEB1794	SAMEA1878390	sample_AIG_104782	review linkage	shared sample; shared submitted ID
+ERR260377	PRJEB1794	SAMEA1878390	sample_AIG_104782	review linkage	base_count conflict; shared sample; shared submitted ID
+ERR260378	PRJEB1794	SAMEA1878390	sample_AIG_104782	review linkage	base_count conflict; shared sample; shared submitted ID
+ERR4469891	PRJEB39927	SAMEA7195705	AD1Y24d	previous or linked	replay
+ERR4469902	PRJEB39927	SAMEA7195697	AD1X24b	previous or linked	replay
+ERR4469903	PRJEB39927	SAMEA7195701	AD1X7b	previous or linked	replay
+ERR4469904	PRJEB39927	SAMEA7195699	AD1X24d	previous or linked	base_count conflict; replay
+ERR4469905	PRJEB39927	SAMEA7195703	AD1Y24b	previous or linked	replay
+ERR4469906	PRJEB39927	SAMEA7195707	AD1Y7c	previous or linked	replay
+ERR4469907	PRJEB39927	SAMEA7195704	AD1Y24c	previous or linked	replay
+ERR4469908	PRJEB39927	SAMEA7195702	AD1X7c	previous or linked	replay
+ERR4471099	PRJEB39927	SAMEA7195706	AD1Y7a	previous or linked	replay
+ERR4471100	PRJEB39927	SAMEA7195708	AD1Y7d	previous or linked	replay
+ERR4471101	PRJEB39927	SAMEA7195698	AD1X24c	previous or linked	replay
+ERR4471102	PRJEB39927	SAMEA7195700	AD1X7a	previous or linked	replay
+ERR4471104	PRJEB39927	SAMEA7195716	AD8Y24b	previous or linked	replay
+ERR4471105	PRJEB39927	SAMEA7195719	AD8Y7c	previous or linked	replay
+ERR4471106	PRJEB39927	SAMEA7195709	AD8X24b	previous or linked	replay
+ERR4471107	PRJEB39927	SAMEA7195720	AD8Y7d	previous or linked	replay
+ERR4471108	PRJEB39927	SAMEA7195715	AD8Y24a	previous or linked	replay
+ERR4471109	PRJEB39927	SAMEA7195711	AD8X24d	previous or linked	replay
+ERR4471110	PRJEB39927	SAMEA7195710	AD8X24c	previous or linked	replay
+ERR4471111	PRJEB39927	SAMEA7195717	AD8Y24c	previous or linked	replay
+ERR4471113	PRJEB39927	SAMEA7195714	AD8X7c	previous or linked	replay
+ERR4471114	PRJEB39927	SAMEA7195713	AD8X7b	previous or linked	replay
+ERR4471115	PRJEB39927	SAMEA7195712	AD8X7a	previous or linked	replay
+ERR4471116	PRJEB39927	SAMEA7195718	AD8Y7a	previous or linked	replay
+ERR454505	PRJEB5804	SAMEA2609937	Rro1	other species	verify specimen and strain
+SRR10409016	PRJNA588092	SAMN13226621	GSM4152122	previous or linked	replay
+SRR10409017	PRJNA588092	SAMN13226619	GSM4152123	previous or linked	replay
+SRR10409018	PRJNA588092	SAMN13226618	GSM4152124	previous or linked	replay
+SRR10409019	PRJNA588092	SAMN13226617	GSM4152125	previous or linked	replay
+SRR10409020	PRJNA588092	SAMN13226633	GSM4152126	previous or linked	replay
+SRR14827005	PRJNA680543	SAMN17103377	Avaga.GC067833	review linkage	shared readhash; shared runhash
+SRR14827006	PRJNA680543	SAMN17103376	Avaga.GC067832	review linkage	shared readhash; shared runhash
+SRR14827007	PRJNA680543	SAMN17103375	Avaga.GC067831	review linkage	shared readhash; shared runhash
+SRR14827008	PRJNA680543	SAMN17103374	Avaga.GC067814	review linkage	shared readhash; shared runhash
+SRR14827009	PRJNA680543	SAMN17103373	Avaga.GC067813	review linkage	shared readhash; shared runhash
+SRR14827010	PRJNA680543	SAMN17103372	Avaga.GC067812	check DNA identity	verify specimen and strain
+SRR14827011	PRJNA680543	SAMN17103371	Avaga.GC067811	review linkage	shared readhash; shared runhash
+SRR14827012	PRJNA680543	SAMN17103370	Avaga.VAOSW	check DNA identity	verify specimen and strain
+SRR14827013	PRJNA680543	SAMN17103378	Avaga.GC067834	review linkage	shared readhash; shared runhash
+SRR14827014	PRJNA680543	SAMN17103369	Avaga.TAOSW	check DNA identity	verify specimen and strain
+SRR14827015	PRJNA680543	SAMN17103368	Avaga.AAAOSW	check DNA identity	verify specimen and strain
+SRR2429147	PRJNA295486	SAMN04074832	Saline MBR at operation day of 43	previous or linked	replay
+SRR2430028	PRJNA295487	SAMN04074833	Rsoc092011	previous or linked	replay
+SRR2430030	PRJNA295488	SAMN04074834	Rsor102012	previous or linked	replay
+SRR2430032	PRJNA295489	SAMN04074835	Rtar112012	previous or linked	replay
+SRR26349669	PRJNA1025930	SAMN37730394	ZJ_35_1	other species	verify specimen and strain
+SRR26349670	PRJNA1025930	SAMN37730393	ZJ_25_3	other species	verify specimen and strain
+SRR26349671	PRJNA1025930	SAMN37730392	ZJ_25_2	other species	verify specimen and strain
+SRR26349672	PRJNA1025930	SAMN37730391	ZJ_25_1	other species	verify specimen and strain
+SRR26349673	PRJNA1025930	SAMN37730390	HX_35_3	other species	verify specimen and strain
+SRR26349674	PRJNA1025930	SAMN37730389	HX_35_2	other species	verify specimen and strain
+SRR26349675	PRJNA1025930	SAMN37730388	HX_35_1	other species	verify specimen and strain
+SRR26349676	PRJNA1025930	SAMN37730387	HX_25_3	other species	verify specimen and strain
+SRR26349677	PRJNA1025930	SAMN37730396	ZJ_35_3	other species	verify specimen and strain
+SRR26349678	PRJNA1025930	SAMN37730395	ZJ_35_2	other species	verify specimen and strain
+SRR26349679	PRJNA1025930	SAMN37730386	HX_25_2	other species	verify specimen and strain
+SRR26349680	PRJNA1025930	SAMN37730385	HX_25_1	other species	verify specimen and strain
+SRR27129952	PRJNA962496	SAMN34396047	HE1_cDNA2	check DNA identity	verify specimen and strain
+SRR27129953	PRJNA962496	SAMN34396046	Ctl3_cDNA	timing only	trial
+SRR27129954	PRJNA962496	SAMN34396045	Ctl2_cDNA	check DNA identity	verify specimen and strain
+SRR27129955	PRJNA962496	SAMN34396044	Ctl1_cDNA	check DNA identity	verify specimen and strain
+SRR27129956	PRJNA962496	SAMN34396043	HydX-8H-4	check DNA identity	verify specimen and strain
+SRR27129957	PRJNA962496	SAMN34396042	HydX-8H-3	check DNA identity	verify specimen and strain
+SRR27129958	PRJNA962496	SAMN34396041	HydX-8H-2	check DNA identity	verify specimen and strain
+SRR27129959	PRJNA962496	SAMN34396040	HydX-8H-1	check DNA identity	verify specimen and strain
+SRR27129960	PRJNA962496	SAMN34396039	HydX-2h30-4	check DNA identity	verify specimen and strain
+SRR27129961	PRJNA962496	SAMN34396038	HydX-2h30-3	check DNA identity	verify specimen and strain
+SRR27129962	PRJNA962496	SAMN34396011	DesX-Ctl-4	review linkage	shared readhash; shared runhash
+SRR27129963	PRJNA962496	SAMN34396037	HydX-2h30-2	check DNA identity	verify specimen and strain
+SRR27129964	PRJNA962496	SAMN34396036	HydX-2h30-1	check DNA identity	verify specimen and strain
+SRR27129965	PRJNA962496	SAMN34396035	HydX-0h-4	check DNA identity	verify specimen and strain
+SRR27129966	PRJNA962496	SAMN34396034	HydX-0h-3	check DNA identity	verify specimen and strain
+SRR27129967	PRJNA962496	SAMN34396033	HydX-0h-2	check DNA identity	verify specimen and strain
+SRR27129968	PRJNA962496	SAMN34396032	HydX-0h-1	check DNA identity	verify specimen and strain
+SRR27129969	PRJNA962496	SAMN34396031	HydX-Clt-4	review linkage	shared readhash; shared runhash
+SRR27129970	PRJNA962496	SAMN34396030	HydX-Clt-3	review linkage	shared readhash; shared runhash
+SRR27129971	PRJNA962496	SAMN34396029	HydX-Clt-2	review linkage	shared readhash; shared runhash
+SRR27129972	PRJNA962496	SAMN34396028	HydX-Clt-1	review linkage	shared readhash; shared runhash
+SRR27129973	PRJNA962496	SAMN34396010	DesX-Ctl-3	review linkage	shared readhash; shared runhash
+SRR27129974	PRJNA962496	SAMN34396027	DesX-24hreh-4	check DNA identity	verify specimen and strain
+SRR27129975	PRJNA962496	SAMN34396026	DesX-24hreh-3	check DNA identity	verify specimen and strain
+SRR27129976	PRJNA962496	SAMN34396025	DesX-24hreh-2	check DNA identity	verify specimen and strain
+SRR27129977	PRJNA962496	SAMN34396023	DesX-8hreh-4	check DNA identity	verify specimen and strain
+SRR27129978	PRJNA962496	SAMN34396022	DesX-8hreh-3	check DNA identity	verify specimen and strain
+SRR27129979	PRJNA962496	SAMN34396021	DesX-8hreh-2	check DNA identity	verify specimen and strain
+SRR27129980	PRJNA962496	SAMN34396017	DesX-2h30reh-2	check DNA identity	verify specimen and strain
+SRR27129981	PRJNA962496	SAMN34396020	DesX-8hreh-1	check DNA identity	verify specimen and strain
+SRR27129982	PRJNA962496	SAMN34396016	DesX-2h30reh-1	check DNA identity	verify specimen and strain
+SRR27129983	PRJNA962496	SAMN34396015	DesX-Des-4	check DNA identity	verify specimen and strain
+SRR27129984	PRJNA962496	SAMN34396072	Fer-24hreh-4	check DNA identity	verify specimen and strain
+SRR27129985	PRJNA962496	SAMN34396068	Fer-8hreh-4	check DNA identity	verify specimen and strain
+SRR27129986	PRJNA962496	SAMN34396069	Fer-24hreh-1	check DNA identity	verify specimen and strain
+SRR27129987	PRJNA962496	SAMN34396014	DesX-Des-3	check DNA identity	verify specimen and strain
+SRR27129988	PRJNA962496	SAMN34396067	Fer-8hreh-3	check DNA identity	verify specimen and strain
+SRR27129989	PRJNA962496	SAMN34396066	Fer-8hreh-2	check DNA identity	verify specimen and strain
+SRR27129990	PRJNA962496	SAMN34396065	Fer-8hreh-1	check DNA identity	verify specimen and strain
+SRR27129991	PRJNA962496	SAMN34396064	Fer-2h30reh-4	check DNA identity	verify specimen and strain
+SRR27129992	PRJNA962496	SAMN34396063	Fer-2h30reh-3	check DNA identity	verify specimen and strain
+SRR27129993	PRJNA962496	SAMN34396062	Fer-2h30reh-2	check DNA identity	verify specimen and strain
+SRR27129994	PRJNA962496	SAMN34396061	Fer-2h30reh-1	check DNA identity	verify specimen and strain
+SRR27129995	PRJNA962496	SAMN34396060	Fer-Des-4	check DNA identity	verify specimen and strain
+SRR27129996	PRJNA962496	SAMN34396059	Fer-Des-3	check DNA identity	verify specimen and strain
+SRR27129997	PRJNA962496	SAMN34396058	Fer-Des-2	check DNA identity	verify specimen and strain
+SRR27129998	PRJNA962496	SAMN34396013	DesX-Des-2	check DNA identity	verify specimen and strain
+SRR27129999	PRJNA962496	SAMN34396057	Fer-Des-1	check DNA identity	verify specimen and strain
+SRR27130000	PRJNA962496	SAMN34396056	Fer-Ctl-4	check DNA identity	verify specimen and strain
+SRR27130001	PRJNA962496	SAMN34396055	Fer-Ctl-3	check DNA identity	verify specimen and strain
+SRR27130002	PRJNA962496	SAMN34396054	Fer-Ctl-2	check DNA identity	verify specimen and strain
+SRR27130003	PRJNA962496	SAMN34396053	Fer-Ctl-1	check DNA identity	verify specimen and strain
+SRR27130004	PRJNA962496	SAMN34396052	R3_cDNA	check DNA identity	verify specimen and strain
+SRR27130005	PRJNA962496	SAMN34396051	R2_cDNA	check DNA identity	verify specimen and strain
+SRR27130006	PRJNA962496	SAMN34396050	R1_cDNA2	check DNA identity	verify specimen and strain
+SRR27130007	PRJNA962496	SAMN34396049	HE3_cDNA2	check DNA identity	verify specimen and strain
+SRR27130008	PRJNA962496	SAMN34396048	HE2_cDNA2	check DNA identity	verify specimen and strain
+SRR27130009	PRJNA962496	SAMN34396012	DesX-Des-1	check DNA identity	verify specimen and strain
+SRR27130010	PRJNA962496	SAMN34396019	DesX-2h30reh-4	check DNA identity	verify specimen and strain
+SRR27130011	PRJNA962496	SAMN34396018	DesX-2h30reh-3	check DNA identity	verify specimen and strain
+SRR27130012	PRJNA962496	SAMN34396008	DesX-Ctl-1	review linkage	shared readhash; shared runhash
+SRR30056273	PRJNA1142504	SAMN42945164	ground 21_57	check DNA identity	verify specimen and strain
+SRR30056274	PRJNA1142504	SAMN42945163	ground 13_56	check DNA identity	verify specimen and strain
+SRR30056275	PRJNA1142504	SAMN42945162	flight 8_27	check DNA identity	verify specimen and strain
+SRR30056276	PRJNA1142504	SAMN42945161	flight 2_24	check DNA identity	verify specimen and strain
+SRR30056277	PRJNA1142504	SAMN42945160	flight 6_52	check DNA identity	verify specimen and strain
+SRR30056278	PRJNA1142504	SAMN42945159	flight 4_51	check DNA identity	verify specimen and strain
+SRR30056279	PRJNA1142504	SAMN42945158	flight 7_26	check DNA identity	verify specimen and strain
+SRR30056280	PRJNA1142504	SAMN42945157	flight 3_25	check DNA identity	verify specimen and strain
+SRR30056281	PRJNA1142504	SAMN42945170	ground 20_31	check DNA identity	verify specimen and strain
+SRR30056282	PRJNA1142504	SAMN42945169	ground 14_28	check DNA identity	verify specimen and strain
+SRR30056283	PRJNA1142504	SAMN42945168	ground 18_55	check DNA identity	verify specimen and strain
+SRR30056284	PRJNA1142504	SAMN42945167	ground 16_54	check DNA identity	verify specimen and strain
+SRR30056285	PRJNA1142504	SAMN42945166	ground 19_30	check DNA identity	verify specimen and strain
+SRR30056286	PRJNA1142504	SAMN42945165	ground 15_29	check DNA identity	verify specimen and strain
+SRR30056287	PRJNA1142504	SAMN42945156	flight 9_53	check DNA identity	verify specimen and strain
+SRR30056288	PRJNA1142504	SAMN42945155	flight 1_50	check DNA identity	verify specimen and strain
+SRR3185495	PRJNA313073	SAMN04514955	Adineta_vagaMBL	short reserved	reserved; shared sample; shared submitted ID
+SRR3187155	PRJNA313073	SAMN04514955	Adineta_vagaMBL	short reserved	reserved; shared sample; shared submitted ID
+SRR515236	PRJNA169047	SAMN01057205	Hr mtDNA	other species	base_count conflict; shared experiment; shared sample; shared submitted ID
+SRR515238	PRJNA169045	SAMN01057207	Pa mtDNA	other species	base_count conflict
+SRR515239	PRJNA169044	SAMN01057208	Pr mtDNA	other species	base_count conflict
+SRR515240	PRJNA169043	SAMN01057209	Ar mtDNA	other species	base_count conflict
+SRR516048	PRJNA169047	SAMN01057205	Hr mtDNA	other species	base_count conflict; shared experiment; shared sample; shared submitted ID
+SRR7962065	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962066	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962067	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962068	PRJNA494578	SAMN01995737	Adineta_vagaMBL	timing only	replay; shared sample; shared submitted ID; trial
+SRR7962069	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962070	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962071	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962072	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID
+SRR7962073	PRJNA494578	SAMN01995737	Adineta_vagaMBL	previous or linked	linked exclusion; shared sample; shared submitted ID

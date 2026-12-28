@@ -1,0 +1,204 @@
+{
+  "references": {
+    "ecoli": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz",
+      "md5": "c13d459b5caa702ff7e1f26fe44b8ad7",
+      "sha256": "a96d3cfa58c88d477013c768f90a11d2386d42a70d566abfb6d9013dcbd24255"
+    },
+    "chlorella": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/GCF_000147415.1_v_1.0/GCF_000147415.1_v_1.0_genomic.fna.gz",
+      "md5": "afd30206d24e23029f318fb83d274981",
+      "sha256": "0b5c5666154b798eb999c00f95329524002755ea0ddf34dffad2f6cebd57ab58"
+    }
+  },
+  "placements": {
+    "EU643497.1": {
+      "contig": "CP075493.1",
+      "start": 6773689,
+      "end": 6774409,
+      "mapq": 60,
+      "fraction": 0.9822,
+      "spliced": true,
+      "eligible": true
+    },
+    "EU643498.1": {
+      "contig": "CP075496.1",
+      "start": 3029740,
+      "end": 3030497,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "EU643499.1": {
+      "contig": "CP075495.1",
+      "start": 14146578,
+      "end": 14147138,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "EU643500.1": {
+      "contig": "CP075492.1",
+      "start": 9839125,
+      "end": 9839838,
+      "mapq": 27,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": false
+    },
+    "EU643501.1": {
+      "contig": "CP075496.1",
+      "start": 12869511,
+      "end": 12870128,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "EU643502.1": {
+      "contig": "CP075492.1",
+      "start": 5345483,
+      "end": 5346120,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "EU643503.1": {
+      "contig": "CP075496.1",
+      "start": 7404729,
+      "end": 7405423,
+      "mapq": 60,
+      "fraction": 0.9978,
+      "spliced": true,
+      "eligible": true
+    },
+    "EU643504.1": {
+      "contig": "CP075492.1",
+      "start": 4126983,
+      "end": 4127933,
+      "mapq": 60,
+      "fraction": 0.9968,
+      "spliced": true,
+      "eligible": true
+    },
+    "MF448337.1": {
+      "contig": "CP075495.1",
+      "start": 3691529,
+      "end": 3693068,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "MF448338.1": {
+      "contig": "CP075494.1",
+      "start": 4500369,
+      "end": 4501925,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "MF448339.1": {
+      "contig": "CP075494.1",
+      "start": 13778878,
+      "end": 13780581,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    },
+    "MK071275.1": {
+      "contig": "CP075497.1",
+      "start": 8803795,
+      "end": 8804884,
+      "mapq": 60,
+      "fraction": 0.9891,
+      "spliced": false,
+      "eligible": false
+    },
+    "MK185217.1": {
+      "contig": "CP075497.1",
+      "start": 5156777,
+      "end": 5158727,
+      "mapq": 60,
+      "fraction": 1.0,
+      "spliced": true,
+      "eligible": true
+    }
+  },
+  "transcripts": 13,
+  "mobile": 88,
+  "roles": {
+    "PRJEB2907": {
+      "other species": 2
+    },
+    "PRJEB1794": {
+      "review linkage": 3
+    },
+    "PRJEB39927": {
+      "previous or linked": 24
+    },
+    "PRJEB5804": {
+      "other species": 1
+    },
+    "PRJNA588092": {
+      "previous or linked": 5
+    },
+    "PRJNA680543": {
+      "review linkage": 7,
+      "check DNA identity": 4
+    },
+    "PRJNA295486": {
+      "previous or linked": 1
+    },
+    "PRJNA295487": {
+      "previous or linked": 1
+    },
+    "PRJNA295488": {
+      "previous or linked": 1
+    },
+    "PRJNA295489": {
+      "previous or linked": 1
+    },
+    "PRJNA1025930": {
+      "other species": 12
+    },
+    "PRJNA962496": {
+      "check DNA identity": 53,
+      "timing only": 1,
+      "review linkage": 7
+    },
+    "PRJNA1142504": {
+      "check DNA identity": 16
+    },
+    "PRJNA313073": {
+      "short reserved": 2
+    },
+    "PRJNA169047": {
+      "other species": 2
+    },
+    "PRJNA169045": {
+      "other species": 1
+    },
+    "PRJNA169044": {
+      "other species": 1
+    },
+    "PRJNA169043": {
+      "other species": 1
+    },
+    "PRJNA494578": {
+      "previous or linked": 8,
+      "timing only": 1
+    }
+  },
+  "sample_ids": {
+    "PRJNA680543": 4,
+    "PRJNA962496": 53,
+    "PRJNA1142504": 16
+  },
+  "independent": true
+}

@@ -274,3 +274,5 @@ Use the small CPU server only for the already fixed model list. Preserve indepen
 Keep original deposited transcripts for technical positive controls distinct from the question of a gene wholly inside a rare piece. [Evidence](../state/roadmap/claude-conjectures.md#deposited-transcripts).
 
 Count the twelve capped ends as a successful negative control for these breaks only. No animal expansion follows from one control. [Evidence](../state/roadmap/claude-conjectures.md#capped-worm-breaks).
+
+Retain the archive expansion with the actual sample aliases and separately verify conditions. Shared specimens and trial-linked releases cannot count as new independent material. [Evidence](../state/roadmap/claude-conjectures.md#rna-placement-and-roles).
