@@ -226,3 +226,7 @@ The first [rental bill](../state/roadmap/claude-conjectures.md#archive-union) su
 ## 28 December 2026 · release membership check
 
 Use [60 Candidate enzymes](../../showcases/claude-conjectures/pilot/60/candidate-enzymes/refseq.py) on all three RefSeq releases identified from the assembly reports. Test exact identity independently and retain the strongest local matches to assess alternative versions. No substitution of fragments for a known full-length control. The original top-five criterion remains in force.
+
+## 28 December 2026 · short RNA sample labels
+
+The [methods and archive descriptions](../state/roadmap/claude-conjectures.md#control-identities) support two reported biological preparations under one BioSample. The labels do not imply two independent studies or a treatment contrast. Do not infer independence from filenames alone.

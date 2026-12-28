@@ -1,0 +1,22 @@
+{
+  "status": 0,
+  "workspace": "60 Controls refseq",
+  "run": {
+    "id": "63132252-95d9-4b2a-bf5f-37d73e9b71ab",
+    "name": "60 Candidate enzymes",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Candidate enzymes",
+        "status": "done",
+        "durationMs": 30679
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Control evidence",
+        "path": "/data/profile-refseq/.local/share/app.liatir.app/.liatir/.main/data/workspaces/be7f9fdd-0439-466d-9dff-c9770af8308b/runs/0563233a-0917-4ee7-b868-290c5b2816de/output/refseq.json"
+      }
+    ]
+  }
+}

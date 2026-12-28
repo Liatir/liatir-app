@@ -1,0 +1,131 @@
+{
+  "recount": true,
+  "releases": {
+    "GCF_000141845.1_ASM14184v1": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/141/845/GCF_000141845.1_ASM14184v1/GCF_000141845.1_ASM14184v1_protein.faa.gz",
+      "md5": "9df9e4d08ea925fb945c0cf9d94adbdc",
+      "sha256": "e88f3c50982d0efdeec6e2b5dbb15e337f764837f5996b4e9cb3150cf37c38eb",
+      "size": 153136,
+      "entries": 463,
+      "controls": {
+        "XP_001449211.1": {
+          "exact": [],
+          "first": [],
+          "near": []
+        }
+      }
+    },
+    "GCF_000165425.1_ASM16542v1": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/425/GCF_000165425.1_ASM16542v1/GCF_000165425.1_ASM16542v1_protein.faa.gz",
+      "md5": "3a3eb8f912b96fc9cfbd4349e46c9255",
+      "sha256": "fa722e35f5a818dc52cdbdf80fceb2cd4ea3c621be0aac41ad866da25cb0c03c",
+      "size": 11060759,
+      "entries": 39642,
+      "controls": {
+        "XP_001449211.1": {
+          "exact": [
+            "XP_001449211.1"
+          ],
+          "first": [
+            {
+              "qseqid": "XP_001449211.1",
+              "sseqid": "XP_001449211.1",
+              "qlen": "1065",
+              "slen": "1065",
+              "length": "1065",
+              "pident": "100.000",
+              "qcovs": "100",
+              "evalue": "0.0",
+              "bitscore": "2220"
+            },
+            {
+              "qseqid": "XP_001449211.1",
+              "sseqid": "XP_001444348.1",
+              "qlen": "1065",
+              "slen": "1085",
+              "length": "289",
+              "pident": "23.529",
+              "qcovs": "26",
+              "evalue": "5.85e-09",
+              "bitscore": "60.8"
+            }
+          ],
+          "near": [
+            "XP_001449211.1"
+          ]
+        }
+      }
+    },
+    "GCF_000189635.1_JCVI-TTA1-2.2": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_protein.faa.gz",
+      "md5": "45a286a1cfaa950f093777ba612b0cfd",
+      "sha256": "9c6c51f432b5a8806dc034ec846213215514ab1a384edf9f298d6cf4a0af5bc5",
+      "size": 10117301,
+      "entries": 26996,
+      "controls": {
+        "BAI68043.1": {
+          "exact": [],
+          "first": [
+            {
+              "qseqid": "BAI68043.1",
+              "sseqid": "XP_012654321.1",
+              "qlen": "1363",
+              "slen": "1199",
+              "length": "1199",
+              "pident": "100.000",
+              "qcovs": "88",
+              "evalue": "0.0",
+              "bitscore": "2425"
+            },
+            {
+              "qseqid": "BAI68043.1",
+              "sseqid": "XP_001030237.2",
+              "qlen": "1363",
+              "slen": "1220",
+              "length": "522",
+              "pident": "31.992",
+              "qcovs": "36",
+              "evalue": "3.22e-65",
+              "bitscore": "243"
+            }
+          ],
+          "near": [
+            "XP_012654321.1"
+          ]
+        },
+        "BAI68044.1": {
+          "exact": [
+            "XP_001030237.2"
+          ],
+          "first": [
+            {
+              "qseqid": "BAI68044.1",
+              "sseqid": "XP_001030237.2",
+              "qlen": "1220",
+              "slen": "1220",
+              "length": "1220",
+              "pident": "100.000",
+              "qcovs": "100",
+              "evalue": "0.0",
+              "bitscore": "2491"
+            },
+            {
+              "qseqid": "BAI68044.1",
+              "sseqid": "XP_012654321.1",
+              "qlen": "1220",
+              "slen": "1199",
+              "length": "522",
+              "pident": "31.992",
+              "qcovs": "42",
+              "evalue": "3.20e-65",
+              "bitscore": "242"
+            }
+          ],
+          "near": [
+            "XP_001030237.2"
+          ]
+        }
+      }
+    }
+  }
+}

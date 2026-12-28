@@ -16,7 +16,9 @@ Update this table, commit and push after each finished step. Give the public rev
 | Founding DNA checks for A1 and A3 | Started | 28 December 2026 | a7b192e5, aqw2oe0xd8j9yb | Shared rental, $1.472/hour plus temporary disk |
 | A1 and A3 · source records for controls | Retrieved, Edmond access challenge remains | 28 December 2026 | f3ece508, e0725763 | Shared rental |
 | A1 · Prior work, specimens and known joins | Fresh register checked, original ten unresolved | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
-| A2 · Publish the ranking and test it on known enzymes | PiggyMac missing in first release, check other complete annotations | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
+| A2 · Publish the ranking and test it on known enzymes | RefSeq resolves PiggyMac and Tpb2, Tpb1 shorter and Ku80c pending | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
+| A2 · Complete RefSeq releases | Identity and counts independently checked, no ranks | 28 December 2026 | [Records](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/refseq.json), 843d3653 | Shared rental |
+| A3 · Short libraries | Two wild-type biological replicates reported, one sample ID | 28 December 2026 | [Article and archive](claude-conjectures.md#control-identities) | Shared rental |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
 | A3 · Reconcile the RNA archives and check detection | Rob1 exposures checked, controls pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
 | B1 · Time the search in a few species | Planned | | | |

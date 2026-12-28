@@ -1,0 +1,171 @@
+[
+  {
+    "label": "GCF_000141845.1_ASM14184v1",
+    "attempt": 1,
+    "request": {
+      "requestId": "974f9a78-2746-488d-8411-5e819ba71615",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/141/845/GCF_000141845.1_ASM14184v1/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:35.868Z",
+    "status": 200,
+    "durationMs": 1508,
+    "file": "GCF_000141845.1_ASM14184v1-1.txt",
+    "size": 1353,
+    "sha256": "9e6628248a2a68d1c525682d086e2db1cfdd23522f0bf84c23f8f8c7ce0c1ff7",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sun, 31 Mar 2024 12:33:56 GMT"
+  },
+  {
+    "label": "GCF_000165425.1_ASM16542v1",
+    "attempt": 1,
+    "request": {
+      "requestId": "bef7da5a-6105-4b90-991d-58df5d8eaf0c",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/425/GCF_000165425.1_ASM16542v1/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:37.883Z",
+    "status": 200,
+    "durationMs": 507,
+    "file": "GCF_000165425.1_ASM16542v1-1.txt",
+    "size": 2043,
+    "sha256": "c5944ed0b540b5b3f236130969fcba4c8fb52601fce2826ee79c6ac361618d0f",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sat, 19 Oct 2024 03:35:01 GMT"
+  },
+  {
+    "label": "GCF_000189635.1_JCVI-TTA1-2.2",
+    "attempt": 1,
+    "request": {
+      "requestId": "3bb03af2-7f95-47af-99d1-7c31075431cc",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:38.897Z",
+    "status": 200,
+    "durationMs": 534,
+    "file": "GCF_000189635.1_JCVI-TTA1-2.2-1.txt",
+    "size": 2109,
+    "sha256": "90b04b2b42065f78d9ab7b6f9948ee962b39bf5480eef720b5d0c7f055596ff7",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sat, 19 Oct 2024 03:35:18 GMT"
+  },
+  {
+    "label": "paramecium",
+    "attempt": 1,
+    "request": {
+      "requestId": "47fe0dd9-1f9d-4e5d-8258-896cb79d3f74",
+      "method": "GET",
+      "url": "https://paramecium.i2bc.paris-saclay.fr/download/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:39.938Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://paramecium.i2bc.paris-saclay.fr/download/)",
+    "file": "paramecium-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "paramecium",
+    "attempt": 2,
+    "request": {
+      "requestId": "82358356-0b21-4354-b96c-fd3d51f16db9",
+      "method": "GET",
+      "url": "https://paramecium.i2bc.paris-saclay.fr/download/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:59.446Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://paramecium.i2bc.paris-saclay.fr/download/)",
+    "file": "paramecium-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "para-51",
+    "attempt": 1,
+    "request": {
+      "requestId": "6a6f9aab-2101-47a4-b7de-4eecf6a092be",
+      "method": "GET",
+      "url": "https://paramecium.i2bc.paris-saclay.fr/download/Paramecium/tetraurelia/51/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:14.954Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://paramecium.i2bc.paris-saclay.fr/download/Paramecium/tetraurelia/51/)",
+    "file": "para-51-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "para-51",
+    "attempt": 2,
+    "request": {
+      "requestId": "00ade34f-0285-433f-a160-e8e10cb818eb",
+      "method": "GET",
+      "url": "https://paramecium.i2bc.paris-saclay.fr/download/Paramecium/tetraurelia/51/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:34.463Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://paramecium.i2bc.paris-saclay.fr/download/Paramecium/tetraurelia/51/)",
+    "file": "para-51-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ku80-identifiers",
+    "attempt": 1,
+    "request": {
+      "requestId": "bc291d7f-1500-423d-9e1d-6be0f49628e7",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=protein&term=%22Paramecium+tetraurelia%22%5BOrganism%5D+AND+%28PTET.51.1.P1140146+OR+PTET.51.1.G1140146+OR+KU80C%29&retmode=json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:49.971Z",
+    "status": 200,
+    "durationMs": 1566,
+    "file": "ku80-identifiers-1.txt",
+    "size": 490,
+    "sha256": "2e878f2b982c903d14b0161300bbd5ee96b7fdefb0b64ca4b7e9b5285a76c2b2",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "GCA_025491095.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "46a48ee0-b6b5-49bf-ad55-13c7bf46a565",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_025491095.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:52.044Z",
+    "status": 200,
+    "durationMs": 526,
+    "file": "GCA_025491095.1-1.txt",
+    "size": 2537,
+    "sha256": "bf4fd9815e6d054b720b12b2e4136c206923287bbe9192f915acf4cbff8fe7be",
+    "type": "application/json"
+  },
+  {
+    "label": "GCA_019059635.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "b740b8fc-0497-4df2-a064-ac94ec6e3694",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_019059635.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:53.077Z",
+    "status": 200,
+    "durationMs": 944,
+    "file": "GCA_019059635.1-1.txt",
+    "size": 2419,
+    "sha256": "ae12f5839a7e0ccd33b45d9669631736391c64502168c1383b43f1494bfc8d04",
+    "type": "application/json"
+  }
+]

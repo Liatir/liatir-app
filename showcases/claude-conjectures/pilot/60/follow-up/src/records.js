@@ -240,3 +240,23 @@ batches.landmarks = [
   ['bleph-index',url('https://edmond.mpg.de/api/search',{q:'10.17617/3.83',type:'file',per_page:100})],
   ...['SRR7962068','SRR27129953','SRR3185495','SRR3187155'].map(report)
 ];
+
+batches['reference-pairs']=[
+  ...['980/654/785/GCA_980654785.1_ptetraurelia_mac_51_v2.0',
+    '980/650/655/GCA_980650655.1_ptetraurelia_mic_51_v1.3',
+    '016/584/475/GCA_016584475.1_JCVI_TeTherMIC_3',
+    '013/425/905/GCA_013425905.1_ASM1342590v1'].map(p=>[p.split('/').pop(),'https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/'+p+'/md5checksums.txt']),
+  ['ku-files',url('https://pmc-oa-opendata.s3.amazonaws.com/',{'list-type':2,prefix:'PMC7161955.'})],
+  ['worm-assembly',url(ena+'filereport',{...reads,accession:'PRJNA644888'})],
+  ['tet-annotation',url(eutils+'efetch.fcgi',{db:'protein',id:'XP_012654321.1,XP_001030237.2',rettype:'gp',retmode:'text'})],
+  ['tpb-locus',url(europe+'search',{query:'"TTHERM_000309879" OR ("TPB1" AND "Tetrahymena" AND "annotation")',resultType:'core',format:'json'})],
+  ['tgd','https://tetrahymena.org/'],
+  ['tet-release','https://www.ciliate.org/index.php/home/downloads'],
+  ['tet-uniprot',uniprot('taxonomy_id:5911 AND (gene:TPB1 OR gene:TTHERM_000309879 OR gene:TPB2)')],
+  ['ku-paramecium','https://paramecium.i2bc.paris-saclay.fr/'],
+  ['ku-site','https://parameciumdb.i2bc.paris-saclay.fr/'],
+  ['pfam',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'piggybac',page_size:100})],
+  ['ku-pfam',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'Ku70',page_size:100})],
+  ['dfam','https://www.dfam.org/api/families/DF003575703'],
+  ['athena',url(eutils+'esearch.fcgi',{db:'nuccore',term:'"Adineta vaga"[Organism] AND (Athena OR retrotransposon OR transposon) AND 1000:30000[SLEN]',retmode:'json',retmax:100})]
+];

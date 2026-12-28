@@ -1,0 +1,223 @@
+[
+  {
+    "label": "worm-files",
+    "attempt": 1,
+    "request": {
+      "requestId": "c1672143-6ca8-4e61-8837-04a6268f6e5f",
+      "method": "GET",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9729473.",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:35.870Z",
+    "status": 200,
+    "durationMs": 946,
+    "file": "worm-files-1.txt",
+    "size": 1187,
+    "sha256": "ed2c4f762d7d8317675352864e487c41f5f949eea99c7b22cde6af66df73a4f1",
+    "type": "application/xml"
+  },
+  {
+    "label": "worm-geo",
+    "attempt": 1,
+    "request": {
+      "requestId": "783aaef7-412e-42d8-9b9c-8bbb3a2f6726",
+      "method": "GET",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213886&targ=all&form=text&view=brief",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:37.324Z",
+    "status": 200,
+    "durationMs": 11350,
+    "file": "worm-geo-1.txt",
+    "size": 292367,
+    "sha256": "bde9b8ef30185b4156a9c67bf2c1f741335f3817c6bd1d23757b6f5a740c4a01",
+    "type": "geo/text"
+  },
+  {
+    "label": "worm-runs",
+    "attempt": 1,
+    "request": {
+      "requestId": "41c99426-54c7-40ca-b257-b4c780776c72",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&accession=PRJNA882448",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:49.199Z",
+    "status": 200,
+    "durationMs": 4956,
+    "file": "worm-runs-1.txt",
+    "size": 19497,
+    "sha256": "98ed95154d4ed0bc162c45f3ac9d72952fc6b43752c34e94f77b1968955f49fd",
+    "type": "text/plain"
+  },
+  {
+    "label": "worm-genome",
+    "attempt": 1,
+    "request": {
+      "requestId": "14ef3b61-fff2-430a-ae80-aa9e767650cc",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/Oscheius%20tipulae/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:54.664Z",
+    "status": 200,
+    "durationMs": 1153,
+    "file": "worm-genome-1.txt",
+    "size": 50751,
+    "sha256": "13aaf1ca9c361cc1c8b45ed2882c520d0f6b6838a3545284acc7862954d44414",
+    "type": "application/json"
+  },
+  {
+    "label": "small-rna",
+    "attempt": 1,
+    "request": {
+      "requestId": "15553662-a2ad-47b5-8982-220b3c75ede7",
+      "method": "GET",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:56.328Z",
+    "status": 200,
+    "durationMs": 610,
+    "file": "small-rna-1.txt",
+    "size": 243090,
+    "sha256": "84c29ce55580af812d05693d4e3717a02ddffa2ef462f5bcad9987767a237043",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "small-files",
+    "attempt": 1,
+    "request": {
+      "requestId": "80a7fee9-f5ac-49d6-931b-fc34e3993a03",
+      "method": "GET",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC4858778.",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:57.462Z",
+    "status": 200,
+    "durationMs": 552,
+    "file": "small-files-1.txt",
+    "size": 257,
+    "sha256": "35dbec4c22d01d6b4255ac118e8b11c5391092e5c227ed55815033abbf14d273",
+    "type": "application/xml"
+  },
+  {
+    "label": "bleph-files",
+    "attempt": 1,
+    "request": {
+      "requestId": "67fe1e17-18b0-473f-9cf7-e351b07030ee",
+      "method": "GET",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9942856.",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:58.521Z",
+    "status": 200,
+    "durationMs": 689,
+    "file": "bleph-files-1.txt",
+    "size": 3735,
+    "sha256": "02046fb61e7cdd961d3dff6e84a250e6dbdb208573a88f5967da765f5a916bdd",
+    "type": "application/xml"
+  },
+  {
+    "label": "bleph-paper",
+    "attempt": 1,
+    "request": {
+      "requestId": "97ac12a8-4df8-415d-b9fa-4bf5a41e3865",
+      "method": "GET",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9942856/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:20:59.718Z",
+    "status": 200,
+    "durationMs": 611,
+    "file": "bleph-paper-1.txt",
+    "size": 288110,
+    "sha256": "f8f2f3f8bb213a07dc75e1a4d52ba9cca1d4ee63085bdf45f804bff46ae42580",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "bleph-index",
+    "attempt": 1,
+    "request": {
+      "requestId": "b56e6b98-0582-4492-aea0-c113f50f90d1",
+      "method": "GET",
+      "url": "https://edmond.mpg.de/api/search?q=10.17617%2F3.83&type=file&per_page=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:00.855Z",
+    "status": 403,
+    "durationMs": 2306,
+    "file": "bleph-index-1.txt",
+    "size": 7061,
+    "sha256": "b10972bda93401e716ab619abcb3f9f941fcd6aafa8bdd0c3e582f86079d4b50",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "SRR7962068",
+    "attempt": 1,
+    "request": {
+      "requestId": "ea119f2e-8d49-4fc3-ba0c-8d2e13e72a58",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&accession=SRR7962068",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:03.670Z",
+    "status": 200,
+    "durationMs": 4401,
+    "file": "SRR7962068-1.txt",
+    "size": 868,
+    "sha256": "aa50b6dd70568e6ef6a9fd3add1da0fd1044bdbba703c3a631eec4a48b0e8e17",
+    "type": "text/plain"
+  },
+  {
+    "label": "SRR27129953",
+    "attempt": 1,
+    "request": {
+      "requestId": "02666145-b4c4-4668-be41-8eb5eadcf849",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&accession=SRR27129953",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:08.579Z",
+    "status": 200,
+    "durationMs": 1332,
+    "file": "SRR27129953-1.txt",
+    "size": 881,
+    "sha256": "c2d6abef7266eff62d3a373d429c5ebe0fad875d598b7de04cab5550f3906433",
+    "type": "text/plain"
+  },
+  {
+    "label": "SRR3185495",
+    "attempt": 1,
+    "request": {
+      "requestId": "3384c88e-a09d-4d67-bfc4-26e71d863225",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&accession=SRR3185495",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:10.418Z",
+    "status": 200,
+    "durationMs": 762,
+    "file": "SRR3185495-1.txt",
+    "size": 830,
+    "sha256": "d684b5159ccf4b336da62932caab479bb332fe33205171a0b1f798824b70acfd",
+    "type": "text/plain"
+  },
+  {
+    "label": "SRR3187155",
+    "attempt": 1,
+    "request": {
+      "requestId": "7ab3071d-4c7d-4f72-98c6-3d4c857e4587",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&accession=SRR3187155",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:21:11.688Z",
+    "status": 200,
+    "durationMs": 594,
+    "file": "SRR3187155-1.txt",
+    "size": 836,
+    "sha256": "3ce95ac96be731fa9431df3412664c9d75d6ca07386b57baa606e847f3ffb15b",
+    "type": "text/plain"
+  }
+]
