@@ -1,0 +1,159 @@
+[
+  {
+    "label": "manifest-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "f7ca5d4f-be74-422a-baff-1d7c12dfa313",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/491/095/GCA_025491095.1_ASM2549109v1/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:18.120Z",
+    "status": 200,
+    "durationMs": 478,
+    "file": "manifest-0-1.txt",
+    "size": 637,
+    "sha256": "8f0746d473f05fd379dd95ae204086e5e82318b3b78b5b89ea344b4f93483198",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sun, 27 Oct 2024 00:01:30 GMT"
+  },
+  {
+    "label": "manifest-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "37c7e412-8592-41de-a560-aa6ac33c7853",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/059/635/GCA_019059635.1_ASM1905963v1/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:19.131Z",
+    "status": 200,
+    "durationMs": 445,
+    "file": "manifest-1-1.txt",
+    "size": 637,
+    "sha256": "1d95ab4c7289056f94116689a0e62739352451c00c5344bfe1b6ef8033481255",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Sat, 26 Oct 2024 05:36:28 GMT"
+  },
+  {
+    "label": "proteomes-1857775",
+    "attempt": 1,
+    "request": {
+      "requestId": "864a60d5-8945-4532-8ec1-7740a50a4874",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/proteomes/search?query=taxonomy_id%3A1857775&format=json&size=50",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:20.091Z",
+    "status": 200,
+    "durationMs": 222,
+    "file": "proteomes-1857775-1.txt",
+    "size": 151,
+    "sha256": "2f4a7e21a1aced3b867ca756a9274eea463c43948bcdd9ba4d5d60d9920bfa13",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "protein-1857775",
+    "attempt": 1,
+    "request": {
+      "requestId": "40f49680-1285-42f3-8928-a2b03e41c4c8",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=protein&term=txid1857775%5BOrganism%3Aexp%5D&retmode=json&retmax=5",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:20.842Z",
+    "status": 200,
+    "durationMs": 555,
+    "file": "protein-1857775-1.txt",
+    "size": 360,
+    "sha256": "84aad32aa3d47aa1a78152d0b7ce2d49a92e812612d80d10a2f552f433dcffc8",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "proteomes-360698",
+    "attempt": 1,
+    "request": {
+      "requestId": "788b6654-f9a0-44ba-9b0b-3975fac71ba5",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/proteomes/search?query=taxonomy_id%3A360698&format=json&size=50",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:21.923Z",
+    "status": 200,
+    "durationMs": 185,
+    "file": "proteomes-360698-1.txt",
+    "size": 225,
+    "sha256": "2e774e689f92d265f09c0131d28acf1362db9572452250e27d122b9df8cfd274",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "protein-360698",
+    "attempt": 1,
+    "request": {
+      "requestId": "6779e5b1-ebe6-4423-8ca8-9801e21637da",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=protein&term=txid360698%5BOrganism%3Aexp%5D&retmode=json&retmax=5",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:22.614Z",
+    "status": 200,
+    "durationMs": 516,
+    "file": "protein-360698-1.txt",
+    "size": 360,
+    "sha256": "ded9dee3e1913a1c00cb98b8e9cb8596b2ab8fa2ee36967d90c3b5241dbd4bd0",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "ifp2",
+    "attempt": 1,
+    "request": {
+      "requestId": "3c7a3b22-9d16-4025-9066-d501189f7e72",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=M67564.1&rettype=gb&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:23.648Z",
+    "status": 400,
+    "durationMs": 572,
+    "file": "ifp2-1.txt",
+    "size": 141,
+    "sha256": "4dd1059e5e6aa727c5372b9fe03d55d54c53ec8c750bab05f2f52335464abe9d",
+    "type": "text/plain; charset=UTF-8"
+  },
+  {
+    "label": "mobile",
+    "attempt": 1,
+    "request": {
+      "requestId": "0ae0d78c-0c3f-484e-b01f-64d5362311e0",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=protein&term=%22Trichoplusia+ni%22%5BOrganism%5D+AND+%28IFP2+OR+%22piggyBac+transposase%22%29&retmode=json&retmax=30",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:24.737Z",
+    "status": 200,
+    "durationMs": 347,
+    "file": "mobile-1.txt",
+    "size": 627,
+    "sha256": "4a0c8ef75d07c1b5093b9d3625582eacc917a295f95fe5e363e7af4b35cb1e6a",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "ifp2-paper",
+    "attempt": 1,
+    "request": {
+      "requestId": "4d81cc63-ef63-4535-b85e-3870baed6d27",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22IFP2%22+AND+%22piggyBac%22+AND+%22Trichoplusia%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:55:25.602Z",
+    "status": 200,
+    "durationMs": 730,
+    "file": "ifp2-paper-1.txt",
+    "size": 69977,
+    "sha256": "d1503cf62cbf9c378f073165f02fc990dcfef573e6286ca86586b0d0bffd3c97",
+    "type": "application/json;charset=UTF-8"
+  }
+]

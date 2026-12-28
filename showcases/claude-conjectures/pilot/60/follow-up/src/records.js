@@ -436,3 +436,13 @@ batches['outgroup-files']=[
   ['mobile',url(eutils+'esearch.fcgi',{db:'protein',term:'"Trichoplusia ni"[Organism] AND (IFP2 OR "piggyBac transposase")',retmode:'json',retmax:30})],
   ['ifp2-paper',url(europe+'search',{query:'"IFP2" AND "piggyBac" AND "Trichoplusia"',format:'json',resultType:'core',pageSize:10})]
 ];
+
+batches['outgroup-annotations']=[
+  ['moth-proteins',url(eutils+'efetch.fcgi',{db:'protein',id:'1321390693,1877782500,1877782499,1877782492,1877782491,23963668',rettype:'gp',retmode:'text'})],
+  ...['Brachionus asplanchnoidis','Proales similis'].flatMap((name,i)=>[
+    ['pmc-'+i,url(europe+'search',{query:'"'+name+'" AND (genome OR annotation) AND (data OR accession)',format:'json',resultType:'core',pageSize:15})],
+    ['deposits-'+i,url('https://api.datacite.org/dois',{query:'"'+name+'" AND (assembly OR proteome OR annotation OR genome)','page[size]':30})],
+    ['zenodo-'+i,url('https://zenodo.org/api/records',{q:'"'+name+'" AND (genome OR annotation)',size:25})],
+    ['dryad-'+i,url('https://datadryad.org/api/v2/search',{q:'"'+name+'"',per_page:20})]
+  ])
+];

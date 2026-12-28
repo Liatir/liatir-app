@@ -158,3 +158,5 @@ The profiles stage uses the public reference-lock tables in recorded order. For 
 Resample the existing independently classified artificial fragments (with replacement, seed 600356) to estimate the conditional four-vote limit for known deposited messages, each splice class and the two mobile families at the same eight doses and 100 replicates. Keep read-through, unspliced, shuffled and ordinary controls distinct. Report these as repeated draws from the 128 controls per class, never as new independent biological material. Preserve raw aliases and condition or time codes for each run. Count possible sample IDs twice and leave contrasts unverified in the absence of matched DNA.
 
 Group outgroup-files checks the manifests and protein releases available for the two named non-bdelloid controls, and a published ordinary mobile transposase from Trichoplusia. These are control identities, not scoring or a new candidate search.
+
+Use outgroup-annotations for the six indexed Trichoplusia records and deposited gene sets for the two specified assemblies. Do not silently substitute another isolate or predict new structures.

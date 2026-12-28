@@ -64,6 +64,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · Anonymous genes | 39,642 and 26,996 genes, no protein duplicates by GeneID | 29 December 2026 | [Denominators](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/anonymous.json), a1ce578c | Shared rental |
 | B3 · Masked new trial | 15,053,903 of 16,641,634 pairs uniquely placed. 322 seconds | 29 December 2026 | [SRR27129953](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/blind-new.json), f494b166 | Shared rental |
 | B3 · Conditional sensitivity and labels | Four to eight synthetic fragments. No verified DNA-matched contrast | 29 December 2026 | [Draws](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/resample.json) and [time codes](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/conditions.tsv), 81787f88 | Shared rental |
+| A2 · External comparison sets | Both assemblies are unannotated in the NCBI release, no matching UniProt proteome | 29 December 2026 | [Requests](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/outgroup-files/requests.json), a4c135b2 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

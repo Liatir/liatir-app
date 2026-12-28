@@ -306,3 +306,5 @@ No C1 search. Even the most favourable trial recovered only six planted examples
 Keep the two masked trials permanently excluded along with linked releases. [Evidence](../state/roadmap/claude-conjectures.md#first-masked-ordinary-timing).
 
 Library identifiers and different time codes cannot establish independent matched animals. [Evidence](../state/roadmap/claude-conjectures.md#rna-labels-and-conditional-fragment-sensitivity).
+
+Do not treat a genome without gene annotation or a short protein list as a complete proteome. [Evidence](../state/roadmap/claude-conjectures.md#outgroup-releases-and-annotation-gap).

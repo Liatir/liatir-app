@@ -282,3 +282,7 @@ SRR27129953, run 3aa7711a-111e-4a06-95f9-ea211a5cf747. The adapter step retained
 Run 1186c6ad-c8b7-4e1e-a552-a408fe51509e. Resampling independently classified artificial fragments gave the 95/100 criterion at eight for EU643497.1 and four for EU643498.1 and EU643499.1. Four also sufficed for each synthetic splice class and the two mobile-family labels. No false internal calls. This only resamples measured classifications. It cannot provide a biological detection limit.
 
 The 155 records retain their individual sample aliases, condition strings, submitted titles, collection dates and strain fields. The maximum numbers of candidate sample IDs for identity checks are 4, 53 and 16 for PRJNA680543, PRJNA962496 and PRJNA1142504, respectively. Rob1 has eight flight and eight ground records. Keep all codes separate including hydrated years and the different recovery times. None establishes a contrast matched at the founding DNA sites. Two published short preparations share one archive sample ID. Treat preparation and strain as separate questions.
+
+## Outgroup releases and annotation gap
+
+Source checks 2c86389d-01cf-4b9c-abad-e5cd954b5a62. Neither GCA_025491095.1 nor GCA_019059635.1 supplies a protein file. No organism proteome was listed by UniProt. NCBI Protein returns 25 and 416 records, insufficient for a whole-set comparison. Check deposited author annotations against the assembly and isolate. The direct IFP2 record query returned an error body. Six indexed protein records need resolution.
