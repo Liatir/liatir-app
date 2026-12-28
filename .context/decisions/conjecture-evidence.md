@@ -246,3 +246,7 @@ Before accepting the [protein aliases](../state/roadmap/claude-conjectures.md#co
 ## 28 December 2026 · control models
 
 [The gene-level assignments agree](../state/roadmap/claude-conjectures.md#control-identities). The deposited Tpb1 version is shorter. Keep it as annotated with that limitation and never add the missing 164 residues. A score for the gene cannot establish recovery of a missing domain. Keep Ku80c in the repair list only.
+
+## 28 December 2026 · no substitute from the methods project
+
+The [methods project check](../state/roadmap/claude-conjectures.md#methods-project-and-comparison-animals) found only contact libraries. Do not use any for genomic depth. Count an empty run inventory as a linkage issue until sample and species aliases have been checked.

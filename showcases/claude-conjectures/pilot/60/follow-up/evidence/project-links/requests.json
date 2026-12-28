@@ -1,0 +1,257 @@
+[
+  {
+    "label": "PRJEB40642",
+    "attempt": 1,
+    "request": {
+      "requestId": "3ce9fe68-9ca3-4d18-84f7-b181805d3196",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB40642",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:44.310Z",
+    "status": 200,
+    "durationMs": 191,
+    "file": "PRJEB40642-1.txt",
+    "size": 2099,
+    "sha256": "dc932ce7af0376b814823b4c4586452fdf6288f33dfbb6f6cb9442261a418c5b",
+    "type": "application/xml"
+  },
+  {
+    "label": "PRJEB40642-sra",
+    "attempt": 1,
+    "request": {
+      "requestId": "f634de3c-6101-4372-bc8a-6ffc9dc6f38a",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJEB40642%5BBioProject%5D&retmode=json&retmax=10000",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:45.008Z",
+    "status": 200,
+    "durationMs": 249,
+    "file": "PRJEB40642-sra-1.txt",
+    "size": 361,
+    "sha256": "2301b23c51c17132578ddca6cac5fe9c6e96301fad431760b4f605d84f9647ab",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "PRJEB40642-ena",
+    "attempt": 1,
+    "request": {
+      "requestId": "ba5c1513-1999-4c12-9362-cd5abf63a4c6",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=study_accession%3D%22PRJEB40642%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:45.767Z",
+    "status": 200,
+    "durationMs": 171,
+    "file": "PRJEB40642-ena-1.txt",
+    "size": 379,
+    "sha256": "74e5451a4032517d556b16be1117ae4d809bd391d53db9d3a21550060f26242b",
+    "type": "text/plain"
+  },
+  {
+    "label": "PRJEB36817",
+    "attempt": 1,
+    "request": {
+      "requestId": "2bcae2bf-7de5-47e0-8fb3-a80d75ea43f8",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB36817",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:46.446Z",
+    "status": 200,
+    "durationMs": 177,
+    "file": "PRJEB36817-1.txt",
+    "size": 3190,
+    "sha256": "09f25593b2d9c93022f7808317c5f0c02d0a3cb063933e0cd5e92d7402bfa2e2",
+    "type": "application/xml"
+  },
+  {
+    "label": "PRJEB36817-sra",
+    "attempt": 1,
+    "request": {
+      "requestId": "74ad2407-93fa-4122-83be-e9bf55df4eef",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJEB36817%5BBioProject%5D&retmode=json&retmax=10000",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:47.131Z",
+    "status": 200,
+    "durationMs": 1339,
+    "file": "PRJEB36817-sra-1.txt",
+    "size": 5058,
+    "sha256": "e34c312605915320cb50ba11be1290baf05a9bc2e04ddd28a0653b3b4c663710",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "PRJEB36817-ena",
+    "attempt": 1,
+    "request": {
+      "requestId": "877b14d6-f441-4080-adb8-8088e7f92de8",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=study_accession%3D%22PRJEB36817%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:48.977Z",
+    "status": 200,
+    "durationMs": 1091,
+    "file": "PRJEB36817-ena-1.txt",
+    "size": 215088,
+    "sha256": "db1d9549e87823ff8329706880c1c44c18c8636edba8ba26ffaa8c040f49da6a",
+    "type": "text/plain"
+  },
+  {
+    "label": "PRJEB77269",
+    "attempt": 1,
+    "request": {
+      "requestId": "c762bd17-dab8-479a-9c49-51cbfd19663d",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB77269",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:50.589Z",
+    "status": 200,
+    "durationMs": 421,
+    "file": "PRJEB77269-1.txt",
+    "size": 2490,
+    "sha256": "29d742e21615d91c02a80ca1cff0a6abfe13e356a7e2aa2f6215915de1132d13",
+    "type": "application/xml"
+  },
+  {
+    "label": "PRJEB77269-sra",
+    "attempt": 1,
+    "request": {
+      "requestId": "e461d546-9f0e-4b6a-8113-cbeffb0f0cb3",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJEB77269%5BBioProject%5D&retmode=json&retmax=10000",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:51.518Z",
+    "status": 200,
+    "durationMs": 274,
+    "file": "PRJEB77269-sra-1.txt",
+    "size": 361,
+    "sha256": "34eea9949c3ff6881805574f28a7b1f68cae7699d92a2bdf3673c934b3147763",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "PRJEB77269-ena",
+    "attempt": 1,
+    "request": {
+      "requestId": "551eaa96-bcf2-4ac4-8eda-9aa5a70cb14e",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=study_accession%3D%22PRJEB77269%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:52.300Z",
+    "status": 200,
+    "durationMs": 247,
+    "file": "PRJEB77269-ena-1.txt",
+    "size": 379,
+    "sha256": "74e5451a4032517d556b16be1117ae4d809bd391d53db9d3a21550060f26242b",
+    "type": "text/plain"
+  },
+  {
+    "label": "PRJEB73705",
+    "attempt": 1,
+    "request": {
+      "requestId": "5dff5d87-ed64-4b5b-a984-b1fbccf4b49a",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB73705",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:53.052Z",
+    "status": 200,
+    "durationMs": 1263,
+    "file": "PRJEB73705-1.txt",
+    "size": 2487,
+    "sha256": "8212ed26b4ac450e4ddf3d69c4184e92b54642f5be3d50d0b83bbd1ad00c5bf2",
+    "type": "application/xml"
+  },
+  {
+    "label": "PRJEB73705-sra",
+    "attempt": 1,
+    "request": {
+      "requestId": "c72f0574-c693-4add-b380-2350bbf0244e",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJEB73705%5BBioProject%5D&retmode=json&retmax=10000",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:54.822Z",
+    "status": 200,
+    "durationMs": 420,
+    "file": "PRJEB73705-sra-1.txt",
+    "size": 361,
+    "sha256": "d3e374dfa65e622284dab223de7ef3571109a71c610e165b47d8204fb3798593",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "PRJEB73705-ena",
+    "attempt": 1,
+    "request": {
+      "requestId": "92e7f522-231d-499f-a118-1f789073da2b",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=study_accession%3D%22PRJEB73705%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:55.750Z",
+    "status": 200,
+    "durationMs": 452,
+    "file": "PRJEB73705-ena-1.txt",
+    "size": 379,
+    "sha256": "74e5451a4032517d556b16be1117ae4d809bd391d53db9d3a21550060f26242b",
+    "type": "text/plain"
+  },
+  {
+    "label": "PRJEB41162",
+    "attempt": 1,
+    "request": {
+      "requestId": "8d0424bf-848f-4ef6-a87c-6701b724bd98",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJEB41162",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:56.710Z",
+    "status": 200,
+    "durationMs": 184,
+    "file": "PRJEB41162-1.txt",
+    "size": 2035,
+    "sha256": "48dadd0de057deb497ffedcab881f22936f79b17591113ee2fd0c9369b46e387",
+    "type": "application/xml"
+  },
+  {
+    "label": "PRJEB41162-sra",
+    "attempt": 1,
+    "request": {
+      "requestId": "3370da4d-75c3-457d-bdc7-4d9730756fc3",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=PRJEB41162%5BBioProject%5D&retmode=json&retmax=10000",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:57.402Z",
+    "status": 200,
+    "durationMs": 257,
+    "file": "PRJEB41162-sra-1.txt",
+    "size": 2990,
+    "sha256": "30522e2f3007f2e9f5cf8c2afb00733edd8a2eb12806dbdd3028109e5363adae",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "PRJEB41162-ena",
+    "attempt": 1,
+    "request": {
+      "requestId": "a5146a99-8b40-434e-b6a4-d69c95378147",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=study_accession%3D%22PRJEB41162%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:58.167Z",
+    "status": 200,
+    "durationMs": 638,
+    "file": "PRJEB41162-ena-1.txt",
+    "size": 113543,
+    "sha256": "7fc1525404029b9a7288d20a83b7e0e50cc21b33c35649030390eccb393af738",
+    "type": "text/plain"
+  }
+]

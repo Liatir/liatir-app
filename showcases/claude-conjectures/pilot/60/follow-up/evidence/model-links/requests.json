@@ -1,0 +1,279 @@
+[
+  {
+    "label": "tet-current",
+    "attempt": 1,
+    "request": {
+      "requestId": "840270b7-701a-4469-89b1-b9c8abb7412c",
+      "method": "GET",
+      "url": "https://tet.ciliate.org/downloads.php",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:44.316Z",
+    "status": 200,
+    "durationMs": 660,
+    "file": "tet-current-1.txt",
+    "size": 47356,
+    "sha256": "945b5ff3bfdf7f2e26d21b9258fd692484acd043721720aa2daffa0f45b1a314",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "label": "tet-genome-files",
+    "attempt": 1,
+    "request": {
+      "requestId": "94086b39-52f4-47f0-9c53-fa8e3e4b3052",
+      "method": "GET",
+      "url": "https://tet.ciliate.org/gne.php",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:45.488Z",
+    "status": 200,
+    "durationMs": 535,
+    "file": "tet-genome-files-1.txt",
+    "size": 15985,
+    "sha256": "93594c168c404c958b38073c5ffb7d5a4e38d4f9c6b49b514a52bf70ce5bad36",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "label": "pfam-info",
+    "attempt": 1,
+    "request": {
+      "requestId": "1e545ffc-3521-4290-a353-c97ec6ffdf71",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/relnotes.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:46.532Z",
+    "status": 200,
+    "durationMs": 5221,
+    "file": "pfam-info-1.txt",
+    "size": 25926,
+    "sha256": "7e340aabd578d1d215de90e2f823ab2d713acb33acf45a1950b34d0173a8c48c",
+    "type": "text/plain; charset=UTF-8",
+    "etag": "\"6546-661921c156196\"",
+    "modified": "Tue, 01 Dec 2026 13:00:24 GMT"
+  },
+  {
+    "label": "af-list",
+    "attempt": 1,
+    "request": {
+      "requestId": "80ef0b59-7a27-474a-ab8b-f32ea8df63b0",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/proteomes",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:52.284Z",
+    "status": 404,
+    "durationMs": 209,
+    "file": "af-list-1.txt",
+    "size": 22,
+    "sha256": "37ec4665a8102d115ffd1ac20dae94c98b4dac64b0c1a68228aa2a531caeb35d",
+    "type": "application/json"
+  },
+  {
+    "label": "af-bulk",
+    "attempt": 1,
+    "request": {
+      "requestId": "e6d1cccd-8bd1-42cf-a654-c06ea58c715a",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:53.000Z",
+    "status": 200,
+    "durationMs": 655,
+    "file": "af-bulk-1.txt",
+    "size": 4296,
+    "sha256": "07dace814f7d654526dfb837c233e36ba0170529ef2929aba09926a8896e5b33",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "af-archive",
+    "attempt": 1,
+    "request": {
+      "requestId": "0c0f82e4-1e12-4b9c-87c1-fe6e80a919f6",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:54.163Z",
+    "status": 200,
+    "durationMs": 137,
+    "file": "af-archive-1.txt",
+    "size": 12300,
+    "sha256": "14992fd6056afe1ec7dc3874bc1f664c13bdd1be249bde7008efd57bf64f9b3d",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "W7XIA7",
+    "attempt": 1,
+    "request": {
+      "requestId": "1e18578d-2507-40e3-ba0e-85541719ce2c",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/W7XIA7",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:54.808Z",
+    "status": 200,
+    "durationMs": 507,
+    "file": "W7XIA7-1.txt",
+    "size": 3821,
+    "sha256": "3bb9773c2de855a3dd1d4402ac33d3b8b77aa4b5dfae88925b8b62cf61be85b0",
+    "type": "application/json"
+  },
+  {
+    "label": "Q22BD4",
+    "attempt": 1,
+    "request": {
+      "requestId": "f7a2ec2f-19c6-4834-ae11-c9dff68dfa9c",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/Q22BD4",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:55.824Z",
+    "status": 200,
+    "durationMs": 199,
+    "file": "Q22BD4-1.txt",
+    "size": 3867,
+    "sha256": "94baf7446a734eeae64d6b017a4470d15f0cee13c908a8ec27c963f980310116",
+    "type": "application/json"
+  },
+  {
+    "label": "A0BLP5",
+    "attempt": 1,
+    "request": {
+      "requestId": "c116a068-51dc-4d38-bb19-d2ead25879bf",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/A0BLP5",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:56.537Z",
+    "status": 200,
+    "durationMs": 203,
+    "file": "A0BLP5-1.txt",
+    "size": 2924,
+    "sha256": "48736be1b96e78f256556dff9b9798d46d015cb4e937c42fda790fc61cae07a0",
+    "type": "application/json"
+  },
+  {
+    "label": "D2Z1K5",
+    "attempt": 1,
+    "request": {
+      "requestId": "ed5a8140-dba7-4a65-a1b8-13ef203a08e9",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/D2Z1K5",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:57.255Z",
+    "status": 404,
+    "durationMs": 280,
+    "file": "D2Z1K5-1.txt",
+    "size": 2,
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "type": "application/json"
+  },
+  {
+    "label": "D2Z1K6",
+    "attempt": 1,
+    "request": {
+      "requestId": "1c4892c3-6442-4ad6-8a25-2bd98bbaf07d",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/D2Z1K6",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:58.043Z",
+    "status": 200,
+    "durationMs": 209,
+    "file": "D2Z1K6-1.txt",
+    "size": 3841,
+    "sha256": "8b12cdd39dcea2c473db58bd33d0396e54949fa909e8a2745f327a58e78cccc4",
+    "type": "application/json"
+  },
+  {
+    "label": "dfam-piggy",
+    "attempt": 1,
+    "request": {
+      "requestId": "99583d9b-3372-410b-a585-00cf2372d95c",
+      "method": "GET",
+      "url": "https://www.dfam.org/api/families/DF000002302/sequence",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:58.760Z",
+    "status": 400,
+    "durationMs": 595,
+    "file": "dfam-piggy-1.txt",
+    "size": 191,
+    "sha256": "797b444a977f2069e68d7058755c30566d6d84ac9cfee509286f6691bf721f3b",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"bf-vuEtuJzoO9pghzoF9LCkQtdfOUs\""
+  },
+  {
+    "label": "pfam-family",
+    "attempt": 1,
+    "request": {
+      "requestId": "71616781-c9df-484a-b542-47e2b7647176",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/?search=PiggyBac&page_size=50",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:59.867Z",
+    "status": 204,
+    "durationMs": 480,
+    "file": "pfam-family-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "application/json"
+  },
+  {
+    "label": "pfam-tnp",
+    "attempt": 1,
+    "request": {
+      "requestId": "cb2537f5-b2ed-4628-850d-9fb68c4063b0",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/?search=Transposase&page_size=200",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:48:00.891Z",
+    "status": 200,
+    "durationMs": 18158,
+    "file": "pfam-tnp-1.txt",
+    "size": 17314,
+    "sha256": "2e4050ab30686c8ac3579e0240cbad12316ab9ca3feeb7084e7034851c447c3e",
+    "type": "application/json"
+  },
+  {
+    "label": "pfam-dde",
+    "attempt": 1,
+    "request": {
+      "requestId": "d55934f6-6a73-4410-bb5d-a01e9ae92085",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/?annotation=hmm",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:48:19.596Z",
+    "status": 200,
+    "durationMs": 5711,
+    "file": "pfam-dde-1.txt",
+    "size": 63683,
+    "sha256": "5b96626ff1eccc0985151a943d8ff1c7e5b764c6f834032b548d5853676fdadc",
+    "type": "application/gzip"
+  },
+  {
+    "label": "foldseek-release",
+    "attempt": 1,
+    "request": {
+      "requestId": "d30121bf-9752-4009-93a2-9026918a6a72",
+      "method": "GET",
+      "url": "https://api.github.com/repos/steineggerlab/foldseek/releases/latest",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:48:25.860Z",
+    "status": 200,
+    "durationMs": 455,
+    "file": "foldseek-release-1.txt",
+    "size": 18837,
+    "sha256": "b15dbb300b5bbd08060e6cee30775e7ead870580556c00a9e0103c595329d994",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"c7ff1f117c921a67f8ed809a45022068c1c18ce6dbeb9c86b241de068ceed3fd\"",
+    "modified": "Tue, 01 Dec 2026 03:37:00 GMT"
+  }
+]

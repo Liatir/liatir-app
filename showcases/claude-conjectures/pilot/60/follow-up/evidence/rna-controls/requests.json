@@ -1,0 +1,138 @@
+[
+  {
+    "label": "control-elements",
+    "attempt": 1,
+    "request": {
+      "requestId": "f0f6f1a1-381a-48b4-9b4e-8dd17f8a976d",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=%22Adineta+vaga%22%5BOrganism%5D+AND+%28Athena%5BTitle%5D+OR+Avmar%5BTitle%5D+OR+AvPB%5BTitle%5D%29&retmode=json&retmax=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:44.297Z",
+    "status": 200,
+    "durationMs": 507,
+    "file": "control-elements-1.txt",
+    "size": 642,
+    "sha256": "c544049d5234e44ec6f44d7d6f82262320510a00fa563ed377d3f52fc10bb335",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "rna-project",
+    "attempt": 1,
+    "request": {
+      "requestId": "cacdc23a-4660-4da6-af58-5f243930ee26",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&term=%22Adineta+vaga%22%5BOrganism%5D+AND+%28piRNA+OR+sRNA%29&retmode=json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:45.310Z",
+    "status": 200,
+    "durationMs": 877,
+    "file": "rna-project-1.txt",
+    "size": 741,
+    "sha256": "5de3e5e244995f8e7a20add544d5fe5326548e08aecdf6914184bd0f24cbb8de",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "growth",
+    "attempt": 1,
+    "request": {
+      "requestId": "4a64ecb3-4683-4b69-b989-475cfa753b1b",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Adineta+vaga%22+AND+%28%22housekeeping%22+OR+%22reference+genes%22+OR+%22qPCR%22%29&format=json&pageSize=40&resultType=core",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:46.696Z",
+    "status": 200,
+    "durationMs": 1449,
+    "file": "growth-1.txt",
+    "size": 276920,
+    "sha256": "3202cb19eef409ae588235e775d8dd59fdc700bf2d877651e6522c9f374bd780",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "rna-geo",
+    "attempt": 1,
+    "request": {
+      "requestId": "e7369bb9-0877-48f5-8f2a-231a1d12ab54",
+      "method": "GET",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=PRJNA313073",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:48.674Z",
+    "status": 200,
+    "durationMs": 259,
+    "file": "rna-geo-1.txt",
+    "size": 21538,
+    "sha256": "c4aa91c407c66d22c9ce66daee3f526132ea246416c8b2b519445d0b698f4661",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "short-project",
+    "attempt": 1,
+    "request": {
+      "requestId": "b6b09b2d-5eb9-4e02-b192-57d912bd6175",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR3185495%2CSRR3187155&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:49.441Z",
+    "status": 200,
+    "durationMs": 414,
+    "file": "short-project-1.txt",
+    "size": 16541,
+    "sha256": "96a411dc581a3362f1e3cd946f911d1bfce69d050808a610bd58507c01256edd",
+    "type": "text/xml"
+  },
+  {
+    "label": "food",
+    "attempt": 1,
+    "request": {
+      "requestId": "5eb8d76c-de32-4acf-bd46-f8f35ee21181",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000005845.2/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:50.367Z",
+    "status": 200,
+    "durationMs": 921,
+    "file": "food-1.txt",
+    "size": 2926,
+    "sha256": "216b044cd99ff7398b0c6e016ca7a782be4d565c3d597d45d1ec4c01e05a553b",
+    "type": "application/json"
+  },
+  {
+    "label": "algal",
+    "attempt": 1,
+    "request": {
+      "requestId": "bf363603-f41a-46a7-9b47-f25d4a81c6fc",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000147415.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:51.797Z",
+    "status": 200,
+    "durationMs": 454,
+    "file": "algal-1.txt",
+    "size": 3617,
+    "sha256": "6968f179bc55039196e3ad2ef9211e4b265a8c534d3903e81ce6eb33c5b6a236",
+    "type": "application/json"
+  },
+  {
+    "label": "v1-proteins",
+    "attempt": 1,
+    "request": {
+      "requestId": "91063d56-2536-4fc3-b0fd-5f6021db4599",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=protein&term=%22Adineta+vaga%22%5BOrganism%5D+AND+PRJEB1171%5BBioProject%5D&retmode=json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:47:52.760Z",
+    "status": 200,
+    "durationMs": 263,
+    "file": "v1-proteins-1.txt",
+    "size": 388,
+    "sha256": "9d07f50691dc9ae060801ead675c8c103437e19aa055783388a956286c91424a",
+    "type": "application/json; charset=UTF-8"
+  }
+]

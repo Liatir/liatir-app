@@ -1,0 +1,22 @@
+{
+  "status": 0,
+  "workspace": "60 Controls project-recount",
+  "run": {
+    "id": "6abac78a-2ce6-4f84-b5fc-00a907bc45b8",
+    "name": "60 Other animals",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Other animals",
+        "status": "done",
+        "durationMs": 30691
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Known places and independent counts",
+        "path": "/data/profile-project-recount/.local/share/app.liatir.app/.liatir/.main/data/workspaces/56475215-9247-43d1-b9cb-c25c8559b19b/runs/8df61d27-685b-404f-b61a-12d1bfe68c48/output/project-recount.json"
+      }
+    ]
+  }
+}
