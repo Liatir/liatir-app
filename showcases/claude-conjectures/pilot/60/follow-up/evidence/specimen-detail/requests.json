@@ -1,0 +1,444 @@
+[
+  {
+    "label": "SRR31402153",
+    "attempt": 1,
+    "request": {
+      "requestId": "f4246cb7-ae37-4167-856f-842f1b57e63e",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR31402153&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:12.378Z",
+    "status": 200,
+    "durationMs": 529,
+    "file": "SRR31402153-1.txt",
+    "size": 9375,
+    "sha256": "27c887e027bb22840fa6b12dc879c91337db624bca0de0aeb162e130cdf42c53",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR28276970",
+    "attempt": 1,
+    "request": {
+      "requestId": "2797cf4c-2a48-4a9d-9d2b-67964dd2b12f",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR28276970&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:13.439Z",
+    "status": 200,
+    "durationMs": 487,
+    "file": "SRR28276970-1.txt",
+    "size": 9744,
+    "sha256": "18aeeca425c843a50ced9b2e375ec1f6fa6319d129b60427faf11b7cc5a40555",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR29644392",
+    "attempt": 1,
+    "request": {
+      "requestId": "a23602c3-29e8-4f7d-a47b-9c27262d20a0",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR29644392&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:14.444Z",
+    "status": 200,
+    "durationMs": 459,
+    "file": "SRR29644392-1.txt",
+    "size": 9645,
+    "sha256": "8f36a19de8971f1483d21b0cda15406241e1fc9960821ee345a63c917c0145b1",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR29643407",
+    "attempt": 1,
+    "request": {
+      "requestId": "fe111ad7-6427-4ef5-9b89-cc1d7f39f93f",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR29643407&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:15.418Z",
+    "status": 200,
+    "durationMs": 596,
+    "file": "SRR29643407-1.txt",
+    "size": 9379,
+    "sha256": "c590eda389c510870eb284f8b7b6965c191f5b64d41c0ab7f65eed95ab247bb8",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR17965731",
+    "attempt": 1,
+    "request": {
+      "requestId": "2752af04-75e8-4aed-b417-bfb4910024df",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR17965731&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:16.530Z",
+    "status": 200,
+    "durationMs": 662,
+    "file": "SRR17965731-1.txt",
+    "size": 9445,
+    "sha256": "252476ed01f5d2293d0223ff4c5556d47c16397cc59fc17c1e05856adece5594",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR16121629",
+    "attempt": 1,
+    "request": {
+      "requestId": "51ffd480-29e9-42c0-97c7-e9440e81631e",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR16121629&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:17.708Z",
+    "status": 200,
+    "durationMs": 588,
+    "file": "SRR16121629-1.txt",
+    "size": 7837,
+    "sha256": "7d46cdb3104969a833438f9bc37594e302ed3c56fa5242e722b1c57c68abc69e",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR30130201",
+    "attempt": 1,
+    "request": {
+      "requestId": "fdf7ba5e-5841-4a6b-844e-33de3b4037a5",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR30130201&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:18.809Z",
+    "status": 200,
+    "durationMs": 570,
+    "file": "SRR30130201-1.txt",
+    "size": 8016,
+    "sha256": "ff07881885452a1c3c34a8a403044aa5c52829b05ed02e7cafd6b2ecdc79d7bc",
+    "type": "text/xml"
+  },
+  {
+    "label": "SRR20766634",
+    "attempt": 1,
+    "request": {
+      "requestId": "d317dd03-ac06-49a4-b4c2-7a2ea308be01",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=SRR20766634&retmode=xml",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:19.887Z",
+    "status": 200,
+    "durationMs": 585,
+    "file": "SRR20766634-1.txt",
+    "size": 8240,
+    "sha256": "2ae71bb3218a2eb118aa0697a0e9ca53799368bd9f2ae283026cf2c63f2e7dd1",
+    "type": "text/xml"
+  },
+  {
+    "label": "pmc-PRJNA1151129",
+    "attempt": 1,
+    "request": {
+      "requestId": "c63b7ecf-50f5-40fd-b80e-3d0479789364",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA1151129%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:20.982Z",
+    "status": 200,
+    "durationMs": 242,
+    "file": "pmc-PRJNA1151129-1.txt",
+    "size": 179,
+    "sha256": "4ab2f86a9bbccf198f6dec3c3e5d7bdb2d86f2c8d55fac8206d2978274cf6737",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA1151129",
+    "attempt": 1,
+    "request": {
+      "requestId": "5c7091da-f42a-497e-a0c0-c4254b34808a",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA1151129%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:21.739Z",
+    "status": 200,
+    "durationMs": 606,
+    "file": "oa-PRJNA1151129-1.txt",
+    "size": 1079,
+    "sha256": "d98737d8474bd581778a66c091a4e03162601a19a14525aea1149e935cafaebd",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA1085839",
+    "attempt": 1,
+    "request": {
+      "requestId": "4b216a27-ae2d-443f-8243-9b0e5b1371f4",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA1085839%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:22.862Z",
+    "status": 200,
+    "durationMs": 313,
+    "file": "pmc-PRJNA1085839-1.txt",
+    "size": 179,
+    "sha256": "8385c53d8b81267600ef1bd257c896fe174846adb49850677b02e9d920b5f527",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA1085839",
+    "attempt": 1,
+    "request": {
+      "requestId": "63b2cc24-0404-4607-a7d6-b6ceccee9ef2",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA1085839%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:23.690Z",
+    "status": 200,
+    "durationMs": 366,
+    "file": "oa-PRJNA1085839-1.txt",
+    "size": 1079,
+    "sha256": "2aeeb3e9881845906f6517b40c299e037d010bbf0d95e34905c5495dc0264316",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA1129552",
+    "attempt": 1,
+    "request": {
+      "requestId": "3a7143b9-49d7-4ff4-bfe7-996bc21ae343",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA1129552%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:24.570Z",
+    "status": 200,
+    "durationMs": 188,
+    "file": "pmc-PRJNA1129552-1.txt",
+    "size": 179,
+    "sha256": "c01ac27b48e1834a3ad1f97bdc22c71847dcf7a06bdd4dc22bc35c377c10e6f9",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA1129552",
+    "attempt": 1,
+    "request": {
+      "requestId": "bfaa437e-503e-40aa-a53f-8ecd13eef7af",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA1129552%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:25.266Z",
+    "status": 200,
+    "durationMs": 367,
+    "file": "oa-PRJNA1129552-1.txt",
+    "size": 1079,
+    "sha256": "e9917df15747a0c960030e5168c3ed5261d64cb87c549db70860cd02363225bb",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA1129553",
+    "attempt": 1,
+    "request": {
+      "requestId": "f8e58d1b-e2d6-4851-bd9e-d9b8c8a2561b",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA1129553%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:26.146Z",
+    "status": 200,
+    "durationMs": 500,
+    "file": "pmc-PRJNA1129553-1.txt",
+    "size": 179,
+    "sha256": "e2d6c91a52116b5c50efba5eeb63b54ff73a29069a3760fbc87ec5d26d223634",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA1129553",
+    "attempt": 1,
+    "request": {
+      "requestId": "7716a8bf-33c0-46fc-8c97-01971bdd5cc3",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA1129553%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:27.157Z",
+    "status": 200,
+    "durationMs": 356,
+    "file": "oa-PRJNA1129553-1.txt",
+    "size": 1079,
+    "sha256": "0d6435505fe2393bbc4fa9f950a7ac881e28c7ba55a76efaf734fbcce2b50622",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA1144221",
+    "attempt": 1,
+    "request": {
+      "requestId": "aab5ee1a-8526-434d-bba1-79a30113db6e",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA1144221%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:28.027Z",
+    "status": 200,
+    "durationMs": 206,
+    "file": "pmc-PRJNA1144221-1.txt",
+    "size": 179,
+    "sha256": "4ae4c20150b3c1636129065c38e7d7e8ac499b6d3680218eaa5a5d175e136457",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA1144221",
+    "attempt": 1,
+    "request": {
+      "requestId": "661c4ee5-0c70-4bb0-81dc-aa1762289e4f",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA1144221%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:28.750Z",
+    "status": 200,
+    "durationMs": 362,
+    "file": "oa-PRJNA1144221-1.txt",
+    "size": 1079,
+    "sha256": "82b65ce898a629b54b2e73937e9d197d18bb0874cfdd13cb8da35789c3c954cf",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA857919",
+    "attempt": 1,
+    "request": {
+      "requestId": "8c1c8910-2d94-47c8-b25f-4e96401a3986",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA857919%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:29.624Z",
+    "status": 200,
+    "durationMs": 276,
+    "file": "pmc-PRJNA857919-1.txt",
+    "size": 31338,
+    "sha256": "81772c1eca9a2cad71bd6d7ff1e7f79ba5c70be5dc79cf8cc25ecd2365aa7bb0",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA857919",
+    "attempt": 1,
+    "request": {
+      "requestId": "3c51321c-a81c-4806-a115-a38b9f033401",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA857919%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:30.414Z",
+    "status": 200,
+    "durationMs": 578,
+    "file": "oa-PRJNA857919-1.txt",
+    "size": 1772,
+    "sha256": "bf3adbf74580ee1acbbec918b5e843e647ecf18f84aaea3e141a48b4a90223b0",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA767434",
+    "attempt": 1,
+    "request": {
+      "requestId": "eaffe518-169c-494f-bcdf-1cfc85d7d7a5",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA767434%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:31.507Z",
+    "status": 200,
+    "durationMs": 261,
+    "file": "pmc-PRJNA767434-1.txt",
+    "size": 25970,
+    "sha256": "b34a68f3a8a840101c9efbf663017faef8e7a2bdd6a1c443ed23c7c835455b16",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA767434",
+    "attempt": 1,
+    "request": {
+      "requestId": "575bf40a-c33b-4b47-bfe5-ee90ef05c901",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA767434%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:32.286Z",
+    "status": 200,
+    "durationMs": 644,
+    "file": "oa-PRJNA767434-1.txt",
+    "size": 1864,
+    "sha256": "f7f6c1a9abb59d65a7e3dedb8cab6f84fbbfd78885001f56824f77364ca9ca12",
+    "type": "application/json"
+  },
+  {
+    "label": "pmc-PRJNA804956",
+    "attempt": 1,
+    "request": {
+      "requestId": "51165f46-3598-4d88-a7f6-967e4b758995",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PRJNA804956%22&format=json&resultType=core&pageSize=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:33.443Z",
+    "status": 200,
+    "durationMs": 261,
+    "file": "pmc-PRJNA804956-1.txt",
+    "size": 17901,
+    "sha256": "56e8b4f9a0eec702addad25555bee330a2e4d0a4bc2fb5d8d3049a2c3f67fc29",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "oa-PRJNA804956",
+    "attempt": 1,
+    "request": {
+      "requestId": "4f04c33d-cd27-49c9-a5f1-b9176eb4f719",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?search=%22PRJNA804956%22&per-page=10&select=id%2Ctitle%2Cdoi%2Cpublication_date",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:34.215Z",
+    "status": 200,
+    "durationMs": 571,
+    "file": "oa-PRJNA804956-1.txt",
+    "size": 1546,
+    "sha256": "f0ed0b653234f5d55394d85c7fcbca0a5e33b7d2b21d22c2002c16079a0a3833",
+    "type": "application/json"
+  },
+  {
+    "label": "assembly-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "6dfc3c14-5e14-4af0-a6c2-6338cc073e05",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Ostrinia+nubilalis%22+AND+%28%22genome+assembly%22+OR+%22HiFi%22%29&format=json&resultType=core&pageSize=25",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:35.302Z",
+    "status": 200,
+    "durationMs": 760,
+    "file": "assembly-0-1.txt",
+    "size": 196726,
+    "sha256": "d284d4fa5e339f48c27bda0efe94e93dd1771562b6c5cd41fde523034a0d2157",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "assembly-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "16d9b2c7-c80c-49c3-8cfe-45e0aed5ee0c",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Lycorma+delicatula%22+AND+%28%22genome+assembly%22+OR+%22HiFi%22%29&format=json&resultType=core&pageSize=25",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:52:36.596Z",
+    "status": 200,
+    "durationMs": 1102,
+    "file": "assembly-1-1.txt",
+    "size": 138918,
+    "sha256": "cc97269ff79cd66e0a5202aae2c1c95fa340a0e879a3fa702c5c005d3cf2d85c",
+    "type": "application/json;charset=UTF-8"
+  }
+]

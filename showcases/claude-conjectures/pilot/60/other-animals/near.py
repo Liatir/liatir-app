@@ -19,11 +19,11 @@ def detect(record):
         genome={r.name:r.sequence for r in f if r.name in need}
     with open(name+'.fa','w') as panel:
         for i,r in enumerate(pairs):
-            source=genome[r['mic']]
+            source=genome[r['mic']].upper()
             if r['strand']=='-':source=str(Seq(source).reverse_complement())
             a,b=r['i'],r['i']+len(r['piece'])
             left,right=source[max(0,a-350):a],source[b:b+350]
-            assert left.endswith(r['left']) and right.startswith(r['right'])
+            assert source[a:b]==r['piece'] and left.endswith(r['left']) and right.startswith(r['right'])
             for mode,piece in [('intact',r['piece']),('joined','')]:
                 tag=f'{i}-{mode}'
                 print('>'+tag,left+piece+right,sep='\n',file=panel)
