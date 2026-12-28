@@ -286,3 +286,7 @@ The 155 records retain their individual sample aliases, condition strings, submi
 ## Outgroup releases and annotation gap
 
 Source checks 2c86389d-01cf-4b9c-abad-e5cd954b5a62. Neither GCA_025491095.1 nor GCA_019059635.1 supplies a protein file. No organism proteome was listed by UniProt. NCBI Protein returns 25 and 416 records, insufficient for a whole-set comparison. Check deposited author annotations against the assembly and isolate. The direct IFP2 record query returned an error body. Six indexed protein records need resolution.
+
+## Provenance of auxiliary controls
+
+Run 6ea1032c-8e48-4649-8411-68619a0f7605. J04364.2 encodes the 594-residue IFP2 protein AAA87375.2. The same indexed search found the 594-residue structural chain 6X67_C. Check both as a mobile control. DataCite points to [a Brachionus annotation deposit](https://doi.org/10.5281/zenodo.10912388). The Proales query returned no DataCite records. Check the original comparison data and verify the assembly.

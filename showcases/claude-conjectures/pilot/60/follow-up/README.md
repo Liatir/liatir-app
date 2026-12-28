@@ -160,3 +160,5 @@ Resample the existing independently classified artificial fragments (with replac
 Group outgroup-files checks the manifests and protein releases available for the two named non-bdelloid controls, and a published ordinary mobile transposase from Trichoplusia. These are control identities, not scoring or a new candidate search.
 
 Use outgroup-annotations for the six indexed Trichoplusia records and deposited gene sets for the two specified assemblies. Do not silently substitute another isolate or predict new structures.
+
+Group outgroup-records follows the exact deposit, comparison paper and original mobile element accession. Compare the same sequence panel against the two named genome assemblies even when complete gene annotations cannot be authenticated. Keep such translated-genome alignments separate from whole-proteome ranks.

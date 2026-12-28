@@ -1,0 +1,161 @@
+[
+  {
+    "label": "moth-proteins",
+    "attempt": 1,
+    "request": {
+      "requestId": "a3a7f070-2822-49a0-9a0f-62a3466ef098",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=1321390693%2C1877782500%2C1877782499%2C1877782492%2C1877782491%2C23963668&rettype=gp&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:01.453Z",
+    "status": 200,
+    "durationMs": 715,
+    "file": "moth-proteins-1.txt",
+    "size": 29769,
+    "sha256": "f5f8ae4b7baa6add2b5419e0020b5c20f423b84b2d238856ab70383c62e4e0a4",
+    "type": "text/plain"
+  },
+  {
+    "label": "pmc-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "b4acd72c-0f60-4691-a610-ebd8682a59ca",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Brachionus+asplanchnoidis%22+AND+%28genome+OR+annotation%29+AND+%28data+OR+accession%29&format=json&resultType=core&pageSize=15",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:02.685Z",
+    "status": 200,
+    "durationMs": 516,
+    "file": "pmc-0-1.txt",
+    "size": 95905,
+    "sha256": "3628ceaaaf300d13773bcc9640ee9aeef77dcb8f3fbf8ebcf04d6660be47130e",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "deposits-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "eabffe36-af6e-4d53-b08f-cf4da0f9c7d4",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois?query=%22Brachionus+asplanchnoidis%22+AND+%28assembly+OR+proteome+OR+annotation+OR+genome%29&page%5Bsize%5D=30",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:03.732Z",
+    "status": 200,
+    "durationMs": 2883,
+    "file": "deposits-0-1.txt",
+    "size": 14917,
+    "sha256": "5502efa46d64b7216a1bc72894f1a1b9c6ae1d4397908ac9ebe34e8163f1c4bd",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"5502efa46d64b7216a1bc72894f1a1b9\""
+  },
+  {
+    "label": "zenodo-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "b4e38659-8b1f-40a0-abd7-0d238f0567a3",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records?q=%22Brachionus+asplanchnoidis%22+AND+%28genome+OR+annotation%29&size=25",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:07.137Z",
+    "status": 200,
+    "durationMs": 4183,
+    "file": "zenodo-0-1.txt",
+    "size": 51677,
+    "sha256": "bd83bac96b3b01f6f262a74e83f40f9e41a8633662415177c917925a74ef1854",
+    "type": "application/json"
+  },
+  {
+    "label": "dryad-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "591694ad-6d89-48e8-af20-3ce7e6b842ac",
+      "method": "GET",
+      "url": "https://datadryad.org/api/v2/search?q=%22Brachionus+asplanchnoidis%22&per_page=20",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:11.836Z",
+    "status": 200,
+    "durationMs": 790,
+    "file": "dryad-0-1.txt",
+    "size": 6720,
+    "sha256": "4265150ee47c01edb103cc3283967f552e112e4eb23fcfc0efad2fccb9e51baf",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"4265150ee47c01edb103cc3283967f55\"",
+    "version": "2.1.0"
+  },
+  {
+    "label": "pmc-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "55a8856f-0c5c-493b-82a6-121c6b85fe2d",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Proales+similis%22+AND+%28genome+OR+annotation%29+AND+%28data+OR+accession%29&format=json&resultType=core&pageSize=15",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:13.142Z",
+    "status": 200,
+    "durationMs": 885,
+    "file": "pmc-1-1.txt",
+    "size": 70906,
+    "sha256": "8389598b0e1b7351e7d7a26ac2367774b960b253e6238002ffb3603b450b33f4",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "deposits-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "d2aef6b5-36c0-4c37-af0f-921d57ddad57",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois?query=%22Proales+similis%22+AND+%28assembly+OR+proteome+OR+annotation+OR+genome%29&page%5Bsize%5D=30",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:14.544Z",
+    "status": 200,
+    "durationMs": 7032,
+    "file": "deposits-1-1.txt",
+    "size": 209,
+    "sha256": "fe364849b2d7e9eb10690374356800f23da1e3aabfa59f1b1001bd12149b889f",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"fe364849b2d7e9eb10690374356800f2\""
+  },
+  {
+    "label": "zenodo-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "9f32de5a-ec84-4d7c-bcfe-3be6b578935e",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records?q=%22Proales+similis%22+AND+%28genome+OR+annotation%29&size=25",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:22.087Z",
+    "status": 200,
+    "durationMs": 6631,
+    "file": "zenodo-1-1.txt",
+    "size": 47120,
+    "sha256": "a529c0a23797a2eec48c18a1e058268904ee4f158b81121c964527a66e035d7a",
+    "type": "application/json"
+  },
+  {
+    "label": "dryad-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "eee39861-66a3-410c-a73b-71bf52440937",
+      "method": "GET",
+      "url": "https://datadryad.org/api/v2/search?q=%22Proales+similis%22&per_page=20",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:57:29.237Z",
+    "status": 200,
+    "durationMs": 622,
+    "file": "dryad-1-1.txt",
+    "size": 301,
+    "sha256": "0d8fe8a8e7c9239b8029ccbaf1a5c284eb2b37105bf3ff741505619d542f52e3",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"0d8fe8a8e7c9239b8029ccbaf1a5c284\"",
+    "version": "2.1.0"
+  }
+]

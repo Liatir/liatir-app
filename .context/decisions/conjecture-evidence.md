@@ -308,3 +308,5 @@ Keep the two masked trials permanently excluded along with linked releases. [Evi
 Library identifiers and different time codes cannot establish independent matched animals. [Evidence](../state/roadmap/claude-conjectures.md#rna-labels-and-conditional-fragment-sensitivity).
 
 Do not treat a genome without gene annotation or a short protein list as a complete proteome. [Evidence](../state/roadmap/claude-conjectures.md#outgroup-releases-and-annotation-gap).
+
+A known ordinary transposase is a specificity control outside the named species and the ranking denominator. [Evidence](../state/roadmap/claude-conjectures.md#provenance-of-auxiliary-controls).

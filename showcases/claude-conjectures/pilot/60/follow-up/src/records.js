@@ -446,3 +446,11 @@ batches['outgroup-annotations']=[
     ['dryad-'+i,url('https://datadryad.org/api/v2/search',{q:'"'+name+'"',per_page:20})]
   ])
 ];
+
+batches['outgroup-records']=[
+  ['stelzer','https://zenodo.org/api/records/10912388'],
+  ['comparison','https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11954553/fullTextXML'],
+  ['comparison-pmc','https://pmc.ncbi.nlm.nih.gov/articles/PMC11954553/'],
+  ['comparative-annotations',url('https://api.datacite.org/dois',{query:'"Comparing Small and Large Genomes Within Monogonont Rotifers"','page[size]':10})],
+  ['mobile-origin',url(eutils+'efetch.fcgi',{db:'nuccore',id:'J04364.2',rettype:'gb',retmode:'text'})]
+];
