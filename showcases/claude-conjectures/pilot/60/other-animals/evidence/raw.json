@@ -1,0 +1,647 @@
+[
+  {
+    "name": "bleph",
+    "run": "ERR6548140",
+    "reads": 1095182,
+    "bases": 4000002642,
+    "at_least_70": 1090475,
+    "counts": [
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 1,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      }
+    ],
+    "hits_sha256": "efb907c4481afb1823c3cdffcee8633bcba7271f28838474ed2e1324879d60c7",
+    "independent": true,
+    "totals": {
+      "left": 0,
+      "right": 0,
+      "intact": 0,
+      "joined": 1
+    },
+    "places": {
+      "left": 0,
+      "right": 0,
+      "intact": 0,
+      "joined": 1
+    }
+  },
+  {
+    "name": "tet",
+    "run": "SRR15687574",
+    "reads": 16610566,
+    "bases": 4000000007,
+    "at_least_70": 16593236,
+    "counts": [
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      }
+    ],
+    "hits_sha256": "c0818f0196dcd322fefc7d68b97b0fd899d7c80dbbff86b419cb208ffd9bfb9c",
+    "independent": true,
+    "totals": {
+      "left": 0,
+      "right": 0,
+      "intact": 0,
+      "joined": 0
+    },
+    "places": {
+      "left": 0,
+      "right": 0,
+      "intact": 0,
+      "joined": 0
+    }
+  },
+  {
+    "name": "para",
+    "run": "ERR15934781",
+    "reads": 686880,
+    "bases": 4000001560,
+    "at_least_70": 686880,
+    "counts": [
+      {
+        "joined": 0,
+        "intact": 6,
+        "left": 8,
+        "right": 8
+      },
+      {
+        "joined": 0,
+        "intact": 9,
+        "left": 9,
+        "right": 9
+      },
+      {
+        "joined": 0,
+        "intact": 5,
+        "left": 7,
+        "right": 8
+      },
+      {
+        "joined": 0,
+        "intact": 16,
+        "left": 17,
+        "right": 17
+      },
+      {
+        "joined": 0,
+        "intact": 13,
+        "left": 14,
+        "right": 14
+      },
+      {
+        "joined": 0,
+        "intact": 10,
+        "left": 12,
+        "right": 10
+      },
+      {
+        "joined": 0,
+        "intact": 9,
+        "left": 9,
+        "right": 10
+      },
+      {
+        "joined": 0,
+        "intact": 11,
+        "left": 14,
+        "right": 11
+      },
+      {
+        "joined": 0,
+        "intact": 23,
+        "left": 25,
+        "right": 25
+      },
+      {
+        "joined": 0,
+        "intact": 10,
+        "left": 14,
+        "right": 11
+      },
+      {
+        "joined": 0,
+        "intact": 7,
+        "left": 9,
+        "right": 8
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 17,
+        "left": 18,
+        "right": 17
+      },
+      {
+        "joined": 0,
+        "intact": 9,
+        "left": 11,
+        "right": 11
+      },
+      {
+        "joined": 0,
+        "intact": 17,
+        "left": 19,
+        "right": 17
+      },
+      {
+        "joined": 0,
+        "intact": 10,
+        "left": 10,
+        "right": 10
+      },
+      {
+        "joined": 0,
+        "intact": 17,
+        "left": 17,
+        "right": 19
+      },
+      {
+        "joined": 0,
+        "intact": 4,
+        "left": 5,
+        "right": 5
+      },
+      {
+        "joined": 0,
+        "intact": 18,
+        "left": 19,
+        "right": 22
+      },
+      {
+        "joined": 0,
+        "intact": 19,
+        "left": 20,
+        "right": 20
+      },
+      {
+        "joined": 0,
+        "intact": 11,
+        "left": 11,
+        "right": 12
+      },
+      {
+        "joined": 0,
+        "intact": 20,
+        "left": 20,
+        "right": 20
+      },
+      {
+        "joined": 0,
+        "intact": 21,
+        "left": 22,
+        "right": 22
+      },
+      {
+        "joined": 0,
+        "intact": 0,
+        "left": 9,
+        "right": 0
+      },
+      {
+        "joined": 0,
+        "intact": 7,
+        "left": 7,
+        "right": 7
+      },
+      {
+        "joined": 0,
+        "intact": 15,
+        "left": 15,
+        "right": 15
+      },
+      {
+        "joined": 0,
+        "intact": 17,
+        "left": 18,
+        "right": 18
+      },
+      {
+        "joined": 0,
+        "intact": 2,
+        "left": 3,
+        "right": 3
+      },
+      {
+        "joined": 0,
+        "intact": 9,
+        "left": 10,
+        "right": 9
+      },
+      {
+        "joined": 0,
+        "intact": 14,
+        "left": 16,
+        "right": 16
+      },
+      {
+        "joined": 0,
+        "intact": 13,
+        "left": 14,
+        "right": 20
+      },
+      {
+        "joined": 1,
+        "intact": 8,
+        "left": 9,
+        "right": 8
+      }
+    ],
+    "hits_sha256": "b2d64d6246c58447799915f490247faccf84333bffd597e58b0f665141067d05",
+    "independent": true,
+    "totals": {
+      "left": 411,
+      "right": 402,
+      "intact": 367,
+      "joined": 1
+    },
+    "places": {
+      "left": 31,
+      "right": 30,
+      "intact": 30,
+      "joined": 1
+    }
+  }
+]

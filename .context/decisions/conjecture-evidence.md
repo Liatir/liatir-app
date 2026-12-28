@@ -278,3 +278,5 @@ Count the twelve capped ends as a successful negative control for these breaks o
 Retain the archive expansion with the actual sample aliases and separately verify conditions. Shared specimens and trial-linked releases cannot count as new independent material. [Evidence](../state/roadmap/claude-conjectures.md#rna-placement-and-roles).
 
 Do not manufacture condition assignments from the project totals. Synthetic RNA tails can test trimming but cannot validate the original adapter without the reserved samples. [Evidence](../state/roadmap/claude-conjectures.md#rna-design-and-ciliate-receipts).
+
+Keep exact counts in raw ciliate controls separate from approximate support. The positive challenge remains the checked reference mixture. Distinguish tissue keywords from a verified whole animal. [Evidence](../state/roadmap/claude-conjectures.md#raw-controls-and-specimen-register).

@@ -1,0 +1,30 @@
+{
+  "species": 338,
+  "labels": 438,
+  "at_depth": 387,
+  "two_depth": 24,
+  "with_fields": 86,
+  "two_fields": 8,
+  "review": [
+    "106582",
+    "130591",
+    "163623",
+    "29057",
+    "304217",
+    "32264",
+    "6239",
+    "7113"
+  ],
+  "flags": {
+    "insufficient nominal depth": 51,
+    "possible pool": 95,
+    "stage unknown": 174,
+    "two copies uncertain": 163,
+    "archive id only": 55,
+    "whole tissue unverified": 10,
+    "several samples for one label": 5,
+    "missing checksum": 1
+  },
+  "explicit_accuracy": 202,
+  "independent": true
+}

@@ -42,6 +42,8 @@ Update this table, commit and push after each finished step. Give the public rev
 | A3 · Specimen labels and preliminary transcript placement | 155 roles checked. First three deposited controls pass initial placement | 28 December 2026 | 3812f1f3 [roles](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/roles.tsv) | Shared rental |
 | A1 · Ciliate reads | Three file checks passed before testing the joins | 28 December 2026 | 015c4362, [receipts](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/ciliate-files.json) | Shared rental |
 | A3 · Condition metadata | Project counts differ from archive identifiers, keep labels separate | 28 December 2026 | 3e57dcc6 [records](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/trial-context/requests.json) | Shared rental |
+| A1 · Raw ciliate control | Exact intact pieces at 0, 0 and 30 places. One join in two of the three runs | 28 December 2026 | [Dual raw counts](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/raw.json), 015c4362 | Shared rental |
+| A1 · Physical labels in the refreshed list | 438 labels, 24 nominally deep pairs of labels, eight species for metadata checks | 28 December 2026 | [Register](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/register.tsv), 8efe29b7 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
