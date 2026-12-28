@@ -1,6 +1,6 @@
 // An exact vote must also survive the same-copy test when only exact molecules remain.
 import { readAll } from '../../two-forms/src/reads.js';
-import { molecules, findSites, readSite, thirdVersion, crossing } from '../../single-animals/src/place.js';
+import { molecules, findSites, readSite, thirdVersion, crossing, lookAt } from '../../single-animals/src/place.js';
 import { lock } from '../../single-animals/src/decide.js';
 import { LIMITS } from '../../single-animals/src/rules.js';
 import { join } from 'node:path';
@@ -59,14 +59,26 @@ export async function joins(scratch,stage,scripts) {
   };
   const load=async file=>JSON.parse(await readFile(join(dir,file),'utf8'));
   const save=(file,data)=>writeFile(join(dir,file),JSON.stringify(data)+'\n');
-  const sim=stage==='traps';
-  if (sim) await run('plants.py');
+  const power=stage.startsWith('power-');
+  const sim=stage==='traps' || power;
+  if (sim) await run(power?'power.py':'plants.py');
   else await run('anchors.py');
   const by=await readAll(join(dir,'reads.sam'));
   const raw=new Map([...by].map(([key,value])=>[key,molecules(value).molecules]));
   if (sim) {
     const found=[];
-    for (const contig of await load('labels.json')) {
+    if (power) {
+      const {length}=await load('truth.json');
+      const all=raw.get('panel');
+      const probes=Array.from({length:1000},(_,i)=>lookAt(all,Math.floor(length*(i+.5)/1000)));
+      const typical=probes.map(x=>x.depth).sort((a,b)=>a-b)[500];
+      const usable=probes.filter(x=>x.markers.length>=10);
+      const measured=usable.filter(x=>x.third);
+      const third=measured.filter(x=>x.third.found).length;
+      const eligible=usable.length>=500 && 2*third<=measured.length;
+      await save('mask.json',{typical,informative:usable.length,third,measured:measured.length,eligible});
+      if (eligible) found.push(...await findSites({all,region:{start:0,stop:length,contig:'panel'},typical,fasta:join(dir,'test.fa')}));
+    } else for (const contig of await load('labels.json')) {
       const all=raw.get(contig);
       const region={contig,start:0,stop:120000};
       found.push(...await findSites({all,region,typical:80,fasta:join(dir,'test.fa')}));

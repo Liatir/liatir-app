@@ -7,7 +7,8 @@ import re
 import hashlib
 
 load=lambda f:json.loads(Path(f+'.json').read_text())
-sim=Path.cwd().name=='traps'
+power=Path.cwd().name.startswith('power-')
+sim=Path.cwd().name=='traps' or power
 sites,anchors,votes=map(load,['targets','anchors','votes'])
 seqs=defaultdict(set)
 needed={r['name'] for s in sites for r in s['rows']}
@@ -93,7 +94,19 @@ for i in sorted(passed,key=key):
 used={key(min(g,key=rank)) for g in groups}
 assert used=={key(i) for i,v in enumerate(votes) if v['selected']}
 result=dict(checked=len(sites),exact=len(passed),independent=True,selected=len(used),sites=summary)
-if sim:
+if power:
+    truth=load('truth')
+    controls={item['x'] for item in truth['sites'] if item['kind']=='control'}
+    positives={item['x'] for item in truth['sites'] if item['kind']=='candidate'}
+    assert len(positives)==80 and len(controls)==40
+    recovered={x for x in positives if any(abs(q-x)<=50 for _,q,_ in used)}
+    false=[q for _,q,_ in used if all(abs(q-x)>50 for x in positives)]
+    again={round((q-12500)/25000)*25000+12500 for _,q,_ in used}
+    assert recovered==(again & positives) and len(used)==len(recovered)+len(false)
+    result.update(depth=truth['depth'],error=truth['error'],level=truth['level'],mask=load('mask'),
+                  planted=80,ordinary=40,found=len(recovered),missed=sorted(positives-recovered),
+                  false=false,legacy_controls=sum(s['kind']=='control' and not s['reasons'] for s in sites))
+elif sim:
     positives={'intact','shift'}
     recovered={name for name,x,y in used}
     result.update(labels=load('labels'),missed=sorted(positives-recovered),false=sorted(recovered-positives),

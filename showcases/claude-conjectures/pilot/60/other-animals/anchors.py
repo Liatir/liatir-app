@@ -6,7 +6,7 @@ import pysam
 import ahocorasick
 import subprocess as sp
 
-sim=Path.cwd().name=='traps'
+sim=Path.cwd().name=='traps' or Path.cwd().name.startswith('power-')
 rc=lambda s:s.translate(str.maketrans('ACGT','TGCA'))[::-1]
 def canon(s):return min(s,rc(s))
 base=Path('../dna/work/single-animals')
