@@ -1,0 +1,139 @@
+[
+  {
+    "id": "mnwm5tj8uixhf3",
+    "records": [
+      {
+        "cpuAmount": 0.1896570804528892,
+        "diskAmount": 0.008333333535119891,
+        "diskSpaceBilledGb": 120,
+        "endTime": "2026-12-27T23:00:00Z",
+        "gpuAmount": 0,
+        "podId": "mnwm5tj8uixhf3",
+        "startTime": "2026-12-27T22:00:00Z",
+        "timeBilledMs": 1855341,
+        "totalAmount": 0.1979904139880091
+      }
+    ],
+    "totals": {
+      "cpuAmount": 0.1896570804528892,
+      "diskAmount": 0.008333333535119891,
+      "gpuAmount": 0,
+      "totalAmount": 0.1979904139880091
+    },
+    "createdAt": "2026-12-27T21:59:37.484Z",
+    "price": 0.368,
+    "vcpu": 8,
+    "disk": 120
+  },
+  {
+    "id": "aqw2oe0xd8j9yb",
+    "createdAt": "2026-12-28T11:16:26.875Z",
+    "price": 1.472,
+    "vcpu": 32,
+    "disk": 480,
+    "records": [
+      {
+        "cpuAmount": 1.0544721111655235,
+        "diskAmount": 0.04444444552063942,
+        "diskSpaceBilledGb": 480,
+        "endTime": "2026-12-28T12:00:00Z",
+        "gpuAmount": 0,
+        "podId": "aqw2oe0xd8j9yb",
+        "startTime": "2026-12-28T11:00:00Z",
+        "timeBilledMs": 2578872,
+        "totalAmount": 1.098916556686163
+      },
+      {
+        "cpuAmount": 1.4703787565231323,
+        "diskAmount": 0.06666666828095913,
+        "diskSpaceBilledGb": 480,
+        "endTime": "2026-12-28T13:00:00Z",
+        "gpuAmount": 0,
+        "podId": "aqw2oe0xd8j9yb",
+        "startTime": "2026-12-28T12:00:00Z",
+        "timeBilledMs": 3596035,
+        "totalAmount": 1.5370454248040915
+      },
+      {
+        "cpuAmount": 1.472325474023819,
+        "diskAmount": 0.06666666828095913,
+        "diskSpaceBilledGb": 480,
+        "endTime": "2026-12-28T14:00:00Z",
+        "gpuAmount": 0,
+        "podId": "aqw2oe0xd8j9yb",
+        "startTime": "2026-12-28T13:00:00Z",
+        "timeBilledMs": 3600796,
+        "totalAmount": 1.538992142304778
+      },
+      {
+        "cpuAmount": 1.16822949051857,
+        "diskAmount": 0.05000000121071935,
+        "diskSpaceBilledGb": 480,
+        "endTime": "2026-12-28T15:00:00Z",
+        "gpuAmount": 0,
+        "podId": "aqw2oe0xd8j9yb",
+        "startTime": "2026-12-28T14:00:00Z",
+        "timeBilledMs": 2857083,
+        "totalAmount": 1.2182294917292893
+      }
+    ],
+    "totals": {
+      "cpuAmount": 5.165405832231045,
+      "diskAmount": 0.22777778329327703,
+      "gpuAmount": 0,
+      "totalAmount": 5.393183615524322
+    },
+    "events": [
+      {
+        "source": "system",
+        "line": "create container ubuntu:24.04",
+        "ts": "2026-12-28T11:16:27Z"
+      },
+      {
+        "source": "system",
+        "line": "24.04 Pulling from library/ubuntu",
+        "ts": "2026-12-28T11:16:30Z"
+      },
+      {
+        "source": "system",
+        "line": "Digest: sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+        "ts": "2026-12-28T11:16:30Z"
+      },
+      {
+        "source": "system",
+        "line": "Status: Image is up to date for ubuntu:24.04",
+        "ts": "2026-12-28T11:16:30Z"
+      },
+      {
+        "source": "system",
+        "line": "start container for ubuntu:24.04: begin",
+        "ts": "2026-12-28T11:16:30Z"
+      },
+      {
+        "source": "system",
+        "line": "stop container 60c897e3be803a64dbfe6b19506fa8c49f0bacebce7e83acf02111b7afb223be",
+        "ts": "2026-12-28T14:47:00Z"
+      },
+      {
+        "source": "system",
+        "line": "container exited with code 0",
+        "ts": "2026-12-28T14:47:01Z"
+      },
+      {
+        "source": "system",
+        "line": "remove container",
+        "ts": "2026-12-28T14:47:01Z"
+      },
+      {
+        "source": "system",
+        "line": "remove container",
+        "ts": "2026-12-28T14:47:05Z"
+      },
+      {
+        "source": "system",
+        "line": "remove container",
+        "ts": "2026-12-28T14:47:08Z"
+      }
+    ]
+  }
+]

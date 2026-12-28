@@ -254,3 +254,7 @@ The [methods project check](../state/roadmap/claude-conjectures.md#methods-proje
 ## 28 December 2026 · model inventory before scoring
 
 Use every linked accession with sequence identical to a control protein, [catalogue hashes](../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/catalogue.json). Request the corresponding version 6 model, record missing files and verify identities and local confidence before scoring. The shorter gene appears under the name TPB1 in the independent TGD v6 release. The accession lock, references and score still precede any ranking. No target model, prediction or remote search.
+
+## 28 December 2026 · copy before automatic stops
+
+The [lost outputs](../state/roadmap/claude-conjectures.md#interrupted-copy) have no scientific status. Keep the spending in full. Attach a local receiver before the next long run. Use immutable, hashed stage exports verified off the server independently of interactive availability. Restore the exact input versions and rules. If the receiver fails, prioritize saving results before further work.
