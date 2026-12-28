@@ -44,6 +44,7 @@ export default definePlugin({inputs,outputs}).main(async ({input})=>{
   if (!isAbsolute(input.scratch)) throw Error('Absolute working directory required');
   const {stage,scratch,filename,publication}=input;
   if (['resume','resume-ebi','resume-parts'].includes(stage)) return execute(scratch,stage,controls,['resume.py']);
+  if (['annotation-preview','annotation'].includes(stage)) return execute(scratch,stage,controls,['annotation.py','verify-annotation.py']);
   let record;
   if (stage==='fetch') record=await fetchOne(join(scratch,'inputs'),filename);
   else if (stage==='check') record=await check(scratch,publication);
