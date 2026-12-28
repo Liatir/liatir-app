@@ -238,3 +238,7 @@ Follow the [locked procedure](../../showcases/claude-conjectures/pilot/60/follow
 ## 28 December 2026 · control read scope
 
 [Use the frozen pairs](../state/roadmap/claude-conjectures.md#reference-pairs) to distinguish raw technical support from a full single-animal observation. Check both orientations, with independent verification. Never turn a source label or a lack of exact matches in low-accuracy reads into biological absence. Check documented CEW1 ends using wild-type larval reads, without substituting a mutant.
+
+## 28 December 2026 · check gene assignments separately
+
+Before accepting the [protein aliases](../state/roadmap/claude-conjectures.md#control-identities), reparse both source documents, test exact coding-sequence inclusion and translation, and compare the labelled Ku records independently of the original alignment program. Keep loss of sequence in the deposited gene model visible.

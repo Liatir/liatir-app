@@ -20,6 +20,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1 · Prior work, specimens and known joins | Fresh register checked, original ten unresolved | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
 | A2 · Publish the ranking and test it on known enzymes | RefSeq resolves PiggyMac and Tpb2, Tpb1 shorter and Ku80c pending | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
 | A2 · Complete RefSeq releases | Identity and counts independently checked, no ranks | 28 December 2026 | [Records](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/refseq.json), 843d3653 | Shared rental |
+| A2 · Locate Tpb1 and Ku80c | Transcript and supplement mapped, independent check pending | 28 December 2026 | ba36b6eb, 0ba82c72 | Shared rental |
 | A3 · Short libraries | Two wild-type biological replicates reported, one sample ID | 28 December 2026 | [Article and archive](claude-conjectures.md#control-identities) | Shared rental |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
 | A3 · Reconcile the RNA archives and check detection | Rob1 exposures checked, controls pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |

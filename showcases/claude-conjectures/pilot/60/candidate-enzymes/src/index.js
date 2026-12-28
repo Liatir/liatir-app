@@ -8,6 +8,6 @@ const inputs={
 };
 const outputs={record:output.file({label:'Control evidence',ext:['json']})};
 export default definePlugin({inputs,outputs}).main(async ({input:{scratch,stage}})=>{
-  const steps={refseq:['refseq.py','verify.py'],locus:['locus.py']};
+  const steps={refseq:['refseq.py','verify.py'],locus:['locus.py'], 'check-locus':['check-locus.py']};
   return execute(scratch,stage,scripts,steps[stage]);
 });
