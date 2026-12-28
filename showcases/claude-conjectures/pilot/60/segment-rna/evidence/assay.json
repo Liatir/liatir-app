@@ -1,0 +1,84 @@
+{
+  "tools": {
+    "star": "2.7.11b",
+    "bowtie": "/usr/bin/bowtie2-align-s version 2.5.2",
+    "fastp": "fastp 0.23.4"
+  },
+  "ordinary": {
+    "core": {
+      "core": 128
+    },
+    "edge": {
+      "edge": 128
+    },
+    "around": {
+      "around": 128
+    },
+    "repeat": {
+      "multiple": 128
+    },
+    "dna": {
+      "unspliced": 128
+    },
+    "readthrough": {
+      "readthrough": 128
+    },
+    "matched": {
+      "unspliced": 128
+    },
+    "ordinary": {
+      "unspliced": 128
+    },
+    "shuffled": {
+      "absent": 128
+    },
+    "EU643497.1": {
+      "known": 117,
+      "native": 3,
+      "absent": 8
+    },
+    "EU643498.1": {
+      "known": 128
+    },
+    "EU643499.1": {
+      "known": 128
+    }
+  },
+  "short": {
+    "left": {
+      "left": 128
+    },
+    "right": {
+      "right": 128
+    },
+    "flank": {
+      "elsewhere": 128
+    },
+    "repeat": {
+      "multiple": 128
+    },
+    "matched": {
+      "elsewhere": 128
+    },
+    "ordinary": {
+      "elsewhere": 128
+    },
+    "shuffled": {
+      "absent": 128
+    },
+    "Athena": {
+      "Athena": 128
+    },
+    "Avmar1": {
+      "Avmar1": 128
+    }
+  },
+  "known": [
+    "EU643497.1",
+    "EU643498.1",
+    "EU643499.1"
+  ],
+  "message_pass": true,
+  "short_pass": true,
+  "independent": true
+}

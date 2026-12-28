@@ -296,3 +296,5 @@ Use coordinates in the same assembly to evaluate overlap with these versioned mo
 A time-limited lease can roll over only between checked groups. Never skip or resubmit a blocked group. [Evidence](../state/roadmap/claude-conjectures.md#first-serial-model-timing).
 
 Zero eligible complete genes closes the annotated-gene question. Timing, splicing controls and short RNA remain separate. [Evidence](../state/roadmap/claude-conjectures.md#founding-dna-and-gene-eligibility).
+
+Report strict retention on all 58 sites. High-abundance controls validate the artificial assay only. [Evidence](../state/roadmap/claude-conjectures.md#exact-retention-and-rna-controls).

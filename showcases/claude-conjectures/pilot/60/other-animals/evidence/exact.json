@@ -1,0 +1,1412 @@
+{
+  "checked": 51,
+  "exact": 16,
+  "independent": true,
+  "selected": 15,
+  "sites": [
+    {
+      "place": [
+        "ptg000003l",
+        12023293,
+        12023293
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        12167960,
+        12167960
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        12446209,
+        12446209
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 130,
+          "n": 136,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 116,
+          "n": 116,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        12669213,
+        12669213
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000002l",
+        2705014,
+        2705014
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000004l",
+        820731,
+        820731
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 1,
+          "without": 131,
+          "n": 132,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 77,
+          "n": 77,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000004l",
+        879748,
+        879748
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000004l",
+        1032896,
+        1032896
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 10,
+          "without": 123,
+          "n": 133,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 118,
+          "n": 118,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000004l",
+        1068836,
+        1068836
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000004l",
+        1155556,
+        1155556
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000004l",
+        1492892,
+        1492892
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000004l",
+        1668203,
+        1668203
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 9,
+          "without": 130,
+          "n": 139,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 116,
+          "n": 116,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000009l",
+        3471272,
+        3471272
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000009l",
+        3551796,
+        3551796
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 145,
+          "n": 145,
+          "other": 0
+        },
+        "B": {
+          "with": 10,
+          "without": 132,
+          "n": 142,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        5975163,
+        5975163
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        11510689,
+        11510689
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        11652481,
+        11652481
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        11652481,
+        11652481
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        11704596,
+        11704596
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 9,
+          "without": 137,
+          "n": 146,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 134,
+          "n": 134,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000005l",
+        11896951,
+        11896951
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        27908222,
+        27908222
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        27972487,
+        27972487
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        6011094,
+        6011094
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 117,
+          "n": 117,
+          "other": 0
+        },
+        "B": {
+          "with": 1,
+          "without": 98,
+          "n": 99,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        6059593,
+        6059593
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 17,
+          "without": 116,
+          "n": 133,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 101,
+          "n": 101,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        6163124,
+        6163124
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        12029314,
+        12029681
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        12095854,
+        12095854
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        12219257,
+        12219257
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        12267906,
+        12267906
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 136,
+          "n": 136,
+          "other": 0
+        },
+        "B": {
+          "with": 4,
+          "without": 117,
+          "n": 121,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000005l",
+        12300934,
+        12300934
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        9942744,
+        9942744
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000005l",
+        31627474,
+        31627474
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 1,
+          "without": 145,
+          "n": 146,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 144,
+          "n": 144,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000009l",
+        11690039,
+        11690039
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10067088,
+        10067563
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 128,
+          "n": 134,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 122,
+          "n": 122,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10211676,
+        10211676
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 151,
+          "n": 157,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 121,
+          "n": 121,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10321241,
+        10321241
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 14,
+          "without": 130,
+          "n": 144,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 133,
+          "n": 133,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10441096,
+        10441096
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": false,
+      "surviving": {
+        "A": {
+          "with": 19,
+          "without": 110,
+          "n": 129,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 118,
+          "n": 118,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10572271,
+        10572271
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10599486,
+        10599486
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 133,
+          "n": 133,
+          "other": 0
+        },
+        "B": {
+          "with": 8,
+          "without": 120,
+          "n": 128,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10723378,
+        10723378
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10911587,
+        10911587
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 1,
+          "without": 154,
+          "n": 155,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 148,
+          "n": 148,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        10968287,
+        10968287
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11031721,
+        11031721
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 8,
+          "without": 102,
+          "n": 110,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 89,
+          "n": 89,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11125414,
+        11125414
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11317956,
+        11317956
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 5,
+          "without": 148,
+          "n": 153,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 119,
+          "n": 119,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11320789,
+        11320789
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 132,
+          "n": 132,
+          "other": 0
+        },
+        "B": {
+          "with": 19,
+          "without": 101,
+          "n": 120,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11341848,
+        11341848
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 12,
+          "without": 107,
+          "n": 119,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 117,
+          "n": 117,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11659381,
+        11659381
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11704879,
+        11704879
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 4,
+          "without": 132,
+          "n": 136,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 103,
+          "n": 103,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11721878,
+        11721878
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 0,
+          "n": 0,
+          "other": 0
+        }
+      },
+      "exact": false,
+      "selected": false
+    },
+    {
+      "place": [
+        "ptg000003l",
+        11726692,
+        11726692
+      ],
+      "legacy": "candidate",
+      "exclusions": [],
+      "left_shift": 0,
+      "unique": true,
+      "surviving": {
+        "A": {
+          "with": 6,
+          "without": 124,
+          "n": 130,
+          "other": 0
+        },
+        "B": {
+          "with": 0,
+          "without": 124,
+          "n": 124,
+          "other": 0
+        }
+      },
+      "exact": true,
+      "selected": true
+    }
+  ],
+  "input": {
+    "votes.json": "d199a9559087334d66a031fa94450cb6e33b384ed4e5492ce8ab0caedbe64460",
+    "targets.json": "f732e7c3908055ccb6bbe01f56d82a8500d30a72f5b4c81ddfb8dbd458bf78df",
+    "anchors.json": "c2bf0376884b9eb86de7df40aa2101a2b788fa1c0722e2915192fb1d0bd104ef"
+  },
+  "missing_sequence_fields": 0,
+  "opposite_strands": 3,
+  "hits": [
+    "CP075497.1:1532894",
+    "CP075497.1:2250603",
+    "CP075497.1:2634308",
+    "CP075497.1:2658242",
+    "CP075497.1:2939038",
+    "CP075492.1:11624420",
+    "CP075492.1:12187234",
+    "CP075493.1:1485530",
+    "CP075493.1:2136119",
+    "CP075496.1:3303871",
+    "CP075497.1:7933696",
+    "CP075497.1:3384687",
+    "CP075497.1:3667202",
+    "CP075497.1:3776706",
+    "CP075497.1:3920777"
+  ],
+  "eligible": 58,
+  "legacy": 50,
+  "retained": 15
+}
