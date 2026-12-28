@@ -395,3 +395,20 @@ batches['specimen-detail']=[
   ]),
   ...['Ostrinia nubilalis','Lycorma delicatula'].map((name,i)=>['assembly-'+i,url(europe+'search',{query:'"'+name+'" AND ("genome assembly" OR "HiFi")',format:'json',resultType:'core',pageSize:25})])
 ];
+
+const families=['PF13843','PF18758','PF07592','PF02735','PF03730','PF14210'];
+batches['panel-design']=[
+  ...families.map(p=>[p,'https://www.ebi.ac.uk/interpro/api/entry/pfam/'+p+'/']),
+  ...families.map(p=>['reviewed-'+p,url('https://rest.uniprot.org/uniprotkb/search',{
+    query:'xref:pfam-'+p+' AND reviewed:true',format:'tsv',fields:'accession,id,organism_id,length,xref_pfam,xref_alphafolddb,version,sequence_version',size:500})]),
+  ['transposase',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'piggybac',page_size:50})],
+  ['ku',url('https://www.ebi.ac.uk/interpro/api/entry/pfam/',{search:'Ku70',page_size:50})],
+  ['seed-info','https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/?annotation=alignment:seed'],
+  ['hmm-info','https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/?annotation=hmm'],
+  ['foldseek-release','https://api.github.com/repos/steineggerlab/foldseek/releases/latest'],
+  ['dfam-info','https://www.dfam.org/api/families/DF003575703'],
+  ['dfam-sequence',url('https://www.dfam.org/api/families/DF003575703/sequence',{format:'fasta'})],
+  ['dfam-piggy',url('https://www.dfam.org/api/families',{name:'piggybac',limit:100})],
+  ...['UP000683925','UP000688137','UP001701489','UP001701514'].map(id=>[id,'https://rest.uniprot.org/proteomes/'+id+'.json']),
+  ...['GCA_025491095.1','GCA_019059635.1'].map(assembly)
+];
