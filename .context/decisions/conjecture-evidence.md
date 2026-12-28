@@ -262,3 +262,5 @@ The [lost outputs](../state/roadmap/claude-conjectures.md#interrupted-copy) have
 Use immutable archives for each completed group in [recovery](../state/roadmap/claude-conjectures.md#control-recovery). Do not carry forward an unchecked result when recreating the missing evidence.
 
 28 December 2026. A verified off-server copy test precedes the rerun of uncollected A controls only. [Evidence](../state/roadmap/claude-conjectures.md#receiver-check).
+
+Use version 6 throughout. Do not mix older structure archives or use unapproved cloud accounts. After the long pause, check ordinary single-file access at most once per second, serially, on up to the first 128 sorted linked accessions. Stop at the first new 429 or service block. No new series after a second service block. Access checks are part of A, never ranking or B timing. [Evidence](../state/roadmap/claude-conjectures.md#restored-reference-files).

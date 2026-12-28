@@ -48,6 +48,15 @@ batches['prior-details'] = [
 
 export async function expand(point, read) {
   const batch = [];
+  if (point==='panel-restore') {
+    const ledger=JSON.parse(await read('frozen/panel-links','requests.json'));
+    for (const label of ['UP000000600','UP000009168']) {
+      const row=ledger.findLast(r=>r.label===label&&r.status===200);
+      batch.push([label,row.request.url]);
+    }
+    const root='https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/';
+    batch.push(['algae',root],['algae-md5',root+'GCF_000147415.1_v_1.0/md5checksums.txt']);
+  }
   if (point==='retrieval') {
     // Restore only the lost controls by exact URL from their previous receipts.
     for (const [group,labels] of [

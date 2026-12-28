@@ -1,0 +1,239 @@
+[
+  {
+    "label": "elements",
+    "attempt": 1,
+    "request": {
+      "requestId": "9045052a-ab22-4175-9cc3-6d83e5368040",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=188501642%2C188501533%2C72256480%2C27948792%2C27948790%2C188501695%2C188501658%2C188501648%2C188501553&rettype=gb&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:25.224Z",
+    "status": 200,
+    "durationMs": 2066,
+    "file": "elements-1.txt",
+    "size": 415152,
+    "sha256": "611f36b80599622d313d6e640d81528cd3823cacf039abb7efb6c4fe08c74518",
+    "type": "text/plain"
+  },
+  {
+    "label": "mobile",
+    "attempt": 1,
+    "request": {
+      "requestId": "5d75c971-4dda-43c4-82db-6398ee875027",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=1183152366%2C1183152364%2C1183152362%2C1183152360%2C1183152148%2C1183152146%2C1183152144%2C1183152142%2C1183152140%2C1183152138%2C1183152136%2C1183152134%2C1183152132%2C1183152130%2C1183152128%2C188501687%2C72256480%2C72256476%2C72256474%2C72256473%2C72256470%2C72256468%2C72256466%2C72256465%2C72256463%2C270313091%2C270313090%2C270313088%2C270313086%2C270313083%2C270313081%2C270313080%2C270313078%2C270313076%2C270313073%2C270313072%2C270313069%2C270313066%2C270313063%2C71044550%2C259129961%2C259129958%2C259129955%2C259129953%2C188501695%2C188501690%2C188501658%2C188501648%2C146157277%2C146157276%2C146157234%2C146157222%2C146157221%2C146157220%2C146157218%2C146157214%2C119657149%2C119657145%2C119657141%2C119657137%2C119657133%2C72256479%2C72256478%2C72256445%2C72256444%2C72256443%2C72256442%2C72256441%2C72256439%2C72256438%2C72256437%2C72256436%2C72256435%2C72256434%2C72256432%2C72256430%2C72256428%2C72256426%2C72256424%2C72256422%2C72256420%2C72256418%2C72256416%2C72256414%2C72256412%2C72256410%2C72256408%2C72256406&rettype=fasta&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:27.823Z",
+    "status": 200,
+    "durationMs": 854,
+    "file": "mobile-1.txt",
+    "size": 395126,
+    "sha256": "39157cd8ae3fc3e78cd10fa8edbd4bcacf83c230849371ba738ce13a4d8198bb",
+    "type": "text/plain"
+  },
+  {
+    "label": "food",
+    "attempt": 1,
+    "request": {
+      "requestId": "d7a23246-018e-49a7-b8d2-4b29b7dea65e",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000005845.2/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:29.211Z",
+    "status": 200,
+    "durationMs": 600,
+    "file": "food-1.txt",
+    "size": 2926,
+    "sha256": "216b044cd99ff7398b0c6e016ca7a782be4d565c3d597d45d1ec4c01e05a553b",
+    "type": "application/json"
+  },
+  {
+    "label": "algal",
+    "attempt": 1,
+    "request": {
+      "requestId": "8711d95b-a2ba-4c5e-b278-1b9822c23a3b",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000147415.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:30.323Z",
+    "status": 200,
+    "durationMs": 589,
+    "file": "algal-1.txt",
+    "size": 3617,
+    "sha256": "6968f179bc55039196e3ad2ef9211e4b265a8c534d3903e81ce6eb33c5b6a236",
+    "type": "application/json"
+  },
+  {
+    "label": "growth",
+    "attempt": 1,
+    "request": {
+      "requestId": "c4299abe-1c62-48c0-b51e-b62f4f6e30b1",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Adineta+vaga%22+AND+%28%22housekeeping%22+OR+%22reference+genes%22+OR+%22qPCR%22%29&format=json&pageSize=40&resultType=core",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:31.419Z",
+    "status": 200,
+    "durationMs": 1790,
+    "file": "growth-1.txt",
+    "size": 276920,
+    "sha256": "3202cb19eef409ae588235e775d8dd59fdc700bf2d877651e6522c9f374bd780",
+    "type": "application/json;charset=UTF-8"
+  },
+  {
+    "label": "af-archive",
+    "attempt": 1,
+    "request": {
+      "requestId": "bfbfe8db-e922-46e8-a15c-ee3e8e8da478",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:33.748Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/)",
+    "file": "af-archive-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "af-archive",
+    "attempt": 2,
+    "request": {
+      "requestId": "40b6564f-f8cf-4057-84d3-b96a8a04d6ad",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:38.411Z",
+    "status": 200,
+    "durationMs": 1410,
+    "file": "af-archive-2.txt",
+    "size": 12300,
+    "sha256": "14992fd6056afe1ec7dc3874bc1f664c13bdd1be249bde7008efd57bf64f9b3d",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "af-help",
+    "attempt": 1,
+    "request": {
+      "requestId": "9f943efc-01a7-4e19-b8e4-ad68c07f4935",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/faq",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:40.331Z",
+    "status": 200,
+    "durationMs": 461,
+    "file": "af-help-1.txt",
+    "size": 79875,
+    "sha256": "466234c56b8bacb9a5b73c5896d12408ff1ea4523f48053a22aad5155b0cbc9c",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "af-cloud",
+    "attempt": 1,
+    "request": {
+      "requestId": "c6946c1a-211e-4e13-b19d-951f798aacd7",
+      "method": "GET",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphafold/main/afdb/README.md",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:41.307Z",
+    "status": 200,
+    "durationMs": 383,
+    "file": "af-cloud-1.txt",
+    "size": 19329,
+    "sha256": "1e0d978b55602631d3eea16b284bd9fd7fbbb8a008bcb1b5daba991b3f2197f7",
+    "type": "text/plain; charset=utf-8",
+    "etag": "\"324b14c6f35233278b96f17d521bd17ad495d4b0d0bcdc66abe9df143dc7305c\""
+  },
+  {
+    "label": "af-access",
+    "attempt": 1,
+    "request": {
+      "requestId": "9eaf7424-324b-4e70-a61b-3c186105bbb2",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/api/openapi.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:42.199Z",
+    "status": 200,
+    "durationMs": 353,
+    "file": "af-access-1.txt",
+    "size": 62199,
+    "sha256": "0ee5ca5b2d2d39cfa7d0509c225829c8ae446c63b44ecdc443e431907fe4551b",
+    "type": "application/json"
+  },
+  {
+    "label": "af-ftp",
+    "attempt": 1,
+    "request": {
+      "requestId": "ce940955-2c15-402e-a3f5-a722a841bd03",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/README.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:43.060Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/README.txt)",
+    "file": "af-ftp-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "af-ftp",
+    "attempt": 2,
+    "request": {
+      "requestId": "dbfd467a-fd8f-4c8e-87bc-57f78b150d53",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/README.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:47.623Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/README.txt)",
+    "file": "af-ftp-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "algal-check",
+    "attempt": 1,
+    "request": {
+      "requestId": "d38b2173-0d99-4219-aa0c-072a8666a6a7",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/GCF_000147415.1_v1.0/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:48.184Z",
+    "status": 404,
+    "durationMs": 481,
+    "file": "algal-check-1.txt",
+    "size": 990,
+    "sha256": "04b10f58e3f1340fc897c7057a0001c82ebd216d8ced1a96a2f05676b5d22494",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "food-check",
+    "attempt": 1,
+    "request": {
+      "requestId": "b2f1c69e-f255-407c-8c86-c7ac3b89389e",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/md5checksums.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T22:18:49.172Z",
+    "status": 200,
+    "durationMs": 399,
+    "file": "food-check-1.txt",
+    "size": 1167,
+    "sha256": "433d33545422cffdb762278ecc30256c3c45e8bff9f7859f103ba33f57bc6337",
+    "type": "text/plain; charset=utf-8",
+    "modified": "Fri, 04 Sep 2026 21:13:08 GMT"
+  }
+]
