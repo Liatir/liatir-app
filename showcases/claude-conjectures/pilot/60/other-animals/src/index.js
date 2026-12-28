@@ -3,6 +3,7 @@ import { join, isAbsolute } from 'node:path';
 import { promises as fs } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { isDeepStrictEqual } from 'node:util';
+import { joins } from './joins.js';
 import { checkKnown } from './known.js';
 import scripts from './checks.json' with { type: 'json' };
 
@@ -20,6 +21,7 @@ export default definePlugin({inputs,outputs}).main(async ({input})=>{
   const {scratch,pilot,parts}=input;
   const steps={pairs:['pairs.py','recover.py'], 'worm-files':['controls.py'], 'ciliate-files':['controls.py'], raw:['raw.py','recount-raw.py'],caps:['caps.py'],
     'worm-files-resume':['controls.py'],'ciliate-files-resume':['controls.py'],technical:['technical.py'],'project-recount':['technical.py']};
+  if (['traps','exact'].includes(input.stage)) return joins(scratch,input.stage,controls);
   if (input.stage) return execute(scratch,input.stage,controls,steps[input.stage]);
   if (!isAbsolute(scratch)||!isAbsolute(pilot)||!Number.isInteger(parts)||parts<1) throw Error('Study inputs');
   const dir=join(scratch,'single-animals');
