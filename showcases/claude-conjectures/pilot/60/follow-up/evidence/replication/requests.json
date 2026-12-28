@@ -1,0 +1,223 @@
+[
+  {
+    "label": "worm-0",
+    "attempt": 1,
+    "request": {
+      "requestId": "9c2b9d15-5085-4cb1-b779-c08184bca4d7",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=scientific_name%3D%22Caenorhabditis+auricularia%22+AND+library_strategy%3D%22WGS%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:22.729Z",
+    "status": 200,
+    "durationMs": 406,
+    "file": "worm-0-1.txt",
+    "size": 379,
+    "sha256": "74e5451a4032517d556b16be1117ae4d809bd391d53db9d3a21550060f26242b",
+    "type": "text/plain"
+  },
+  {
+    "label": "worm-1",
+    "attempt": 1,
+    "request": {
+      "requestId": "1fb05b06-24d3-4d63-ac41-b40614118a7f",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=scientific_name%3D%22Caenorhabditis+parvicauda%22+AND+library_strategy%3D%22WGS%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:23.644Z",
+    "status": 200,
+    "durationMs": 257,
+    "file": "worm-1-1.txt",
+    "size": 1391,
+    "sha256": "ed68a7fe711838f3f9a1558a9fcdba15d9fb092fbfe61f0c2b6428d0b6961165",
+    "type": "text/plain"
+  },
+  {
+    "label": "worm-2",
+    "attempt": 1,
+    "request": {
+      "requestId": "a1beccad-0172-454f-8583-8d8c2dcede1f",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&format=tsv&fields=study_accession%2Csecondary_study_accession%2Cexperiment_accession%2Crun_accession%2Csample_accession%2Csecondary_sample_accession%2Csample_alias%2Cexperiment_alias%2Clibrary_name%2Cscientific_name%2Ctax_id%2Csample_title%2Cexperiment_title%2Clibrary_source%2Clibrary_strategy%2Clibrary_selection%2Clibrary_layout%2Cinstrument_model%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes%2Cfirst_public%2Clast_updated&limit=0&query=scientific_name%3D%22Caenorhabditis+monodelphis%22+AND+library_strategy%3D%22WGS%22",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:24.415Z",
+    "status": 200,
+    "durationMs": 214,
+    "file": "worm-2-1.txt",
+    "size": 5040,
+    "sha256": "c74249116f16ded2cc48bb1cc3dedd29a2d4a6c21a3f45dd6c8111b1d374f3cb",
+    "type": "text/plain"
+  },
+  {
+    "label": "GCA_980654785.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "6d4736e8-ccd6-40c8-98bf-7fd34e4fddfb",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_980654785.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:25.139Z",
+    "status": 200,
+    "durationMs": 450,
+    "file": "GCA_980654785.1-1.txt",
+    "size": 2640,
+    "sha256": "99ec7088fae2032bdd230e48a6b43d0c4cbec101071a9508c1db985873f76765",
+    "type": "application/json"
+  },
+  {
+    "label": "GCA_046463895.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "d11f8ba9-b10f-44bf-949d-ea7170ace4a3",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_046463895.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:26.097Z",
+    "status": 200,
+    "durationMs": 438,
+    "file": "GCA_046463895.1-1.txt",
+    "size": 2511,
+    "sha256": "4400aa332dc738301d957cd0b61738ae62e1b687ea976eed6225eb8db4a390b1",
+    "type": "application/json"
+  },
+  {
+    "label": "GCA_000513175.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "2f37d706-dd4d-4775-b511-323c85c40020",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_000513175.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:27.043Z",
+    "status": 200,
+    "durationMs": 282,
+    "file": "GCA_000513175.1-1.txt",
+    "size": 2276,
+    "sha256": "2debce2c1580af2ca64e5ec4d20be95133dbc4da046727cb9bec075b7491b357",
+    "type": "application/json"
+  },
+  {
+    "label": "old-ftp",
+    "attempt": 1,
+    "request": {
+      "requestId": "b68fe107-55f4-4589-a56c-3b39b0bc1508",
+      "method": "GET",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/513/175/GCA_000513175.1_AMS_PRJEB1171_v1/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:27.832Z",
+    "status": 200,
+    "durationMs": 558,
+    "file": "old-ftp-1.txt",
+    "size": 2586,
+    "sha256": "fd07ea04c0cc4d2625b79fd372ae6e873ec46bfeebe6050aa01febe3289c0a0e",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "genes",
+    "attempt": 1,
+    "request": {
+      "requestId": "7067b90e-1a94-4261-8792-06a9f42dcf8b",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nuccore&term=%22Adineta+vaga%22%5BOrganism%5D+AND+%28actin+OR+hsp70+OR+tubulin+OR+GAPDH+OR+%22histone+H3%22%29&retmode=json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:28.898Z",
+    "status": 200,
+    "durationMs": 270,
+    "file": "genes-1.txt",
+    "size": 1177,
+    "sha256": "769c9e050807f8b1c036f9e68be2b269bde4b4563a84eb58577bfc7d7fe040f5",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "microrna",
+    "attempt": 1,
+    "request": {
+      "requestId": "aec49c0b-a5e8-4b32-8a05-bad9f9d23231",
+      "method": "GET",
+      "url": "https://www.mirbase.org/download/CURRENT/mature.fa",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:29.676Z",
+    "status": 200,
+    "durationMs": 625,
+    "file": "microrna-1.txt",
+    "size": 6797401,
+    "sha256": "25344bb92fd22aa332f862ede18b4c1f028e5924624fcc3c5f06de8e02607cfe",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "pi-clusters",
+    "attempt": 1,
+    "request": {
+      "requestId": "14524164-8dea-4040-b046-d4c6103897c8",
+      "method": "GET",
+      "url": "https://www.pirnadb.org/download/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:31.023Z",
+    "status": 500,
+    "durationMs": 720,
+    "file": "pi-clusters-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "label": "pi-clusters",
+    "attempt": 2,
+    "request": {
+      "requestId": "a169533b-6087-40f6-8c80-4c0436594940",
+      "method": "GET",
+      "url": "https://www.pirnadb.org/download/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:36.251Z",
+    "status": 500,
+    "durationMs": 691,
+    "file": "pi-clusters-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "label": "small-index",
+    "attempt": 1,
+    "request": {
+      "requestId": "c7b73a3a-af95-4bdf-965e-2a5be913835b",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA313073",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:37.457Z",
+    "status": 200,
+    "durationMs": 159,
+    "file": "small-index-1.txt",
+    "size": 2411,
+    "sha256": "6cd1bec2c4c1c1d371e3297eb33ef9cbe6b9df4590a89616a35dc177e6646838",
+    "type": "application/xml"
+  },
+  {
+    "label": "elements",
+    "attempt": 1,
+    "request": {
+      "requestId": "0956ea5d-f03e-4bd1-aff8-9edaa7d5d52c",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=188501642%2C188501533%2C72256480%2C27948792%2C27948790%2C188501695%2C188501658%2C188501648%2C188501553&rettype=gb&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:38.125Z",
+    "status": 200,
+    "durationMs": 701,
+    "file": "elements-1.txt",
+    "size": 415152,
+    "sha256": "611f36b80599622d313d6e640d81528cd3823cacf039abb7efb6c4fe08c74518",
+    "type": "text/plain"
+  }
+]

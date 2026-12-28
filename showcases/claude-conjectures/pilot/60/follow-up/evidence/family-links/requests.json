@@ -1,0 +1,355 @@
+[
+  {
+    "label": "W7XIA7",
+    "attempt": 1,
+    "request": {
+      "requestId": "30db69c7-c6b8-48de-bb45-89650ffa7c9c",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/W7XIA7.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:22.729Z",
+    "status": 200,
+    "durationMs": 187,
+    "file": "W7XIA7-1.txt",
+    "size": 9436,
+    "sha256": "8dd608dbd2aa56776d042ca167c7aba6afd7427118e70f01d7c6bd76a336f6dd",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "Q22BD4",
+    "attempt": 1,
+    "request": {
+      "requestId": "6843c4bc-f3dd-4e38-8fe3-d00bc9030748",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/Q22BD4.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:23.425Z",
+    "status": 200,
+    "durationMs": 147,
+    "file": "Q22BD4-1.txt",
+    "size": 6539,
+    "sha256": "72a62afe48e51025a5d4eb931acda86d557c8d12b207473f9bf5ed344bf27d5e",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "D2Z1K5",
+    "attempt": 1,
+    "request": {
+      "requestId": "0d0e459c-7f86-493a-94d8-ee89be86e7e7",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/D2Z1K5.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:24.086Z",
+    "status": 200,
+    "durationMs": 144,
+    "file": "D2Z1K5-1.txt",
+    "size": 7808,
+    "sha256": "6daf47b1d583c21a7baab412e20f889743eeb63425feee5680d43809ad27844e",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "D2Z1K6",
+    "attempt": 1,
+    "request": {
+      "requestId": "f2f07936-2b42-487d-840f-af4d3146aff7",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/D2Z1K6.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:24.738Z",
+    "status": 200,
+    "durationMs": 139,
+    "file": "D2Z1K6-1.txt",
+    "size": 4637,
+    "sha256": "4eeab27be6aadd368acec5f0f67bf8750ad602116b66fabe9f8eeeb599290bd6",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "A0BLP5",
+    "attempt": 1,
+    "request": {
+      "requestId": "df301984-7651-42fa-8832-4d1cadad2b92",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/A0BLP5.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:25.383Z",
+    "status": 200,
+    "durationMs": 148,
+    "file": "A0BLP5-1.txt",
+    "size": 10770,
+    "sha256": "09419fc15d3a3159d23ea7737cd0a630c2409fd60c400fe270ebfc0dd3beb02e",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "Q96EZ8",
+    "attempt": 1,
+    "request": {
+      "requestId": "dcd51d78-1b1f-4815-b6ff-883b1e300dce",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/Q96EZ8.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:26.079Z",
+    "status": 200,
+    "durationMs": 247,
+    "file": "Q96EZ8-1.txt",
+    "size": 93079,
+    "sha256": "cbebcfb724400086030ac9d11524f49d0078ff6322a60284ced334ffd0edf9a2",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "P10551",
+    "attempt": 1,
+    "request": {
+      "requestId": "915f7c41-70df-473c-9c03-2236dec66d8b",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/P10551.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:26.840Z",
+    "status": 200,
+    "durationMs": 144,
+    "file": "P10551-1.txt",
+    "size": 14154,
+    "sha256": "382f86d037552efe77e2eba2a9de9e1758a44cc5c184082c9f8b81716454eaa0",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF13843",
+    "attempt": 1,
+    "request": {
+      "requestId": "866d02f9-bc8c-4743-86e2-597def66a07c",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF13843+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:27.495Z",
+    "status": 200,
+    "durationMs": 186,
+    "file": "PF13843-1.txt",
+    "size": 1826,
+    "sha256": "58f5e7aab3c0f5369e1badd860b0f64394a35e929b06a55c307c44b52a9caf62",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF18758",
+    "attempt": 1,
+    "request": {
+      "requestId": "1d81a451-0f02-46e1-9848-4ecc0db60cec",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF18758+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:28.189Z",
+    "status": 200,
+    "durationMs": 172,
+    "file": "PF18758-1.txt",
+    "size": 111,
+    "sha256": "c6446b6ef8f1915be3ab4e3cd2ae0c6de7bfab7647c55df069555a2a18aa526c",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF07592",
+    "attempt": 1,
+    "request": {
+      "requestId": "23e7bc15-0d67-45fd-ae3b-2ae89bbccab5",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF07592+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:28.869Z",
+    "status": 200,
+    "durationMs": 211,
+    "file": "PF07592-1.txt",
+    "size": 111,
+    "sha256": "c6446b6ef8f1915be3ab4e3cd2ae0c6de7bfab7647c55df069555a2a18aa526c",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF02735",
+    "attempt": 1,
+    "request": {
+      "requestId": "2cebe046-5b83-4bd4-805f-24154d6d10d2",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF02735+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:29.588Z",
+    "status": 200,
+    "durationMs": 327,
+    "file": "PF02735-1.txt",
+    "size": 20864,
+    "sha256": "06d923bb7df34e1c20e7f9d988c8fb6aa1d0ddb25e607450853c578c492052d5",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF03730",
+    "attempt": 1,
+    "request": {
+      "requestId": "c81cc857-d0fd-4f08-a8ca-322c67c005de",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF03730+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:30.463Z",
+    "status": 200,
+    "durationMs": 469,
+    "file": "PF03730-1.txt",
+    "size": 9788,
+    "sha256": "8829df05a717851f7a20e2f09ca403e237d7ee1e2f4988022716a6f88b20b063",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "tet-entries",
+    "attempt": 1,
+    "request": {
+      "requestId": "ba1469aa-69b5-446b-b081-04f2b6042bf5",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=taxonomy_id%3A5911+AND+%28gene%3ATPB*+OR+protein_name%3Apiggybac%29&format=tsv&fields=accession%2Cgene_names%2Cxref_pfam%2Cxref_interpro%2Cxref_alphafolddb%2Cversion%2Csequence_version",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:31.440Z",
+    "status": 200,
+    "durationMs": 173,
+    "file": "tet-entries-1.txt",
+    "size": 482,
+    "sha256": "bbcd19c617db8c2020f98019e5ad8a74a5007be690829ea1ece4930100a000a6",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "piggybac",
+    "attempt": 1,
+    "request": {
+      "requestId": "e7815357-d846-4078-b57a-a69843101d5b",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=protein_name%3ApiggyBac+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:32.160Z",
+    "status": 200,
+    "durationMs": 209,
+    "file": "piggybac-1.txt",
+    "size": 1613,
+    "sha256": "fe3bb852984b3821b3611b05e9dc9b706ae5aeab8182d33a8b8680cf6c2862ad",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "repair",
+    "attempt": 1,
+    "request": {
+      "requestId": "6b7a3cd5-8f97-4e34-8f6c-15951e022ac0",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=gene%3AXRCC5+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Cgene_names%2Cprotein_name%2Corganism_name%2Clength%2Cversion%2Csequence_version%2Cxref_refseq%2Cxref_embl%2Cxref_proteomes&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:32.876Z",
+    "status": 200,
+    "durationMs": 143,
+    "file": "repair-1.txt",
+    "size": 1513,
+    "sha256": "fecf581b32e5640b2f059f8ba631b3341a8ae2b446b0dfbe92005f0c40cd9137",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "elements",
+    "attempt": 1,
+    "request": {
+      "requestId": "1f7a6946-be58-41d0-8863-6b6261aefa03",
+      "method": "GET",
+      "url": "https://www.dfam.org/api/families/DF003575703/sequence?format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:33.526Z",
+    "status": 200,
+    "durationMs": 812,
+    "file": "elements-1.txt",
+    "size": 3274,
+    "sha256": "c2199ac69162198cd68867ffbb43abaa44545a004724c104b8662fa2efc319a8",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "label": "af-scope",
+    "attempt": 1,
+    "request": {
+      "requestId": "57cd1653-e246-4de1-a6ee-8962c2322846",
+      "method": "GET",
+      "url": "https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold/o?maxResults=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:34.883Z",
+    "status": 401,
+    "durationMs": 312,
+    "file": "af-scope-1.txt",
+    "size": 748,
+    "sha256": "632eccf870621540f2ee2905e31624745761cb3e91584769353bcb70930728ce",
+    "type": "application/json; charset=UTF-8"
+  },
+  {
+    "label": "af-download",
+    "attempt": 1,
+    "request": {
+      "requestId": "2cad5d9d-beac-4527-a853-a586ed6d28af",
+      "method": "GET",
+      "url": "https://alphafold.ebi.ac.uk/download",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:35.743Z",
+    "status": 200,
+    "durationMs": 891,
+    "file": "af-download-1.txt",
+    "size": 93005,
+    "sha256": "0a9d20655c39601411b642a27e7b6059d3364c369c959b5808cfb25bf57cf0dc",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "af-files",
+    "attempt": 1,
+    "request": {
+      "requestId": "6960b0f0-84a4-46ba-8212-ba3358ed8b04",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/README.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:37.186Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/README.txt)",
+    "file": "af-files-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "af-files",
+    "attempt": 2,
+    "request": {
+      "requestId": "ffe70e7c-b1d9-48f8-9f83-e6b5379263f4",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/README.txt",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T11:52:41.734Z",
+    "status": 0,
+    "error": "API request failed: error sending request for url (https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/README.txt)",
+    "file": "af-files-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

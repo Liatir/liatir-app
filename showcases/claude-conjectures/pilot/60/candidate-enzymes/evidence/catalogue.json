@@ -1,0 +1,250 @@
+{
+  "releases": {
+    "Paramecium": {
+      "uniprot": "UP000000600",
+      "refseq": "GCF_000165425.1_ASM16542v1",
+      "proteins": 39642,
+      "sequences": 39350,
+      "exact_links": 37835,
+      "exact_sequences": 39638,
+      "accessions": 39349,
+      "linked_models": 37543,
+      "table_sha256": "b8bed080bcf2242fa6ca3946f16fcc8d9bc58da7639c31ce759a9530a10c484d",
+      "relatives": [
+        [
+          "UP000000600",
+          "Paramecium tetraurelia",
+          39349
+        ],
+        [
+          "UP000683925",
+          "Paramecium octaurelia",
+          41748
+        ],
+        [
+          "UP000688137",
+          "Paramecium primaurelia",
+          37792
+        ],
+        [
+          "UP000689195",
+          "Paramecium pentaurelia",
+          40886
+        ],
+        [
+          "UP000692954",
+          "Paramecium sonneborni",
+          48764
+        ],
+        [
+          "UP000243236",
+          "Paramecium bursaria Chlorella virus CVA-1",
+          337
+        ],
+        [
+          "UP000000862",
+          "Paramecium bursaria Chlorella virus 1",
+          794
+        ],
+        [
+          "UP000202419",
+          "Paramecium bursaria Chlorella virus NY2A",
+          873
+        ],
+        [
+          "UP000243509",
+          "Paramecium bursaria Chlorella virus IL3A",
+          1
+        ],
+        [
+          "UP000204095",
+          "Paramecium bursaria Chlorella virus FR483",
+          849
+        ],
+        [
+          "UP000246715",
+          "Paramecium bursaria Chlorella virus MT325",
+          845
+        ],
+        [
+          "UP000242355",
+          "Paramecium bursaria Chlorella virus AL2A",
+          1
+        ],
+        [
+          "UP000242843",
+          "Paramecium bursaria Chlorella virus NE8A",
+          1
+        ],
+        [
+          "UP000243471",
+          "Paramecium bursaria Chlorella virus XZ4C",
+          1
+        ],
+        [
+          "UP000243769",
+          "Paramecium bursaria Chlorella virus CA4B",
+          1
+        ],
+        [
+          "UP000246257",
+          "Paramecium bursaria Chlorella virus KS1B",
+          316
+        ],
+        [
+          "UP000246590",
+          "Paramecium bursaria Chlorella virus CvsA1",
+          336
+        ],
+        [
+          "UP000246654",
+          "Paramecium bursaria Chlorella virus CviKI",
+          333
+        ],
+        [
+          "UP000246745",
+          "Paramecium bursaria Chlorella virus AN69C",
+          357
+        ],
+        [
+          "UP000246883",
+          "Paramecium bursaria Chlorella virus NY2B",
+          368
+        ],
+        [
+          "UP000246934",
+          "Paramecium bursaria Chlorella virus MA1E",
+          371
+        ],
+        [
+          "UP000247011",
+          "Paramecium bursaria Chlorella virus AP110A",
+          343
+        ],
+        [
+          "UP000247140",
+          "Paramecium bursaria Chlorella virus MA1D",
+          366
+        ],
+        [
+          "UP000247193",
+          "Paramecium bursaria Chlorella virus Fr5L",
+          340
+        ]
+      ]
+    },
+    "Tetrahymena": {
+      "uniprot": "UP000009168",
+      "refseq": "GCF_000189635.1_JCVI-TTA1-2.2",
+      "proteins": 26996,
+      "sequences": 26976,
+      "exact_links": 23625,
+      "exact_sequences": 26883,
+      "accessions": 26878,
+      "linked_models": 23606,
+      "table_sha256": "4864d2ca7dda286efcacf2a4984908de089f64617b1a27693d0ffa348d235895",
+      "relatives": [
+        [
+          "UP000009168",
+          "Tetrahymena thermophila (strain SB210)",
+          26878
+        ],
+        [
+          "UP001701489",
+          "Tetrahymena utriculariae",
+          22816
+        ],
+        [
+          "UP001701514",
+          "Tetrahymena malaccensis",
+          22921
+        ],
+        [
+          "UP000242602",
+          "Tetrahymena thermophila (strain SB210)",
+          48
+        ],
+        [
+          "UP001701488",
+          "Tetrahymena malaccensis",
+          23114
+        ]
+      ]
+    }
+  },
+  "TGD_v6": {
+    "proteins": 26687,
+    "matches": {
+      "BAI68043.1": {
+        "exact": [],
+        "contained": [
+          [
+            "TTHERM_00309875|TPB1",
+            1199
+          ]
+        ]
+      },
+      "BAI68044.1": {
+        "exact": [
+          "TTHERM_01107220|TPB2"
+        ],
+        "contained": [
+          [
+            "TTHERM_01107220|TPB2",
+            1220
+          ]
+        ]
+      }
+    }
+  },
+  "vaga": {
+    "ref": {
+      "features": {
+        "region": 6,
+        "gene": 31582,
+        "mRNA": 32378,
+        "exon": 179183,
+        "CDS": 175850,
+        "tRNA": 247
+      },
+      "genes": 31582,
+      "genes_with_multiple_transcripts": 889,
+      "proteins": 32378
+    },
+    "oldref": {
+      "features": {
+        "region": 36167,
+        "gap": 285
+      },
+      "genes": 0,
+      "genes_with_multiple_transcripts": 0
+    }
+  },
+  "receipts": [
+    {
+      "url": "https://tet.ciliate.org/common/downloads/tet/latest/Tetrahymena_thermophila_protein_v6.fasta",
+      "md5": null,
+      "size": 19218672,
+      "sha256": "579554bef6293a8f1052a381c88e340edfbdbb5fb577d3c02ec943f5445eb1cc"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/613/535/GCA_021613535.1_ASM2161353v1/GCA_021613535.1_ASM2161353v1_genomic.gff.gz",
+      "md5": "4483f8dd6ac3efc2dbabe6dac721a6ba",
+      "size": 5296498,
+      "sha256": "d800aee38732ee599d5c5034b91d4d84f294e51a8f69c1ab112c195d27b87ef4"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/613/535/GCA_021613535.1_ASM2161353v1/GCA_021613535.1_ASM2161353v1_protein.faa.gz",
+      "md5": "3056323d50d5f801433fbeb0784e4c81",
+      "size": 8823682,
+      "sha256": "08176f756abcd96c3fb23fda5022282b0e01871563bda69af4ddd8783de31cd2"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/513/175/GCA_000513175.1_AMS_PRJEB1171_v1/GCA_000513175.1_AMS_PRJEB1171_v1_genomic.gff.gz",
+      "md5": "fe7b77d1550d0fc2a4e57c92d191ec84",
+      "size": 884481,
+      "sha256": "810502559685f916667c9522ef916806675c9d8ad79dcdca481ee100dab5a7b8"
+    }
+  ],
+  "independent": true
+}

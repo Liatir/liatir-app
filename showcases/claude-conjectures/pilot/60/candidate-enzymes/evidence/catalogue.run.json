@@ -1,0 +1,22 @@
+{
+  "status": 0,
+  "workspace": "60 Controls catalogue",
+  "run": {
+    "id": "84781999-3abd-452d-8202-1f9fcaf41d1e",
+    "name": "60 Candidate enzymes",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Candidate enzymes",
+        "status": "done",
+        "durationMs": 30716
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Control evidence",
+        "path": "/data/profile-catalogue/.local/share/app.liatir.app/.liatir/.main/data/workspaces/12d02e46-5fcb-41e3-abda-4c3e15a629d6/runs/ea95a227-ee74-4cca-9693-50bc5841afb1/output/catalogue.json"
+      }
+    ]
+  }
+}

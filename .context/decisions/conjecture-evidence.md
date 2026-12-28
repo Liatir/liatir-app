@@ -250,3 +250,7 @@ Before accepting the [protein aliases](../state/roadmap/claude-conjectures.md#co
 ## 28 December 2026 · no substitute from the methods project
 
 The [methods project check](../state/roadmap/claude-conjectures.md#methods-project-and-comparison-animals) found only contact libraries. Do not use any for genomic depth. Count an empty run inventory as a linkage issue until sample and species aliases have been checked.
+
+## 28 December 2026 · model inventory before scoring
+
+Use every linked accession with sequence identical to a control protein, [catalogue hashes](../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/catalogue.json). Request the corresponding version 6 model, record missing files and verify identities and local confidence before scoring. The shorter gene appears under the name TPB1 in the independent TGD v6 release. The accession lock, references and score still precede any ranking. No target model, prediction or remote search.

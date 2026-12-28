@@ -14,7 +14,7 @@ export async function execute(scratch, stage, scripts, files) {
   }
   for (const file of files) {
     if (!Object.hasOwn(scripts,file)) throw Error('Missing program');
-    const result=await promisify(execFile)('/usr/bin/python3',['-I',file],{cwd:dir,timeout:6500000,maxBuffer:2**21});
+    const result=await promisify(execFile)('/usr/bin/python3',['-I',file],{cwd:dir,timeout:stage==='models'?9000000:6500000,maxBuffer:2**21});
     await writeFile(join(dir,file+'.log'),result.stdout+result.stderr);
   }
   const content=await readFile(join(dir,'index.json'),'utf8');
