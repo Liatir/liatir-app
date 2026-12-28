@@ -1,0 +1,74 @@
+{
+  "genes": 31582,
+  "complete_genes": 31217,
+  "summary": {
+    "candidate": {
+      "total": 543,
+      "insertions": 539,
+      "unique": 541,
+      "crossing": 230,
+      "internal": 0,
+      "complete": 0,
+      "eligible": 0,
+      "other_model": 0,
+      "identical": 540
+    },
+    "control": {
+      "total": 600,
+      "insertions": 333,
+      "unique": 592,
+      "crossing": 157,
+      "internal": 10,
+      "complete": 10,
+      "eligible": 9,
+      "other_model": 0,
+      "identical": 568
+    }
+  },
+  "interior": [
+    [
+      "gene-I4U23_003486",
+      "control-0761"
+    ],
+    [
+      "gene-I4U23_003487",
+      "control-0761"
+    ],
+    [
+      "gene-I4U23_004640",
+      "control-0794"
+    ],
+    [
+      "gene-I4U23_005312",
+      "control-0805"
+    ],
+    [
+      "gene-I4U23_008328",
+      "control-0921"
+    ],
+    [
+      "gene-I4U23_011865",
+      "control-0570"
+    ],
+    [
+      "gene-I4U23_012607",
+      "control-0588"
+    ],
+    [
+      "gene-I4U23_014569",
+      "control-0619"
+    ],
+    [
+      "gene-I4U23_014570",
+      "control-0619"
+    ],
+    [
+      "gene-I4U23_020770",
+      "control-1051"
+    ]
+  ],
+  "annotation_sha256": "d800aee38732ee599d5c5034b91d4d84f294e51a8f69c1ab112c195d27b87ef4",
+  "verified_forms": 2286,
+  "containment_agrees": true,
+  "bedtools": "bedtools v2.31.1"
+}

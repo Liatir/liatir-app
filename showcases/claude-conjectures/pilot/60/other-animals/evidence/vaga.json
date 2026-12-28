@@ -1,0 +1,71 @@
+{
+  "animal": "VAGA-a",
+  "genome": 116935379,
+  "n50": 17652217,
+  "assembled_bases": {
+    "reads": 477915,
+    "letters": 8000013768
+  },
+  "searched": 86013916,
+  "fraction": 0.7355679413327937,
+  "typical": 295,
+  "places": 991,
+  "two_copies": 721,
+  "third_tested": 643,
+  "third": 71,
+  "per_copy": 142,
+  "candidates": 537,
+  "controls": 832,
+  "independent": true,
+  "timing": {
+    "assemble-VAGA-a": {
+      "seconds": 2281,
+      "run": "a14d187f-36c1-4945-945a-2501e2116f2f"
+    },
+    "map-VAGA-a": {
+      "seconds": 887,
+      "run": "90e53f96-c37e-4f22-be29-578004c2d32e"
+    },
+    "look-VAGA-a": {
+      "seconds": 104,
+      "run": "e0c9ec49-2a26-41c8-b648-b99636ceeb26"
+    },
+    "sites-VAGA-a-7": {
+      "seconds": 77,
+      "run": "955edd6e-8778-4d3c-b485-6e633f7340f1"
+    },
+    "sites-VAGA-a-6": {
+      "seconds": 78,
+      "run": "d54fd272-327e-4f9d-883a-6b7ade4a3dc0"
+    },
+    "sites-VAGA-a-8": {
+      "seconds": 81,
+      "run": "80806b10-fa46-4fc6-a6a1-8347083891e9"
+    },
+    "sites-VAGA-a-4": {
+      "seconds": 89,
+      "run": "f821c649-c5b4-43a6-bc36-98fb2922a8ef"
+    },
+    "sites-VAGA-a-5": {
+      "seconds": 90,
+      "run": "d9bf9c6c-f18b-4896-b6e5-d86b1785bfc3"
+    },
+    "sites-VAGA-a-2": {
+      "seconds": 93,
+      "run": "fcb5a413-c6b2-4e98-b817-8e17099d0495"
+    },
+    "sites-VAGA-a-1": {
+      "seconds": 100,
+      "run": "dd777f94-40ab-4957-a86b-993cf6dfd37e"
+    },
+    "sites-VAGA-a-3": {
+      "seconds": 115,
+      "run": "f6d4945f-dfab-4cdc-8501-d3eaaa934bbe"
+    },
+    "lock-VAGA-a": {
+      "seconds": 34,
+      "run": "abf8d974-af71-4b03-a2ed-0aa093a2348b"
+    }
+  },
+  "lock_sha256": "df8370276e934dbac7b911eb6880502eff3af8a4992958d1b121adba6cba4ac6"
+}

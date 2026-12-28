@@ -1,0 +1,12 @@
+{
+  "candidates": 543,
+  "controls": 600,
+  "unique": true,
+  "identity": true,
+  "independent": true,
+  "locked": true,
+  "fragments": true,
+  "sequences": true,
+  "guard": true,
+  "pass": true
+}

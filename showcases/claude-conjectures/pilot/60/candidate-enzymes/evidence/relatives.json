@@ -1,0 +1,75 @@
+{
+  "stage": "relative-files",
+  "result": {
+    "UP000683925": {
+      "taxon": 43137,
+      "assembly": "GCA_905182995.1",
+      "modified": "2026-07-07",
+      "expected": 41748,
+      "received": 41748,
+      "unique": 41748,
+      "complete": true
+    },
+    "UP000688137": {
+      "taxon": 5886,
+      "assembly": "GCA_905182975.1",
+      "modified": "2026-07-07",
+      "expected": 37792,
+      "received": 37792,
+      "unique": 37792,
+      "complete": true
+    },
+    "UP001701489": {
+      "taxon": 2486642,
+      "assembly": "GCA_047372865.1",
+      "modified": "2026-07-22",
+      "expected": 22816,
+      "received": 22816,
+      "unique": 22816,
+      "complete": true
+    },
+    "UP001701514": {
+      "taxon": 5901,
+      "assembly": "GCA_047372885.1",
+      "modified": "2026-07-22",
+      "expected": 22921,
+      "received": 22921,
+      "unique": 22921,
+      "complete": true
+    }
+  },
+  "transfers": [
+    {
+      "file": "UP000683925.faa.gz",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000683925&format=fasta&compressed=true",
+      "elapsed": 135.94,
+      "exit": 0,
+      "sha256": "5e2f52a1ffae6a930c990db4e9e5a512a088a722425306b51b46e217554a61a9",
+      "size": 11989063
+    },
+    {
+      "file": "UP000688137.faa.gz",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000688137&format=fasta&compressed=true",
+      "elapsed": 160.09,
+      "exit": 0,
+      "sha256": "a4215aab2e69af7b58833f5bb553da6a708b4615d2b948917160f9037965a6cb",
+      "size": 11150661
+    },
+    {
+      "file": "UP001701489.faa.gz",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP001701489&format=fasta&compressed=true",
+      "elapsed": 65.77,
+      "exit": 0,
+      "sha256": "0a77509bdbcd3e087af45177b08e9d26999cd3080eca7e177bb5dfd805c0c4cc",
+      "size": 9271057
+    },
+    {
+      "file": "UP001701514.faa.gz",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP001701514&format=fasta&compressed=true",
+      "elapsed": 60.04,
+      "exit": 0,
+      "sha256": "fadeaf1f3e8f9ec3b609513317955fd51426560511b02a3fe753c7e114547c57",
+      "size": 10076026
+    }
+  ]
+}
