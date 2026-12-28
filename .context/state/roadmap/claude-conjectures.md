@@ -228,3 +228,7 @@ On 4v0brir2psdz7k, run 3f975e8c-78b8-49c0-ab20-0cd6e6210ef8 at 22:55 UTC with 7a
 ## Reference organisms
 
 [Source checks](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/panel-design/requests.json) ad41974f-2b99-4161-96b7-0c66e4b6d313. 28 December 23:01 UTC, 29 December in Rome. Four releases confirmed for the comparison, UP000683925 (P. octaurelia), UP000688137 (P. primaurelia), UP001701489 (T. utriculariae) and UP001701514 (T. malaccensis). PF13843 includes reviewed piggyBac-derived proteins but the entry name is Transposase IS4. A single domain cannot identify a cutter. DF003575703.2 is Zator_M.nervosa_67. The InterPro seed and profile requests returned errors. Use a release archive or unambiguously delimited family members and rebuild locally with tested species and close copies excluded. Verified archive `685e7c96c38027024e55fc04fec1ce049f755e94913a3c185def9512b0d8388a`.
+
+## Control releases before scoring
+
+The standard connector did not deliver the large UniProt streams for the comparison relatives within its body timeout. Retain the failed responses. Check the same releases with compressed streams and a longer file transfer limit, plus the reference coding coordinates and 52 mobile-element controls. No scores or target proteins.

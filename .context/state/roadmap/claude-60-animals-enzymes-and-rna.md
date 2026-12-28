@@ -48,6 +48,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1 · Optional approximate support | Stopped before mapping on a reference letter-case check | 28 December 2026 | 12ef6667, 4b3a3cb2-c311-45c7-94bf-47e568909a49 | Shared rental |
 | A2 · Transfer to two processors | Prefix fingerprint independently reproduced, versioned transfer started | 28 December 2026 | [7a84fa1f](claude-conjectures.md#control-model-handoff) | $0.092/hour plus 30 GB temporary disk |
 | A2 · Reference organisms | Four comparison relatives confirmed, seed endpoint unavailable | 29 December 2026 | ea3750b1, [responses](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/panel-design/requests.json) | Shared rental |
+| A2 · Reference transfers | Alternative input route fixed | 29 December 2026 | Require four complete relatives and matching RefSeq genomes. No ranking. | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

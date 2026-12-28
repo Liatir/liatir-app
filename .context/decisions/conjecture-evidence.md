@@ -286,3 +286,5 @@ Retain the two Ostrinia labels as leads outside the trial. A high nominal depth 
 Use 7a84fa1f on the two-processor server for acquisition only. A complete prefix never stands in for the remaining controls. [Evidence](../state/roadmap/claude-conjectures.md#control-model-handoff).
 
 Retain the four named relatives for the conservation rule. Remove tested species and near-identical references before profile construction. [Evidence](../state/roadmap/claude-conjectures.md#reference-organisms).
+
+A short transfer or a metadata link cannot stand in for the complete protein file. [Evidence](../state/roadmap/claude-conjectures.md#control-releases-before-scoring).
