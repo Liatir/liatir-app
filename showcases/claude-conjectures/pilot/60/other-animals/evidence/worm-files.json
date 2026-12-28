@@ -1,0 +1,43 @@
+{
+  "CEW1": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/425/905/GCA_013425905.1_ASM1342590v1/GCA_013425905.1_ASM1342590v1_genomic.fna.gz",
+    "size": 19101406,
+    "md5": "0344a39a080a536d1e3209e21576f6e4",
+    "sha256": "15ee8c71fc4585e4744ba70645c992fd75d3b62118a66a59727878fe4a2f9d68",
+    "seconds": 1.733
+  },
+  "SRR21641101": {
+    "SRR21641101_1.fastq.gz": {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR216/001/SRR21641101/SRR21641101_1.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR216/001/SRR21641101/SRR21641101_1.fastq.gz",
+      "size": 7299131779,
+      "md5": "b93ab30766c8f9e89b7a7cc404cc073a",
+      "sha256": "31bf2781be9cedb325aa3eb64ea39b8b155ff3cb57387ad1fca9414502e048c6",
+      "ranges": 218,
+      "reused": 0,
+      "seconds": 371.882
+    },
+    "SRR21641101_2.fastq.gz": {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR216/001/SRR21641101/SRR21641101_2.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR216/001/SRR21641101/SRR21641101_2.fastq.gz",
+      "size": 7659620523,
+      "md5": "c3c7a10452f736354fc0176207f117f2",
+      "sha256": "1b2011a7e1a08b645e64f1c9b8216d08df36e5bc773a70a97eb04257ddd51453",
+      "ranges": 229,
+      "reused": 0,
+      "seconds": 406.137
+    }
+  },
+  "SRR27483171": {
+    "SRR27483171_subreads.fastq.gz": {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR274/071/SRR27483171/SRR27483171_subreads.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR274/071/SRR27483171/SRR27483171_subreads.fastq.gz",
+      "size": 10573168933,
+      "md5": "1f2705a789d5b8d2b56e721657b0113e",
+      "sha256": "b7898ba99d7aaa2ff08d7a4de3ffad35da82d57344e857e062754e88506e497c",
+      "ranges": 316,
+      "reused": 0,
+      "seconds": 561.806
+    }
+  }
+}

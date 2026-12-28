@@ -1,0 +1,32 @@
+{
+  "SRR35653256_subreads.fastq.gz": {
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR356/056/SRR35653256/SRR35653256_subreads.fastq.gz",
+    "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR356/056/SRR35653256/SRR35653256_subreads.fastq.gz",
+    "size": 26905274098,
+    "md5": "fa3268d0c5e4f590cef29e68f6bf1c44",
+    "sha256": "924c3701763fec5a8102b4a66c30f3282c5d98921279a88db704c9b03d59cfb2",
+    "ranges": 802,
+    "reused": 0,
+    "seconds": 739.724
+  },
+  "SRR13348929_1.fastq.gz": {
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/029/SRR13348929/SRR13348929_1.fastq.gz",
+    "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR133/029/SRR13348929/SRR13348929_1.fastq.gz",
+    "size": 13003698922,
+    "md5": "3b980323cff24e76ca23e4978a6f34eb",
+    "sha256": "de8ba8bfc76f4d3f2bc6c9abea64847545a849a83f8548bbed5aa9d8d80f6ceb",
+    "ranges": 388,
+    "reused": 0,
+    "seconds": 601.747
+  },
+  "SRR13348929_2.fastq.gz": {
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/029/SRR13348929/SRR13348929_2.fastq.gz",
+    "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR133/029/SRR13348929/SRR13348929_2.fastq.gz",
+    "size": 13750675540,
+    "md5": "00577944b32ce2e36a7d7c51a0fb92a2",
+    "sha256": "3fe780a6a6bf5e06b144ec812cb4368dd7fae4c48edc9dff2b518783734e6e0e",
+    "ranges": 410,
+    "reused": 0,
+    "seconds": 637.191
+  }
+}

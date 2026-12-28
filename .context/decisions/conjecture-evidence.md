@@ -268,3 +268,5 @@ Use version 6 throughout. Do not mix older structure archives or use unapproved 
 Do not count regenerated panels as independent biological replication. Verify the restored catalogue using the published TSV fingerprints before using the model links. [Evidence](../state/roadmap/claude-conjectures.md#restored-reference-panels).
 
 Continue the same versioned files at the measured serial rate on a low-cost CPU server. Reuse the initial 128, record per-file confidence and identity, retain missing entries, stop on service limits and check each batch off host. A2 only. [Evidence](../state/roadmap/claude-conjectures.md#local-traps-and-model-access).
+
+Use the small CPU server only for the already fixed model list. Preserve independent runs for the founding genome, published reference and worm. [Evidence](../state/roadmap/claude-conjectures.md#recovered-inputs).

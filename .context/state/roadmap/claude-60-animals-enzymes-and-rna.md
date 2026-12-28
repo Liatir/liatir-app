@@ -35,6 +35,8 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1, A2, A3 · Verify restored references | Three mixtures repeat, enzyme link tables available, algal listing resolved | 28 December 2026 | 015c4362 and [8de8bd1e](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/panel-restore/requests.json) | Shared rental |
 | A1 · Local confounders | Both positives, no full call in ten traps | 28 December 2026 | 9c2562e7, [recount](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/traps.json) | Shared rental |
 | A2 · Controlled access | 128 of 128 files returned at the lower rate | 28 December 2026 | 5bd08031, [receipts](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/access.json) | Shared rental |
+| A1 and A3 · Founding and worm reads | Checksums verified. Both DNA alignments launched | 28 December 2026 | 015c4362 [worms](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/worm-files.json), [founders](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/reads.json) | Shared rental |
+| A2 · Model identities and confidence parser | Both parsers agree on all 128 saved files | 28 December 2026 | [7a84fa1f](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/prefix.json) | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
