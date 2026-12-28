@@ -104,3 +104,7 @@ Stage `traps` in 60 Other animals runs the unchanged site search on two planted 
 ## Versioned control files
 
 Use [serial.sh](../candidate-enzymes/serial.sh) with the verified access archive unpacked under /data. The first run reads the 128 saved files and no network data. For the other 61,021 entries in the frozen table use one request per 1.05 seconds or slower, serially, in groups of at most 1,024. The service limit stops retrieval. Preserve missing files and sequence changes. Check each local model with two parsers and require a verified off-host archive before the next group. The model confidence here is a file check only. The later scoring rule requires confidence in the aligned region. No ranking or target file retrieval.
+
+## RNA positive controls
+
+For source groups expressed and transcripts obtain public deposited A. vaga messenger sequences only (excluding computer-annotated RefSeq transcripts). Select the first three by versioned identifier with at least 400 bases, only ACGT, an unambiguous splice alignment to the reference and no overlap with locked places. Use known mobile-element controls Athena (DQ138287.1) and Avmar1 (DQ138283.1) as separate labels. Do not equate simulated fragments from published targets with recovery in an observed short library. No small-RNA library is accessible to these stages.

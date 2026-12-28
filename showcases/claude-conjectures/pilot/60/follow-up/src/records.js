@@ -48,6 +48,11 @@ batches['prior-details'] = [
 
 export async function expand(point, read) {
   const batch = [];
+  if (point==='transcripts') {
+    const ids=JSON.parse(await read('expressed','messages-1.txt')).esearchresult.idlist;
+    if (!ids.length || ids.length>100) throw Error('missing messenger controls');
+    batch.push(['messages',url(eutils+'efetch.fcgi',{db:'nuccore',id:ids.join(','),rettype:'gb',retmode:'text'})]);
+  }
   if (point==='panel-restore') {
     const ledger=JSON.parse(await read('frozen/panel-links','requests.json'));
     for (const label of ['UP000000600','UP000009168']) {
@@ -364,4 +369,10 @@ batches['family-links']=[
   ['af-scope',url('https://storage.googleapis.com/storage/v1/b/public-datasets-deepmind-alphafold/o',{maxResults:10})],
   ['af-download','https://alphafold.ebi.ac.uk/download'],
   ['af-files','https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/README.txt']
+];
+
+batches.expressed=[
+  ['messages',url(eutils+'esearch.fcgi',{db:'nuccore',term:'"Adineta vaga"[Organism] AND biomol_mrna[PROP] AND 400:8000[SLEN] NOT srcdb_refseq[PROP]',retmode:'json',retmax:100})],
+  ['source-paper','https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4858778/fullTextXML'],
+  ['adapters',url(eutils+'efetch.fcgi',{db:'sra',id:'SRR3185495,SRR3187155',retmode:'xml'})]
 ];
