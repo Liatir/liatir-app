@@ -20,7 +20,7 @@ jobs=[
 def get(row):
     rel,md5,size=row
     name=rel.split('/')[-1]
-    result=transfer(base/'inputs'/name,'https://ftp.sra.ebi.ac.uk/vol1/fastq/'+rel,md5,size,16)
+    result=transfer(base/'inputs'/name,'https://ftp.sra.ebi.ac.uk/vol1/fastq/'+rel,md5,size,10 if rel.startswith('SRR356') else 6)
     Path(name+'.json').write_text(json.dumps(result,indent=2)+'\n')
     return name,result
 with concurrent.futures.ThreadPoolExecutor(3) as pool:

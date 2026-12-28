@@ -1,0 +1,22 @@
+{
+  "status": 0,
+  "workspace": "60 Controls check-locus",
+  "run": {
+    "id": "212cc961-b1f2-4492-984b-b5b8de284c46",
+    "name": "60 Candidate enzymes",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Candidate enzymes",
+        "status": "done",
+        "durationMs": 30745
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Control evidence",
+        "path": "/data/profile-check-locus/.local/share/app.liatir.app/.liatir/.main/data/workspaces/5f5a958c-701e-4226-acb1-ab55dc8f29f1/runs/feb94171-c0bf-46c0-9bb8-1d30c828e106/output/check-locus.json"
+      }
+    ]
+  }
+}

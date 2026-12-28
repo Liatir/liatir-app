@@ -9,7 +9,7 @@ import gzip
 
 runs={'bleph':'ERR6548140','tet':'SRR15687574','para':'ERR15934781'}
 root=Path('../ciliate-files')
-verified=json.loads((root/'index.json').read_text())
+verified=json.loads((root/('verified.json' if (root/'verified.json').exists() else 'index.json')).read_text())
 rc=lambda s:s.translate(str.maketrans('ACGT','TGCA'))[::-1]
 def scan(name):
     [filename]=verified[runs[name]]

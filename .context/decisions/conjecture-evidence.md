@@ -242,3 +242,7 @@ Follow the [locked procedure](../../showcases/claude-conjectures/pilot/60/follow
 ## 28 December 2026 · check gene assignments separately
 
 Before accepting the [protein aliases](../state/roadmap/claude-conjectures.md#control-identities), reparse both source documents, test exact coding-sequence inclusion and translation, and compare the labelled Ku records independently of the original alignment program. Keep loss of sequence in the deposited gene model visible.
+
+## 28 December 2026 · control models
+
+[The gene-level assignments agree](../state/roadmap/claude-conjectures.md#control-identities). The deposited Tpb1 version is shorter. Keep it as annotated with that limitation and never add the missing 164 residues. A score for the gene cannot establish recovery of a missing domain. Keep Ku80c in the repair list only.

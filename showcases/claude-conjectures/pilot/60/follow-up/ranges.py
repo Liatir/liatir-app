@@ -1,5 +1,6 @@
 """Resumable public archive transfer inside Liatir, following other-lines/server/fetch.py."""
 import concurrent.futures
+import http.client
 import hashlib
 import json
 import os
@@ -46,31 +47,51 @@ def transfer(dest,url,md5,size,workers=24):
     old=len(done)
     lock=threading.Lock()
     fd=os.open(path,os.O_WRONLY|os.O_CREAT,0o644)
+    def read(lo,hi,endpoint):
+        req=urllib.request.Request(url.replace(EBI,endpoint),headers={'Range':f'bytes={lo}-{hi}'})
+        with urllib.request.urlopen(req,timeout=35) as reply:
+            if not check_reply(reply.status,reply.headers.get('Content-Range'),lo,hi,size):
+                raise ValueError('not the requested range')
+            data=reply.read(hi-lo+2)
+        if len(data)!=hi-lo+1 or b'<Error><Code>' in data: raise ValueError('damaged range')
+        return data
+
     def fetch(i):
         lo,hi=i*CHUNK,min(size,(i+1)*CHUNK)-1
-        for attempt in range(10):
-            endpoint=EBI if attempt%4==3 else GLOBUS
-            req=urllib.request.Request(url.replace(EBI,endpoint),headers={'Range':f'bytes={lo}-{hi}'})
+        # A failed 32 MiB request can be recovered in smaller pieces. Never mark
+        # a range complete until all of its bytes are present.
+        at=lo
+        attempt=0
+        used=set()
+        while at<=hi:
+            endpoint=EBI if attempt%5==4 else GLOBUS
+            cap=CHUNK if attempt==0 else (4<<20 if attempt<4 else 1<<20)
             try:
-                with urllib.request.urlopen(req,timeout=60) as reply:
-                    if not check_reply(reply.status,reply.headers.get('Content-Range'),lo,hi,size):
-                        raise ValueError('not the requested range')
-                    data=reply.read(CHUNK+1)
-                if len(data)!=hi-lo+1 or b'<Error><Code>' in data: raise ValueError('damaged range')
-            except (OSError,ValueError) as error:
-                with lock, open(str(state)+'.errors','a') as log: print(i,attempt,endpoint,error,file=log)
-                time.sleep(2+attempt)
+                data=read(at,min(hi,at+cap-1),endpoint)
+            except (OSError,ValueError,EOFError,http.client.HTTPException) as error:
+                with lock, open(str(state)+'.errors','a') as log: print(i,at,attempt,endpoint,error,file=log)
+                attempt+=1
+                if attempt>12: raise
+                time.sleep(min(10,attempt))
                 continue
-            if os.pwrite(fd,data,lo)!=len(data): raise OSError('incomplete write')
-            with lock, state.open('a') as out: print(i,endpoint,file=out)
-            return
-        raise OSError(f'failed {i} of {total} in {url}')
+            if os.pwrite(fd,data,at)!=len(data): raise OSError('incomplete write')
+            at+=len(data)
+            used.add(endpoint)
+            attempt=0
+        with lock, state.open('a') as out: print(i,','.join(sorted(used)),file=out)
     try:
         # Keep a bounded queue so that an endpoint failure stops this file promptly.
         with concurrent.futures.ThreadPoolExecutor(workers) as pool:
             todo=[i for i in range(total) if i not in done]
-            for i in range(0,len(todo),workers*4):
-                list(pool.map(fetch,todo[i:i+workers*4]))
+            queue=iter(todo)
+            jobs=set()
+            for _ in range(min(workers,len(todo))): jobs.add(pool.submit(fetch,next(queue)))
+            while jobs:
+                finished,jobs=concurrent.futures.wait(jobs,return_when=concurrent.futures.FIRST_COMPLETED)
+                for job in finished:
+                    job.result()
+                    i=next(queue,None)
+                    if i is not None: jobs.add(pool.submit(fetch,i))
     finally: os.close(fd)
     sha=hashlib.sha256()
     digest=hashlib.md5()
