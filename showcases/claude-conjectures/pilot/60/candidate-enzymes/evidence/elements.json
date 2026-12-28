@@ -1,0 +1,478 @@
+{
+  "stage": "element-files",
+  "result": {
+    "present": [
+      "DF003575703.2",
+      "DF000002302.1",
+      "DF000002365.1",
+      "DF000002448.2",
+      "DF000002468.1",
+      "DF000002626.1",
+      "DF000002856.1",
+      "DF000002913.2",
+      "DF000002973.1",
+      "DF000003188.1",
+      "DF000003311.1",
+      "DF000003374.1",
+      "DF000003466.1",
+      "DF000003604.1",
+      "DF000003613.1",
+      "DF000003780.1",
+      "DF000006836.1",
+      "DF000006837.1",
+      "DF000006838.1",
+      "DF000006839.1",
+      "DF000006840.2",
+      "DF000006841.1",
+      "DF003571630.2",
+      "DF003571697.2",
+      "DF003571810.2",
+      "DF003574911.2",
+      "DF003575059.2",
+      "DF003575400.2",
+      "DF003575603.2",
+      "DF003575608.2",
+      "DF003575614.2",
+      "DF003575616.2",
+      "DF003575621.2",
+      "DF003575624.2",
+      "DF003575633.2",
+      "DF003575690.2",
+      "DF003575692.2",
+      "DF003575695.2",
+      "DF003575706.2",
+      "DF003575723.2",
+      "DF003575725.2",
+      "DF003575726.2",
+      "DF003575915.2",
+      "DF003575917.2",
+      "DF003575944.2",
+      "DF003576116.2",
+      "DF003576252.2",
+      "DF003576255.2",
+      "DF003576351.2",
+      "DF003576356.2",
+      "DF003576460.2",
+      "DF003576463.2"
+    ],
+    "missing": []
+  },
+  "transfers": [
+    {
+      "file": "DF003575703.fa",
+      "url": "https://www.dfam.org/api/families/DF003575703/sequence?format=fasta",
+      "elapsed": 0.83,
+      "exit": 0,
+      "sha256": "c2199ac69162198cd68867ffbb43abaa44545a004724c104b8662fa2efc319a8",
+      "size": 3274
+    },
+    {
+      "file": "DF000002302.fa",
+      "url": "https://www.dfam.org/api/families/DF000002302/sequence?format=fasta",
+      "elapsed": 0.77,
+      "exit": 0,
+      "sha256": "72c3e6f31f09a0221ac158bd850cf14130d3a9195efd8721fb03f6108263eef2",
+      "size": 931
+    },
+    {
+      "file": "DF000002365.fa",
+      "url": "https://www.dfam.org/api/families/DF000002365/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "3d6bc2da0432e1285f509adbfe8c6bcf9365d5864d4e5317511ea421b3dca462",
+      "size": 1376
+    },
+    {
+      "file": "DF000002448.fa",
+      "url": "https://www.dfam.org/api/families/DF000002448/sequence?format=fasta",
+      "elapsed": 0.77,
+      "exit": 0,
+      "sha256": "6dc3544219aa0663956fd42a1b63871d9ae6f14c0ac97de661ee07170b003e82",
+      "size": 1865
+    },
+    {
+      "file": "DF000002468.fa",
+      "url": "https://www.dfam.org/api/families/DF000002468/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "8ef6fb26880e21f18f0557a8cfd6d1736a7498e9940705663aca1544d3e76dc4",
+      "size": 1741
+    },
+    {
+      "file": "DF000002626.fa",
+      "url": "https://www.dfam.org/api/families/DF000002626/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "ea9979c870d10f6661690bee89207876e5d66a3b7ddf69b13a6282b6de9cd3b7",
+      "size": 2202
+    },
+    {
+      "file": "DF000002856.fa",
+      "url": "https://www.dfam.org/api/families/DF000002856/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "8d6951c711b74d414e63ec7ba9e1492e79fc048b5d4460591bd443c2940648b2",
+      "size": 476
+    },
+    {
+      "file": "DF000002913.fa",
+      "url": "https://www.dfam.org/api/families/DF000002913/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "a8c42b768eaec539320a2b795aa772211e2a44d8e726dd0a46dde749ffd2e7b7",
+      "size": 2194
+    },
+    {
+      "file": "DF000002973.fa",
+      "url": "https://www.dfam.org/api/families/DF000002973/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "0f99990477169cb26883dd78a342d256827d30a84ce5e9beaf558d6e11d0b0ef",
+      "size": 929
+    },
+    {
+      "file": "DF000003188.fa",
+      "url": "https://www.dfam.org/api/families/DF000003188/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "489199d55013ed0edb619b619bec43823fbc0e787b754fd64543a4bf222229c6",
+      "size": 1052
+    },
+    {
+      "file": "DF000003311.fa",
+      "url": "https://www.dfam.org/api/families/DF000003311/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "7e2cc3d8a899288a985e9d2d9470fd409225fb86b284e4f739fd5b21d250e67f",
+      "size": 1628
+    },
+    {
+      "file": "DF000003374.fa",
+      "url": "https://www.dfam.org/api/families/DF000003374/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "352d304554cd37c4dacbef5517e068d18c1268173989dbb421b88d39d6aa3d01",
+      "size": 1798
+    },
+    {
+      "file": "DF000003466.fa",
+      "url": "https://www.dfam.org/api/families/DF000003466/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "937322e4657e208176fbf1de1bbf36f50105f9c8d38c9f328fea5925601235e8",
+      "size": 529
+    },
+    {
+      "file": "DF000003604.fa",
+      "url": "https://www.dfam.org/api/families/DF000003604/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "278bb24748a9d6ce206ca2d30768cb92661cadbedba2fd13e31b871fd9c1534f",
+      "size": 575
+    },
+    {
+      "file": "DF000003613.fa",
+      "url": "https://www.dfam.org/api/families/DF000003613/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "1602708489c3ef3b2cd1d4738ee43cb65a9a0c58223264afff64369fdd492442",
+      "size": 1241
+    },
+    {
+      "file": "DF000003780.fa",
+      "url": "https://www.dfam.org/api/families/DF000003780/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "5d100629f370e8db6824c8c097dafe0197e49d475c96004d652c5c96a92921dd",
+      "size": 1332
+    },
+    {
+      "file": "DF000006836.fa",
+      "url": "https://www.dfam.org/api/families/DF000006836/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "99916b776389bbf7b0c3d18aae29203e36d9680508e74dfd937ac63722cd4d8c",
+      "size": 1013
+    },
+    {
+      "file": "DF000006837.fa",
+      "url": "https://www.dfam.org/api/families/DF000006837/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "39d58c505557698e987d6e014704878f5a00aa55dfe7cc5c533c5931bd5cc28f",
+      "size": 3192
+    },
+    {
+      "file": "DF000006838.fa",
+      "url": "https://www.dfam.org/api/families/DF000006838/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "b1416a6416b16a6be4ea7ea9716f8e4513de0d859fabae2ecd5186bda48a7347",
+      "size": 2490
+    },
+    {
+      "file": "DF000006839.fa",
+      "url": "https://www.dfam.org/api/families/DF000006839/sequence?format=fasta",
+      "elapsed": 0.81,
+      "exit": 0,
+      "sha256": "b2d1cadb1849ea1f5fc22e0f1f846c3a0c9bc3ea25f0bef923d16d75ffcb19aa",
+      "size": 1327
+    },
+    {
+      "file": "DF000006840.fa",
+      "url": "https://www.dfam.org/api/families/DF000006840/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "34ebe9bc2bfc9771024daa397430238361d9ee21d25e7fa5bb5ad5d27ac45917",
+      "size": 1808
+    },
+    {
+      "file": "DF000006841.fa",
+      "url": "https://www.dfam.org/api/families/DF000006841/sequence?format=fasta",
+      "elapsed": 0.73,
+      "exit": 0,
+      "sha256": "c00c1de6b47f2d5448b96efcdadd04d563e29b8efb13d56c42acd71be9f2007b",
+      "size": 2056
+    },
+    {
+      "file": "DF003571630.fa",
+      "url": "https://www.dfam.org/api/families/DF003571630/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "5ed113d8bc825e2abacb705d308ff3331a67e2ce2093c9d187dbb0fe873ae839",
+      "size": 2096
+    },
+    {
+      "file": "DF003571697.fa",
+      "url": "https://www.dfam.org/api/families/DF003571697/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "956bd861331af686fbbca84396c3e96fb95a74f5ac995ceaa68024cc4fed7bba",
+      "size": 2104
+    },
+    {
+      "file": "DF003571810.fa",
+      "url": "https://www.dfam.org/api/families/DF003571810/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "5871c821de796a35f946e8ebcf8c64f9756653bb03dbf77bcf4231f3a7921447",
+      "size": 1695
+    },
+    {
+      "file": "DF003574911.fa",
+      "url": "https://www.dfam.org/api/families/DF003574911/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "e05cbbe12c6aa97f7c8836e08ee6eabf10803f43b56608227a008b8479853380",
+      "size": 4427
+    },
+    {
+      "file": "DF003575059.fa",
+      "url": "https://www.dfam.org/api/families/DF003575059/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "1229aa1fe519c6f11f8dbdf82b6a37cbacb0fe029ad7e2ea8da80e755e8ccc3b",
+      "size": 2474
+    },
+    {
+      "file": "DF003575400.fa",
+      "url": "https://www.dfam.org/api/families/DF003575400/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "4b1ff440faf9cd1e35b8cf39075a7aa5432b0e37878cb09d1f884293e3451a3f",
+      "size": 3282
+    },
+    {
+      "file": "DF003575603.fa",
+      "url": "https://www.dfam.org/api/families/DF003575603/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "aa28e8398557c10ff59278592d1939f5921339f31df97eb90536d012a0a82594",
+      "size": 3274
+    },
+    {
+      "file": "DF003575608.fa",
+      "url": "https://www.dfam.org/api/families/DF003575608/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "60f21a5809013a9c28fde213677897c9e7d2266c7fd767f71d4fe0e8bdb07b40",
+      "size": 2756
+    },
+    {
+      "file": "DF003575614.fa",
+      "url": "https://www.dfam.org/api/families/DF003575614/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "d86b08cc3355b7de3456481711dea6a6db1dc95cffc3871b16a354b31fac9d47",
+      "size": 4155
+    },
+    {
+      "file": "DF003575616.fa",
+      "url": "https://www.dfam.org/api/families/DF003575616/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "302439844153621ea9655264392388169f088d26ae30bc48298335c53896b808",
+      "size": 4151
+    },
+    {
+      "file": "DF003575621.fa",
+      "url": "https://www.dfam.org/api/families/DF003575621/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "aae20357d774c0ed3a799f5edd6980e4de6fe83e377538a5099a42cc1f4b698a",
+      "size": 4276
+    },
+    {
+      "file": "DF003575624.fa",
+      "url": "https://www.dfam.org/api/families/DF003575624/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "1a88ce267043161f558f915c3b28489c3492a5f5f20f0f5154de43babeb11bb0",
+      "size": 3938
+    },
+    {
+      "file": "DF003575633.fa",
+      "url": "https://www.dfam.org/api/families/DF003575633/sequence?format=fasta",
+      "elapsed": 0.82,
+      "exit": 0,
+      "sha256": "c53e3648e8e15f71aab2f335bc4297afc0444d4b24b039c2f97c7a5e39dfde88",
+      "size": 4222
+    },
+    {
+      "file": "DF003575690.fa",
+      "url": "https://www.dfam.org/api/families/DF003575690/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "fe818e7e3bfc2b9e350e241d6389a7395a90c797465c37da855a0a254bcef10d",
+      "size": 2726
+    },
+    {
+      "file": "DF003575692.fa",
+      "url": "https://www.dfam.org/api/families/DF003575692/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "1f53a1144f42585c2d8195e6aa827448f734aa7d9ff3f3dcf6b3598942b031f6",
+      "size": 3368
+    },
+    {
+      "file": "DF003575695.fa",
+      "url": "https://www.dfam.org/api/families/DF003575695/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "1096c06f78f04914f1e9685a4b109c47b6ebdc0219b55ac4b101e3dd765a6894",
+      "size": 2829
+    },
+    {
+      "file": "DF003575706.fa",
+      "url": "https://www.dfam.org/api/families/DF003575706/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "75762db8d1a76e4be65cb1c1452eea007e7ee898501d3e19a3c18de8c6dd588f",
+      "size": 4490
+    },
+    {
+      "file": "DF003575723.fa",
+      "url": "https://www.dfam.org/api/families/DF003575723/sequence?format=fasta",
+      "elapsed": 1.41,
+      "exit": 0,
+      "sha256": "d482fe00677c856a918797d9df68232784b07a77ff6a908b8e99fd67836b472f",
+      "size": 2475
+    },
+    {
+      "file": "DF003575725.fa",
+      "url": "https://www.dfam.org/api/families/DF003575725/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "d0dc9705e0e702cf2e05de1ce2ab9bf23925632e270224cf9ea331267de7383f",
+      "size": 2634
+    },
+    {
+      "file": "DF003575726.fa",
+      "url": "https://www.dfam.org/api/families/DF003575726/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "9a8a6077411881c212209a8378ae020788b8fbee0071d65a467774e8aa8b1a56",
+      "size": 2679
+    },
+    {
+      "file": "DF003575915.fa",
+      "url": "https://www.dfam.org/api/families/DF003575915/sequence?format=fasta",
+      "elapsed": 0.8,
+      "exit": 0,
+      "sha256": "6de8306cc81f868cfe73e46821b84eb55d0133ecde823da681bcf064acff587d",
+      "size": 3051
+    },
+    {
+      "file": "DF003575917.fa",
+      "url": "https://www.dfam.org/api/families/DF003575917/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "d60bca0e2e4daca9d23c3ed4bb1d7d85e60e3d63bdd8725693d1bd101f002bae",
+      "size": 3689
+    },
+    {
+      "file": "DF003575944.fa",
+      "url": "https://www.dfam.org/api/families/DF003575944/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "f3b9b6988638a843fb3e3579e1434381a21838f39ddb115cf119bf110b156ed2",
+      "size": 4508
+    },
+    {
+      "file": "DF003576116.fa",
+      "url": "https://www.dfam.org/api/families/DF003576116/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "baf31a6e5fd97928575448e37d6438c499a5c8e802f82a6f8c033ab7b48b5e0e",
+      "size": 4531
+    },
+    {
+      "file": "DF003576252.fa",
+      "url": "https://www.dfam.org/api/families/DF003576252/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "c06355debbd2f28caf545438b0ce0b6eb9bae9313e3b97f5505eedf0264e93a5",
+      "size": 4436
+    },
+    {
+      "file": "DF003576255.fa",
+      "url": "https://www.dfam.org/api/families/DF003576255/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "f38b125554877cf65170a09f89a645c5027664c46a1e744a4f638ea4c176e7b2",
+      "size": 5399
+    },
+    {
+      "file": "DF003576351.fa",
+      "url": "https://www.dfam.org/api/families/DF003576351/sequence?format=fasta",
+      "elapsed": 0.76,
+      "exit": 0,
+      "sha256": "2a466332d982483f4a216163a2940e27829c6028cedd9ed79268246440c5f51f",
+      "size": 2732
+    },
+    {
+      "file": "DF003576356.fa",
+      "url": "https://www.dfam.org/api/families/DF003576356/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "2afd1854f067d9b2743b06d4569f18411e13dbfba7aba287291866e45832a100",
+      "size": 4096
+    },
+    {
+      "file": "DF003576460.fa",
+      "url": "https://www.dfam.org/api/families/DF003576460/sequence?format=fasta",
+      "elapsed": 0.74,
+      "exit": 0,
+      "sha256": "a0c98ff2ae3dbe907fd35a27b93a6fc6cc9d54e4f24d96510aecfc108f635697",
+      "size": 2415
+    },
+    {
+      "file": "DF003576463.fa",
+      "url": "https://www.dfam.org/api/families/DF003576463/sequence?format=fasta",
+      "elapsed": 0.75,
+      "exit": 0,
+      "sha256": "f5452bb7869e8dce6d6bec7461f52e83138ff458850ca2eaa417846db5aab997",
+      "size": 2708
+    }
+  ]
+}

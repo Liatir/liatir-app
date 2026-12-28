@@ -56,6 +56,7 @@ export default definePlugin({inputs,outputs}).main(async ({input})=>{
   if (!isAbsolute(input.scratch)) throw Error('Absolute working directory required');
   const {stage,scratch,filename,publication}=input;
   if (['resume','resume-ebi','resume-parts'].includes(stage)) return execute(scratch,stage,controls,['resume.py']);
+  if (['mask','blind-old','blind-new'].includes(stage)) return execute(scratch,stage,controls,['blind.py']);
   if (stage==='assay') return execute(scratch,stage,controls,['fixtures.py','assay.py','check-assay.py']);
   if (stage==='prepare') return execute(scratch,stage,controls,['prepare.py','verify-prepare.py']);
   if (stage==='annotation') return execute(scratch,stage,controls,['annotation.py','verify-annotation.py']);

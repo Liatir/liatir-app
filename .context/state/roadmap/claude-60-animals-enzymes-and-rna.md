@@ -50,6 +50,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · Reference organisms | Four comparison relatives confirmed, seed endpoint unavailable | 29 December 2026 | ea3750b1, [responses](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/panel-design/requests.json) | Shared rental |
 | A2 · Reference transfers | Alternative input route fixed | 29 December 2026 | Require four complete relatives and matching RefSeq genomes. No ranking. | Shared rental |
 | A2 · Reference inputs | Both genomes verified. Six unfiltered seed alignments read twice | 29 December 2026 | [Family inputs](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/seeds.json), f33be96c. [Assembly checks](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/assemblies.json), eb2d93a9 | Shared rental |
+| A2 · Mobile controls | All 52 retrieved and version checked | 29 December 2026 | [Files](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/elements.json), eb2d93a9 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

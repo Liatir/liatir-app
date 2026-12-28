@@ -236,3 +236,7 @@ The standard connector did not deliver the large UniProt streams for the compari
 ## Control genomes and unfiltered profiles
 
 Liatir a9c6062a-dea9-4a64-b2bb-4bdcd6a53621 verified the Pfam 39.0 and Foldseek 11-b853a93 release digests. Both parsers agree on 26, 16, 231, 172, 65 and 12 sequences for PF13843, PF07592, PF18758, PF02735, PF03730 and PF03731. The [unfiltered members](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/unfiltered.tsv) include Paramecium itself. The profiles are not ready for use. Run 96e744fc-abfa-4b42-b267-86d3c16c7c05 verified both genomic and coordinate files against the manifests of the same protein releases.
+
+## Mobile elements for the control panel
+
+The [final reference requests](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/reference-lock/requests.json), Liatir e5f8b2a9-17bc-4ec9-bb46-20f8a352e903, include an eventual successful response for UP001701514 and failed uncompressed transfers for the others. Run 546023ef-f096-46f0-b107-7748692ab71d, bundle 884dd952af4ec9d22ac44bae9270aa3527065885fc4ade24b0025a740a6a0aba, retrieved 51 piggyBac search results and DF003575703.2 with matching lengths and versions. Matching this limited panel cannot exclude other elements.

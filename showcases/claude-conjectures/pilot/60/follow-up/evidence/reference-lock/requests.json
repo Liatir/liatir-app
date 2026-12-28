@@ -1,0 +1,347 @@
+[
+  {
+    "label": "pfam-index",
+    "attempt": 1,
+    "request": {
+      "requestId": "94cbd41c-b943-4c89-a2ed-166529ee567e",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:49.122Z",
+    "status": 200,
+    "durationMs": 228,
+    "file": "pfam-index-1.txt",
+    "size": 5666,
+    "sha256": "84d83b815cbcf7e4aa603b4bead413a71b1ffed8058a7e08028450d35ac1d1b3",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "pfam-md5",
+    "attempt": 1,
+    "request": {
+      "requestId": "4da63567-3d74-437e-9287-9b94f10a6369",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/md5_checksums",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:49.869Z",
+    "status": 200,
+    "durationMs": 171,
+    "file": "pfam-md5-1.txt",
+    "size": 1017,
+    "sha256": "34afa1f64482fe792b250a3bce45f1d3ec612e677bad647b10e028b50a2fda56",
+    "etag": "\"3f9-6619255ff1298\"",
+    "modified": "Tue, 01 Dec 2026 13:16:36 GMT"
+  },
+  {
+    "label": "pfam-versions",
+    "attempt": 1,
+    "request": {
+      "requestId": "dd7af464-a461-452f-8cc5-5637bd1ee24c",
+      "method": "GET",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:50.550Z",
+    "status": 200,
+    "durationMs": 268,
+    "file": "pfam-versions-1.txt",
+    "size": 14577,
+    "sha256": "06886c26aba12953b809d16f57d99820668df8cbcf977490d7677b1bc125b0c1",
+    "type": "text/html;charset=UTF-8"
+  },
+  {
+    "label": "foldseek-check",
+    "attempt": 1,
+    "request": {
+      "requestId": "20200689-00ee-4a23-ac18-fe7daaa9f51f",
+      "method": "GET",
+      "url": "https://api.github.com/repos/steineggerlab/foldseek/releases/tags/11-b853a93",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:51.325Z",
+    "status": 200,
+    "durationMs": 589,
+    "file": "foldseek-check-1.txt",
+    "size": 18837,
+    "sha256": "c0c5f1c38fbe11c1c974d194afb7a634b0c93401767006b5d1be6a46492ae1eb",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"ff6a68def45fbe367bd98da06c7530fe0918466f57a7061177544e3a817b4194\"",
+    "modified": "Tue, 01 Dec 2026 03:37:00 GMT"
+  },
+  {
+    "label": "ku80",
+    "attempt": 1,
+    "request": {
+      "requestId": "ffc22db6-ad8a-4b65-a4c9-f4b0e3a84ce0",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=gene%3AXRCC5+AND+reviewed%3Atrue&fields=accession%2Cgene_names%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&format=tsv&size=30",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:52.422Z",
+    "status": 200,
+    "durationMs": 200,
+    "file": "ku80-1.txt",
+    "size": 265,
+    "sha256": "c7393915401055002e329474cb6995c0068e98fdffd2c0b9c9e5b1c6e43623e9",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "moth",
+    "attempt": 1,
+    "request": {
+      "requestId": "60d233d0-3725-4f37-a840-459c2bb167d7",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=%28organism_name%3A%22Trichoplusia+ni%22%29+AND+%28protein_name%3Apiggybac+OR+gene%3Apiggybac%29&fields=accession%2Cgene_names%2Cprotein_name%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&format=tsv&size=50",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:53.129Z",
+    "status": 200,
+    "durationMs": 274,
+    "file": "moth-1.txt",
+    "size": 4887,
+    "sha256": "a5a3a86ac3a365e8eadb80ee7b7e7be5d7cdd76d0778db0a4c2f6b4e1b1f2150",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF13843",
+    "attempt": 1,
+    "request": {
+      "requestId": "e34500ec-732d-4a32-abc8-ff3ed705c750",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF13843+AND+fragment%3Afalse+AND+NOT+taxonomy_id%3A5878+AND+NOT+taxonomy_id%3A5905+AND+NOT+taxonomy_id%3A10190&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:53.911Z",
+    "status": 200,
+    "durationMs": 1665,
+    "file": "PF13843-1.txt",
+    "size": 7845,
+    "sha256": "2d2b295d8fd12b0d9fd55d4f2bcb63fd91c26800ecfdede2c29acde2e46d1036",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF18758",
+    "attempt": 1,
+    "request": {
+      "requestId": "53938856-da91-4e93-a64e-282477389a88",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF18758+AND+fragment%3Afalse+AND+NOT+taxonomy_id%3A5878+AND+NOT+taxonomy_id%3A5905+AND+NOT+taxonomy_id%3A10190&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:56.093Z",
+    "status": 200,
+    "durationMs": 764,
+    "file": "PF18758-1.txt",
+    "size": 7226,
+    "sha256": "d0fcab2a4234167d2769d19f7d04416f9cc29c4c5a877cca2191fa1c705e1965",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF07592",
+    "attempt": 1,
+    "request": {
+      "requestId": "921fdc3f-fe44-4802-beee-274fc11abc08",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF07592+AND+fragment%3Afalse+AND+NOT+taxonomy_id%3A5878+AND+NOT+taxonomy_id%3A5905+AND+NOT+taxonomy_id%3A10190&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:57.365Z",
+    "status": 200,
+    "durationMs": 676,
+    "file": "PF07592-1.txt",
+    "size": 6611,
+    "sha256": "70d714ca7143b4890501823ab62e9163211aadd5f6802a48ba3b604dc6943633",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF02735",
+    "attempt": 1,
+    "request": {
+      "requestId": "29414d60-ad36-445e-999d-296be0fadc8c",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF02735+AND+fragment%3Afalse+AND+NOT+taxonomy_id%3A5878+AND+NOT+taxonomy_id%3A5905+AND+NOT+taxonomy_id%3A10190&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:03:58.549Z",
+    "status": 200,
+    "durationMs": 989,
+    "file": "PF02735-1.txt",
+    "size": 6453,
+    "sha256": "5812e585f38d7fcca5bc918075eefb8325854f31370144e31cb18f24605c7cfc",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF03730",
+    "attempt": 1,
+    "request": {
+      "requestId": "eb035e96-1eb6-4ea2-9409-d48d5e57fc3b",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF03730+AND+fragment%3Afalse+AND+NOT+taxonomy_id%3A5878+AND+NOT+taxonomy_id%3A5905+AND+NOT+taxonomy_id%3A10190&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:04:00.051Z",
+    "status": 200,
+    "durationMs": 1491,
+    "file": "PF03730-1.txt",
+    "size": 8018,
+    "sha256": "c8090f881af836cfc17b9f10067dd75d3b80e0fa4b16ea9f943e41a96260f91f",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "PF03731",
+    "attempt": 1,
+    "request": {
+      "requestId": "d2b17966-e23b-4206-968e-75a592fcba26",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF03731+AND+fragment%3Afalse+AND+NOT+taxonomy_id%3A5878+AND+NOT+taxonomy_id%3A5905+AND+NOT+taxonomy_id%3A10190&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:04:02.053Z",
+    "status": 200,
+    "durationMs": 1332,
+    "file": "PF03731-1.txt",
+    "size": 7982,
+    "sha256": "b9c3e53eaf973c4b3220c7db345527f5d3c3807ffe6969d8feca41caf0940de8",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "UP000683925",
+    "attempt": 1,
+    "request": {
+      "requestId": "99530c9d-e641-48f3-8ccf-8fae975ac8df",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000683925&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:04:03.893Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP000683925-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP000683925",
+    "attempt": 2,
+    "request": {
+      "requestId": "2b48f82b-965e-4c45-b2fc-52ba4216851d",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000683925&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:05:38.415Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP000683925-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP000688137",
+    "attempt": 1,
+    "request": {
+      "requestId": "b6ee7030-505d-4131-831f-e9e3b1925e3b",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000688137&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:07:08.932Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP000688137-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP000688137",
+    "attempt": 2,
+    "request": {
+      "requestId": "53f3ac7a-8e23-4114-a5d2-2e4b9e871196",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000688137&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:08:43.445Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP000688137-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP001701489",
+    "attempt": 1,
+    "request": {
+      "requestId": "26842de1-27d9-48f9-a037-dbab2ec94827",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP001701489&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:10:13.956Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP001701489-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP001701489",
+    "attempt": 2,
+    "request": {
+      "requestId": "8bcc9bb4-717f-4b56-b5c3-d60604fb73db",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP001701489&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:11:48.473Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP001701489-2.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP001701514",
+    "attempt": 1,
+    "request": {
+      "requestId": "9866c95f-e702-45ce-b924-34884464b862",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP001701514&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:13:18.984Z",
+    "status": 0,
+    "error": "Could not read API response: error decoding response body",
+    "file": "UP001701514-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "UP001701514",
+    "attempt": 2,
+    "request": {
+      "requestId": "da4fb9b1-30b5-40d2-92f2-1f293ea8ecbc",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP001701514&format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:14:53.512Z",
+    "status": 200,
+    "durationMs": 75344,
+    "file": "UP001701514-2.txt",
+    "size": 19578486,
+    "sha256": "6e27a197d1b6bb95fba90e139395f0e0766af85c4917f26d05ce6c7c2fe16708",
+    "type": "text/plain;format=fasta",
+    "version": "2026_04"
+  }
+]
