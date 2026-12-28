@@ -14,7 +14,7 @@ from Bio.Seq import Seq
 
 def load(a):return json.loads(Path('../'+a+'/index.json').read_text())
 assert load('traps')['passed'] and load('caps')['all_ends'] and not load('caps')['unexplained']
-assert load('exact')['independent'] and load('exact')['legacy']>=47
+assert load('exact-audit')['independent'] and load('exact-audit')['legacy']>=47
 assert load('vaga-review')['independent']
 assert load('elegans-review')['independent'] and load('elegans-review')['candidates']==0
 assert all(x['independent'] for x in load('raw'))

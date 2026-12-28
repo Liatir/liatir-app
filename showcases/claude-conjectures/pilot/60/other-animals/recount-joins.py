@@ -6,15 +6,30 @@ import pysam
 import re
 import hashlib
 
-load=lambda f:json.loads(Path(f+'.json').read_text())
+frozen=Path.cwd().name=='exact-audit'
+origin=Path('../exact') if frozen else Path('.')
+load=lambda f:json.loads((origin/(f+'.json')).read_text())
+multiple=0
+absent=0
 power=Path.cwd().name.startswith('power-')
 sim=Path.cwd().name=='traps' or power
 sites,anchors,votes=map(load,['targets','anchors','votes'])
 seqs=defaultdict(set)
 needed={r['name'] for s in sites for r in s['rows']}
-with pysam.AlignmentFile('reads.sam','r') as records:
+with pysam.AlignmentFile(str(origin/'reads.sam'),'r') as records:
     for m in records.fetch(until_eof=True):
-        if m.query_name in needed: seqs[(m.reference_name,m.query_name)].add(m.query_sequence)
+        if m.query_name not in needed:continue
+        if not m.query_sequence:
+            absent+=1
+            continue
+        seqs[m.reference_name,m.query_name].add(m.query_sequence)
+# SAM may store a read on either strand. Never identify distinct strings as one molecule.
+for key,values in seqs.items():
+    if len(values)>1:
+        multiple+=1
+        assert len(values)==2
+        a,b=values
+        assert a==b.translate(str.maketrans('ACGT','TGCA'))[::-1],key
 with pysam.FastxFile('test.fa' if sim else '../dna/work/single-animals/VAGA.fa') as f:
     genome={r.name:r.sequence for r in f}
 
@@ -48,14 +63,13 @@ def recount(s,a,v):
         if row['form'] not in ('1','0') or row['copy'] not in ('A','B'): continue
         name=row['name']
         values=seqs[c,name]
-        assert len(values)==1, (name,len(values))
-        seq=next(iter(values))
-        starts=bridged(l,seq)
+        assert values, name
         hits=Counter()
-        for start in starts:
-            after=start+len(l)
-            if seq.startswith(r,after): hits['0']+=1
-            if seq.startswith(a['piece']+r,after): hits['1']+=1
+        for seq in values:
+            for start in bridged(l,seq):
+                after=start+len(l)
+                if seq.startswith(r,after): hits['0']+=1
+                if seq.startswith(a['piece']+r,after): hits['1']+=1
         if hits=={row['form']:1}: keep.add(name)
     if keep!=set(v['exact']) or len(keep)!=len(v['exact']): raise ValueError('raw vote disagreement')
     assert all(r['name'] in keep for r in v['rows'])
@@ -94,6 +108,9 @@ for i in sorted(passed,key=key):
 used={key(min(g,key=rank)) for g in groups}
 assert used=={key(i) for i,v in enumerate(votes) if v['selected']}
 result=dict(checked=len(sites),exact=len(passed),independent=True,selected=len(used),sites=summary)
+if frozen:
+    result['input']={p:hashlib.sha256((origin/p).read_bytes()).hexdigest() for p in ['votes.json','targets.json','anchors.json']}
+    result.update(missing_sequence_fields=absent,opposite_strands=multiple)
 if power:
     truth=load('truth')
     controls={item['x'] for item in truth['sites'] if item['kind']=='control'}
