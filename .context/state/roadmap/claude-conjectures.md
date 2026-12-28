@@ -166,3 +166,7 @@ The model request (cd3f6969, bundle 28aeb637) stopped at 11:58 UTC after repeate
 ## Control recovery
 
 The [recovery path](../../../showcases/claude-conjectures/pilot/60/follow-up/recover.sh) reuses the saved metadata and verifies the six ciliate assemblies against their previous checksums. The worm control accepts a single published accession. Its artificial-data option is never used. The DNA reconstruction compares all deposited fields, including fragment counts. Check the original and new sequences only where both exist. Never infer a control pass from a job exit.
+
+## Receiver check
+
+Public 015c4362 verified on main at 22:12:38 UTC, before rental p3kgke1rdygpoh at 22:12:50 UTC on 28 December. EUR-IS-1 cpu5g 32 vCPU, 128 GB RAM, 480 GB temporary disk only. Stop by 01:42:44 UTC on 29 December. The 27 December source archive verified again (SHA-256 `9c3158dd547c757c65846519a4b5c8efb503891e3df69dc01b625dd13dd103f6`). A separate on-host process listens for completed manifests, accepts only the expected names and acknowledges a copy after separately hashing it on the owner's machine. Test archive `c5f594420884fd705f1dbb41d28aecfc4002f248100abcead8f06b3b551eece7` matched at 22:14:26 UTC before starting recovery.

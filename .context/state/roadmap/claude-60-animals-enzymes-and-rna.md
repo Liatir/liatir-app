@@ -30,6 +30,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A3 · Archived lock preview | Stopped, original file lacks segment strings | 28 December 2026 | 03c80977, 705eb562 | Shared rental |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
 | A3 · Reconcile the RNA archives and check detection | Rob1 exposures checked, controls pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
+| A1 and A3 · External copy test | Passed before restarting the controls | 28 December 2026 | 015c4362, [hash](claude-conjectures.md#receiver-check) | Shared rental, $1.472/hour plus temporary disk |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

@@ -260,3 +260,5 @@ Use every linked accession with sequence identical to a control protein, [catalo
 The [lost outputs](../state/roadmap/claude-conjectures.md#interrupted-copy) have no scientific status. Keep the spending in full. Attach a local receiver before the next long run. Use immutable, hashed stage exports verified off the server independently of interactive availability. Restore the exact input versions and rules. If the receiver fails, prioritize saving results before further work.
 
 Use immutable archives for each completed group in [recovery](../state/roadmap/claude-conjectures.md#control-recovery). Do not carry forward an unchecked result when recreating the missing evidence.
+
+28 December 2026. A verified off-server copy test precedes the rerun of uncollected A controls only. [Evidence](../state/roadmap/claude-conjectures.md#receiver-check).
