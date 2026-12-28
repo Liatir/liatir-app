@@ -6,6 +6,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { fetchOne } from './inputs.js';
 import { confirm } from '../../single-eggs/src/decide.js';
 
+import { recountShort } from './recount-short.js';
 import { execute } from '../../follow-up/stage.js';
 import controls from './controls.json' with { type: 'json' };
 
@@ -57,6 +58,11 @@ export default definePlugin({inputs,outputs}).main(async ({input})=>{
   const {stage,scratch,filename,publication}=input;
   if (['resume','resume-ebi','resume-parts'].includes(stage)) return execute(scratch,stage,controls,['resume.py']);
   if (['mask','blind-old','blind-new'].includes(stage)) return execute(scratch,stage,controls,['blind.py']);
+  if (stage==='short-panel') return execute(scratch,stage,controls,['short-panel.py']);
+  if (['short-one','short-two'].includes(stage)) {
+    await execute(scratch,stage,controls,['short-trial.py']);
+    return recountShort(scratch,stage);
+  }
   if (stage==='assay') return execute(scratch,stage,controls,['fixtures.py','assay.py','check-assay.py']);
   if (stage==='prepare') return execute(scratch,stage,controls,['prepare.py','verify-prepare.py']);
   if (stage==='annotation') return execute(scratch,stage,controls,['annotation.py','verify-annotation.py']);
