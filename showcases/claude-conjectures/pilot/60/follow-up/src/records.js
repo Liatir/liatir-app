@@ -376,3 +376,12 @@ batches.expressed=[
   ['source-paper','https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4858778/fullTextXML'],
   ['adapters',url(eutils+'efetch.fcgi',{db:'sra',id:'SRR3185495,SRR3187155',retmode:'xml'})]
 ];
+
+batches['trial-context']=[
+  ['paper','https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/'],
+  ['attachments',url('https://pmc-oa-opendata.s3.amazonaws.com/',{'list-type':2,prefix:'PMC4858778.'})],
+  ['study-samples',url(eutils+'esearch.fcgi',{db:'biosample',term:'PRJNA962496[BioProject]',retmode:'json',retmax:100})],
+  ['conditions',url(europe+'search',{query:'"PRJNA962496" OR "PRJNA680543"',format:'json',resultType:'core',pageSize:20})],
+  ['project',url(eutils+'efetch.fcgi',{db:'bioproject',id:'962496',retmode:'xml'})],
+  ['series',url(eutils+'esearch.fcgi',{db:'gds',term:'PRJNA962496',retmode:'json'})]
+];
