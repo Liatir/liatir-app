@@ -1,0 +1,44 @@
+{
+  "accession": "SRR27129953",
+  "excluded": true,
+  "reference": "acd12e35e362f163d2d13d29f2835d497c1d6a6efcd7c809f67cab1eea0cc313",
+  "inputs": [
+    {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR271/053/SRR27129953/SRR27129953_1.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR271/053/SRR27129953/SRR27129953_1.fastq.gz",
+      "size": 1505914341,
+      "md5": "dbd1e55453652ceae01f9b6f5b320828",
+      "sha256": "0965886080dc00a0ef26a5404ec32bb4e37497a5854494678b847332f63a43c8",
+      "ranges": 45,
+      "reused": 0,
+      "seconds": 86.047
+    },
+    {
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR271/053/SRR27129953/SRR27129953_2.fastq.gz",
+      "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR271/053/SRR27129953/SRR27129953_2.fastq.gz",
+      "size": 1514397393,
+      "md5": "a256ea9c51a41214b002a6e88bc685d2",
+      "sha256": "d159be368a7913c080784e0a0b6adf7c034e07471c5e12c98deb0d11f74e298a",
+      "ranges": 46,
+      "reused": 0,
+      "seconds": 95.521
+    }
+  ],
+  "seconds_download": 95.523,
+  "trim": {
+    "seconds": 37.05,
+    "peak_children_kib": 1340868
+  },
+  "map": {
+    "seconds": 189.21,
+    "peak_children_kib": 1880064
+  },
+  "pairs": 16641634,
+  "trimmed": 16608740,
+  "unique": 15053903,
+  "multiple": 563902,
+  "remaining": 990935,
+  "pairs_per_sec": 87779.4,
+  "wall_seconds": 321.79,
+  "counts_agree": true
+}

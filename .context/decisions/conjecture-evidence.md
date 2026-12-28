@@ -302,3 +302,5 @@ Report strict retention on all 58 sites. High-abundance controls validate the ar
 Do not interpret the worm as a negative. The four-fragment limit is conditional on error-free inserts and the synthetic background. [Evidence](../state/roadmap/claude-conjectures.md#worm-control-and-small-rna-sensitivity).
 
 No C1 search. Even the most favourable trial recovered only six planted examples in eighty, with no known verified pair. [Evidence](../state/roadmap/claude-conjectures.md#measured-rotifer-sensitivity).
+
+Keep the two masked trials permanently excluded along with linked releases. [Evidence](../state/roadmap/claude-conjectures.md#first-masked-ordinary-timing).

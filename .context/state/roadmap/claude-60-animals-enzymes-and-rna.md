@@ -62,6 +62,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1 · Approximate read support | Both forms somewhere in two of three ciliate panels, one weak join only in the third | 29 December 2026 | [Diagnostic](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/near.json), eeb8aca1 | Shared rental |
 | B1 · Six fixed recovery trials | Low error 0, 2 and 6 of 80 at 20, 30 and 40. High error 0 at all three. No false calls | 29 December 2026 | [Recovery](claude-conjectures.md#measured-rotifer-sensitivity), 4368b46f | Shared rental |
 | A2 · Anonymous genes | 39,642 and 26,996 genes, no protein duplicates by GeneID | 29 December 2026 | [Denominators](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/anonymous.json), a1ce578c | Shared rental |
+| B3 · Masked new trial | 15,053,903 of 16,641,634 pairs uniquely placed. 322 seconds | 29 December 2026 | [SRR27129953](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/blind-new.json), f494b166 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
