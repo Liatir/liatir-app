@@ -1,0 +1,458 @@
+[
+  {
+    "label": "PF13843",
+    "attempt": 1,
+    "request": {
+      "requestId": "e65e10be-a14f-4241-a71c-0e0b2a712f87",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:08.909Z",
+    "status": 200,
+    "durationMs": 8047,
+    "file": "PF13843-1.txt",
+    "size": 2289,
+    "sha256": "e7c172b8b19ce503ab8c308620c9ece7f400e951159019ab22ee2ee0319db7bc",
+    "type": "application/json"
+  },
+  {
+    "label": "PF18758",
+    "attempt": 1,
+    "request": {
+      "requestId": "45b99dad-713f-4d1b-9567-c5953a7ac92a",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF18758/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:17.472Z",
+    "status": 200,
+    "durationMs": 198,
+    "file": "PF18758-1.txt",
+    "size": 2066,
+    "sha256": "269f06dfab472e1aec6cc22ada143e58f4c400b52a35acf781776315f5c4b8cd",
+    "type": "application/json"
+  },
+  {
+    "label": "PF07592",
+    "attempt": 1,
+    "request": {
+      "requestId": "e516eca0-6fe8-48e7-9674-916324d90fa8",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF07592/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:18.186Z",
+    "status": 200,
+    "durationMs": 489,
+    "file": "PF07592-1.txt",
+    "size": 992,
+    "sha256": "caa60c8d760374dc37209a825d55a4cd53e0fd128992a01c40db5a9fc57f4d31",
+    "type": "application/json"
+  },
+  {
+    "label": "PF02735",
+    "attempt": 1,
+    "request": {
+      "requestId": "a96d46e2-fcc5-4f5e-bfd1-b90dbce01b17",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF02735/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:19.188Z",
+    "status": 404,
+    "durationMs": 2160,
+    "file": "PF02735-1.txt",
+    "size": 14,
+    "sha256": "ef477c3ca861250729ac4cfbbd1b448acd4fc66c416d50fe34494418a8cb562c",
+    "type": "application/json"
+  },
+  {
+    "label": "PF03730",
+    "attempt": 1,
+    "request": {
+      "requestId": "41385c14-9a22-4bd3-ba52-fe17adaa44aa",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF03730/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:21.870Z",
+    "status": 200,
+    "durationMs": 6955,
+    "file": "PF03730-1.txt",
+    "size": 126535,
+    "sha256": "4a54dc596d39cf57373e99626f2b255a9fef68d8db7026e717075e4c8c07c90c",
+    "type": "application/json"
+  },
+  {
+    "label": "PF14210",
+    "attempt": 1,
+    "request": {
+      "requestId": "c48c1368-a551-41c4-b552-95515b3ae4b8",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF14210/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:29.344Z",
+    "status": 404,
+    "durationMs": 257,
+    "file": "PF14210-1.txt",
+    "size": 14,
+    "sha256": "ef477c3ca861250729ac4cfbbd1b448acd4fc66c416d50fe34494418a8cb562c",
+    "type": "application/json"
+  },
+  {
+    "label": "reviewed-PF13843",
+    "attempt": 1,
+    "request": {
+      "requestId": "9830997b-3a14-4a46-b2eb-43e94fbdc714",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF13843+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:30.109Z",
+    "status": 200,
+    "durationMs": 297,
+    "file": "reviewed-PF13843-1.txt",
+    "size": 459,
+    "sha256": "15746117eef7bbc13f0a513c6e60bcc245459168054aaede0124742e4df93534",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "reviewed-PF18758",
+    "attempt": 1,
+    "request": {
+      "requestId": "c6f7d553-c57b-4263-830c-68514a60c03d",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF18758+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:30.918Z",
+    "status": 200,
+    "durationMs": 284,
+    "file": "reviewed-PF18758-1.txt",
+    "size": 86,
+    "sha256": "e1ca7fdde1f965028ba4b3f2fae9a6e97f7b8801667f941c00a65c8160b209a3",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "reviewed-PF07592",
+    "attempt": 1,
+    "request": {
+      "requestId": "8c53dc88-2dbe-4897-bb4f-5f9485f314ff",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF07592+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:31.712Z",
+    "status": 200,
+    "durationMs": 234,
+    "file": "reviewed-PF07592-1.txt",
+    "size": 86,
+    "sha256": "e1ca7fdde1f965028ba4b3f2fae9a6e97f7b8801667f941c00a65c8160b209a3",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "reviewed-PF02735",
+    "attempt": 1,
+    "request": {
+      "requestId": "fc13b2a0-2e80-4a6d-ab4c-3a23b0449f7a",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF02735+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:32.465Z",
+    "status": 200,
+    "durationMs": 317,
+    "file": "reviewed-PF02735-1.txt",
+    "size": 4698,
+    "sha256": "efdb000f597b56738bbae4e64fe8cd51701d11ed8e302db72ccf356515f69cdf",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "reviewed-PF03730",
+    "attempt": 1,
+    "request": {
+      "requestId": "c74eff1f-319d-4c97-87cc-43e70b9a9ef0",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF03730+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:33.296Z",
+    "status": 200,
+    "durationMs": 287,
+    "file": "reviewed-PF03730-1.txt",
+    "size": 2063,
+    "sha256": "7982ea22248cf2e210d84e5e272a7a8130fe93755870adfec48e7d3c32ea8746",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "reviewed-PF14210",
+    "attempt": 1,
+    "request": {
+      "requestId": "66401934-12e1-43d4-b45e-aab4ae0f9054",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/uniprotkb/search?query=xref%3Apfam-PF14210+AND+reviewed%3Atrue&format=tsv&fields=accession%2Cid%2Corganism_id%2Clength%2Cxref_pfam%2Cxref_alphafolddb%2Cversion%2Csequence_version&size=500",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:34.095Z",
+    "status": 200,
+    "durationMs": 233,
+    "file": "reviewed-PF14210-1.txt",
+    "size": 86,
+    "sha256": "e1ca7fdde1f965028ba4b3f2fae9a6e97f7b8801667f941c00a65c8160b209a3",
+    "type": "text/plain;format=tsv",
+    "version": "2026_04"
+  },
+  {
+    "label": "transposase",
+    "attempt": 1,
+    "request": {
+      "requestId": "47b630db-e553-484c-a900-8529bf1d666f",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/?search=piggybac&page_size=50",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:34.843Z",
+    "status": 204,
+    "durationMs": 3160,
+    "file": "transposase-1.txt",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "type": "application/json"
+  },
+  {
+    "label": "ku",
+    "attempt": 1,
+    "request": {
+      "requestId": "f6e65da7-649f-42b2-b81c-14153e20cfd4",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/?search=Ku70&page_size=50",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:38.517Z",
+    "status": 200,
+    "durationMs": 6682,
+    "file": "ku-1.txt",
+    "size": 600,
+    "sha256": "26226f634082021030ba19f178ed232242f50d8aa20d86aad3566044ba87b810",
+    "type": "application/json"
+  },
+  {
+    "label": "seed-info",
+    "attempt": 1,
+    "request": {
+      "requestId": "788dd816-4773-4af3-be76-244103d8d59b",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/?annotation=alignment:seed",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:45.713Z",
+    "status": 404,
+    "durationMs": 171,
+    "file": "seed-info-1.txt",
+    "size": 14,
+    "sha256": "ef477c3ca861250729ac4cfbbd1b448acd4fc66c416d50fe34494418a8cb562c",
+    "type": "application/json"
+  },
+  {
+    "label": "hmm-info",
+    "attempt": 1,
+    "request": {
+      "requestId": "2060533f-6827-4c98-91b2-b12dc95e8e6e",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/interpro/api/entry/pfam/PF13843/?annotation=hmm",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:46.398Z",
+    "status": 404,
+    "durationMs": 183,
+    "file": "hmm-info-1.txt",
+    "size": 14,
+    "sha256": "ef477c3ca861250729ac4cfbbd1b448acd4fc66c416d50fe34494418a8cb562c",
+    "type": "application/json"
+  },
+  {
+    "label": "foldseek-release",
+    "attempt": 1,
+    "request": {
+      "requestId": "771d9113-2e65-4d59-ad64-160d2a47995e",
+      "method": "GET",
+      "url": "https://api.github.com/repos/steineggerlab/foldseek/releases/latest",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:47.095Z",
+    "status": 200,
+    "durationMs": 634,
+    "file": "foldseek-release-1.txt",
+    "size": 18837,
+    "sha256": "0d206b38d81eb25010adaf1f3e0cfcecf79bc84b3b8363d1ad5e7069bc50b08a",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"edf32206c38cc45a177b7a664c1ae1dbc2c9ff112655a5704d667df981ea8cbf\"",
+    "modified": "Tue, 01 Dec 2026 03:37:00 GMT"
+  },
+  {
+    "label": "dfam-info",
+    "attempt": 1,
+    "request": {
+      "requestId": "6549eda8-7e57-4936-ad62-bf488fbf0743",
+      "method": "GET",
+      "url": "https://www.dfam.org/api/families/DF003575703",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:48.243Z",
+    "status": 200,
+    "durationMs": 655,
+    "file": "dfam-info-1.txt",
+    "size": 5089,
+    "sha256": "f96779c37dc19de32f021d7c9d2f91954a9106d6912e48dfc5988d0ea7797d59",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"13e1-96R2LJ9Vqz/Ja7rCwHsk3jQ7XNY\""
+  },
+  {
+    "label": "dfam-sequence",
+    "attempt": 1,
+    "request": {
+      "requestId": "03da9f3b-ecca-4635-a2a6-30783ee8fce5",
+      "method": "GET",
+      "url": "https://www.dfam.org/api/families/DF003575703/sequence?format=fasta",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:49.413Z",
+    "status": 200,
+    "durationMs": 552,
+    "file": "dfam-sequence-1.txt",
+    "size": 3274,
+    "sha256": "c2199ac69162198cd68867ffbb43abaa44545a004724c104b8662fa2efc319a8",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "label": "dfam-piggy",
+    "attempt": 1,
+    "request": {
+      "requestId": "5d7ab663-9742-479a-a431-996106c1f830",
+      "method": "GET",
+      "url": "https://www.dfam.org/api/families?name=piggybac&limit=100",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:50.481Z",
+    "status": 200,
+    "durationMs": 883,
+    "file": "dfam-piggy-1.txt",
+    "size": 46044,
+    "sha256": "ff31f4697aaec05ef9a7a82321163098730a38be5d584431a6eadab475780fe7",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"b3dc-56aI8Nmkt9woYXfNJethVslZqdQ\""
+  },
+  {
+    "label": "UP000683925",
+    "attempt": 1,
+    "request": {
+      "requestId": "2b10fffc-4c8f-4319-85df-c80ea9dcfbc9",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/proteomes/UP000683925.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:51.878Z",
+    "status": 200,
+    "durationMs": 381,
+    "file": "UP000683925-1.txt",
+    "size": 2366,
+    "sha256": "f54beaa99733d7a171aa5d6fcbab1686ff4ff47fef593c30552a80de516967cb",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "UP000688137",
+    "attempt": 1,
+    "request": {
+      "requestId": "dc9d467a-23a8-42ed-97af-445768ae5160",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/proteomes/UP000688137.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:52.768Z",
+    "status": 200,
+    "durationMs": 175,
+    "file": "UP000688137-1.txt",
+    "size": 2367,
+    "sha256": "64512f18be6818d90c7b3f932f085f6ed9e1b1eafdc72ff3327c6be5159498e3",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "UP001701489",
+    "attempt": 1,
+    "request": {
+      "requestId": "5218bde2-09bd-4c17-8f08-e907d423eefa",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/proteomes/UP001701489.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:53.451Z",
+    "status": 200,
+    "durationMs": 172,
+    "file": "UP001701489-1.txt",
+    "size": 2582,
+    "sha256": "01073a39b5a47e1262d43727957975b61bfa85c414440c9d2a771475b67ae1c6",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "UP001701514",
+    "attempt": 1,
+    "request": {
+      "requestId": "22885c51-5dc0-4c85-9560-bb22b5f139e5",
+      "method": "GET",
+      "url": "https://rest.uniprot.org/proteomes/UP001701514.json",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:54.138Z",
+    "status": 200,
+    "durationMs": 175,
+    "file": "UP001701514-1.txt",
+    "size": 2576,
+    "sha256": "f2d5f41431773f251392fa86b6c1dddc0025cf42ce352cd351b63add653991d9",
+    "type": "application/json",
+    "version": "2026_04"
+  },
+  {
+    "label": "GCA_025491095.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "af2b0e50-86f6-4dbe-9c96-04c540b27ec8",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_025491095.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:54.822Z",
+    "status": 200,
+    "durationMs": 744,
+    "file": "GCA_025491095.1-1.txt",
+    "size": 2537,
+    "sha256": "bf4fd9815e6d054b720b12b2e4136c206923287bbe9192f915acf4cbff8fe7be",
+    "type": "application/json"
+  },
+  {
+    "label": "GCA_019059635.1",
+    "attempt": 1,
+    "request": {
+      "requestId": "0b4f85ec-d55e-49df-8ea4-174793a1d595",
+      "method": "GET",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_019059635.1/dataset_report",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:01:56.074Z",
+    "status": 200,
+    "durationMs": 545,
+    "file": "GCA_019059635.1-1.txt",
+    "size": 2419,
+    "sha256": "ae12f5839a7e0ccd33b45d9669631736391c64502168c1383b43f1494bfc8d04",
+    "type": "application/json"
+  }
+]

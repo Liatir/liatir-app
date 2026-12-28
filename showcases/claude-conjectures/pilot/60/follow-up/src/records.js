@@ -412,3 +412,15 @@ batches['panel-design']=[
   ...['UP000683925','UP000688137','UP001701489','UP001701514'].map(id=>[id,'https://rest.uniprot.org/proteomes/'+id+'.json']),
   ...['GCA_025491095.1','GCA_019059635.1'].map(assembly)
 ];
+
+const familiesForLock=['PF13843','PF18758','PF07592','PF02735','PF03730','PF03731'];
+batches['reference-lock']=[
+  ['pfam-index','https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/'],
+  ['pfam-md5','https://ftp.ebi.ac.uk/pub/databases/Pfam/current_release/md5_checksums'],
+  ['pfam-versions','https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/'],
+  ['foldseek-check','https://api.github.com/repos/steineggerlab/foldseek/releases/tags/11-b853a93'],
+  ['ku80',url('https://rest.uniprot.org/uniprotkb/search',{query:'gene:XRCC5 AND reviewed:true',fields:'accession,gene_names,xref_pfam,xref_alphafolddb,version,sequence_version',format:'tsv',size:30})],
+  ['moth',url('https://rest.uniprot.org/uniprotkb/search',{query:'(organism_name:"Trichoplusia ni") AND (protein_name:piggybac OR gene:piggybac)',fields:'accession,gene_names,protein_name,xref_pfam,xref_alphafolddb,version,sequence_version',format:'tsv',size:50})],
+  ...familiesForLock.map(id=>[id,url('https://rest.uniprot.org/uniprotkb/search',{query:'xref:pfam-'+id+' AND fragment:false AND NOT taxonomy_id:5878 AND NOT taxonomy_id:5905 AND NOT taxonomy_id:10190',format:'tsv',fields:'accession,id,organism_id,length,xref_pfam,xref_alphafolddb,version,sequence_version',size:100})]),
+  ...['UP000683925','UP000688137','UP001701489','UP001701514'].map(id=>[id,url('https://rest.uniprot.org/uniprotkb/stream',{query:'proteome:'+id,format:'fasta'})])
+];

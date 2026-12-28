@@ -126,3 +126,5 @@ Stage `near` is a diagnostic after the exact counts. Hold the same read prefixes
 Use `elegans-review` and `vaga-review` to reconstruct the depth and copy masks, third-version rate, candidate and ordinary site counts separately from the individual files, with run identities and timing. A failed stage or mismatched count stops that control. A worm without distinguishable copies is uninformative.
 
 Group `panel-design` checks domain names and seed access for the reference lock, reviewed protein and mobile-element availability, Foldseek release, and the annotated comparison organisms. Check UP000683925 and UP000688137 for Paramecium, UP001701489 and UP001701514 for Tetrahymena. Do not rank genes or run remote comparisons. Exclude target species and near-identical sequences from profiles as well as structure references before any score.
+
+Use group `reference-lock` for current Pfam release paths, 11-b853a93 release asset checksums, complete unlabelled relatives and a pool for an accession lock. Exclude all tested species and near-identical sequences by actual alignment. Do not rank any control until the lock is final and public.
