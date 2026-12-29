@@ -344,3 +344,5 @@ Only pairs that also retain the required domain order can support conservation. 
 29 December 2026. Include the connection interruption in actual expenditure and exclude it from per-file throughput. [Evidence](../state/roadmap/claude-conjectures.md#fourth-invoice).
 
 29 December 2026. The owner authorizes use of the available RunPod balance for A and B. Notify the owner before a shortage. Do not top up the account. Stop before C. [Evidence](../state/roadmap/claude-conjectures.md#revised-credit-authorization).
+
+29 December 2026. Record subsequent A2 acquisition progress per verified group, including the archive and run identities. Stop on any missing receipt or failed control. [Evidence](../state/roadmap/claude-conjectures.md#control-structure-transfer-ledger).
