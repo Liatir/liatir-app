@@ -355,3 +355,7 @@ Keep [the original score](../../../showcases/claude-conjectures/pilot/60/follow-
 ## Coordinate self check
 
 The first file from 005 produced one alignment against itself. The indexed lengths, reported positions and two confidence sums agree. [Result](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/shape-self.json), [run](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/shape-self.run.json), package 3ea0a3ba0b62625704b2f423d50f3cf3bebe47363bd93f1822b07c3756e2218e, off-host copy 8a005421e67f08258bd8c11500746c3225f9514c3e2b17721f9644c7b246d588. This verifies the release interface. No family comparison or timing panel was opened.
+
+## Blind scoring and recount
+
+The [scorer and independent check](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#anonymous-scoring-and-check) use the previously published snapshots. Count each of 66,638 genes twice for ranking, once per list. The four family totals per gene are checked separately. Compare the two parsers and rank algorithms before joining the control identities. Neither the primary controls nor the labelled comparison groups enter the scoring scripts.

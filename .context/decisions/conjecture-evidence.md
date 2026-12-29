@@ -332,3 +332,5 @@ Only pairs that also retain the required domain order can support conservation. 
 29 December 2026. Verify Foldseek coverage against the manifests, include weak models in the search and check confidence only on the aligned intervals. Require membership to match in full before opening scores. [Evidence](../state/roadmap/claude-conjectures.md#local-structure-coverage-rules).
 
 29 December 2026. A self-alignment checks only coordinate handling. It contributes no family evidence. [Evidence](../state/roadmap/claude-conjectures.md#coordinate-self-check).
+
+29 December 2026. Preserve an anonymous score file and an independent component-by-component recount before control names are joined. Other high ranks are competitors, not confirmed false biological assignments. [Evidence](../state/roadmap/claude-conjectures.md#blind-scoring-and-recount).
