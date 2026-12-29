@@ -304,3 +304,9 @@ SRR7962068, run 327ddf09-5c1e-43cb-aff8-6ccfb3ea2cdd [measured](../../../showcas
 Run ecf6c44e-e692-4646-b711-c3b54bcde1dd [verified both external genomes](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/outgroups.json) and translation of J04364.2. Chain 6X67_C differs at three residues and is excluded as an exact structure. Author labels differ from the Brachionus release for all 17,419 tracks. Test the numeric aliases by translating within the deposited genome. Do not equate scaffold order with identity.
 
 Run 7a80b726-fce2-404d-8a88-46a4cbadaf6f fixed the blind key, release identities, two anonymous denominators and input digests. Twenty length controls were identified in Tetrahymena. The Paramecium RefSeq descriptions gave no named length, repair or mobile controls. Keep the zero counts visible. Ku80c, the ordinary moth element and partial annotations remain separate controls.
+
+## Translated controls and raw mapping costs
+
+Run 26a7423b-ecc7-4b3e-a3a5-27711facadb6 verified all 17,419 author proteins by translation on GCA_025491095.1. Compare them as a labelled auxiliary set. Both outgroups also receive the same translated-genome search because no equivalent Proales annotation was available.
+
+Run 29484f00-f519-4377-aab1-6660c4e8f8b4 repeated only the SRR35653256 mapping commands with direct memory accounting. All 1,841,165 reads were processed and mapped totals agreed. Largest single process 16,843,752 KiB during sorting. The original 30.833 Gb trial's measured stage durations imply $1.827 full-server equivalent, about $0.0593 per billion bases at the stated rate. The estimate includes the independent checks and diagnostic interruption. It is not an extra charge. No usable second animal, hence no defined price per usable pair.

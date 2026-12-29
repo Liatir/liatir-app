@@ -314,3 +314,5 @@ A known ordinary transposase is a specificity control outside the named species 
 Use the published filtered profile membership and versioned structural list without replacements. [Evidence](../state/roadmap/claude-conjectures.md#filtered-family-membership).
 
 The assembly lengths agree. Require translation, not a shared scaffold number, before using supplementary author proteins. No test gene substitution. [Evidence](../state/roadmap/claude-conjectures.md#blind-timing-and-protein-control-lock).
+
+Use the author proteins for Brachionus only, with the direct genomic comparison reported separately for both organisms. [Evidence](../state/roadmap/claude-conjectures.md#translated-controls-and-raw-mapping-costs).
