@@ -373,3 +373,7 @@ The [summary](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md
 The [first resumed group](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/group-006.json) starts at 5,248 and ends at 6,272. Run eeea605e-a77c-4ff1-a7b6-3f186efa0536 completed in 1,077.123 seconds. Verified archive 78c0d388dfea0a570512f54c8e50a22104478b4338d97748fb3e09c944eab0d7 at 11:54:20 UTC. The other 54 groups form the remainder of this one acquisition pass. No control ranking yet.
 
 The five comparison scripts in 687c4390 passed Pyflakes 3.2.0 on the instance and packaged as 7e03e433d34543edc0694c1931634027bdb4d3126f466bbddfd74927b11af78f. All seven repository verification checks passed at 11:52:20 UTC. These are preparation checks only.
+
+## Fourth invoice
+
+[RunPod](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/rental-4.json) billed 46,622.437 seconds across 14 hourly windows for 4v0brir2psdz7k at $0.092/hour before disk. The last window includes the deletion. The invoice includes the period after the fifth full batch when the external receiver was disconnected. Through four deleted instances the invoice sum is $12.22569. The fifth instance is billed separately.
