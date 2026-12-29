@@ -324,3 +324,5 @@ Publish file counts and hashes now. Keep rank calculation separate until all str
 Only pairs that also retain the required domain order can support conservation. [Evidence](../state/roadmap/claude-conjectures.md#control-relatives).
 
 29 December 2026. Close B1 at the specimen and power stop. Do not extrapolate a per-pair price or test more animals. [Evidence](../state/roadmap/claude-conjectures.md#animal-timing-and-third-invoice).
+
+29 December 2026. A copy failure can move a server handoff only after recovering the complete, checked archive. Keep the data order, interval, scoring and service stop unchanged. [Evidence](../state/roadmap/claude-conjectures.md#verified-fifth-group).

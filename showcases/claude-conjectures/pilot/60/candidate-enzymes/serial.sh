@@ -7,9 +7,14 @@ base=/data
 cd "$base"
 test -e exports/check.verified
 first=${1:-0}
-[[ "$first" == 0 || "$first" == 49 ]]
-if [[ "$first" == 49 ]]; then
-  test -f v6-048/checked && test -s v6-048/index.json || exit 1
+[[ "$first" == 0 || "$first" == 6 || "$first" == 49 ]]
+if [[ "$first" != 0 ]]; then
+  previous=$(printf 'v6-%03d' "$((first-1))")
+  test -f "$previous/checked" && test -s "$previous/index.json" || exit 1
+  if [[ "$first" == 6 ]]; then
+    echo '030b8d1a46bec58f490eb6dc46b76bc648e72fcd53154f3be4c2c88760484105  v6-005.tar.gz' | sha256sum -c
+    echo 'b4e3e433e08839001b1723bef3b3a2507fd6483f3e7cd11c01e4bd8807196a51  v6-005/index.json' | sha256sum -c
+  fi
   echo 'cbdea42e7ccb3368e00ba3b1c8185f1b21f4b4d9b9855868ba216868f184e9a8  build/liatir-60-candidate-enzymes.lia' | sha256sum -c
   echo '74a2635f3e98299d99263137513543f0e39ae96bf0ea0712bf736613b95ddbc4  access/accessions.tsv' | sha256sum -c
 fi

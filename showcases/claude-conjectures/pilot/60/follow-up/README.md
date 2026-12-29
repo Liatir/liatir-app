@@ -180,3 +180,9 @@ Run the same TBLASTN control on both translated outgroup genomes with the 21 fro
 At the planned group boundary only, transfer the original build archive (including its package lock), checked accessions and checked v6-048 archive to a clean two-processor instance. Use serial.sh 49. The script verifies the exact original bundle and accession file before importing. A service block or incomplete group is never eligible for this continuation.
 
 After the two metered commands finish, use receipts to join the server run IDs with stage wall times, package and archive fingerprints, and disk size at exit. Show the largest measured child process separately from the whole server. Charge the wall time of each stage at the full price for a standalone estimate. Parallel equivalents overlap, so use the RunPod billing ledger alone for the amount spent.
+
+## Copy interruption on 29 December
+
+The first verified handoff moved from 048 to 005 because only groups 000 through 005 ran before the off-host receiver disconnected. The same fresh-server procedure applies with serial.sh 6 and the original checked v6-005 archive, without another handoff at 048 if this instance can finish the job. Verify the last archive and its index against the fixed hashes. Retain the same Plugin bytes and stop conditions. Never skip an unconfirmed copy, incomplete group or service limit. Run the wrapper independently of its terminal connection. Reattach the receiver to recover any pending acknowledgement.
+
+For the third rental receipts, restore the verified run metadata and individual result JSON files under a separate root, with the original archive digests. Keep missing measurements empty. The later Liatir audit itself does not belong to that invoice.
