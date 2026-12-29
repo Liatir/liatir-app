@@ -1,0 +1,13 @@
+{
+  "self_test": true,
+  "version": "b853a934220a12e4a1815dbc7640b88dc9f17c75",
+  "source": "8301cac979bb193305f2c35749b9a3a73b35b554978acdc536a66c3443a58a90",
+  "files": {
+    "q.lookup": "641ee5b5e0ab5dc4807546ba571110eade770a7e3c83a0294a1eb8e80b947ef1",
+    "t.lookup": "3df588bb6181309f718dfee95a01b7b69c81185ab0b632595221b3aaf8b175a2",
+    "q.index": "de540e8145870e04bc8f0afd0a123ebcd5c2ae14699801ea2af7a74f331e94b3",
+    "t.index": "de540e8145870e04bc8f0afd0a123ebcd5c2ae14699801ea2af7a74f331e94b3",
+    "matches.tsv": "647d7c30864de2567a4bfad9e497d607d7ef62f5132d9903f0715feefba2027a",
+    "raw.tsv": "c6ffaec348d0d37839755cd3476be777ed06656bc24afd9ca019e93c37ce3eea"
+  }
+}

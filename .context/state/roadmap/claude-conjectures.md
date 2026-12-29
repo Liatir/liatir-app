@@ -351,3 +351,7 @@ For the resumed acquisition, RunPod returned the requested cpu5g 2 processors, 8
 ## Local structure coverage rules
 
 Keep [the original score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes). Require completeness of the versioned accession ledger, exact agreement with a released sequence and a reference in every family. The [local search](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#local-shape-search) has no sequence-hit filter. The format check uses a single file against itself. It cannot reveal any family matches or choose the later timing panels.
+
+## Coordinate self check
+
+The first file from 005 produced one alignment against itself. The indexed lengths, reported positions and two confidence sums agree. [Result](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/shape-self.json), [run](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/shape-self.run.json), package 3ea0a3ba0b62625704b2f423d50f3cf3bebe47363bd93f1822b07c3756e2218e, off-host copy 8a005421e67f08258bd8c11500746c3225f9514c3e2b17721f9644c7b246d588. This verifies the release interface. No family comparison or timing panel was opened.

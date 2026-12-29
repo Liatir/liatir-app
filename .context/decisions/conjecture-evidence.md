@@ -330,3 +330,5 @@ Only pairs that also retain the required domain order can support conservation. 
 29 December 2026. Keep the 1.05-second interval and use parallel processing for the independent analyses. Compare retained disk, memory of the largest process, standalone equivalent and actual shared bill separately. [Evidence](../state/roadmap/claude-conjectures.md#off-host-receipts).
 
 29 December 2026. Verify Foldseek coverage against the manifests, include weak models in the search and check confidence only on the aligned intervals. Require membership to match in full before opening scores. [Evidence](../state/roadmap/claude-conjectures.md#local-structure-coverage-rules).
+
+29 December 2026. A self-alignment checks only coordinate handling. It contributes no family evidence. [Evidence](../state/roadmap/claude-conjectures.md#coordinate-self-check).

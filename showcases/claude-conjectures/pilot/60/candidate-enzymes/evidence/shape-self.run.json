@@ -1,0 +1,22 @@
+{
+  "status": 0,
+  "workspace": "60 Controls shape-self",
+  "run": {
+    "id": "f140528b-1a26-4ad6-970d-889b78ead4b2",
+    "name": "60 Candidate enzymes",
+    "status": "done",
+    "steps": [
+      {
+        "name": "60 Candidate enzymes",
+        "status": "done",
+        "durationMs": 30690
+      }
+    ],
+    "outputs": [
+      {
+        "label": "Control evidence",
+        "path": "/data/profile-shape-self/.local/share/app.liatir.app/.liatir/.main/data/workspaces/c15f2806-d0cf-4a7d-8de9-1d33489d54cf/runs/654740a6-f023-4fab-84e3-1afa36cba82b/output/shape-self.json"
+      }
+    ]
+  }
+}
