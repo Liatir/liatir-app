@@ -322,3 +322,5 @@ The external identity table is for reporting only. Score without names or functi
 Publish file counts and hashes now. Keep rank calculation separate until all structure evidence and independent comparisons are available. [Evidence](../state/roadmap/claude-conjectures.md#sequence-comparisons-without-ranks).
 
 Only pairs that also retain the required domain order can support conservation. [Evidence](../state/roadmap/claude-conjectures.md#control-relatives).
+
+29 December 2026. Close B1 at the specimen and power stop. Do not extrapolate a per-pair price or test more animals. [Evidence](../state/roadmap/claude-conjectures.md#animal-timing-and-third-invoice).

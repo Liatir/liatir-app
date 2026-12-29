@@ -73,11 +73,12 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · Blinded inputs | Digests and independent UniProt supplement fixed | 29 December 2026 | [Manifest](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/inputs.json), [supplement](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/supplement.json), f55177fe | Shared rental |
 | A2 · Blinded sequence evidence | Six domains searched across both tests and all four relatives. Mobile and outgroup alignments saved | 29 December 2026 | [Profiles](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/domains.json), [mobile](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/mobile-map.json) and [external](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/external-map.json), f55177fe after 1a9adc8f | Shared rental |
 | A2 · Four comparison relatives | Both readers agree on reciprocal pairs for all four releases | 29 December 2026 | [Matches](claude-conjectures.md#control-relatives), f55177fe | Shared rental |
-| B1 · Time the search in a few species | Planned | | | |
+| B1 · Repeated assembly and third rental | Identical result, 19,659,684 KiB peak process. p3kgke1rdygpoh stopped and deleted, verified 404 | 29 December 2026 | [Assembly](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/assembly-time.json), a81defa0 and [bill](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/rental-3.json) | $5.38924, $10.98041 cumulative through rental 3 |
+| B1 · Time the search in a few species | Complete at the fallback. No eligible pair, no price per pair | 29 December 2026 | [Timings and recovery](claude-conjectures.md#animal-timing-and-third-invoice) | $1.82703 standalone equivalent included above |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
 | Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
-| C1 · Owner approves species and price, rules published | Waiting for B1 | | | |
+| C1 · Owner approves species and price, rules published | Stopped. No eligible, adequately powered pair | | | |
 | C1 · Animals scored once and recounted | Planned | | | |
 | C2 · Owner approves protein sets and price, rules published | Waiting for B2 | | | |
 | C2 · Candidates ranked once and checked | Planned | | | |
