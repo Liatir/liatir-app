@@ -359,3 +359,7 @@ The first file from 005 produced one alignment against itself. The indexed lengt
 ## Blind scoring and recount
 
 The [scorer and independent check](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#anonymous-scoring-and-check) use the previously published snapshots. Count each of 66,638 genes twice for ranking, once per list. The four family totals per gene are checked separately. Compare the two parsers and rank algorithms before joining the control identities. Neither the primary controls nor the labelled comparison groups enter the scoring scripts.
+
+## Recount import
+
+A pre-run inspection found that the [reader](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/verify-grades.py) used re.split without importing re in 6f7f93a2. Restored that import before executing either scorer. No comparison or weight changed.

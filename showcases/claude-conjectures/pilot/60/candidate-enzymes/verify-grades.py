@@ -6,6 +6,7 @@ from functools import lru_cache
 import csv
 import json
 import hashlib
+import re
 import bisect
 
 load=lambda s:json.loads(Path(s).read_text())
