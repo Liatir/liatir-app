@@ -1,0 +1,34 @@
+{
+  "organism": "UP000688137",
+  "set": "1",
+  "pairs": 21846,
+  "independent": true,
+  "stage": "relative-1",
+  "times": [
+    {
+      "name": "db-1",
+      "seconds": 0.284,
+      "max_child_kib": 33792
+    },
+    {
+      "name": "db-UP000688137",
+      "seconds": 0.282,
+      "max_child_kib": 33792
+    },
+    {
+      "name": "forward",
+      "seconds": 52.377,
+      "max_child_kib": 515820
+    },
+    {
+      "name": "reverse",
+      "seconds": 40.367,
+      "max_child_kib": 518632
+    }
+  ],
+  "files": {
+    "forward.tsv": "d7819e689dc0eef2b1cee96d352f205b78438b287150aef1ebba06d0bef4d073",
+    "reverse.tsv": "5827dc50f873d46666d4609df5c574dd28ce4c2914b51d9411ab726710fda23a",
+    "pairs.tsv": "cd490490c9484c75e974a2a592a0f56b099d8ea6074893a900f760ff2bbdc260"
+  }
+}

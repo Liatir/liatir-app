@@ -320,3 +320,5 @@ Use the author proteins for Brachionus only, with the direct genomic comparison 
 The external identity table is for reporting only. Score without names or functional descriptions. [Evidence](../state/roadmap/claude-conjectures.md#final-anonymous-sequence-inputs).
 
 Publish file counts and hashes now. Keep rank calculation separate until all structure evidence and independent comparisons are available. [Evidence](../state/roadmap/claude-conjectures.md#sequence-comparisons-without-ranks).
+
+Only pairs that also retain the required domain order can support conservation. [Evidence](../state/roadmap/claude-conjectures.md#control-relatives).

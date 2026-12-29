@@ -318,3 +318,14 @@ Liatir 6c5c1720-f458-4a52-9fe2-1c2b704b54d1. Anonymous input manifest SHA-256 17
 ## Sequence comparisons without ranks
 
 The final controls and inputs were verified on public main at 00:10:28 UTC on 29 December, revision 1a9adc8f. Liatir 168a05b6-2444-4421-8602-788ee888efc8 searched 39,642 and 26,996 control proteins, all four relatives, 17,419 Brachionus models and the two external mobile controls. Run 6c89ad0e-b3a2-4595-a09f-938736f5edc1 recorded same-contig Dfam coverage for all 66,638 rows. In b19d7704-a666-4f06-9a7d-c1e1eee87c7b no translated alignment to either external genome covered 60% of one of the 21 queries in one local alignment at E at most 1e-5. Genomic introns split alignments. This observation does not exclude either protein family or supply a protein rank. Raw tables remain separate from names and scores.
+
+## Control relatives
+
+All-versus-all protein comparisons with DIAMOND 2.1.9 gave the following unique reciprocal pairs after bidirectional coverage checks. These are counts before testing domain order. Each list was reconstructed from raw alignments in an independent reader. No scores or ranks were calculated.
+
+| Relative | Pairs | Liatir run |
+| --- | ---: | --- |
+| [UP000683925](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/relative-0.json) | 27,901 | d9051002-763e-425b-8380-939fa17528c8 |
+| [UP000688137](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/relative-1.json) | 21,846 | 0548e870-3da8-435a-b4e7-ffbc18428ed8 |
+| [UP001701489](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/relative-2.json) | 16,172 | 62e37ab6-aac9-49f8-bb40-fbb15f0b6460 |
+| [UP001701514](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/relative-3.json) | 17,202 | b643400b-f3a1-4716-a908-484b9d50f3f6 |
