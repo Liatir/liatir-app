@@ -1,6 +1,6 @@
 # Claude Conjectures research roadmap
 
-**Living research report · 27 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
+**Living research report · 29 December 2026** · Worktree `liatir-conjectures` · Branch `research/claude-conjectures` · Includes the parallel session's `research/claude-60` up to 1f852b61 · Original step 1 rules in 8f71f018
 
 [Decisions and evidence standards](../../decisions/conjecture-evidence.md) · [#60 experiment](../../../showcases/claude-conjectures/report/60.md) · [Candidate history](#candidate-history) · [Detailed record to 22 December](../../history/claude-conjectures-2026-12-22/README.md) · [Scientific Showcase](../../../showcases/claude-conjectures/README.md) · [Original review](../../history/claude-conjectures-2026-12-19/README.md)
 
@@ -8,7 +8,7 @@
 
 **In plain words.** #60 is now positive in six lines of animals, one of them at a single place. Three of them have just one chromosome copy left there, which is the cleanest case so far, and one of these was confirmed on whole long molecules. In 20 lines grown from single eggs, the amount of each form stays close to that of the first animals. And six single wild animals, of other species and from another laboratory, each hold both forms on the same chromosome copy. The results are exploratory, so they support the conjecture without confirming it.
 
-**Next decision, 27 December.** [Plan and progress for the owner's three questions](claude-60-animals-enzymes-and-rna.md). Which other animals hold both forms on one copy? Which proteins could cut out the pieces? Do the pieces contain genes that are read, and do short RNA molecules match their ends? The owner reopened the enzyme search for candidates only. The owner approved controls and small trials for all three questions for **$20 in total**. [Control rules and trial exclusions](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md) are fixed. Check prior overlap before testing. Any expansion needs a second decision based on measured costs.
+**Controls and timing, 29 December.** [Plan and progress for the owner's three questions](claude-60-animals-enzymes-and-rna.md). Which other animals hold both forms on one copy? Which proteins could cut out the pieces? Do the pieces contain genes that are read, and do short RNA molecules match their ends? The owner reopened the enzyme search for candidates only. The owner approved controls and small trials for all three questions for **$20 in total**. [Control rules and trial exclusions](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md) are fixed. [Animal and RNA dispositions](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us). The controlled enzyme benchmark is still pending. Any expansion needs a second decision based on measured costs.
 
 - **The first test failed on 23 December** and stays failed. It required a loss of DNA differences starting at a chromosome end. Both ends kept two common DNA letters at every classifiable position in the outermost windows. [Result and figure](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome).
 - **The second test was positive on 24 December.** It asked the actual question of #60: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? They do, at 11 of 11 places with reads enough to judge. Ordinary inherited differences, used as controls, kept both forms at 1 of 28. Simple inheritance cannot explain that. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result).
@@ -363,3 +363,7 @@ The [scorer and independent check](../../../showcases/claude-conjectures/pilot/6
 ## Recount import
 
 A pre-run inspection found that the [reader](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/verify-grades.py) used re.split without importing re in 6f7f93a2. Restored that import before executing either scorer. No comparison or weight changed.
+
+## Trial decisions for animals and RNA
+
+The [summary](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) links the ordered specimen decisions, separate controls, unique counts and limits. Mixed sex for SAMEA110398459 does not prove pooling, but it does not verify a single specimen. Neither a per-pair estimate nor a treatment comparison is supported. Consider only the two short-RNA preparations, after a new decision. Their two simulated volumes took under a minute each. Even with reruns of technical controls, setup, transfers and independent processing, allow 1–2 hours on 16 processors with a proposed $2 ceiling including disk. No C study has started.

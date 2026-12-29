@@ -336,3 +336,5 @@ Only pairs that also retain the required domain order can support conservation. 
 29 December 2026. Preserve an anonymous score file and an independent component-by-component recount before control names are joined. Other high ranks are competitors, not confirmed false biological assignments. [Evidence](../state/roadmap/claude-conjectures.md#blind-scoring-and-recount).
 
 29 December 2026. Use the corrected reader for the first check. No held-out results informed this correction. [Evidence](../state/roadmap/claude-conjectures.md#recount-import).
+
+29 December 2026. Advise no spending on C1 or interior gene expression. Reserve both short preparations for a separate decision and require explicit treatment of the shared identifier. [Evidence](../state/roadmap/claude-conjectures.md#trial-decisions-for-animals-and-rna).
