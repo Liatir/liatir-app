@@ -1,0 +1,93 @@
+{
+  "heldout": {
+    "PiggyMac": {
+      "release": "XP_001449211.1",
+      "source": "XP_001449211.1",
+      "name": "S1G26383",
+      "length": 1065,
+      "controls": []
+    },
+    "Tpb1": {
+      "release": "XP_012654321.1",
+      "source": "BAI68043.1",
+      "name": "S2G01578",
+      "length": 1199,
+      "controls": [
+        "XP_012653634.1",
+        "XP_001007478.2",
+        "XP_001015069.2",
+        "XP_001018257.2",
+        "XP_001020770.2",
+        "XP_001007761.3",
+        "XP_001029871.3",
+        "XP_001029922.2",
+        "XP_001032639.2",
+        "XP_001026999.3"
+      ]
+    },
+    "Tpb2": {
+      "release": "XP_001030237.2",
+      "source": "BAI68044.1",
+      "name": "S2G26710",
+      "length": 1220,
+      "controls": [
+        "XP_001008306.1",
+        "XP_001012051.2",
+        "XP_001021524.1",
+        "XP_001012956.3",
+        "XP_012652352.1",
+        "XP_001014021.2",
+        "XP_001030218.2",
+        "XP_001012355.2",
+        "XP_001015664.1",
+        "XP_001026089.2"
+      ]
+    },
+    "Ku80c": {
+      "release": "XP_001426860.1",
+      "source": "PTET.51.1.P1140146",
+      "name": "S1G04064",
+      "length": 737,
+      "controls": []
+    }
+  },
+  "specificity_counts": {
+    "1-repair": 0,
+    "1-mobile": 0,
+    "1-partial": 20,
+    "2-repair": 20,
+    "2-mobile": 7,
+    "2-partial": 20
+  },
+  "controls": {
+    "1": {
+      "genes": 39642,
+      "no_link": 1807
+    },
+    "2": {
+      "genes": 26996,
+      "no_link": 3371
+    }
+  },
+  "inputs": {
+    "input.tsv": "1b19f8b02a3f38ae573815b6c639702709ebfcc3ce48d6ce683af733a46b80e2",
+    "model-map.tsv": "825fa3dfca1ef06f53e1ad4bee5bb34e4b8dc0749eabd0c700d0ecff4bf1c5e6",
+    "secondary.tsv": "36e0678a303d1c9c60f9a4b33cfa7c5194d9830766394e28166fe87f5f09a741",
+    "../profiles/structural.fa": "218347a5a7cf64da92021d94c1268fbc9715d9cdec1b2aaad251cf66e4e7b09d",
+    "../element-files/elements.fa": "0c970ee4a1cf3dde0987c6b8267485bdd38030c9156ed148f9b9f05c17e765d5",
+    "../outgroups/ifp2.fa": "806bec32c7f7d431e6164b20780c2ae9dc497780223a5bf2434e83e0ab3858b2",
+    "../anonymous/set1.fa": "42513fd7e2d03cf3003bd45a744f1a57929dc9cb346b82978c1813e678036f0f",
+    "../anonymous/set2.fa": "e5fd9cf422ac8e4cd76149d88b2b620c6eb89e6d73fa57d2e15959e5ec75b65d",
+    "../profiles/PF02735.hmm": "3710982ef066493e0401dce15b9ff983f472aed3fb56aeb6df761056033a107b",
+    "../profiles/PF03730.hmm": "bfd19515571f735dbc48c7faaa4b67a70edf62af9077f0c6466aa9870461455d",
+    "../profiles/PF03731.hmm": "38ad9a2ba5e57ed244cf1388d9615137fea831cd8cb36ce96effbaba2e5d605b",
+    "../profiles/PF07592.hmm": "37df6c1ea5db321b9483295a6ad06aeb32723ff606c890aa95b020a86052f8e2",
+    "../profiles/PF13843.hmm": "19d7841242db0f4bac94f7379eed315bc5853df2aee665e95cb5b9270408c240",
+    "../profiles/PF18758.hmm": "af76b2b3414ed1bdff964ab5b0ef60d25be6192643c668a455430bd6d9c7cfa5",
+    "../relative-files/UP000683925.faa.gz": "5e2f52a1ffae6a930c990db4e9e5a512a088a722425306b51b46e217554a61a9",
+    "../relative-files/UP000688137.faa.gz": "a4215aab2e69af7b58833f5bb553da6a708b4615d2b948917160f9037965a6cb",
+    "../relative-files/UP001701489.faa.gz": "0a77509bdbcd3e087af45177b08e9d26999cd3080eca7e177bb5dfd805c0c4cc",
+    "../relative-files/UP001701514.faa.gz": "fadeaf1f3e8f9ec3b609513317955fd51426560511b02a3fe753c7e114547c57"
+  },
+  "diamond": "diamond version 2.1.9"
+}

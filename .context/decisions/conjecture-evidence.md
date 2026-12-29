@@ -312,3 +312,5 @@ Do not treat a genome without gene annotation or a short protein list as a compl
 A known ordinary transposase is a specificity control outside the named species and the ranking denominator. [Evidence](../state/roadmap/claude-conjectures.md#provenance-of-auxiliary-controls).
 
 Use the published filtered profile membership and versioned structural list without replacements. [Evidence](../state/roadmap/claude-conjectures.md#filtered-family-membership).
+
+The assembly lengths agree. Require translation, not a shared scaffold number, before using supplementary author proteins. No test gene substitution. [Evidence](../state/roadmap/claude-conjectures.md#blind-timing-and-protein-control-lock).

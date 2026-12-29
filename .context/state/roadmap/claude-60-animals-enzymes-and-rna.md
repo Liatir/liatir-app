@@ -67,6 +67,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · External comparison sets | Both assemblies are unannotated in the NCBI release, no matching UniProt proteome | 29 December 2026 | [Requests](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/outgroup-files/requests.json), a4c135b2 | Shared rental |
 | A2 · External records | A Brachionus author deposit and the original moth protein found | 29 December 2026 | [Index](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/outgroup-annotations/requests.json), 9e0632b5 | Shared rental |
 | A2 · Reference exclusion | Six filtered profiles, 21 structure reference accessions | 29 December 2026 | [Locked family members](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/members.tsv) and [accession versions](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/profiles.json), 8b796bc2 | Shared rental |
+| A2 · External genomes and unscored key | Both assembly lengths verified. Key and secondary controls published before scoring | 29 December 2026 | [Key](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/lock.json), [secondary controls](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/secondary.tsv), 2bfd2f34 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |

@@ -1,0 +1,77 @@
+{
+  "origin": {
+    "identity": "AAA87375.2",
+    "length": 594,
+    "sha256": "1b5c301cd23154082d9b624ce06e80705b7e981b5f7ee6926d9cab87b8e0d9e6",
+    "structure": "6X67_C",
+    "differences": [
+      81,
+      337,
+      553
+    ]
+  },
+  "GCA_025491095.1": {
+    "organism": "Brachionus asplanchnoidis",
+    "isolate": "OHJ7i3n10",
+    "length": 230116674,
+    "contigs": 455,
+    "genome": "7252fa0c7796003db363a72a5d554b162b951f0d4c854ca2fc6471dbf311bbb0"
+  },
+  "GCA_019059635.1": {
+    "organism": "Proales similis",
+    "isolate": "FFNU",
+    "length": 32722929,
+    "contigs": 15,
+    "genome": "83bbab3aea1d9d757a1a4f793b00de68972775da17ae9643575618e941bcfa87"
+  },
+  "author": {
+    "doi": "10.5281/zenodo.10912388",
+    "protein_count": 17419,
+    "models": 17419,
+    "checks": {
+      "different_contig_name": 17419
+    },
+    "examples": [
+      [
+        "BASP_T016471-R1",
+        "000121F"
+      ],
+      [
+        "BASP_T016621-R1",
+        "000427F"
+      ]
+    ],
+    "accession_example": "JAILYF010000001.1",
+    "first_protein": "BASP_T016471-R1"
+  },
+  "receipts": [
+    {
+      "name": "GCA_025491095.1_ASM2549109v1_genomic.fna.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/491/095/GCA_025491095.1_ASM2549109v1/GCA_025491095.1_ASM2549109v1_genomic.fna.gz",
+      "md5": "389da3d8ef834d287722353cba90b77f",
+      "sha256": "0bb03b1eb6f15106939882bbb7e8bd6f9f514cd03860512b5a859fae26285c91",
+      "size": 50691460
+    },
+    {
+      "name": "GCA_019059635.1_ASM1905963v1_genomic.fna.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/059/635/GCA_019059635.1_ASM1905963v1/GCA_019059635.1_ASM1905963v1_genomic.fna.gz",
+      "md5": "d12a7f11aff07d49e6f14575d82ba58e",
+      "sha256": "2438812e9fd453e3314c7114a5d5e4b3cd507d02ddae63cd88ba0798f24330d5",
+      "size": 10204785
+    },
+    {
+      "name": "brachionus.v2_round_3.maker.fun.gff",
+      "url": "https://zenodo.org/api/records/10912388/files/brachionus.v2_round_3.maker.fun.gff/content",
+      "md5": "b330e4cfde128eba4c3d67809e90da64",
+      "sha256": "305c1d7ed291c702075e37c66864c025b1051d24a88d52c089441f6e3d387c8e",
+      "size": 34020012
+    },
+    {
+      "name": "brachionus.v2-round3.all.maker.proteins.fun.fasta",
+      "url": "https://zenodo.org/api/records/10912388/files/brachionus.v2-round3.all.maker.proteins.fun.fasta/content",
+      "md5": "a935e5f4d9d4fb7d3f379cc0c09e6f37",
+      "sha256": "cf779b058822ada65e658c6f47cd48527646f967e4518d302fadc46f98f2fa23",
+      "size": 11544082
+    }
+  ]
+}
