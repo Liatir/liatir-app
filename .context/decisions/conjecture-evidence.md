@@ -342,3 +342,5 @@ Only pairs that also retain the required domain order can support conservation. 
 29 December 2026. Preserve both acquisition ledgers. Reconcile all 61 contiguous groups against the original accession digest before consuming the files. [Evidence](../state/roadmap/claude-conjectures.md#first-resumed-structure-group).
 
 29 December 2026. Include the connection interruption in actual expenditure and exclude it from per-file throughput. [Evidence](../state/roadmap/claude-conjectures.md#fourth-invoice).
+
+29 December 2026. The owner authorizes use of the available RunPod balance for A and B. Notify the owner before a shortage. Do not top up the account. Stop before C. [Evidence](../state/roadmap/claude-conjectures.md#revised-credit-authorization).

@@ -84,6 +84,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1/B1 and A3/B3 · Trial dispositions | No new pair or gene test. Two short-RNA preparations remain unopened, one shared sample ID | 29 December 2026 | [Summary and ceiling](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) | $0 additional |
 | A2 · First resumed group | 1,024 exact. Both parsers agree. 6,272 entries accounted for without a gap | 29 December 2026 | [Group 006](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/group-006.json), 5d2010ac | Shared rental |
 | Fourth rental closed | Billed 46,622.437 seconds including the interruption, confirmed deleted | 29 December 2026 | [Invoice](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/rental-4.json) | $1.24528, $12.22569 cumulative through rental 4 |
+| Owner revises A and B spending authority | Available prepaid RunPod credit. No top-up or C authorized | 29 December 2026 | [Scope](claude-conjectures.md#revised-credit-authorization) | $0 additional for change |
 | B1 · Time the search in a few species | Complete at the fallback. No eligible pair, no price per pair | 29 December 2026 | [Timings and recovery](claude-conjectures.md#animal-timing-and-third-invoice) | $1.82703 standalone equivalent included above |
 | B2 · Time protein and structure searches on controls | Planned | | | |
 | B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
@@ -96,7 +97,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Both RNA questions scored once and recounted | Planned | | | |
 | Reports, costs and verified removal of all study resources | Planned | | | |
 
-**Next action.** Recover missing evidence with immediate external copies for the [founding DNA controls](../../../showcases/claude-conjectures/pilot/60/follow-up/dna.sh) and resolve remaining accessions. The owner approved **A and B only, up to $20 in total** including storage, transfers and cleanup. Stop before C. The earlier estimate was $9–17.
+**Next action.** Complete the verified control-structure ledger before starting the 32-processor comparison. As of 29 December the owner approved **A and B only, up to the available prepaid RunPod balance**. Warn the owner if more credit is needed. Stop before C. The $20 figure below is the original allowance.
 
 **Recommendation.** Start with the controls for point 1. In parallel check whether we can recognize known cutters and whether the RNA can distinguish the rare pieces from the rest of the genome. Stop after the small trials. The best first expansion would be species with a second animal to check the first.
 
