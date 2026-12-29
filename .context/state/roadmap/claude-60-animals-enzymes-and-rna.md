@@ -29,7 +29,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · Model download | Stopped on repeated HTTP 429 responses, no ranking | 28 December 2026 | cd3f6969, [limitations](claude-conjectures.md#interrupted-copy) | Shared rental |
 | A3 · Archived lock preview | Stopped, original file lacks segment strings | 28 December 2026 | 03c80977, 705eb562 | Shared rental |
 | A3 · Archive union | 155 runs by two counts, including all 16 Rob1 | 27 December 2026 | [Inventory](claude-conjectures.md#archive-union), c08bdf33 | Shared rental |
-| A3 · Reconcile the RNA archives and check detection | Rob1 exposures checked, controls pending | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
+| A3 · Reconcile the RNA archives and check detection | Archive and control checks complete. No eligible annotated gene | 29 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#segment-rna) | $0 |
 | A1 and A3 · External copy test | Passed before restarting the controls | 28 December 2026 | 015c4362, [hash](claude-conjectures.md#receiver-check) | Shared rental, $1.472/hour plus temporary disk |
 | A2 and A3 · Restore RNA controls and check bulk models | Recovered control files match both original hashes. Cloud route needs an account and describes v4 | 28 December 2026 | b47d2052, [receipts](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/retrieval/requests.json) | Shared rental |
 | A1, A2, A3 · Verify restored references | Three mixtures repeat, enzyme link tables available, algal listing resolved | 28 December 2026 | 015c4362 and [8de8bd1e](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/panel-restore/requests.json) | Shared rental |
@@ -70,13 +70,13 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · External genomes and unscored key | Both assembly lengths verified. Key and secondary controls published before scoring | 29 December 2026 | [Key](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/lock.json), [secondary controls](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/secondary.tsv), 2bfd2f34 | Shared rental |
 | B1 · Time the search in a few species | Planned | | | |
 | B2 · Time protein and structure searches on controls | Planned | | | |
-| B3 · Time ordinary and small RNA processing with targets hidden | Planned | | | |
+| B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
 | Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
 | C1 · Owner approves species and price, rules published | Waiting for B1 | | | |
 | C1 · Animals scored once and recounted | Planned | | | |
 | C2 · Owner approves protein sets and price, rules published | Waiting for B2 | | | |
 | C2 · Candidates ranked once and checked | Planned | | | |
-| C3 · Owner approves RNA collections and price, rules published | Waiting for B3 | | | |
+| C3 · Owner approves RNA collections and price, rules published | Not authorized. Short RNA only for consideration | | | |
 | C3 · Both RNA questions scored once and recounted | Planned | | | |
 | Reports, costs and verified removal of all study resources | Planned | | | |
 
