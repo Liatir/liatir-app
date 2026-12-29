@@ -7,7 +7,23 @@ base=/data
 cd "$base"
 test -e exports/check.verified
 first=${1:-0}
-[[ "$first" == 0 || "$first" == 6 || "$first" == 49 ]]
+[[ "$first" == 0 || "$first" == 6 || "$first" == 45 || "$first" == 49 ]]
+if [[ "$first" == 45 ]]; then
+  test -f exports/v6-044.verified && test -f exports/v6-045.verified && test -f exports/resume-check.verified || exit 1
+  (cd exports && sha256sum -c v6-045.sha256)
+  test -e v6-044/checked
+  base=/data/continued
+  mkdir "$base"
+  cd "$base"
+  ln -s ../access ../v6-044 ../exports .
+  ln -s ../exports/v6-045.tar.gz interrupted.tar.gz
+  export LIATIR_RESUME_ROOT=continued
+  mkdir records profile
+  export HOME=$base/profile
+  bundle=$pilot/candidate-enzymes/.liatir/liatir-60-candidate-enzymes.lia
+  sha256sum "$bundle" > records/continued.sha256
+  liatir plugins import "$bundle" --json --install-xvfb > records/import.json
+else
 if [[ "$first" != 0 ]]; then
   previous=$(printf 'v6-%03d' "$((first-1))")
   test -f "$previous/checked" && test -s "$previous/index.json" || exit 1
@@ -42,6 +58,7 @@ export HOME=/data/profile
 sha256sum "$bundle"
 liatir plugins import "$bundle" --json --install-xvfb > records/import.json
 bash "$pilot/follow-up/export.sh" build records/import.json build/*.lia build/apt.log build/package-lock.json
+fi
 for number in $(seq "$first" 60); do
   name=$(printf 'v6-%03d' "$number")
   test ! -e "$name"
@@ -49,12 +66,14 @@ for number in $(seq "$first" 60); do
   date -u
   rc=0
   /usr/bin/time -v -o "$log.time" liatir run '60 Candidate enzymes' --install-xvfb --json \
-    --workspace "60 Models $name" --input scratch=/data --input stage="$name" > "$log.run.json" 2> "$log.err" || rc=$?
+    --workspace "60 Models $name" --input scratch="$base" --input stage="$name" > "$log.run.json" 2> "$log.err" || rc=$?
   shopt -s nullglob
-  bash "$pilot/follow-up/export.sh" "$name" "$log".* "$name"*
+  copy=$name
+  if [[ "$number" == 45 && "$first" == 45 ]]; then copy=fixed-045; fi
+  bash "$pilot/follow-up/export.sh" "$copy" "$log".* "$name"*
   shopt -u nullglob
-  test -e "exports/$name.verified" || timeout 450 inotifywait -q -e create --include "/$name[.]verified$" exports
-  test -e "exports/$name.verified"
+  test -e "exports/$copy.verified" || timeout 3600 inotifywait -q -e create --include "/$copy[.]verified$" exports/
+  test -e "exports/$copy.verified"
   test "$rc" = 0 && test -e "$name/checked" || exit 1
   cat "$name/index.json"
 done

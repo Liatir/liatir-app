@@ -9,7 +9,8 @@ import shutil
 import time
 import urllib.request
 import urllib.error
-import http.client
+from http.client import HTTPException
+import tarfile
 
 sha=lambda b:hashlib.sha256(b).hexdigest()
 original=Path('../access')
@@ -45,6 +46,30 @@ def parse(acc,raw):
     status='matched' if found==entries[acc] else 'different'
     return status,found,len(seq),round(sum(confidence)/len(confidence),4)
 
+def recover_prefix():
+    # The first attempt timed out before it could write the receipt. Only intact
+    # responses from that immutable, off-host verified archive can be replayed.
+    archive=Path('../interrupted.tar.gz')
+    if part!=45 or not archive.is_symlink():return {}
+    with archive.open('rb') as f:
+        if hashlib.file_digest(f,'sha256').hexdigest()!='31c2e2d5261d056bdd4d0b8a8fa99c6bdd56c512d2d971af531f399ae3eb6ae4':
+            raise ValueError('interrupted archive fingerprint')
+    prior={}
+    with tarfile.open(archive,'r:gz') as f:
+        run=json.load(f.extractfile('records/v6-045.run.json'))
+        assert run['status']==1 and run['run']['id']=='8357ef94-ca91-49ac-973d-46a421a26722'
+        if 'urlopen error timed out' not in run['error'] or 'HTTP Error' in run['error']:raise ValueError('not a timeout')
+        for member in f:
+            match=re.fullmatch(r'v6-045/pdb/([A-Z0-9]+)\.pdb\.gz',member.name)
+            if not match:continue
+            k=match[1]
+            assert k not in prior
+            prior[k]=f.extractfile(member).read()
+    assert 0<len(prior)<hi-lo and sorted(prior)==order[lo:lo+len(prior)]
+    return prior
+
+prior=recover_prefix()
+replayed=len(prior)
 records=[]
 started=time.monotonic()
 stop=None
@@ -57,19 +82,23 @@ for acc in order[lo:hi]:
     t=time.monotonic()
     url='https://alphafold.ebi.ac.uk/files/AF-'+acc+'-F1-model_v6.pdb'
     raw=b''
-    if not part:
+    reused=acc in prior
+    if reused:
+        raw=gzip.decompress(prior.pop(acc))
+        http=200
+    elif not part:
         raw=gzip.decompress((original/(acc+'.pdb.gz')).read_bytes())
         assert sha(raw)==hashes[acc]
         http=200
     else:
         try:
-            with urllib.request.urlopen(url,timeout=45) as response:
+            with urllib.request.urlopen(url,timeout=120) as response:
                 raw=response.read()
                 http=response.status
         except urllib.error.HTTPError as error:
             http=error.code
             if http not in (404,410): stop='HTTP '+str(http)+' '+error.headers.get('Retry-After','')
-        except (OSError,http.client.HTTPException) as error:
+        except (OSError,HTTPException) as error:
             http=0
             stop=repr(error)
     if http==200:
@@ -83,9 +112,9 @@ for acc in order[lo:hi]:
     records.append(dict(accession=acc,http=http,state=state,sha256=sha(raw) if raw else None,
                         sequence=actual,length=length,mean=confidence))
     if stop: break
-    if part: time.sleep(max(0,1.05-time.monotonic()+t))
+    if part and not reused: time.sleep(max(0,1.05-time.monotonic()+t))
 Path('entries.json').write_text(json.dumps(records,indent=2)+'\n')
-report=dict(batch=part,start=lo,end=lo+len(records),states=Counter(r['state'] for r in records),
+report=dict(replayed=replayed,batch=part,start=lo,end=lo+len(records),states=Counter(r['state'] for r in records),
             seconds=round(time.monotonic()-started,3),stop=stop,complete=not stop and lo+len(records)==hi,
             receipt=sha(Path('entries.json').read_bytes()))
 Path('index.json').write_text(json.dumps(report,indent=2)+'\n')
