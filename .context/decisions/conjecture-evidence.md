@@ -310,3 +310,5 @@ Library identifiers and different time codes cannot establish independent matche
 Do not treat a genome without gene annotation or a short protein list as a complete proteome. [Evidence](../state/roadmap/claude-conjectures.md#outgroup-releases-and-annotation-gap).
 
 A known ordinary transposase is a specificity control outside the named species and the ranking denominator. [Evidence](../state/roadmap/claude-conjectures.md#provenance-of-auxiliary-controls).
+
+Use the published filtered profile membership and versioned structural list without replacements. [Evidence](../state/roadmap/claude-conjectures.md#filtered-family-membership).

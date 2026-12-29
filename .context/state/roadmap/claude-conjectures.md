@@ -290,3 +290,9 @@ Source checks 2c86389d-01cf-4b9c-abad-e5cd954b5a62. Neither GCA_025491095.1 nor 
 ## Provenance of auxiliary controls
 
 Run 6ea1032c-8e48-4649-8411-68619a0f7605. J04364.2 encodes the 594-residue IFP2 protein AAA87375.2. The same indexed search found the 594-residue structural chain 6X67_C. Check both as a mobile control. DataCite points to [a Brachionus annotation deposit](https://doi.org/10.5281/zenodo.10912388). The Proales query returned no DataCite records. Check the original comparison data and verify the assembly.
+
+## Filtered family membership
+
+Liatir ab5860df-4013-45a4-9f53-7e220f12a507. Excluded three seed members from the test species and five close copies by alignment across the two protein releases. The remaining PF13843, PF18758, PF07592, PF02735, PF03730 and PF03731 alignments have 22, 231, 16, 168, 65 and 12 sequences. The reference model list has six PF13843, three PF18758, six PF07592 and six Ku candidates. These are catalogue links only. The files record the full current-sequence and family seed versions. No search of held-out control genes for scores yet.
+
+Source checks 5382ffcb-74a0-4cdc-8953-3cb1c3f4032f [verified J04364.2 and located author files](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/outgroup-records/requests.json). Check protein translation against the named release and use the exact genomes for the common comparison.

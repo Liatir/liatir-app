@@ -1,0 +1,234 @@
+{
+  "profiles": {
+    "PF02735": {
+      "counts": {
+        "kept": 168,
+        "similar": 2,
+        "tested": 2
+      },
+      "length": 193,
+      "digest": "3710982ef066493e0401dce15b9ff983f472aed3fb56aeb6df761056033a107b",
+      "alignment": "c0931bee1bd41fa252e7bc9e89ec842332d788190201c07223456a7c816af00b"
+    },
+    "PF03730": {
+      "counts": {
+        "kept": 65
+      },
+      "length": 90,
+      "digest": "bfd19515571f735dbc48c7faaa4b67a70edf62af9077f0c6466aa9870461455d",
+      "alignment": "ccc763aecd16e36a45d306f60152a9337615fcfdd076c74f2777ba207c55b14c"
+    },
+    "PF03731": {
+      "counts": {
+        "kept": 12
+      },
+      "length": 220,
+      "digest": "38ad9a2ba5e57ed244cf1388d9615137fea831cd8cb36ce96effbaba2e5d605b",
+      "alignment": "37709871c9257d14ed3ab1fb668743e0eb9d34edb2e1ef41cf3790a43fed570a"
+    },
+    "PF07592": {
+      "counts": {
+        "kept": 16
+      },
+      "length": 308,
+      "digest": "37df6c1ea5db321b9483295a6ad06aeb32723ff606c890aa95b020a86052f8e2",
+      "alignment": "01c4df53e553b8482bfe6c239048af9707538eb129f67ae9489e1b953401353f"
+    },
+    "PF13843": {
+      "counts": {
+        "kept": 22,
+        "similar": 3,
+        "tested": 1
+      },
+      "length": 352,
+      "digest": "19d7841242db0f4bac94f7379eed315bc5853df2aee665e95cb5b9270408c240",
+      "alignment": "36542b876d94a3cec2eeb7cc48e8d1df07191b2097657a0106383b4eaca790ad"
+    },
+    "PF18758": {
+      "counts": {
+        "kept": 231
+      },
+      "length": 218,
+      "digest": "af76b2b3414ed1bdff964ab5b0ef60d25be6192643c668a455430bd6d9c7cfa5",
+      "alignment": "cd27196660f192a006cc0c1561213c9851fe1a93514c6ab5673829ac5a9b4245"
+    }
+  },
+  "references": {
+    "Q8N414": {
+      "family": "PF13843",
+      "taxon": "9606",
+      "version": "136",
+      "sequence_version": "4",
+      "length": 524,
+      "sha256": "c9e1948940948005c63192fb4bd0038633f542a5fc3afe24901cdaad57762a6e"
+    },
+    "D3YZI9": {
+      "family": "PF13843",
+      "taxon": "10090",
+      "version": "90",
+      "sequence_version": "1",
+      "length": 523,
+      "sha256": "0f2bb47f13179373f8466655845decd6716f4c4e004670125b6ff73d8b05d914"
+    },
+    "A0AAD8FHI3": {
+      "family": "PF13843",
+      "taxon": "112525",
+      "version": "10",
+      "sequence_version": "1",
+      "length": 1050,
+      "sha256": "a2147a4923f4036820334f6e74ba08ba59c1e510d697b627309e9cf59239d31b"
+    },
+    "A0AAD7SQC5": {
+      "family": "PF13843",
+      "taxon": "143900",
+      "version": "10",
+      "sequence_version": "1",
+      "length": 936,
+      "sha256": "4d5766fe081d3b8cbc1faa4eeef4ed88dca304e9d9aa751dfd5da977b17651ce"
+    },
+    "A0A2B4SZC5": {
+      "family": "PF13843",
+      "taxon": "50429",
+      "version": "28",
+      "sequence_version": "1",
+      "length": 1101,
+      "sha256": "0fcb81f22a32cb5ed16b8c7783435b1717759c32a47d6debd2e36dce24a0e781"
+    },
+    "A0A662YU97": {
+      "family": "PF13843",
+      "taxon": "7906",
+      "version": "18",
+      "sequence_version": "1",
+      "length": 971,
+      "sha256": "a41ef5989e0ff4113732356aecd27f374a8989b7f05db2ff6bbfe927670dbee1"
+    },
+    "A0A2K3CYQ9": {
+      "family": "PF18758",
+      "taxon": "3055",
+      "version": "30",
+      "sequence_version": "1",
+      "length": 1107,
+      "sha256": "ecc28d1edefa70a55fcc8b0ae99f11ea1d3e60cdd4c5df97bc84921592e1f055"
+    },
+    "A0A9P7A283": {
+      "family": "PF18758",
+      "taxon": "48579",
+      "version": "10",
+      "sequence_version": "1",
+      "length": 1097,
+      "sha256": "9f5ab293db67734e6320ef7cf13d3091d13df4e66993363bd2432a17046ac5a5"
+    },
+    "A0A2R6NV61": {
+      "family": "PF18758",
+      "taxon": "98765",
+      "version": "21",
+      "sequence_version": "1",
+      "length": 1213,
+      "sha256": "72cd748abbca776f488d1888c9bcf29e9b3e1e7b9f4dd05253c7d9b46a367323"
+    },
+    "A0A498QI42": {
+      "family": "PF07592",
+      "taxon": "2341083",
+      "version": "15",
+      "sequence_version": "1",
+      "length": 413,
+      "sha256": "b16dc830f98833ccfbbfda9da2f17022142a88558380dccc93820e201f0c5bf8"
+    },
+    "A0A7W9G0Q8": {
+      "family": "PF07592",
+      "taxon": "882448",
+      "version": "16",
+      "sequence_version": "1",
+      "length": 516,
+      "sha256": "4e2e42b4a4a374bdf71e074e78c2938601b4d06a5d2284c03a7b80d6238e63bc"
+    },
+    "A0A0E3P908": {
+      "family": "PF07592",
+      "taxon": "1434120",
+      "version": "22",
+      "sequence_version": "1",
+      "length": 386,
+      "sha256": "fdea776f3b29581f3a6a69efb2f180542d2181f314d986b04624caec3a1cefeb"
+    },
+    "A0A0E3Q4A6": {
+      "family": "PF07592",
+      "taxon": "1434123",
+      "version": "22",
+      "sequence_version": "1",
+      "length": 215,
+      "sha256": "652789b7865dd85aced6ccfa7b8932bd4cd917417db5935827d7670b8f890e9d"
+    },
+    "A0A0R3M7V4": {
+      "family": "PF07592",
+      "taxon": "1518501",
+      "version": "21",
+      "sequence_version": "1",
+      "length": 404,
+      "sha256": "e8160e20b74d3319fbd6089822b78f3aa0b4e83c1b4e2d520cd781f7146869cf"
+    },
+    "A0A124IFQ4": {
+      "family": "PF07592",
+      "taxon": "909626",
+      "version": "22",
+      "sequence_version": "1",
+      "length": 490,
+      "sha256": "2644b701b857bbea38d007c9dcd5c44d50e0247e2731df6f631f1a20d728f386"
+    },
+    "P12956": {
+      "family": "PF02735",
+      "taxon": "9606",
+      "version": "267",
+      "sequence_version": "2",
+      "length": 609,
+      "sha256": "ecf13ad40af491ee1209209f3f8287ff311ffbeed5c44696e5cf5c4a0ec54423"
+    },
+    "Q23976": {
+      "family": "PF02735",
+      "taxon": "7227",
+      "version": "196",
+      "sequence_version": "3",
+      "length": 631,
+      "sha256": "6304c42ff1fd13b5604b8533c2da76d12bbb697db2740cc102a92d69ea8df068"
+    },
+    "P23475": {
+      "family": "PF02735",
+      "taxon": "10090",
+      "version": "216",
+      "sequence_version": "5",
+      "length": 608,
+      "sha256": "ea2d19f0b8f856976d8abdc3f3e54a5a8ccd57499f5732c869e1123d2ea102e2"
+    },
+    "P32807": {
+      "family": "PF02735",
+      "taxon": "559292",
+      "version": "210",
+      "sequence_version": "2",
+      "length": 602,
+      "sha256": "5fe9726574194a9e61422c9e0357b2b10d71ed417126d15c03249b9cb346a0cb"
+    },
+    "Q9FQ08": {
+      "family": "PF02735",
+      "taxon": "3702",
+      "version": "158",
+      "sequence_version": "1",
+      "length": 621,
+      "sha256": "bb10fbaaf2dc33906a99146ee816f2f8a1ff47f242ef661d396686d311575a58"
+    },
+    "Q7F1M0": {
+      "family": "PF02735",
+      "taxon": "39947",
+      "version": "138",
+      "sequence_version": "1",
+      "length": 624,
+      "sha256": "e714f1f9620e093d62e95b35e42fc219fb161d967fef77370a370dd1c7b3bf9d"
+    }
+  },
+  "have": {
+    "PF13843": 6,
+    "PF18758": 3,
+    "PF07592": 6,
+    "PF02735": 6
+  },
+  "list_sha256": "82debfb62e33159520dd2714b6b7d4383f560f8c9563f8b0f01c50b616987c98",
+  "blastp": "blastp: 2.12.0+"
+}

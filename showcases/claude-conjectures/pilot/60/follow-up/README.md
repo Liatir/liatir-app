@@ -162,3 +162,5 @@ Group outgroup-files checks the manifests and protein releases available for the
 Use outgroup-annotations for the six indexed Trichoplusia records and deposited gene sets for the two specified assemblies. Do not silently substitute another isolate or predict new structures.
 
 Group outgroup-records follows the exact deposit, comparison paper and original mobile element accession. Compare the same sequence panel against the two named genome assemblies even when complete gene annotations cannot be authenticated. Keep such translated-genome alignments separate from whole-proteome ranks.
+
+Use outgroups to verify both GenBank genome files against their manifests and sequence lengths. Verify the Zenodo release and its protein sequences against the genome before any direct use. Compare the original ordinary mobile protein J04364.2 to 6X67_C. Keep the 594-residue protein and the first 198 residues as a separate mobile and incomplete control, outside the reference profiles and proteome denominators.

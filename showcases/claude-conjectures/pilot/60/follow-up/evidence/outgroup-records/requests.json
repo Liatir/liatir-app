@@ -1,0 +1,89 @@
+[
+  {
+    "label": "stelzer",
+    "attempt": 1,
+    "request": {
+      "requestId": "f1fffeec-9561-441f-80b4-f325de973de4",
+      "method": "GET",
+      "url": "https://zenodo.org/api/records/10912388",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:59:09.065Z",
+    "status": 200,
+    "durationMs": 3602,
+    "file": "stelzer-1.txt",
+    "size": 4953,
+    "sha256": "9241831b866252c49868c8c570a8728fd9e2e842a6b53b348bf6f098fc09040d",
+    "type": "application/json",
+    "etag": "\"4\""
+  },
+  {
+    "label": "comparison",
+    "attempt": 1,
+    "request": {
+      "requestId": "03e8597e-b86a-4073-ab25-045f94beb57a",
+      "method": "GET",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11954553/fullTextXML",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:59:13.185Z",
+    "status": 200,
+    "durationMs": 5785,
+    "file": "comparison-1.txt",
+    "size": 158624,
+    "sha256": "29cb6f675a5c9cfa209ae41465f0e157f55df0e33e1224ef6ca10f945c2127e4",
+    "type": "application/xml"
+  },
+  {
+    "label": "comparison-pmc",
+    "attempt": 1,
+    "request": {
+      "requestId": "e67e26a5-4e96-4231-80db-373ba3016c71",
+      "method": "GET",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954553/",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:59:19.493Z",
+    "status": 200,
+    "durationMs": 729,
+    "file": "comparison-pmc-1.txt",
+    "size": 258650,
+    "sha256": "5ebd7720c8c40d302bfff1d5721b0a173d77ecb927cd61a91b45cd99f3546788",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "label": "comparative-annotations",
+    "attempt": 1,
+    "request": {
+      "requestId": "d071f0ab-1b3a-40d8-94e2-2d894bf7d75c",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois?query=%22Comparing+Small+and+Large+Genomes+Within+Monogonont+Rotifers%22&page%5Bsize%5D=10",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:59:20.754Z",
+    "status": 200,
+    "durationMs": 7633,
+    "file": "comparative-annotations-1.txt",
+    "size": 199,
+    "sha256": "ccdd571f08f2f1974b2ed6138ae1292a7feaad42315d8be6ae6564c23489de8c",
+    "type": "application/json; charset=utf-8",
+    "etag": "W/\"ccdd571f08f2f1974b2ed6138ae1292a\""
+  },
+  {
+    "label": "mobile-origin",
+    "attempt": 1,
+    "request": {
+      "requestId": "131bff75-1946-4119-83cd-434553bf9d88",
+      "method": "GET",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=J04364.2&rettype=gb&retmode=text",
+      "timeoutMs": 90000
+    },
+    "at": "2026-12-28T23:59:28.899Z",
+    "status": 200,
+    "durationMs": 590,
+    "file": "mobile-origin-1.txt",
+    "size": 6965,
+    "sha256": "9bbbafd68fd549b8278da1f236b8f4f332b39dfc726cbd3c16b94a1e116af649",
+    "type": "text/plain"
+  }
+]
