@@ -384,6 +384,6 @@ On 29 December the owner extended the initial $20 allowance for A and B to the a
 
 ## Control structure transfer ledger
 
-Through group 030 on 29 December 2026 at 19:10:57 UTC, 30,848 of 61,149 control accessions have a checked receipt and an off-host copy.
+Through group 031 on 29 December 2026 at 19:29:06 UTC, 31,872 of 61,149 control accessions have a checked receipt and an off-host copy.
 
 [Group records](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/transfer-groups.tsv) give the Liatir run, start and end offsets, unmodified status counts from the two file readers, time spent in the Plugin, the entries digest and SHA-256 of the copy. The timestamp is the first verified external copy in UTC. These are acquisition receipts, not family scores. Group 000 uses the checked prefix. Groups 001 through 005 ran on rental 4, then 006 onward on rental 5. All use the original bundle from 7a84fa1f. The first 17 entries were transcribed together. Update this paragraph, the Progress row and project status after every subsequent group, retaining each row in the linked table. Final coverage remains conditional on full reconciliation inside Liatir.
