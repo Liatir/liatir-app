@@ -318,3 +318,5 @@ The assembly lengths agree. Require translation, not a shared scaffold number, b
 Use the author proteins for Brachionus only, with the direct genomic comparison reported separately for both organisms. [Evidence](../state/roadmap/claude-conjectures.md#translated-controls-and-raw-mapping-costs).
 
 The external identity table is for reporting only. Score without names or functional descriptions. [Evidence](../state/roadmap/claude-conjectures.md#final-anonymous-sequence-inputs).
+
+Publish file counts and hashes now. Keep rank calculation separate until all structure evidence and independent comparisons are available. [Evidence](../state/roadmap/claude-conjectures.md#sequence-comparisons-without-ranks).

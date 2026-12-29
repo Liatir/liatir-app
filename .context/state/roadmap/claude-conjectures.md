@@ -314,3 +314,7 @@ Run 29484f00-f519-4377-aab1-6660c4e8f8b4 repeated only the SRR35653256 mapping c
 ## Final anonymous sequence inputs
 
 Liatir 6c5c1720-f458-4a52-9fe2-1c2b704b54d1. Anonymous input manifest SHA-256 1780826e2c87cb1d65019387ce69946f6d6fcd1f6db452954e0183065a00309d. The separate supplement identifies named, length-matched Paramecium proteins by exact UniProt links. Empty RefSeq results remain visible. Release the supplement and final protocol before any sequence comparison.
+
+## Sequence comparisons without ranks
+
+The final controls and inputs were verified on public main at 00:10:28 UTC on 29 December, revision 1a9adc8f. Liatir 168a05b6-2444-4421-8602-788ee888efc8 searched 39,642 and 26,996 control proteins, all four relatives, 17,419 Brachionus models and the two external mobile controls. Run 6c89ad0e-b3a2-4595-a09f-938736f5edc1 recorded same-contig Dfam coverage for all 66,638 rows. In b19d7704-a666-4f06-9a7d-c1e1eee87c7b no translated alignment to either external genome covered 60% of one of the 21 queries in one local alignment at E at most 1e-5. Genomic introns split alignments. This observation does not exclude either protein family or supply a protein rank. Raw tables remain separate from names and scores.

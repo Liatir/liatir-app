@@ -1,0 +1,31 @@
+{
+  "denominator": 66638,
+  "stage": "mobile-map",
+  "times": [
+    {
+      "name": "dna-1",
+      "seconds": 0.707,
+      "max_child_kib": 63488
+    },
+    {
+      "name": "repeat-1",
+      "seconds": 2.257,
+      "max_child_kib": 63488
+    },
+    {
+      "name": "dna-2",
+      "seconds": 0.939,
+      "max_child_kib": 63488
+    },
+    {
+      "name": "repeat-2",
+      "seconds": 4.206,
+      "max_child_kib": 65536
+    }
+  ],
+  "files": {
+    "1.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "2.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "overlap.tsv": "794488ce9f8621094a4063cd376fc9507cebfab309c5dc525230fbeb9c2e03a4"
+  }
+}

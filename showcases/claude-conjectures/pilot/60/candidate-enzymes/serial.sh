@@ -6,6 +6,13 @@ pilot=$PWD/showcases/claude-conjectures/pilot/60
 base=/data
 cd "$base"
 test -e exports/check.verified
+first=${1:-0}
+[[ "$first" == 0 || "$first" == 49 ]]
+if [[ "$first" == 49 ]]; then
+  test -f v6-048/checked && test -s v6-048/index.json || exit 1
+  echo 'cbdea42e7ccb3368e00ba3b1c8185f1b21f4b4d9b9855868ba216868f184e9a8  build/liatir-60-candidate-enzymes.lia' | sha256sum -c
+  echo '74a2635f3e98299d99263137513543f0e39ae96bf0ea0712bf736613b95ddbc4  access/accessions.tsv' | sha256sum -c
+fi
 mkdir -p build records profile
 cd build
 apt-get install -qy curl ca-certificates xvfb psmisc xz-utils python3 python3-biopython time > apt.log
@@ -16,19 +23,21 @@ echo "dba329f8a38f4dd299c002163b0278997095c5ad8d560bddf447049835ede43a  $(comman
 curl -fsSL --retry 3 https://nodejs.org/dist/v22.14.0/node-v22.14.0-linux-x64.tar.xz -o node-v22.14.0-linux-x64.tar.xz
 curl -fsSL https://nodejs.org/dist/v22.14.0/SHASUMS256.txt | grep ' node-v22.14.0-linux-x64.tar.xz$' | sha256sum -c
 tar -xJf node-v22.14.0-linux-x64.tar.xz -C /usr/local --strip-components=1
+if [[ "$first" == 0 ]]; then
 cd "$pilot"
 printf '{"private":true}\n' > package.json
 npm install --ignore-scripts --no-audit --no-fund @liatir/cli@2.0.1 @liatir/api@2.0.1
 cp package-lock.json "$base/build/"
 bash follow-up/controls.sh candidate-enzymes
 cp candidate-enzymes/.liatir/*.lia "$base/build/"
+fi
 cd "$base"
 bundle=/data/build/liatir-60-candidate-enzymes.lia
 export HOME=/data/profile
 sha256sum "$bundle"
 liatir plugins import "$bundle" --json --install-xvfb > records/import.json
 bash "$pilot/follow-up/export.sh" build records/import.json build/*.lia build/apt.log build/package-lock.json
-for number in $(seq 0 60); do
+for number in $(seq "$first" 60); do
   name=$(printf 'v6-%03d' "$number")
   test ! -e "$name"
   log="records/$name"

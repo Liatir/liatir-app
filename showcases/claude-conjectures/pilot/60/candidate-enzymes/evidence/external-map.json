@@ -1,0 +1,43 @@
+{
+  "contigs": {
+    "0.tsv": {
+      "PF02735": 0,
+      "PF07592": 0,
+      "PF13843": 0,
+      "PF18758": 0
+    },
+    "1.tsv": {
+      "PF02735": 0,
+      "PF07592": 0,
+      "PF13843": 0,
+      "PF18758": 0
+    }
+  },
+  "stage": "external-map",
+  "times": [
+    {
+      "name": "db-0",
+      "seconds": 1.405,
+      "max_child_kib": 47580
+    },
+    {
+      "name": "search-0",
+      "seconds": 5.891,
+      "max_child_kib": 139232
+    },
+    {
+      "name": "db-1",
+      "seconds": 0.282,
+      "max_child_kib": 139232
+    },
+    {
+      "name": "search-1",
+      "seconds": 1.05,
+      "max_child_kib": 139232
+    }
+  ],
+  "files": {
+    "0.tsv": "398a0290a6cd82d5d9a6ba921e56888b1e8fc084bae314494cb8cb19472ea875",
+    "1.tsv": "a7ee2183c5c929f6fdcd275bd9a91974b29e84f566e3b9051c06710925660285"
+  }
+}
