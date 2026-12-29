@@ -1,0 +1,79 @@
+{
+  "rate": 1.5386666666666666,
+  "stages": 50,
+  "record": "2c7af379ff293f7998d969a7c9ba2a954ceeecf97077256f3ae03822107d68b1",
+  "timing_basis": "whole server equivalent, parallel durations overlap",
+  "benchmark": {
+    "wall_seconds": 4274.682,
+    "usd": 1.827030751111111,
+    "per_gigabase": 0.059255890497560935,
+    "max_single_process_kib": 19659684,
+    "assembly_repeat_matches": true,
+    "measured_retained_intermediates_bytes": 53747814852,
+    "input_bytes": 26905274098,
+    "usable_pairs": 0,
+    "per_pair": null
+  },
+  "arms": {
+    "power-20-high": {
+      "found": 0,
+      "total": 80,
+      "false": 0
+    },
+    "power-20-low": {
+      "found": 0,
+      "total": 80,
+      "false": 0
+    },
+    "power-30-high": {
+      "found": 0,
+      "total": 80,
+      "false": 0
+    },
+    "power-30-low": {
+      "found": 2,
+      "total": 80,
+      "false": 0
+    },
+    "power-40-high": {
+      "found": 0,
+      "total": 80,
+      "false": 0
+    },
+    "power-40-low": {
+      "found": 6,
+      "total": 80,
+      "false": 0
+    }
+  },
+  "rna": {
+    "blind-old": {
+      "rate_pairs_or_reads": 29412.5,
+      "max_child_kib": 1880064,
+      "seconds": 1086.46,
+      "equivalent": 0.464361,
+      "disk": 9300777763
+    },
+    "blind-new": {
+      "rate_pairs_or_reads": 87779.4,
+      "max_child_kib": 1880064,
+      "seconds": 322.53,
+      "equivalent": 0.137852,
+      "disk": 6077796207
+    },
+    "short-one": {
+      "rate_pairs_or_reads": 495453.1,
+      "max_child_kib": 1010964,
+      "seconds": 35.2,
+      "equivalent": 0.015045,
+      "disk": 1644639851
+    },
+    "short-two": {
+      "rate_pairs_or_reads": 544975.6,
+      "max_child_kib": 594880,
+      "seconds": 50.53,
+      "equivalent": 0.021597,
+      "disk": 2486751474
+    }
+  }
+}
