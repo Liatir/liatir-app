@@ -367,3 +367,9 @@ A pre-run inspection found that the [reader](../../../showcases/claude-conjectur
 ## Trial decisions for animals and RNA
 
 The [summary](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) links the ordered specimen decisions, separate controls, unique counts and limits. Mixed sex for SAMEA110398459 does not prove pooling, but it does not verify a single specimen. Neither a per-pair estimate nor a treatment comparison is supported. Consider only the two short-RNA preparations, after a new decision. Their two simulated volumes took under a minute each. Even with reruns of technical controls, setup, transfers and independent processing, allow 1–2 hours on 16 processors with a proposed $2 ceiling including disk. No C study has started.
+
+## First resumed structure group
+
+The [first resumed group](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/group-006.json) starts at 5,248 and ends at 6,272. Run eeea605e-a77c-4ff1-a7b6-3f186efa0536 completed in 1,077.123 seconds. Verified archive 78c0d388dfea0a570512f54c8e50a22104478b4338d97748fb3e09c944eab0d7 at 11:54:20 UTC. The other 54 groups form the remainder of this one acquisition pass. No control ranking yet.
+
+The five comparison scripts in 687c4390 passed Pyflakes 3.2.0 on the instance and packaged as 7e03e433d34543edc0694c1931634027bdb4d3126f466bbddfd74927b11af78f. All seven repository verification checks passed at 11:52:20 UTC. These are preparation checks only.
