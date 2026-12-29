@@ -310,3 +310,7 @@ Run 7a80b726-fce2-404d-8a88-46a4cbadaf6f fixed the blind key, release identities
 Run 26a7423b-ecc7-4b3e-a3a5-27711facadb6 verified all 17,419 author proteins by translation on GCA_025491095.1. Compare them as a labelled auxiliary set. Both outgroups also receive the same translated-genome search because no equivalent Proales annotation was available.
 
 Run 29484f00-f519-4377-aab1-6660c4e8f8b4 repeated only the SRR35653256 mapping commands with direct memory accounting. All 1,841,165 reads were processed and mapped totals agreed. Largest single process 16,843,752 KiB during sorting. The original 30.833 Gb trial's measured stage durations imply $1.827 full-server equivalent, about $0.0593 per billion bases at the stated rate. The estimate includes the independent checks and diagnostic interruption. It is not an extra charge. No usable second animal, hence no defined price per usable pair.
+
+## Final anonymous sequence inputs
+
+Liatir 6c5c1720-f458-4a52-9fe2-1c2b704b54d1. Anonymous input manifest SHA-256 1780826e2c87cb1d65019387ce69946f6d6fcd1f6db452954e0183065a00309d. The separate supplement identifies named, length-matched Paramecium proteins by exact UniProt links. Empty RefSeq results remain visible. Release the supplement and final protocol before any sequence comparison.

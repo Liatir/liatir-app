@@ -316,3 +316,5 @@ Use the published filtered profile membership and versioned structural list with
 The assembly lengths agree. Require translation, not a shared scaffold number, before using supplementary author proteins. No test gene substitution. [Evidence](../state/roadmap/claude-conjectures.md#blind-timing-and-protein-control-lock).
 
 Use the author proteins for Brachionus only, with the direct genomic comparison reported separately for both organisms. [Evidence](../state/roadmap/claude-conjectures.md#translated-controls-and-raw-mapping-costs).
+
+The external identity table is for reporting only. Score without names or functional descriptions. [Evidence](../state/roadmap/claude-conjectures.md#final-anonymous-sequence-inputs).

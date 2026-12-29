@@ -1,0 +1,149 @@
+{
+  "sha256": "1780826e2c87cb1d65019387ce69946f6d6fcd1f6db452954e0183065a00309d",
+  "supplementary": {
+    "PiggyMac": [
+      [
+        "XP_001428390.1",
+        "S1G05591",
+        "A0BR25",
+        "RING-type E3 ubiquitin transferase",
+        1066
+      ],
+      [
+        "XP_001444631.1",
+        "S1G21809",
+        "A0D2G7",
+        "non-specific serine/threonine protein kinase",
+        1064
+      ],
+      [
+        "XP_001449800.1",
+        "S1G26971",
+        "A0DH86",
+        "Poly(A) RNA polymerase mitochondrial-like central palm domain-containing protein",
+        1063
+      ],
+      [
+        "XP_001448175.1",
+        "S1G25351",
+        "A0DCL1",
+        "histidine kinase",
+        1071
+      ],
+      [
+        "XP_001437122.1",
+        "S1G14308",
+        "A0CG08",
+        "Dynein heavy chain linker domain-containing protein",
+        1058
+      ],
+      [
+        "XP_001445460.1",
+        "S1G22638",
+        "A0D4U6",
+        "Poly(A) RNA polymerase mitochondrial-like central palm domain-containing protein",
+        1073
+      ],
+      [
+        "XP_001447078.1",
+        "S1G24256",
+        "A0D9G4",
+        "Kinesin motor domain-containing protein",
+        1057
+      ],
+      [
+        "XP_001433143.1",
+        "S1G10335",
+        "A0C4M9",
+        "Inositol hexakisphosphate and diphosphoinositol-pentakisphosphate kinase",
+        1055
+      ],
+      [
+        "XP_001449156.1",
+        "S1G26328",
+        "A0DFE2",
+        "non-specific serine/threonine protein kinase",
+        1055
+      ],
+      [
+        "XP_001461394.1",
+        "S1G38546",
+        "A0EFD0",
+        "Kinesin motor domain-containing protein",
+        1076
+      ]
+    ],
+    "Ku80c": [
+      [
+        "XP_001428708.1",
+        "S1G05907",
+        "A0BRZ3",
+        "Kinesin-like protein",
+        737
+      ],
+      [
+        "XP_001429799.1",
+        "S1G06995",
+        "A0BV34",
+        "non-specific serine/threonine protein kinase",
+        737
+      ],
+      [
+        "XP_001446435.1",
+        "S1G23592",
+        "A0D7M1",
+        "Kinesin-like protein",
+        737
+      ],
+      [
+        "XP_001424154.1",
+        "S1G01360",
+        "A0BDY9",
+        "Protein kinase domain-containing protein",
+        736
+      ],
+      [
+        "XP_001425790.1",
+        "S1G02995",
+        "A0BIM5",
+        "Protein kinase domain-containing protein",
+        738
+      ],
+      [
+        "XP_001429135.1",
+        "S1G06332",
+        "A0BT70",
+        "Kinesin motor domain-containing protein",
+        736
+      ],
+      [
+        "XP_001429366.1",
+        "S1G06563",
+        "A0BTV1",
+        "Kinesin-like protein",
+        736
+      ],
+      [
+        "XP_001430155.1",
+        "S1G07351",
+        "A0BW40",
+        "Kinesin motor domain-containing protein",
+        738
+      ],
+      [
+        "XP_001430805.1",
+        "S1G08001",
+        "A0BXZ0",
+        "Protein kinase domain-containing protein",
+        738
+      ],
+      [
+        "XP_001432700.1",
+        "S1G09894",
+        "A0C3D6",
+        "Kinesin-like protein",
+        736
+      ]
+    ]
+  }
+}
