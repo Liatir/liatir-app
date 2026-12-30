@@ -8,7 +8,7 @@
 
 **In plain words.** Some DNA molecules in the same tiny animal carry an extra piece. Others join the two sides without it. We have seen this even where the animal has just one copy of that part of its DNA. We still do not know which cells differ, or whether the piece was added or removed.
 
-**Where we stand.** We looked for small RNA molecules that might mark the edges of these pieces. In the two files, signals at the same edges were rare and occurred on ordinary DNA too. We have no clear sign that the molecules mark where to cut. The files share one sample code, so we still need independent evidence. [Results in plain words](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) · [Earlier checks and costs](#options-after-the-three-trials) · [Progress](claude-60-animals-enzymes-and-rna.md).
+**Where we stand.** We looked for small RNA molecules that might mark the edges of these pieces. In the two files, signals at the same edges were rare and occurred on ordinary DNA too. We have no clear sign that the molecules mark where to cut. The files share one sample code, so we still need independent evidence. The [small RNA study](#small-rna-final-bill) cost $0.20. [Results in plain words](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) · [Earlier checks and costs](#options-after-the-three-trials) · [Progress](claude-60-animals-enzymes-and-rna.md).
 
 - **The first test failed on 23 December** and stays failed. It required a loss of DNA differences starting at a chromosome end. Both ends kept two common DNA letters at every classifiable position in the outermost windows. [Result and figure](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome).
 - **The second test was positive on 24 December.** It asked the actual question of #60: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? They do, at 11 of 11 places with reads enough to judge. Ordinary inherited differences, used as controls, kept both forms at 1 of 28. Simple inheritance cannot explain that. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result).
@@ -469,7 +469,7 @@ Rechecked all eleven off-host archives from rental 7. These include the Liatir b
 
 ## Options after the three trials
 
-The first checks cost $14.31 in all. Only the small RNA study has since been approved, up to $2. See the [earlier tests](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) and the [enzyme comparison](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-enzyme-controls-found).
+The first checks cost $14.31. The small RNA study was the only follow-up approved and cost $0.20. No further spending is approved. See the [earlier tests](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) and the [enzyme comparison](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-enzyme-controls-found).
 
 | Question | What the first checks mean | Time | Spending limit |
 | --- | --- | --- | ---: |
@@ -477,7 +477,7 @@ The first checks cost $14.31 in all. Only the small RNA study has since been app
 | Which proteins might cut the DNA? | We found all three known examples in other organisms. They belong to the same family. We do not know how well the method works on other families. | 4–6 days | $32 proposed |
 | Should we estimate missing protein shapes? | A separate trial could cover up to 100 proteins. We have no measured time for it. | 2–6 hours | $4 proposed |
 | Are genes inside the pieces active? | No complete gene in the available map met our rules. Most of the pieces are missing from that map. | Stop | $0 |
-| Do small RNA molecules gather at the pieces? | No clear excess appeared at the edges or inside the pieces. Both files carry the same sample code. Independent samples are needed. | 15 minutes on the server | $2 ceiling |
+| Do small RNA molecules gather at the pieces? | No clear excess appeared at the edges or inside the pieces. Both files carry the same sample code. Independent samples are needed. | 15 minutes on the server | $0.20 spent, $2 ceiling |
 
 **What the small RNA result means.** A few pieces carried many signals. When we compared similar stretches of DNA one pair at a time, the pieces showed no consistent excess. The high counts on mobile DNA give another reason to be cautious. The test with perfect copies cannot tell us how much signal we might miss in living animals.
 
@@ -562,3 +562,7 @@ The [two-file comparison](../../../showcases/claude-conjectures/pilot/60/small-r
 ## Small RNA server removal
 
 On 30 December 2026 both copies of all eleven archives passed their checksums, including the three failed attempts, both builds, the input checks, the final counts and their logs. The original source files are identified by their ENA paths, sizes and digests. The name, 16 processors, 240 GB disposable disk and empty persistent mount list were read back for `w9lq76mqom85bg`. Deletion at 13:19:29 UTC returned 204. A fresh lookup returned 404 and the full list contained only the seven untouched, stopped CellGemma instances. The temporary key pair and isolated host record were removed and verified absent. The billing window was still empty at deletion.
+
+## Small RNA final bill
+
+The [RunPod charge](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/bill.json) read at 14:24 UTC for `w9lq76mqom85bg` covered 916.079 seconds. Compute cost $0.187287 and disk $0.008333, totaling $0.195621 from the unrounded amounts. The [earlier controls](#close-of-controls-and-timing) and this follow-up cost $14.51 combined. A complete list contained only the seven untouched, stopped CellGemma instances. Both software verification and the scientific checks passed. The biological question remains unresolved.

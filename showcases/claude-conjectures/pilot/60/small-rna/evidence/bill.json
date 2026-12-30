@@ -1,0 +1,28 @@
+[
+  {
+    "id": "w9lq76mqom85bg",
+    "records": [
+      {
+        "cpuAmount": 0.18728726520203054,
+        "diskAmount": 0.008333333535119891,
+        "diskSpaceBilledGb": 240,
+        "endTime": "2026-12-30T14:00:00Z",
+        "gpuAmount": 0,
+        "podId": "w9lq76mqom85bg",
+        "startTime": "2026-12-30T13:00:00Z",
+        "timeBilledMs": 916079,
+        "totalAmount": 0.19562059873715043
+      }
+    ],
+    "totals": {
+      "cpuAmount": 0.18728726520203054,
+      "diskAmount": 0.008333333535119891,
+      "gpuAmount": 0,
+      "totalAmount": 0.19562059873715043
+    },
+    "createdAt": "2026-12-30T13:04:13.487Z",
+    "price": 0.736,
+    "vcpu": 16,
+    "disk": 240
+  }
+]

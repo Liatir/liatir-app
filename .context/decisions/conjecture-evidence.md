@@ -414,3 +414,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. Close this small RNA study as unresolved. No specific enrichment met the frozen criteria. Do not reinterpret a few active sites as evidence for cutting and do not assume two separate biological sources. No additional study is authorized. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-outcome).
 
 30 December 2026. The small RNA work has ended. Retain the checked archives and the published unresolved result. Do not book the empty initial billing window as a zero cost. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-server-removal).
+
+30 December 2026. Close the short RNA budget with no additional work authorized. Keep the two preparations separate and seek independent samples with matching DNA before further testing. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-final-bill).

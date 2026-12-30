@@ -2,6 +2,8 @@
 
 Do small RNA molecules occur more often at the edges or inside the pieces than on nearby DNA, ordinary differences and mobile DNA? This is a descriptive study. Two libraries share one sample code. Even an excess in both could reflect the silencing of DNA that copies itself, and would not establish cutting or its direction.
 
+[Read the result and its limits](#result-on-30-december-2026) · [See the transfer correction made before any study data arrived](#transport-correction-before-any-study-reads)
+
 ## Scope and order
 
 1. Use only two wild-type files from [the published study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/), [SRR3185495](https://www.ebi.ac.uk/ena/browser/view/SRR3185495) then [SRR3187155](https://www.ebi.ac.uk/ena/browser/view/SRR3187155) in reporting order. They can run separately in parallel. The paper describes biological replicates, indexed 50-base reads and custom Illumina adapters. The [archive](../segment-rna/evidence/conditions.tsv) gives different experiments but one sample SAMN04514955, submitted as Adineta_vagaMBL. No verified physical independence or correspondence to the founding DNA line. Count one source and zero independent confirmations. Do not combine counts for inference. No ordinary RNA, genes, treatment contrasts, enzyme or species tests.
@@ -112,3 +114,7 @@ The higher pooled rate in the matched interiors deserves care. In the first file
 | Agreement, d7bbab86-e52a-4813-bb24-a75fa573090b | 31.02 s | 65,793 |
 
 The two files ran concurrently. These elapsed times cannot be summed as a bill. The exact publication order, failures and cleanup are in the [progress ledger](../../../../../.context/state/roadmap/claude-60-animals-enzymes-and-rna.md#progress).
+
+### Cost and removal
+
+The [RunPod statement](evidence/bill.json) for `w9lq76mqom85bg` shows 916.079 seconds at $0.736 per hour for 16 processors. Compute cost $0.187287 and the 240 GB temporary disk cost $0.008333, for **$0.195621** in all. This includes the interrupted connections and all checks. We verified eleven off-host copies, deleted the server and confirmed its absence. Both the temporary key pair and isolated host record are gone. The earlier trials and this separate follow-up together cost $14.51. No additional study was started.
