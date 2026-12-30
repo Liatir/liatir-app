@@ -404,3 +404,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. After two failed connections and no data, replace only the direct network call with the original masked-trial transfer helper. Require identical preflight evidence in a new directory. No retry of an interpreted RNA result is allowed. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-transport-stop).
 
 30 December 2026. This fingerprint supersedes the first build for transport only. Validate it against the published checks before the two libraries. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-transfer-package).
+
+30 December 2026. The transport repair passed both predeclared checks. Use its published fingerprint for the remaining measurements. [Evidence](../state/roadmap/claude-conjectures.md#identical-controls-on-the-transfer-build).

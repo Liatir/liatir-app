@@ -542,3 +542,7 @@ The package from b4566b7d passed its digest check. Liatir runs 072f4449-f5e2-478
 ## Small RNA transfer package
 
 The 5b67e595 bundle is `a159f2d52520b10a347ad17975cb6ad7aa4e3bc5671c8fed854efac6b7f94241`. The actual source difference on the server is the import, transfer call and its record. All subsequent digest guards, trimming, scoring, tests and input identities are unchanged. The run uses /data/mirror for fresh Liatir workspaces with the original normalized input table and retained reference archives.
+
+## Identical controls on the transfer build
+
+Public main contained 5099c3dbc592092e80f24b60715585efe18671a7 at 13:13:00.604 UTC. Runs 3682dc52-6e2c-4822-8a00-189dbc9deaf9 and 9857c4d2-8e76-4b69-a413-b07461658812 took 73.54 and 30.92 s. Both [receipts](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#transport-correction-before-any-study-reads) were byte-identical. Verified external archives f6459c30a2a8008b151a15b7a37d8da74b2985d667de8ed15d2201da575a3788 and 311da9bdcd0d3a23e3c18f7ef625f2484da1857965e0fddbd53002375fd14c73. All seven verification suites passed again.
