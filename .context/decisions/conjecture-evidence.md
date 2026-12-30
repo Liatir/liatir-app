@@ -416,3 +416,13 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. The small RNA work has ended. Retain the checked archives and the published unresolved result. Do not book the empty initial billing window as a zero cost. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-server-removal).
 
 30 December 2026. Close the short RNA budget with no additional work authorized. Keep the two preparations separate and seek independent samples with matching DNA before further testing. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-final-bill).
+
+## 30 December 2026 · the two species are published, and one email is allowed
+
+The [test on two species](../../showcases/claude-conjectures/pilot/60/species/README.md) was positive under rules pushed at 15:04 UTC on 26 December, before any segment was compared. The owner agreed on 30 December to publish it.
+
+- **Only the answer to our question is public**, as for the single wild animals: the counts at every place of the deciding pair, the verdicts, the logs and the figure. The genomes, the letters of the segments and the places in the other genome stay private, with their hashes on record.
+- **The identical shared segments are reported.** A check before publishing found that 13 of 105 and 18 of 116 do not differ between the species. The rules decide on the typical segment, so the verdict stands, and it would also stand without them. Rejected: publishing only the typical change, which hides something we cannot explain.
+- **The claim stays at "not recent insertions".** Rejected: writing that the segments are cut out, or leaving out that the two species are close relatives.
+- **One email to the authors of a published study is allowed**, to ask which of its public sequencing files came from which material. The owner sends it personally. The rule against contacting researchers and data holders stands for everything else.
+- **The article stays private** until the owner has decided about it.

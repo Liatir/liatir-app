@@ -43,10 +43,11 @@ vanish where a line of animals has lost one chromosome copy. Both remained at 23
 is left, they remained at 12 of 12 places, against 1 of 23. In 20 lines where every
 generation came from a single egg, the proportions of the two versions stayed close to
 those of the founding animals. And in six of six single wild animals of other species, one
-animal holds both versions on the same chromosome copy.
+animal holds both versions on the same chromosome copy. Two related species share about a
+third of the segments at the same places, rare in both, so many are not recent insertions.
 
-The study is exploratory. A first test failed. Two planned tests, half of another and the
-latest one, on cell nuclei, ended unresolved. The cause of the two versions is still
+The study is exploratory. A first test failed. Two planned tests, half of another and one
+on cell nuclei ended unresolved. The cause of the two versions is still
 unknown.
 
 - [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)

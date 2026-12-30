@@ -5,7 +5,7 @@ description: An exploratory Liatir study of a microscopic animal. Two versions o
 
 # Do rotifers remove segments of their own DNA?
 
-**A Liatir Scientific Showcase · 26 December 2026 · exploratory, not peer reviewed**
+**A Liatir Scientific Showcase · 30 December 2026 · exploratory, not peer reviewed**
 
 *Adineta vaga* is a rotifer, a microscopic freshwater animal that reproduces
 without males. Some of its DNA molecules carry short segments that other
@@ -32,18 +32,25 @@ Then we read **single wild animals** of other species, sequenced by another labo
 In **six of six** with enough data, one animal holds both versions on the same
 chromosome copy. So the difference exists inside an animal, not only between animals.
 
-Last, we asked whether **the same few cell nuclei** hold all the segments. In a library
+We also asked whether **the same few cell nuclei** hold all the segments. In a library
 that records which pieces of DNA touched, two segments met 15 times where chance gives
 0.7. The library is small, and by the rules we had published this is **unresolved**.
 
-Simple inheritance does not explain these results. None of them shows what does.
+Last, we looked for the same segments in **two related species**. Each has about **a third**
+of the other's segments at the same places, and they are **rare in both**. Ordinary
+differences used as controls do that at 2 of 1,822 places. So many of these segments are not
+new arrivals.
+
+Simple inheritance does not explain these results, and recent insertion does not explain the
+shared segments. None of the tests shows what does.
 
 Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/other-lines),
 [single copy](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/one-copy),
 [long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules),
 [single eggs](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-eggs),
-[single animals](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-animals)
-and [nuclei](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/nuclei).
+[single animals](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-animals),
+[nuclei](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/nuclei)
+and [two species](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/species).
 
 ## Whose idea this is
 
@@ -51,17 +58,19 @@ and [nuclei](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-con
   that these animals cut about 1,450 segments out of most copies of their genome.
   It described the two versions, found both in lines grown from a single egg, and
   showed that neighboring segments tend to stay together. In wild samples it also found
-  that segments share nuclei, 79 pairs against 11 by chance. Its own check of lines that
+  that segments share nuclei, 79 pairs against 11 by chance, and it reported a pattern
+  shared by the segment ends in four genera of these animals. Its own check of lines that
   had lost a chromosome copy was inconclusive.
 - **Antoine Houtain** had already proposed programmed DNA elimination in relatives
   of this animal, in a [2024 doctoral thesis](https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/374034/Details).
   It concerns large regions near chromosome ends, mainly in *Adineta ricciae*. The
   thesis asks why *A. vaga* does not show the same signs, and does not describe short
   segments inside chromosomes.
-- **This study** adds three measurements. It counts both versions, place by place, on
+- **This study** adds four measurements. It counts both versions, place by place, on
   the chromosome copy that remains, beside ordinary differences that must disappear.
-  It compares their proportions with those of the founding animals. And it looks for
-  both versions inside single animals, in data that Anthropic did not use.
+  It compares their proportions with those of the founding animals. It looks for both
+  versions inside single animals, in data that Anthropic did not use. And it asks whether
+  two species have the same rare segments at the same places.
 
 ## What we did
 
@@ -228,6 +237,38 @@ The count points to a few nuclei that keep many segments at once. DNA of one kin
 gather in one corner of a nucleus, and this library cannot exclude that. We found no other
 public library that could repeat the test.
 
+## Do two species have the same segments?
+
+Both versions on one chromosome copy could also mean that segments **jump in** again and
+again, as mobile pieces of DNA do. A new arrival would not sit at the same place in another
+species. An old segment would, and its letters would have changed since the two species
+separated.
+
+We compared two of the wild *Adineta*, one from Svalbard and one from Norway, which the
+archive lists as separate species. The rules were public before any segment was compared.
+
+![Two panels. A third of the rare segments of each species are rare again at the same place in the other, and almost no ordinary difference is. In four wild animals, the ends of the segments fit the pattern of Adineta vaga in 97 to 100 percent of the comparisons.](/showcases/rotifer-dna-segments/species.svg)
+
+| Looked up | Same segment, rare in both | Ordinary differences |
+| --- | ---: | ---: |
+| Svalbard's segments in the Norway animal | 105 of 300 | 2 of 798 |
+| Norway's segments in the Svalbard animal | 116 of 388 | 0 of 1,024 |
+
+- **Many segments are older than the split between the two species.** Most molecules lack
+  them in both, and yet neither species has lost them for good. Removal from most copies in
+  every generation would do that.
+- **The typical shared segment has changed since then**, at about 3 letters in 100. A mix-up
+  of samples would leave them all identical. Some are: 13 of the 105 and 18 of the 116, which
+  we cannot explain. The result holds without them.
+- **The ends of the segments look alike** in all four wild animals tried, from two genera, and
+  follow the pattern of *A. vaga*. This confirms Anthropic's report on other data.
+- **Two thirds were not found again.** Some were missed, because a rare version is easily
+  overlooked. Others may have come or gone since the split.
+- **Separate code agrees**: 100 of 287 and 109 of 370, against 2 of 498 and 0 of 650.
+
+The two species are close relatives. If they still exchanged DNA, a shared segment could be
+younger than their split. More distant pairs share too few places to decide.
+
 ## What did not work
 
 - **The first test failed.** It looked for a loss of variation starting at the ends
@@ -255,8 +296,8 @@ public library that could repeat the test.
 
 ## Limits
 
-- **It does not show cutting**, when it would happen, or in which cells. Repeated
-  insertion at the same places would also leave two versions. Anthropic reports
+- **It does not show cutting**, when it would happen, or in which cells. Segments put
+  back again at the same places would also leave two versions. Anthropic reports
   that water fleas, used as a comparison, also kept two forms.
 - **Few kinds of animals.** Everything about lost copies and proportions comes from one
   clone and one laboratory. Its candidates come from one long-read culture, and every

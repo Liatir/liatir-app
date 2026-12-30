@@ -7,6 +7,7 @@
 #        run.sh decide <species:species ...>     the verdict of each pair
 #        run.sh learn <species>                  the pattern at the ends of its segments
 #        run.sh ends <species:species ...>       does the first have the pattern learned in the second?
+#        run.sh figure <species:species> <species,species,...>   the picture of a decision, with the ends of these animals
 title="60 Species"
 . "$(dirname "$0")/../single-animals/server/stages.sh"
 jobs=${JOBS:-4}
@@ -20,6 +21,7 @@ ends() { pair ends "$1" "$2"; }
 stage=$1; shift
 case $stage in
   prepare | learn | decide | ends) together "$jobs" "$stage" "$@" ;;
+  figure) one p0 "figure-${1/:/-}" --input stage=figure --input one="${1%:*}" --input two="${1#*:}" --input wild="$2" ;;
   places | compare) both=(); for p in "$@"; do both+=("$p" "${p#*:}:${p%:*}"); done; together "$jobs" "$stage" "${both[@]}" ;;
 esac
 echo "END $stage $* $?"

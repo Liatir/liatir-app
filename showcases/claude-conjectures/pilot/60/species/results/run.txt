@@ -1,0 +1,45 @@
+# Released Liatir 1.2.0, times in UTC. The rules were pushed at 2026-12-26T15:04Z (0eb95964).
+# Genomes, places and the pattern of A. vaga. No segment of one species is compared with another here
+2026-12-26T15:00:28Z prepare-TARDI exit 0 in 31 s
+2026-12-26T15:00:28Z prepare-VAGA exit 0 in 31 s
+2026-12-26T15:00:28Z prepare-AUS9 exit 0 in 31 s
+2026-12-26T15:00:28Z prepare-AUS7 exit 0 in 31 s
+2026-12-26T15:00:28Z prepare-SVEN1 exit 0 in 31 s
+2026-12-26T15:00:29Z prepare-NORD6 exit 0 in 32 s
+2026-12-26T15:00:29Z prepare-LONGA1 exit 0 in 32 s
+2026-12-26T15:01:00Z places-AUS7-NORD6 exit 0 in 31 s
+2026-12-26T15:01:00Z places-AUS9-LONGA1 exit 0 in 31 s
+2026-12-26T15:01:00Z places-AUS9-SVEN1 exit 0 in 31 s
+2026-12-26T15:01:00Z places-NORD6-AUS7 exit 0 in 31 s
+2026-12-26T15:01:00Z places-LONGA1-AUS9 exit 0 in 31 s
+2026-12-26T15:01:31Z places-NORD6-VAGA exit 0 in 31 s
+2026-12-26T15:01:31Z places-VAGA-NORD6 exit 0 in 31 s
+2026-12-26T15:01:31Z places-VAGA-AUS7 exit 0 in 31 s
+2026-12-26T15:01:31Z places-AUS7-VAGA exit 0 in 31 s
+2026-12-26T15:01:32Z places-SVEN1-AUS9 exit 0 in 32 s
+2026-12-26T15:02:03Z learn-VAGA exit 0 in 31 s
+# The comparison, the verdict and the ends
+2026-12-26T15:05:37Z compare-AUS7-VAGA exit 0 in 31 s
+2026-12-26T15:05:37Z compare-VAGA-NORD6 exit 0 in 31 s
+2026-12-26T15:05:37Z compare-VAGA-AUS7 exit 0 in 31 s
+2026-12-26T15:05:37Z compare-LONGA1-AUS9 exit 0 in 31 s
+2026-12-26T15:05:38Z compare-NORD6-VAGA exit 0 in 32 s
+2026-12-26T15:05:38Z compare-AUS9-LONGA1 exit 0 in 32 s
+2026-12-26T15:05:40Z compare-AUS7-NORD6 exit 0 in 34 s
+2026-12-26T15:05:40Z compare-NORD6-AUS7 exit 0 in 34 s
+2026-12-26T15:06:43Z decide-AUS7-VAGA exit 0 in 31 s
+2026-12-26T15:06:43Z decide-NORD6-AUS7 exit 0 in 31 s
+2026-12-26T15:06:43Z decide-NORD6-VAGA exit 0 in 31 s
+2026-12-26T15:06:43Z decide-AUS9-LONGA1 exit 0 in 31 s
+2026-12-26T15:07:14Z ends-NORD6-VAGA exit 0 in 31 s
+2026-12-26T15:07:15Z ends-AUS7-VAGA exit 0 in 32 s
+2026-12-26T15:07:15Z ends-AUS9-VAGA exit 0 in 32 s
+2026-12-26T15:07:15Z ends-LONGA1-VAGA exit 0 in 32 s
+# Separate code, outside Liatir (recheck.py compare)
+{"one": "NORD6", "two": "AUS7", "segments": 287, "again": 100, "ordinary": 498, "ordinaryAgain": 2, "p": 1.1334984077492401e-46, "changed": 0.026399892905074218, "beside": 0.01135015881425383}
+{"one": "AUS7", "two": "NORD6", "segments": 370, "again": 109, "ordinary": 650, "ordinaryAgain": 0, "p": 7.793540947181421e-54, "changed": 0.03007272175464204, "beside": 0.011940760908748738}
+# Separate code, outside Liatir (recheck.py ends), repeated on 30 December 2026 from the saved lists of sites
+{"species": "NORD6", "learnedIn": "VAGA", "segments": 308, "ordinary": 955, "wins": 0.978}
+{"species": "AUS7", "learnedIn": "VAGA", "segments": 413, "ordinary": 1264, "wins": 0.979}
+{"species": "AUS9", "learnedIn": "VAGA", "segments": 226, "ordinary": 150, "wins": 0.958}
+{"species": "LONGA1", "learnedIn": "VAGA", "segments": 78, "ordinary": 53, "wins": 0.977}

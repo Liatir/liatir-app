@@ -9,22 +9,28 @@ import { readGenome } from '../../nuclei/src/genome.js';
 import { PLACES, DECISION, ENDS } from './rules.js';
 import { besideOf, contigsOf, readPlaces } from './places.js';
 import { lookThere, direction, decide } from './decide.js';
+import { draw } from './figure.js';
 import { cutsOf, learn, bestCut, beats, judgeEnds } from './ends.js';
 
 const PLUGIN = { name: 'liatir-60-species', version: '1.0.0' };
 const inputs = {
-  stage: field.string({ label: 'Stage: prepare, places, compare, decide, learn or ends', required: true }),
+  stage: field.string({ label: 'Stage: prepare, places, compare, decide, learn, ends or figure', required: true }),
   scratch: field.string({ label: 'Working directory of the test on single animals', required: true }),
   genome: field.file({ label: 'Genome of one animal (prepare stage)', accept: ['fasta.gz'] }),
   one: field.string({ label: 'Species whose sites are looked up, such as NORD6', required: true }),
   two: field.string({ label: 'Species in which they are looked up, such as AUS7', default: '' }),
+  wild: field.string({ label: 'Species whose ends the figure shows, such as NORD6,AUS7', default: '' }),
   synthetic: field.boolean({ label: 'Artificial test data', default: false }),
   threads: field.number({ label: 'Threads', default: 6 })
 };
 const outputs = {
   summary: output.file({ label: 'Summary', ext: ['json'] }),
-  table: output.file({ label: 'Table', ext: ['tsv'] })
+  table: output.file({ label: 'Table', ext: ['tsv'] }),
+  figure: { ...output.file({ label: 'Figure (figure stage)', ext: ['svg'] }), availableWhen: { input: 'stage', equals: 'figure' } }
 };
+const NAMES = { NORD6: 'Adineta, Svalbard', AUS7: 'Adineta, Norway', AUS9: 'Macrotrachela, Norway', LONGA1: 'Macrotrachela, Svalbard' };
+const TITLES = { 'the segments are as old as the split between the species, and rare in both': 'Two species share many rare segments, and the ends look alike in all',
+  'the segments are younger than the split between the species': 'Two species do not share their rare segments' };
 const tsv = (header, rows) => [header, ...rows].map((r) => r.join('\t')).join('\n') + '\n';
 
 export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) => {
@@ -43,6 +49,7 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
   let name = `${stage}-${one}${two && `-${two}`}`;
   let summary;
   let table;
+  let figure;
 
   const fastaOf = (group) => join(dir, `${group}.fa`);
   const genomeOf = async (group) => { const genome = await readGenome(fastaOf(group)); return { genome, contigs: contigsOf(genome) }; };
@@ -126,6 +133,13 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
     }
     const shown = summary.pattern ?? summary.own;
     table = tsv(['position', 'A', 'C', 'G', 'T'], shown.map((p, i) => [i - ENDS.outside + (i >= ENDS.outside ? 1 : 0), ...['A', 'C', 'G', 'T'].map((l) => p[l].toFixed(2))]));
+  } else if (stage === 'figure') {
+    const { verdict, directions } = await open(dir, { ...PLACES, decision: DECISION }).load(`decide-${one}-${two}`);
+    const ends = [];
+    for (const species of input.wild.split(',')) { const { segments, ordinary, wins, result, learnedIn } = await open(dir, ENDS).load(`ends-${species}-VAGA`); ends.push({ species, learnedIn, segments, ordinary, wins, result }); }
+    summary = { verdict, directions, ends };
+    figure = draw({ directions, ends, names: NAMES, title: TITLES[verdict] ?? verdict });
+    table = tsv(['species', 'segments', 'ordinary', 'wins', 'result'], ends.map((e) => [e.species, e.segments, e.ordinary, e.wins.toFixed(3), e.result]));
   } else {
     throw new Guard(`Unknown stage ${stage}`);
   }
@@ -134,5 +148,5 @@ export default definePlugin({ inputs, outputs }).main(async ({ input, Liatir }) 
     plugin: { ...PLUGIN, node: process.version }, wallSeconds: Math.round((Date.now() - started) / 1000) };
   const content = JSON.stringify(summary) + '\n';
   await fs.writeFile(saved(name), content);
-  return { summary: { fileName: `${name}.json`, content }, table: { fileName: `${name}.tsv`, content: table } };
+  return { summary: { fileName: `${name}.json`, content }, table: { fileName: `${name}.tsv`, content: table }, ...(figure ? { figure: { fileName: `${name}.svg`, content: figure } } : {}) };
 });

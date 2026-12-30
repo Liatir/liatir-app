@@ -1,11 +1,13 @@
 """Look up the rare segments of one species in another again with separate code: places found by BWA instead of minimap2, and segments
-compared by the short words they share instead of by alignment.
+compared by the short words they share instead of by alignment. The ends are recognized by their words of 5 letters, wherever they lie,
+instead of letter by letter.
 usage: recheck.py beside <directory of sites> <one> <genome of one> <out.fa>      the letters beside each place, joined without the segment
        bwa mem -a <own pieces of two> <out.fa> | recheck.py compare <directory of sites> <one> <two> <genome of two> [<decide.json>]
+       recheck.py ends <directory of sites> <species to learn from> <species ...>
 Run with python -I."""
 import glob, json, re, sys
 from collections import Counter
-from math import comb
+from math import comb, log
 from statistics import median
 
 BESIDE, NEEDED, CLOSE, K, SAME = 1500, 500, 100, 11, 0.12      # two unrelated segments share almost no words of 11 letters
@@ -36,6 +38,22 @@ def kept(a, b):
 
 
 mode, folder, one = sys.argv[1:4]
+if mode == 'ends':
+    def bags(group):
+        out = {'candidate': [], 'control': []}
+        for s in sites(folder, group):
+            if not s['reasons'] and len(s['segment']) >= 40: out[s['kind']].append([end[i:i + 5] for end in (s['segment'][:25], turn(s['segment'][-25:])) for i in range(21)])
+        return out
+    known = bags(one)
+    count = {kind: Counter(w for bag in known[kind] for w in bag) for kind in known}
+    total = {kind: sum(count[kind].values()) + 1024 for kind in known}
+    weight = lambda w: log((count['candidate'][w] + 1) / total['candidate']) - log((count['control'][w] + 1) / total['control'])
+    for group in sys.argv[4:]:
+        scores = {kind: [sum(map(weight, bag)) for bag in list_] for kind, list_ in bags(group).items()}
+        wins = sum((a > b) + (a == b) / 2 for a in scores['candidate'] for b in scores['control']) / len(scores['candidate']) / len(scores['control'])
+        print(json.dumps(dict(species=group, learnedIn=one, segments=len(scores['candidate']), ordinary=len(scores['control']), wins=round(wins, 3))))
+    sys.exit()
+
 mine = [s for s in sites(folder, one) if not s['reasons']]
 if mode == 'beside':
     text = genome(sys.argv[4])

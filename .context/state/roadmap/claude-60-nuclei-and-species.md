@@ -14,13 +14,13 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Test 8: run, separate recount, published | Done. Unresolved by the rules: 9.5 meetings predicted where 10 were required. 15 found against 0.7 by chance | 26 December 2026 | [Result](../../../showcases/claude-conjectures/pilot/60/nuclei/README.md#result) and [log](../../../showcases/claude-conjectures/pilot/60/nuclei/results/run.txt), in the commit that adds them. The full records are in `E:/liatir-60/nuclei/records` with checked hashes | |
 | Test 9, species: Plugin, artificial data, how related the genomes are | Done | 26 December 2026 | [Three artificial pairs called right in Liatir, the same counts from separate code](../../../showcases/claude-conjectures/pilot/60/species/README.md#checks-before-the-data) | |
 | Test 9: rules published | Done | 26 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/species/README.md#rules), in the commit that adds them | |
-| Test 9: run, separate recount, shown to the owner | Finished and recounted. Waiting for the owner, nothing published | 26 December 2026 | Records with checked hashes in `E:/liatir-60/private/species` | |
+| Test 9: run, separate recount, shown to the owner, published | Done. Positive. The owner agreed on 30 December | 30 December 2026 | [Result](../../../showcases/claude-conjectures/pilot/60/species/README.md#result) and [log](../../../showcases/claude-conjectures/pilot/60/species/results/run.txt), in the commit that adds them. The full records stay in `E:/liatir-60/private/species` with checked hashes | |
 | Servers and temporary key deleted | Done. Only the seven stopped CellGemma Pods and no network disk are left | 26 December 2026 | Fresh lists from RunPod | $1.60 for tests 8 and 9 together |
 | Draft of the scientific article, for the owner to read | Done. Given to the owner on 26 December | 26 December 2026 | `E:/liatir-60/private/article/draft.pdf`, not public | |
 
 - **Servers on now:** none. `liatir-60-hic` (`qsbm2ykwu1nl7r`, 16 processors, $0.736 an hour, from 14:23 UTC) and `liatir-60-parts` (`1obdaoob5zf9wc`, 4 processors, $0.184 an hour, for the side numbers of test 8) are deleted.
 - **Balance before the first server:** $26.84.
-- **Next action:** wait for the owner's answer on two points: may test 9 be published, and may the article. If test 9 may, `E:/liatir-60/private/species/result.md` holds the text for its page. Do not commit anything about the result of test 9, nor the changed files in `pilot/60/species`, before the owner agrees.
+- **Next action:** the owner decides about the article. Before it goes anywhere, update the draft: add the small RNA test, add the identical shared segments of test 9, and replace the 2.5% difference between the two species, which no saved record supports, with the 2.2% beside their places. The genomes, the letters of the segments and the places in the other genome stay private.
 
 ## Start here
 
