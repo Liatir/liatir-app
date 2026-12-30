@@ -1,0 +1,37 @@
+{
+  "groups": 61,
+  "counts": {
+    "S2-low": 13510,
+    "S2-confident": 10115,
+    "S2-missing": 3371,
+    "S1-confident": 17898,
+    "S1-low": 19937,
+    "S1-missing": 1807
+  },
+  "files": {
+    "matched": 61149
+  },
+  "references": {
+    "PF07592": 6,
+    "PF13843": 6,
+    "PF18758": 3,
+    "PF02735": 6
+  },
+  "panel_counts": {
+    "existing": 100,
+    "mixed": 100
+  },
+  "passable": true,
+  "query_files": 61460,
+  "bytes": 16911532429,
+  "unpack": 7.673,
+  "receipts": {
+    "coordinates.tsv": "f5ce91f1c492d56257dcb5d2663216839d77c4ccd6d1d5c5888d62f12dd025e0",
+    "groups.json": "5430b54e1bdc2b7a1f8ba9b05873495b66a3cb687eae6fbdad8febaea6be3dd8",
+    "availability.tsv": "25d710b4e87d27c810c50a8e6c3024df136e951c7b88013287e76188bc313d8d",
+    "panel.tsv": "a1e2b70355fde2ae4e36f7a3f00d239c4d6ca0a29498983e0466e927f1199175",
+    "batches.json": "b159adea219b474b4515025341a04c4a9e3345372a372e682c4f4615ef2d4761",
+    "responses.json": "3a9e9a68f2478198c880955b1037c99ca1563370499dc0c4e05f4e64da6b4daf",
+    "families.json": "6508ad1a5583441e18fd025fe01987fa53485c5733688378536252d5fbc3e60a"
+  }
+}

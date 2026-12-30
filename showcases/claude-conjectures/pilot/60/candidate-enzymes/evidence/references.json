@@ -1,0 +1,233 @@
+{
+  "A0A0E3P908": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A0E3P908-F1-model_v6.pdb",
+    "id": "F00",
+    "family": "PF07592",
+    "valid": true,
+    "status": 200,
+    "sha256": "96e3b862b9855e35411c3c1341ca0bc2409fd4cd425b0ef4de1fa2e692e80839",
+    "length": 386,
+    "sequence": "fdea776f3b29581f3a6a69efb2f180542d2181f314d986b04624caec3a1cefeb",
+    "bytes": 252557
+  },
+  "A0A0E3Q4A6": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A0E3Q4A6-F1-model_v6.pdb",
+    "id": "F01",
+    "family": "PF07592",
+    "valid": true,
+    "status": 200,
+    "sha256": "9780b450d5563e78a4af5474707bc0f87140d176413191e1a215fe32ba74ce1a",
+    "length": 215,
+    "sequence": "652789b7865dd85aced6ccfa7b8932bd4cd917417db5935827d7670b8f890e9d",
+    "bytes": 146528
+  },
+  "A0A0R3M7V4": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A0R3M7V4-F1-model_v6.pdb",
+    "id": "F02",
+    "family": "PF07592",
+    "valid": true,
+    "status": 200,
+    "sha256": "0e2fed82263373a4a5e9524a2f4022bed256c04efcc261f6923fca7e0109bd66",
+    "length": 404,
+    "sequence": "e8160e20b74d3319fbd6089822b78f3aa0b4e83c1b4e2d520cd781f7146869cf",
+    "bytes": 265355
+  },
+  "A0A124IFQ4": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A124IFQ4-F1-model_v6.pdb",
+    "id": "F03",
+    "family": "PF07592",
+    "valid": true,
+    "status": 200,
+    "sha256": "42c795bbf556d8b11cda7fb6b70e42c67bf3b0b9f07d95b66030a63df116d426",
+    "length": 490,
+    "sequence": "2644b701b857bbea38d007c9dcd5c44d50e0247e2731df6f631f1a20d728f386",
+    "bytes": 316385
+  },
+  "A0A2B4SZC5": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A2B4SZC5-F1-model_v6.pdb",
+    "id": "F04",
+    "family": "PF13843",
+    "valid": true,
+    "status": 200,
+    "sha256": "d5e22c1903036e170a404b48ff076fa12a1b6b47b49c986cb318d47a67b739d3",
+    "length": 1101,
+    "sequence": "0fcb81f22a32cb5ed16b8c7783435b1717759c32a47d6debd2e36dce24a0e781",
+    "bytes": 725111
+  },
+  "A0A2K3CYQ9": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A2K3CYQ9-F1-model_v6.pdb",
+    "id": "F05",
+    "family": "PF18758",
+    "valid": true,
+    "status": 200,
+    "sha256": "1789be89d27c056ca5a9c732265387e8749c49aed2989cbf3890ecc0edb08700",
+    "length": 1107,
+    "sequence": "ecc28d1edefa70a55fcc8b0ae99f11ea1d3e60cdd4c5df97bc84921592e1f055",
+    "bytes": 671408
+  },
+  "A0A2R6NV61": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A2R6NV61-F1-model_v6.pdb",
+    "id": "F06",
+    "family": "PF18758",
+    "valid": true,
+    "status": 200,
+    "sha256": "860d660a79979da8e566be591f5f964fa84a800ab37d7d545aedd3e443e57980",
+    "length": 1213,
+    "sequence": "72cd748abbca776f488d1888c9bcf29e9b3e1e7b9f4dd05253c7d9b46a367323",
+    "bytes": 788939
+  },
+  "A0A498QI42": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A498QI42-F1-model_v6.pdb",
+    "id": "F07",
+    "family": "PF07592",
+    "valid": true,
+    "status": 200,
+    "sha256": "8d0407cab9bf28d6b7e0de3d70de488657cdbb5c858fad0cd7a0c44ec6d0829a",
+    "length": 413,
+    "sequence": "b16dc830f98833ccfbbfda9da2f17022142a88558380dccc93820e201f0c5bf8",
+    "bytes": 263573
+  },
+  "A0A662YU97": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A662YU97-F1-model_v6.pdb",
+    "id": "F08",
+    "family": "PF13843",
+    "valid": true,
+    "status": 200,
+    "sha256": "9d729f8dc513fa3e045ec142ecdc6653818408e7d79850b84b169287c0d54247",
+    "length": 971,
+    "sequence": "a41ef5989e0ff4113732356aecd27f374a8989b7f05db2ff6bbfe927670dbee1",
+    "bytes": 627506
+  },
+  "A0A7W9G0Q8": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A7W9G0Q8-F1-model_v6.pdb",
+    "id": "F09",
+    "family": "PF07592",
+    "valid": true,
+    "status": 200,
+    "sha256": "02440914f7879018004d6ac75c7e6251ce771b71914429becd8bcaadf0152d77",
+    "length": 516,
+    "sequence": "4e2e42b4a4a374bdf71e074e78c2938601b4d06a5d2284c03a7b80d6238e63bc",
+    "bytes": 324890
+  },
+  "A0A9P7A283": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0A9P7A283-F1-model_v6.pdb",
+    "id": "F10",
+    "family": "PF18758",
+    "valid": true,
+    "status": 200,
+    "sha256": "0f101aafe83bc839e9883d8f48a4d0d20d3425e9fd224f7b5f66e161b65e9495",
+    "length": 1097,
+    "sequence": "9f5ab293db67734e6320ef7cf13d3091d13df4e66993363bd2432a17046ac5a5",
+    "bytes": 711098
+  },
+  "A0AAD7SQC5": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0AAD7SQC5-F1-model_v6.pdb",
+    "id": "F11",
+    "family": "PF13843",
+    "valid": true,
+    "status": 200,
+    "sha256": "7be091c285a4238dd514ff5e3234229074e1ddbc08576d7e140489ec6f5ce3a6",
+    "length": 936,
+    "sequence": "4d5766fe081d3b8cbc1faa4eeef4ed88dca304e9d9aa751dfd5da977b17651ce",
+    "bytes": 600290
+  },
+  "A0AAD8FHI3": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-A0AAD8FHI3-F1-model_v6.pdb",
+    "id": "F12",
+    "family": "PF13843",
+    "valid": true,
+    "status": 200,
+    "sha256": "ca1524698de7fa519e6d9c88aff9103cc885f55caa16cb494dcf4a3fcc14fdb6",
+    "length": 1050,
+    "sequence": "a2147a4923f4036820334f6e74ba08ba59c1e510d697b627309e9cf59239d31b",
+    "bytes": 687284
+  },
+  "D3YZI9": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-D3YZI9-F1-model_v6.pdb",
+    "id": "F13",
+    "family": "PF13843",
+    "valid": true,
+    "status": 200,
+    "sha256": "0b9cfadbc9e1c8669764f425752e2e22c2e94ad44be1983897860f39a967a355",
+    "length": 523,
+    "sequence": "0f2bb47f13179373f8466655845decd6716f4c4e004670125b6ff73d8b05d914",
+    "bytes": 340199
+  },
+  "P12956": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P12956-F1-model_v6.pdb",
+    "id": "F14",
+    "family": "PF02735",
+    "valid": true,
+    "status": 200,
+    "sha256": "0c24f4d0917c8e63e61e8bb9823a97c27ab1b6d166f219a0616c11ef61e5e5b7",
+    "length": 609,
+    "sequence": "ecf13ad40af491ee1209209f3f8287ff311ffbeed5c44696e5cf5c4a0ec54423",
+    "bytes": 405809
+  },
+  "P23475": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P23475-F1-model_v6.pdb",
+    "id": "F15",
+    "family": "PF02735",
+    "valid": true,
+    "status": 200,
+    "sha256": "69640a77cba0ebe2357482be7d9df61fdcef645cbebfb55095034fdbe74c621b",
+    "length": 608,
+    "sequence": "ea2d19f0b8f856976d8abdc3f3e54a5a8ccd57499f5732c869e1123d2ea102e2",
+    "bytes": 403946
+  },
+  "P32807": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P32807-F1-model_v6.pdb",
+    "id": "F16",
+    "family": "PF02735",
+    "valid": true,
+    "status": 200,
+    "sha256": "8b06ddf42baa28aa621557b30945a7127343a44ff710d71d2fdb40750bdd8032",
+    "length": 602,
+    "sequence": "5fe9726574194a9e61422c9e0357b2b10d71ed417126d15c03249b9cb346a0cb",
+    "bytes": 411560
+  },
+  "Q23976": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q23976-F1-model_v6.pdb",
+    "id": "F17",
+    "family": "PF02735",
+    "valid": true,
+    "status": 200,
+    "sha256": "eff4fb00519c7fbb3ae3489aacd909eebdf7734b6792d5090f7a6521bdf00740",
+    "length": 631,
+    "sequence": "6304c42ff1fd13b5604b8533c2da76d12bbb697db2740cc102a92d69ea8df068",
+    "bytes": 421199
+  },
+  "Q7F1M0": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q7F1M0-F1-model_v6.pdb",
+    "id": "F18",
+    "family": "PF02735",
+    "valid": true,
+    "status": 200,
+    "sha256": "fe4bd53206e064f199fe448bd8382ebde2f88acfc1b86a00d1849392cb20061c",
+    "length": 624,
+    "sequence": "e714f1f9620e093d62e95b35e42fc219fb161d967fef77370a370dd1c7b3bf9d",
+    "bytes": 407024
+  },
+  "Q8N414": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q8N414-F1-model_v6.pdb",
+    "id": "F19",
+    "family": "PF13843",
+    "valid": true,
+    "status": 200,
+    "sha256": "1e0ee30c791a9c32425d6ba0c08879cc7e78a1c2527176c7bc419d5030bb80eb",
+    "length": 524,
+    "sequence": "c9e1948940948005c63192fb4bd0038633f542a5fc3afe24901cdaad57762a6e",
+    "bytes": 341009
+  },
+  "Q9FQ08": {
+    "url": "https://alphafold.ebi.ac.uk/files/AF-Q9FQ08-F1-model_v6.pdb",
+    "id": "F20",
+    "family": "PF02735",
+    "valid": true,
+    "status": 200,
+    "sha256": "5a0f0f8ed48b071af10769e9140fbe0836c614c736671a59cd0f91b207243137",
+    "length": 621,
+    "sequence": "bb10fbaaf2dc33906a99146ee816f2f8a1ff47f242ef661d396686d311575a58",
+    "bytes": 407996
+  }
+}

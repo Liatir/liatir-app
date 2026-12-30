@@ -1,0 +1,26 @@
+{
+  "control_groups": 61,
+  "restored": 61149,
+  "states": {
+    "matched": 61149
+  },
+  "unique_selected": 61149,
+  "registered_genes": 66638,
+  "coverage": {
+    "S1-low": 19937,
+    "S1-missing": 1807,
+    "S1-confident": 17898,
+    "S2-low": 13510,
+    "S2-missing": 3371,
+    "S2-confident": 10115
+  },
+  "complete_group_plugin_seconds": 64470.101,
+  "timing_scope": "61 completed groups only, excludes initial access, transfer overhead and failed attempt",
+  "six_catalogues": {
+    "proteins": 326217,
+    "linked": 313064,
+    "noLink": 13153
+  },
+  "independent": true,
+  "source": "4b12ac55ce1d062a44066c9d75b2e44362b3bc1e6bf6a9cacf027297abf81ede"
+}

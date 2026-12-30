@@ -360,3 +360,5 @@ Only pairs that also retain the required domain order can support conservation. 
 30 December 2026. Use cpu3g in EU-RO-1 for the comparison. The cpu5g 32-processor offering was only available in the location with the interrupted connection. Keep identical inputs, software and validation. [Evidence](../state/roadmap/claude-conjectures.md#comparison-server).
 
 30 December 2026. A control gene with no usable model stays in the denominator. Match both the published transfer ledger and the source sequence digest before accepting a model link. [Evidence](../state/roadmap/claude-conjectures.md#restored-comparison-build).
+
+30 December 2026. Preserve both preselected panels even if A2 stops the timings. Search 61,460 linked genes against all 21 references and retain 66,638 in the score table. [Evidence](../state/roadmap/claude-conjectures.md#control-coordinates-verified).
