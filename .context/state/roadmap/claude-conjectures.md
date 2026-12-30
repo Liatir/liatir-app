@@ -6,9 +6,9 @@
 
 ## Resume here
 
-**In plain words.** #60 is now positive in six lines of animals, one of them at a single place. Three of them have just one chromosome copy left there, which is the cleanest case so far, and one of these was confirmed on whole long molecules. In 20 lines grown from single eggs, the amount of each form stays close to that of the first animals. And six single wild animals, of other species and from another laboratory, each hold both forms on the same chromosome copy. The results are exploratory, so they support the conjecture without confirming it.
+**In plain words.** Some DNA molecules in the same tiny animal carry an extra piece. Others join the two sides without it. We have seen this even where the animal has just one copy of that part of its DNA. We still do not know which cells differ, or whether the piece was added or removed.
 
-**Controls and timing, 30 December.** [Progress](claude-60-animals-enzymes-and-rna.md) · [Trial results](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) · [Enzyme controls](#control-ranking-outcome) · [Revised budgets](#options-after-the-three-trials). No eligible new animal pair, no testable complete annotated gene and no verified treatment contrast. All three known cutters passed. Acquiring individual files would take days. Consider the two reserved short-RNA preparations first. C requires a new decision and published rules. [Measured combined bill and removal](#close-of-controls-and-timing) came to **$14.31**.
+**Where we stand.** We found no suitable new pair of animals. Our search recognized three proteins already known to cut DNA in other organisms. We still do not know which proteins do this in rotifers. The owner approved up to $2 to look for small RNA molecules near the pieces. The two files share a sample code, so even agreement would give us only a clue. [What we tested and what it cost](#options-after-the-three-trials) · [Progress](claude-60-animals-enzymes-and-rna.md).
 
 - **The first test failed on 23 December** and stays failed. It required a loss of DNA differences starting at a chromosome end. Both ends kept two common DNA letters at every classifiable position in the outermost windows. [Result and figure](../../../showcases/claude-conjectures/pilot/60/README.md#primary-outcome).
 - **The second test was positive on 24 December.** It asked the actual question of #60: do molecules with and without a DNA segment both persist where the two chromosome copies have become identical? They do, at 11 of 11 places with reads enough to judge. Ordinary inherited differences, used as controls, kept both forms at 1 of 28. Simple inheritance cannot explain that. [Result, checks and limits](../../../showcases/claude-conjectures/pilot/60/two-forms/README.md#result).
@@ -469,17 +469,23 @@ Rechecked all eleven off-host archives from rental 7. These include the Liatir b
 
 ## Options after the three trials
 
-These are planning ceilings conditional on new approval. None authorizes a rental or reading the deciding files. See [the animal and RNA trials](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) and [protein trials](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-enzyme-controls-found). RunPod rates were checked again at 05:16 UTC on 30 December. Requote before renting.
+The first checks cost $14.31 in all. Only the small RNA study has since been approved, up to $2. See the [earlier tests](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-animal-and-rna-trials-can-tell-us) and the [enzyme comparison](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#what-the-enzyme-controls-found).
 
-| Next question | Evidence and scope | Elapsed allowance | Separate ceiling including overhead |
+| Question | What the first checks mean | Time | Spending limit |
 | --- | --- | --- | ---: |
-| C1, other species | No adequately powered pair. Best recovery 6/80, and 0/80 at high error. A negative would have little meaning. | No run | $0 |
-| C2, six catalogues plus A. vaga | The three known cutters passed. Sensitivity outside PF13843 remains unknown. Preserve the same ranking and a separate repair list. | About 4–6 days with individual files | $32 |
-| C2, optional predictions | Only a separate, bounded feasibility batch of up to 100 missing structures. No timing data on predictions. | 2–6 h maximum window | $4 |
-| C3, complete genes and condition contrasts | No eligible annotated gene and no verified ordinary contrast. Most candidate pieces are absent from this reference. | No run | $0 |
-| C3, short RNA | SRR3185495 and SRR3187155 only. Up to 539 technically eligible places and 587 ordinary sites. Four error-free planted fragments reached the 95/100 criterion under the tested conditions. | 1–2 h | $2 |
+| Do other animals show this pattern? | We found no suitable pair of animals. Even in the best trial we recovered only six of 80 hidden examples. We could easily miss a real signal. | Stop | $0 |
+| Which proteins might cut the DNA? | We found all three known examples in other organisms. They belong to the same family. We do not know how well the method works on other families. | 4–6 days | $32 proposed |
+| Should we estimate missing protein shapes? | A separate trial could cover up to 100 proteins. We have no measured time for it. | 2–6 hours | $4 proposed |
+| Are genes inside the pieces active? | No complete gene in the available map met our rules. Most of the pieces are missing from that map. | Stop | $0 |
+| Do small RNA molecules gather at the pieces? | We can compare two files. Both carry the same sample code, so agreement alone cannot establish that the finding repeats in separate animals. | 1–2 hours | $2 approved |
 
-**Recommendation.** Consider the two short-RNA files first, conditional on a separate decision. Verify the strain and sample independence. The two preparations share one archive sample identifier. If unresolved, restrict reporting to a description for each preparation. Before opening either, fix windows, strand handling, background controls, replicate rules and correction for multiple comparisons. The two artificial volumes use 8.63 and 13.15 million reads. Real sensitivity could be lower. The proposed 16 processors with 240 GB temporary disk cost about $0.769/hour, allowing reference restoration, download, processing, independent checks and deletion within $2.
+**Why start with small RNA?** These short molecules might mark a piece of DNA for removal. They can also silence DNA that copies itself around the genome. We will compare the pieces with ordinary DNA and these mobile elements. Even a strong signal would leave both explanations open. We could recover four added fragments in almost every trial with perfect copies. Real samples may be harder to read.
+
+### Technical basis for the estimates
+
+RunPod prices were checked on 30 December 2026. The estimates include setup and removal. Recheck stock and rates before each rental.
+
+**Small RNA.** Only SRR3185495 and SRR3187155 are in scope. Of 543 candidate and 600 ordinary places, 539 and 587 passed initial eligibility. The simulated limit was four fragments per place with recovery in at least 95 of 100 trials for each tested class. Verify the strain and sample independence. The two preparations share one archive sample identifier. If unresolved, restrict reporting to a description for each preparation. Before opening either, fix windows, strand handling, background controls, replicate rules and correction for multiple comparisons. The two artificial volumes use 8.63 and 13.15 million reads. Real sensitivity could be lower. The proposed 16 processors with 240 GB temporary disk cost about $0.769/hour, allowing reference restoration, download, processing, independent checks and deletion within $2.
 
 **Why C2 takes longer than the original illustration.** Both timing panels project 91.319 hours of serial retrieval alone at one file per catalogue link. The completed A2 groups themselves took 64,470.101 s of Plugin time, before failed attempts and transfer overhead. The 313,064 links exclude A. vaga. Its additional 31,582 genes have unknown coverage. Alias resolution, model validity, file sizes and access limits can change the total. Before committing to individual requests, prefer a verified official bulk release if it covers the exact versions. More processors cannot shorten an external service interval. Never increase request pressure after a refusal.
 
@@ -492,3 +498,7 @@ The optional quote uses one secure NVIDIA A40 at $0.59/hour plus 100 GB temporar
 30 December 2026. [All seven rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) total $14.311930. The last two were $0.446683 and $0.402763. Setup, interruptions and failures count in full even where the work was repeated. The final complete list at 06:25 UTC excluded every study identifier. The seven original stopped Pods were untouched. No temporary disks or keys remain.
 
 No animal pair passed the specimen and power checks. The original ten species cannot be named from the surviving information. All three ciliate cutters passed independently, without a shape contribution. No complete annotated gene and no verified ordinary contrast qualified. Short-RNA sensitivity was measured on artificial data only. No bdelloid ranking, new prediction or target RNA count was made. See [the decision table](#options-after-the-three-trials) before any new work.
+
+## Small RNA scope
+
+The owner authorized only the two previously reserved short-RNA files. The [original paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/) reports two indexed wild-type preparations. The public [sample register](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/conditions.tsv) gives one submitted name and BioSample for both, with no strain field that connects the material to the founding animal. Treat them as two observations from one source. No independent replication or exact match to the DNA line can be claimed. The maximum possible conclusion is a descriptive lead. Keep gene activity, treatment comparisons, other species, enzyme ranking and predictions closed.

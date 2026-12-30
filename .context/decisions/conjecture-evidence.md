@@ -382,3 +382,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. Stop before C. Recommend only a separately approved short-RNA check first, at most $2. Defer the full enzyme list and new predictions. Decline an animal expansion on these data and a gene or treatment test on the current annotations and samples. [Evidence](../state/roadmap/claude-conjectures.md#options-after-the-three-trials).
 
 30 December 2026. Close all three controls and timing questions at the [verified combined charge](../state/roadmap/claude-conjectures.md#close-of-controls-and-timing) of $14.311930. The original $20 would have covered the final bill. No top-up was made. No permission carries forward to C. Preserve the technical failures and missing specimen identities alongside the successful controls.
+
+30 December 2026. The owner approved $2 total for short RNA only. Treat the two files as one source, compare mobile elements explicitly and report the uncertainty of the simulated detection limit. Present conclusions in everyday language ahead of technical evidence. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-scope).

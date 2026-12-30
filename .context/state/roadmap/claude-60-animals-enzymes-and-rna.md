@@ -112,13 +112,14 @@ Update this table, commit and push after each finished step. Give the public rev
 | C1 · Animals scored once and recounted | Closed before scoring | | | |
 | C2 · Owner approves protein sets and price, rules published | Not authorized. Individual file retrieval sets the time scale | | | |
 | C2 · Candidates ranked once and checked | Deferred | | | |
-| C3 · Owner approves RNA collections and price, rules published | Not authorized. Short RNA only for consideration | | | |
-| C3 · Both RNA questions scored once and recounted | Gene arm closed. Short-RNA decision pending | | | |
-| Reports, costs and verified removal of all study resources | Done for A and B. C remains unauthorized | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
+| C3 · Owner approves RNA collections and price, rules published | Short RNA approved, rules pending | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 ceiling |
+| C3 · Both RNA questions scored once and recounted | Gene arm closed. Small RNA pending | | | |
+| C3 · Small RNA only | Approved, descriptive comparison | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 maximum |
+| Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
-**Next action.** Stop before C. The [final A and B bill](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) was **$14.31**. The three A and B stages have concluded. The owner extended the initial $20 allowance to the prepaid RunPod balance for A and B on 29 December. No further spending is authorized.
+**Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.
 
-**Recommendation.** [Consider short RNA first](claude-conjectures.md#options-after-the-three-trials) under a separate $2 ceiling. Defer the enzyme search. No other species pair or gene contrast can answer its question with these data.
+**Limit.** These files share a sample code. Look for an association, keep the files separate and report other explanations. No gene, animal or enzyme search is approved.
 
 ## Start here
 
