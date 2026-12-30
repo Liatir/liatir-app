@@ -133,7 +133,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Small RNA bill and close | Complete. No further work authorized | 30 December 2026 | [Invoice](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/bill.json) | $0.195621 of $2 |
 | Reports, costs and verified removal of all study resources | Done for A, B and small RNA. All temporary servers removed | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
-**Next action.** The small RNA study has ended. The [result](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) is unresolved. No further work or spending is approved.
+**Next action.** The small RNA study has ended. The [result](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) is unresolved and on the [public page](../../../docs/showcases/rotifer-dna-segments.md) since 30 December. No further work or spending is approved.
 
 **Recommendation.** Wait for independent samples with DNA and RNA from the same animals. Do not repeat this test on these two files.
 

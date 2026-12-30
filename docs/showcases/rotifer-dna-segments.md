@@ -36,10 +36,14 @@ We also asked whether **the same few cell nuclei** hold all the segments. In a l
 that records which pieces of DNA touched, two segments met 15 times where chance gives
 0.7. The library is small, and by the rules we had published this is **unresolved**.
 
-Last, we looked for the same segments in **two related species**. Each has about **a third**
+We then looked for the same segments in **two related species**. Each has about **a third**
 of the other's segments at the same places, and they are **rare in both**. Ordinary
 differences used as controls do that at 2 of 1,822 places. So many of these segments are not
 new arrivals.
+
+Last, we looked for a signal that could mark the segments. In a single-celled organism that
+does cut its DNA, **small RNAs** help to find the pieces to remove. We found **no clear sign**
+of that here, and this is **unresolved** too.
 
 Simple inheritance does not explain these results, and recent insertion does not explain the
 shared segments. None of the tests shows what does.
@@ -49,8 +53,9 @@ Full results, rules and code: [first analysis](https://github.com/Liatir/liatir-
 [long molecules](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/long-molecules),
 [single eggs](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-eggs),
 [single animals](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/single-animals),
-[nuclei](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/nuclei)
-and [two species](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/species).
+[nuclei](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/nuclei),
+[two species](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/species)
+and [small RNAs](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60/small-rna).
 
 ## Whose idea this is
 
@@ -269,6 +274,46 @@ archive lists as separate species. The rules were public before any segment was 
 The two species are close relatives. If they still exchanged DNA, a shared segment could be
 younger than their split. More distant pairs share too few places to decide.
 
+## Do small RNAs mark the segments?
+
+Small RNAs are very short molecules that guide a cell's proteins to matching stretches of DNA
+or RNA. In *Paramecium*, a single-celled organism that cuts segments out of its DNA, they
+[help to find the pieces to remove](https://doi.org/10.1093/nar/gku619). If rotifers did the
+same, small RNAs might gather at the edges of the segments or inside them.
+
+We searched two public files of small RNAs from *A. vaga*
+([PRJNA313073](https://www.ebi.ac.uk/ena/browser/view/PRJNA313073)), made by
+[Rodriguez and Arkhipova](https://doi.org/10.1534/genetics.116.186734) for a study of mobile
+DNA and foreign genes. Of our 543 segments, 327 could be paired with an ordinary difference of
+similar length and composition. The rules and the pairs were public before we opened the files.
+
+| Small RNAs in both files | Segments | Ordinary differences |
+| --- | ---: | ---: |
+| At the left edge | 1 of 327 | 1 of 327 |
+| At the right edge | 2 of 327 | 5 of 327 |
+| Inside | 15 of 327 | 19 of 327 |
+| In the DNA just beside | 7 of 327 | 18 of 327 |
+
+A place counts when each file has at least four small RNAs there, of at least two different
+sequences.
+
+- **There is no clear sign that small RNAs mark the segments.** None of the 12 comparisons we
+  had planned passed our limit.
+- **A few segments hold many small RNAs, but most hold none.** Those few make the total inside
+  the segments higher than inside their ordinary partners. Pair by pair it is not so. In the
+  first file the segment had more in 28 pairs and less in 45, and in the second more in 29 and
+  less in 54. The other pairs were tied.
+- **The search does find small RNAs where they are expected.** Mobile DNA has about five times
+  as many as the insides of the segments, for the same length. Animals use small RNAs to keep
+  mobile DNA quiet, so even an excess at the segments would not have shown cutting.
+- **This does not rule them out.** Small RNAs could act at a few places, or for a short time in
+  a few cells, and samples of whole animals could hide that. We also cannot check that these
+  animals carried the same segments.
+- **The two files count as one.** The archive lists them under a single sample. We had said in
+  advance that they could give a clue at most.
+
+Separate code gave the same counts.
+
 ## What did not work
 
 - **The first test failed.** It looked for a loss of variation starting at the ends
@@ -285,6 +330,8 @@ younger than their split. More distant pairs share too few places to decide.
   where a chromosome copy is lost, and only one was left.
 - **The test on nuclei ended unresolved.** The library holds a little too few contacts for
   the limit we had set.
+- **The test on small RNAs ended unresolved.** No planned comparison passed, and one sample
+  cannot settle the question.
 - **Two of the eight wild animals could not be used.** Their DNA did not match the first
   animal of their group.
 - **One place counted by our rules was false.** The rules gave 9 of 9 on long molecules.
@@ -329,6 +376,8 @@ rule out a difference between samples.
   verdict on nuclei that this one could not.
 - **One cell at a time.** Reading single cells of one animal would show whether the
   segments sit together in a few of them.
+- **Small RNAs from independent samples.** DNA and RNA from the same animals would show whether
+  small RNAs gather at the segments those animals carry.
 
 ## What Liatir handled
 

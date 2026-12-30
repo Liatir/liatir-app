@@ -426,3 +426,11 @@ The [test on two species](../../showcases/claude-conjectures/pilot/60/species/RE
 - **The claim stays at "not recent insertions".** Rejected: writing that the segments are cut out, or leaving out that the two species are close relatives.
 - **One email to the authors of a published study is allowed**, to ask which of its public sequencing files came from which material. The owner sends it personally. The rule against contacting researchers and data holders stands for everything else.
 - **The article stays private** until the owner has decided about it.
+
+## 30 December 2026 · the unresolved small RNA test is on the public page
+
+The owner asked for it, so that the page the email points to includes this test too, although it has no answer.
+
+- **It is called unresolved, not negative.** The two files share one sample, and nothing confirms that those animals carried the same segments. Rejected: writing that small RNAs do not mark the segments.
+- **The higher total inside the paired segments is stated.** It comes from a few busy places, and pair by pair the segments do not have more. Rejected: leaving it to the technical record, where a reader could think it hidden. The [full tables](../../showcases/claude-conjectures/pilot/60/small-rna/README.md#comparison-at-the-same-locations) give the rates.
+- **A table and no figure.** Four rows of counts say it all, and no new computing was needed.

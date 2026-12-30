@@ -46,8 +46,8 @@ those of the founding animals. And in six of six single wild animals of other sp
 animal holds both versions on the same chromosome copy. Two related species share about a
 third of the segments at the same places, rare in both, so many are not recent insertions.
 
-The study is exploratory. A first test failed. Two planned tests, half of another and one
-on cell nuclei ended unresolved. The cause of the two versions is still
+The study is exploratory. A first test failed. Two planned tests, half of another, one on
+cell nuclei and one on small RNAs ended unresolved. The cause of the two versions is still
 unknown.
 
 - [Technical study package](https://github.com/Liatir/liatir-app/tree/main/showcases/claude-conjectures/pilot/60)
