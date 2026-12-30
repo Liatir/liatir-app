@@ -1,0 +1,10 @@
+{
+  "md5": "27e9bd3e3d26421f9df07a9ff99a513e",
+  "mirror": "https://g-a8b222.dd271.03c0.data.globus.org/vol1/fastq/SRR318/005/SRR3185495/SRR3185495.fastq.gz",
+  "ranges": 10,
+  "reused": 0,
+  "seconds": 33.302,
+  "sha256": "2c847b3717b90f9f46fa97b84a379fdf0bffb643d067d157b04e7b25121d51cc",
+  "size": 312746697,
+  "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3185495/SRR3185495.fastq.gz"
+}

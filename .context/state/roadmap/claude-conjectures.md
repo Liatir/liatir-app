@@ -546,3 +546,7 @@ The 5b67e595 bundle is `a159f2d52520b10a347ad17975cb6ad7aa4e3bc5671c8fed854efac6
 ## Identical controls on the transfer build
 
 Public main contained 5099c3dbc592092e80f24b60715585efe18671a7 at 13:13:00.604 UTC. Runs 3682dc52-6e2c-4822-8a00-189dbc9deaf9 and 9857c4d2-8e76-4b69-a413-b07461658812 took 73.54 and 30.92 s. Both [receipts](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#transport-correction-before-any-study-reads) were byte-identical. Verified external archives f6459c30a2a8008b151a15b7a37d8da74b2985d667de8ed15d2201da575a3788 and 311da9bdcd0d3a23e3c18f7ef625f2484da1857965e0fddbd53002375fd14c73. All seven verification suites passed again.
+
+## First small RNA file
+
+After public main 0535d4479bba8308b47e6cf8e6eb8a0351cf6d59 was verified at 13:15:32 UTC, Liatir 9e928c0f-6bf1-40f7-a89d-15c64944018d began at 13:15:37 UTC. [Transfer](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/first-transfer.json) took 33.302 s, the full run 104.48 s. [Two counters](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/first.json) agree on 5,255,915 retained out of 8,632,279 reads. Across all classes including mobile controls 107,648 reads had a unique placement. Excluded 165 candidate-matching reads with multiple placements. [Counts by location](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/first-counts.tsv) include zeros. Verified external archive c03588bb7b9bf36517662fa30911837b056c2b03696deac9a574f8abd250552b.

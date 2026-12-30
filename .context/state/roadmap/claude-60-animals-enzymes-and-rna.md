@@ -126,6 +126,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Direct archive connection | Both connection attempts failed before a file was created | 30 December 2026 | [Recovery](claude-conjectures.md#small-rna-transport-stop) | One shared rental |
 | C3 · Archive connector | Rebuilt and verified source difference | 30 December 2026 | [Replacement build](claude-conjectures.md#small-rna-transfer-package) | One shared rental |
 | C3 · Repeat DNA and dry checks | Both byte-identical before retry | 30 December 2026 | [Verification](claude-conjectures.md#identical-controls-on-the-transfer-build) | One shared rental |
+| C3 · First small RNA file | Two counters agree on SRR3185495 | 30 December 2026 | [First file](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/first.json) | One shared rental |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
 **Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.

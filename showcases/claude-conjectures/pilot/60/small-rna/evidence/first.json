@@ -1,0 +1,83 @@
+{
+  "background": {
+    "family": {
+      "Athena": 194,
+      "Avmar1": 31
+    },
+    "no_unique_vote": {
+      "candidate": {
+        "multiple": 165
+      },
+      "control": {
+        "ambiguous": 10,
+        "multiple": 6012
+      },
+      "mobile": {
+        "ambiguous": 4,
+        "multiple": 172350
+      }
+    }
+  },
+  "counted": "acbd9ac6a7f6e39292b49ef3ce0672254bc59756a6cdd45ca4f4fe211fa15548",
+  "distinct": 50503,
+  "lock": "d111763b59672c3da09aeef7a906dc7abed5f0a499679efb0562e9421ab1e72a",
+  "placed": 107648,
+  "qc": {
+    "adapter": "AGATCGGAAGAG",
+    "file": {
+      "bytes": "312746697",
+      "experiment": "SRX1598501",
+      "md5": "27e9bd3e3d26421f9df07a9ff99a513e",
+      "reads": "8632279",
+      "run": "SRR3185495",
+      "sha256": "2c847b3717b90f9f46fa97b84a379fdf0bffb643d067d157b04e7b25121d51cc",
+      "stage": "c3-first",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3185495/SRR3185495.fastq.gz"
+    },
+    "inserts": "7e5c16a433f4de337f09c03416a60e8cf1f7b38940c44b189d8331ed53aa24f5",
+    "retained": {
+      "25": 334223,
+      "26": 362019,
+      "27": 474852,
+      "28": 844240,
+      "29": 1410887,
+      "30": 1169565,
+      "31": 533629,
+      "32": 126500
+    },
+    "status": {
+      "absent": 355034,
+      "kept": 5255915,
+      "length": 2838037,
+      "multiple": 18,
+      "quality": 183275
+    },
+    "trimmed_lengths": {
+      "16": 65687,
+      "17": 63667,
+      "18": 61276,
+      "19": 74987,
+      "20": 127863,
+      "21": 395694,
+      "22": 775688,
+      "23": 671952,
+      "24": 441421,
+      "25": 344861,
+      "26": 374175,
+      "27": 491018,
+      "28": 873244,
+      "29": 1459893,
+      "30": 1211267,
+      "31": 553680,
+      "32": 131052,
+      "33": 47332,
+      "34": 30881,
+      "35": 28430,
+      "36": 22956,
+      "37": 17862,
+      "38": 12341
+    }
+  },
+  "table": "defc38c964c25a4159d73ecdd086616454d59bf999df00ccc8d50e3409340532",
+  "verified": true
+}

@@ -406,3 +406,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. This fingerprint supersedes the first build for transport only. Validate it against the published checks before the two libraries. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-transfer-package).
 
 30 December 2026. The transport repair passed both predeclared checks. Use its published fingerprint for the remaining measurements. [Evidence](../state/roadmap/claude-conjectures.md#identical-controls-on-the-transfer-build).
+
+30 December 2026. Treat SRR3185495 as the first observation only. Exclude all shared placements from support. [Evidence](../state/roadmap/claude-conjectures.md#first-small-rna-file).
