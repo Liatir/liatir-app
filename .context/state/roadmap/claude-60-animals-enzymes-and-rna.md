@@ -113,7 +113,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C2 · Owner approves protein sets and price, rules published | Not authorized. Individual file retrieval sets the time scale | | | |
 | C2 · Candidates ranked once and checked | Deferred | | | |
 | C3 · Owner approves RNA collections and price, rules published | Short RNA approved, rules and lists published | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 ceiling |
-| C3 · Both RNA questions scored once and recounted | Gene arm closed. Small RNA pending | | | |
+| C3 · Both RNA questions scored once and recounted | Gene arm closed at A. Small RNA measured once per library and checked, unresolved | 30 December 2026 | [Comparisons](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/agreement.json) | One shared rental |
 | C3 · Small RNA only | Approved, descriptive comparison | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 maximum |
 | C3 · Small RNA design | Fixed before opening the files | 30 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md) and [inputs](../../../showcases/claude-conjectures/pilot/60/small-rna/inputs.tsv) | $0 |
 | C3 · Small RNA software | Sources and checks published before rental | 30 December 2026 | [Plugin](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#reproduce-the-checks) | $0 |
@@ -128,11 +128,12 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Repeat DNA and dry checks | Both byte-identical before retry | 30 December 2026 | [Verification](claude-conjectures.md#identical-controls-on-the-transfer-build) | One shared rental |
 | C3 · First small RNA file | Two counters agree on SRR3185495 | 30 December 2026 | [First file](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/first.json) | One shared rental |
 | C3 · Second small RNA file | Two counters agree on SRR3187155 | 30 December 2026 | [Second file](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/second.json) | One shared rental |
+| C3 · Small RNA answer | Unresolved. No comparison passed | 30 December 2026 | [Counts and interpretation](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) | One shared rental |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
-**Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.
+**Next action.** The small RNA study has ended. The [result](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) is unresolved. No further work or spending is approved.
 
-**Limit.** These files share a sample code. Look for an association, keep the files separate and report other explanations. No gene, animal or enzyme search is approved.
+**Recommendation.** Wait for independent samples with DNA and RNA from the same animals. Do not repeat this test on these two files.
 
 ## Start here
 

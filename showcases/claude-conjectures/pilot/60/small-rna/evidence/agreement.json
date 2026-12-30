@@ -1,0 +1,1043 @@
+{
+  "adapter_agrees": true,
+  "agreement": [
+    {
+      "both": 1,
+      "first": 1,
+      "group": "candidate",
+      "ids": [
+        "candidate-0285"
+      ],
+      "region": "left",
+      "scope": "all",
+      "second": 2
+    },
+    {
+      "both": 1,
+      "first": 1,
+      "group": "candidate",
+      "ids": [
+        "candidate-0285"
+      ],
+      "region": "left",
+      "scope": "matched",
+      "second": 2
+    },
+    {
+      "both": 2,
+      "first": 2,
+      "group": "candidate",
+      "ids": [
+        "candidate-0008",
+        "candidate-0285"
+      ],
+      "region": "right",
+      "scope": "all",
+      "second": 3
+    },
+    {
+      "both": 2,
+      "first": 2,
+      "group": "candidate",
+      "ids": [
+        "candidate-0008",
+        "candidate-0285"
+      ],
+      "region": "right",
+      "scope": "matched",
+      "second": 2
+    },
+    {
+      "both": 24,
+      "first": 25,
+      "group": "candidate",
+      "ids": [
+        "candidate-0008",
+        "candidate-0031",
+        "candidate-0077",
+        "candidate-0082",
+        "candidate-0086",
+        "candidate-0155",
+        "candidate-0159",
+        "candidate-0160",
+        "candidate-0161",
+        "candidate-0162",
+        "candidate-0163",
+        "candidate-0198",
+        "candidate-0199",
+        "candidate-0200",
+        "candidate-0202",
+        "candidate-0210",
+        "candidate-0273",
+        "candidate-0285",
+        "candidate-0337",
+        "candidate-0444",
+        "candidate-0446",
+        "candidate-0483",
+        "candidate-0512",
+        "candidate-0516"
+      ],
+      "region": "interior",
+      "scope": "all",
+      "second": 29
+    },
+    {
+      "both": 15,
+      "first": 16,
+      "group": "candidate",
+      "ids": [
+        "candidate-0008",
+        "candidate-0031",
+        "candidate-0077",
+        "candidate-0082",
+        "candidate-0086",
+        "candidate-0155",
+        "candidate-0159",
+        "candidate-0160",
+        "candidate-0161",
+        "candidate-0162",
+        "candidate-0163",
+        "candidate-0198",
+        "candidate-0200",
+        "candidate-0202",
+        "candidate-0285"
+      ],
+      "region": "interior",
+      "scope": "matched",
+      "second": 19
+    },
+    {
+      "both": 7,
+      "first": 8,
+      "group": "candidate",
+      "ids": [
+        "candidate-0008",
+        "candidate-0031",
+        "candidate-0159",
+        "candidate-0162",
+        "candidate-0198",
+        "candidate-0200",
+        "candidate-0285"
+      ],
+      "region": "adjacent",
+      "scope": "all",
+      "second": 11
+    },
+    {
+      "both": 7,
+      "first": 8,
+      "group": "candidate",
+      "ids": [
+        "candidate-0008",
+        "candidate-0031",
+        "candidate-0159",
+        "candidate-0162",
+        "candidate-0198",
+        "candidate-0200",
+        "candidate-0285"
+      ],
+      "region": "adjacent",
+      "scope": "matched",
+      "second": 11
+    },
+    {
+      "both": 9,
+      "first": 10,
+      "group": "control",
+      "ids": [
+        "control-0569",
+        "control-0658",
+        "control-0686",
+        "control-0753",
+        "control-0954",
+        "control-0969",
+        "control-0978",
+        "control-1019",
+        "control-1129"
+      ],
+      "region": "left",
+      "scope": "all",
+      "second": 12
+    },
+    {
+      "both": 1,
+      "first": 1,
+      "group": "control",
+      "ids": [
+        "control-1019"
+      ],
+      "region": "left",
+      "scope": "matched",
+      "second": 2
+    },
+    {
+      "both": 11,
+      "first": 13,
+      "group": "control",
+      "ids": [
+        "control-0590",
+        "control-0658",
+        "control-0739",
+        "control-0742",
+        "control-0761",
+        "control-0969",
+        "control-0974",
+        "control-0978",
+        "control-1019",
+        "control-1063",
+        "control-1129"
+      ],
+      "region": "right",
+      "scope": "all",
+      "second": 13
+    },
+    {
+      "both": 5,
+      "first": 5,
+      "group": "control",
+      "ids": [
+        "control-0590",
+        "control-0739",
+        "control-0742",
+        "control-1019",
+        "control-1063"
+      ],
+      "region": "right",
+      "scope": "matched",
+      "second": 5
+    },
+    {
+      "both": 46,
+      "first": 49,
+      "group": "control",
+      "ids": [
+        "control-0569",
+        "control-0570",
+        "control-0572",
+        "control-0588",
+        "control-0590",
+        "control-0645",
+        "control-0658",
+        "control-0679",
+        "control-0686",
+        "control-0688",
+        "control-0701",
+        "control-0713",
+        "control-0739",
+        "control-0742",
+        "control-0753",
+        "control-0761",
+        "control-0790",
+        "control-0805",
+        "control-0806",
+        "control-0807",
+        "control-0808",
+        "control-0878",
+        "control-0886",
+        "control-0894",
+        "control-0901",
+        "control-0921",
+        "control-0925",
+        "control-0954",
+        "control-0962",
+        "control-0967",
+        "control-0969",
+        "control-0974",
+        "control-0978",
+        "control-0996",
+        "control-0999",
+        "control-1019",
+        "control-1048",
+        "control-1063",
+        "control-1070",
+        "control-1073",
+        "control-1080",
+        "control-1084",
+        "control-1122",
+        "control-1125",
+        "control-1129",
+        "control-1132"
+      ],
+      "region": "interior",
+      "scope": "all",
+      "second": 59
+    },
+    {
+      "both": 19,
+      "first": 21,
+      "group": "control",
+      "ids": [
+        "control-0572",
+        "control-0590",
+        "control-0688",
+        "control-0739",
+        "control-0742",
+        "control-0878",
+        "control-0886",
+        "control-0921",
+        "control-0967",
+        "control-0996",
+        "control-0999",
+        "control-1019",
+        "control-1063",
+        "control-1070",
+        "control-1073",
+        "control-1080",
+        "control-1084",
+        "control-1122",
+        "control-1132"
+      ],
+      "region": "interior",
+      "scope": "matched",
+      "second": 28
+    },
+    {
+      "both": 40,
+      "first": 43,
+      "group": "control",
+      "ids": [
+        "control-0569",
+        "control-0570",
+        "control-0590",
+        "control-0645",
+        "control-0658",
+        "control-0663",
+        "control-0686",
+        "control-0688",
+        "control-0701",
+        "control-0713",
+        "control-0739",
+        "control-0742",
+        "control-0753",
+        "control-0761",
+        "control-0790",
+        "control-0806",
+        "control-0807",
+        "control-0808",
+        "control-0824",
+        "control-0873",
+        "control-0878",
+        "control-0928",
+        "control-0954",
+        "control-0962",
+        "control-0967",
+        "control-0969",
+        "control-0972",
+        "control-0974",
+        "control-0975",
+        "control-0978",
+        "control-0996",
+        "control-1019",
+        "control-1048",
+        "control-1063",
+        "control-1080",
+        "control-1084",
+        "control-1122",
+        "control-1129",
+        "control-1131",
+        "control-1132"
+      ],
+      "region": "adjacent",
+      "scope": "all",
+      "second": 50
+    },
+    {
+      "both": 18,
+      "first": 20,
+      "group": "control",
+      "ids": [
+        "control-0590",
+        "control-0688",
+        "control-0739",
+        "control-0742",
+        "control-0824",
+        "control-0873",
+        "control-0878",
+        "control-0928",
+        "control-0967",
+        "control-0972",
+        "control-0975",
+        "control-0996",
+        "control-1019",
+        "control-1063",
+        "control-1080",
+        "control-1084",
+        "control-1122",
+        "control-1132"
+      ],
+      "region": "adjacent",
+      "scope": "matched",
+      "second": 26
+    }
+  ],
+  "first": {
+    "aggregates": {
+      "all_candidate": {
+        "adjacent": {
+          "different": 225,
+          "exposure": 407761291239,
+          "minus": 107,
+          "plus": 219,
+          "rate": 0.79948736,
+          "reads": 326,
+          "sites": 539,
+          "supported": 8
+        },
+        "interior": {
+          "different": 14789,
+          "exposure": 1140531340752,
+          "minus": 11491,
+          "plus": 12437,
+          "rate": 20.97969529,
+          "reads": 23928,
+          "sites": 539,
+          "supported": 25
+        },
+        "left": {
+          "different": 29,
+          "exposure": 49241011451,
+          "minus": 2,
+          "plus": 56,
+          "rate": 1.17787995,
+          "reads": 58,
+          "sites": 539,
+          "supported": 1
+        },
+        "right": {
+          "different": 45,
+          "exposure": 49282194038,
+          "minus": 17,
+          "plus": 75,
+          "rate": 1.8668,
+          "reads": 92,
+          "sites": 539,
+          "supported": 2
+        }
+      },
+      "all_control": {
+        "adjacent": {
+          "different": 2015,
+          "exposure": 440254610450,
+          "minus": 3047,
+          "plus": 1647,
+          "rate": 10.66201214,
+          "reads": 4694,
+          "sites": 585,
+          "supported": 43
+        },
+        "interior": {
+          "different": 17889,
+          "exposure": 1218779834837,
+          "minus": 23243,
+          "plus": 14770,
+          "rate": 31.18939033,
+          "reads": 38013,
+          "sites": 585,
+          "supported": 49
+        },
+        "left": {
+          "different": 109,
+          "exposure": 51317926066,
+          "minus": 97,
+          "plus": 267,
+          "rate": 7.09303801,
+          "reads": 364,
+          "sites": 585,
+          "supported": 10
+        },
+        "right": {
+          "different": 187,
+          "exposure": 53275429624,
+          "minus": 224,
+          "plus": 248,
+          "rate": 8.85961884,
+          "reads": 472,
+          "sites": 585,
+          "supported": 13
+        }
+      },
+      "all_mobile": {
+        "body": {
+          "different": 15215,
+          "exposure": 378326980967,
+          "minus": 34003,
+          "plus": 5698,
+          "rate": 104.93832583,
+          "reads": 39701,
+          "sites": 88,
+          "supported": 41
+        }
+      },
+      "matched_candidate": {
+        "adjacent": {
+          "different": 216,
+          "exposure": 247920527870,
+          "minus": 105,
+          "plus": 212,
+          "rate": 1.27863555,
+          "reads": 317,
+          "sites": 327,
+          "supported": 8
+        },
+        "interior": {
+          "different": 8725,
+          "exposure": 669018250175,
+          "minus": 6896,
+          "plus": 7395,
+          "rate": 21.3611512,
+          "reads": 14291,
+          "sites": 327,
+          "supported": 16
+        },
+        "left": {
+          "different": 27,
+          "exposure": 29880803906,
+          "minus": 2,
+          "plus": 54,
+          "rate": 1.8741129,
+          "reads": 56,
+          "sites": 327,
+          "supported": 1
+        },
+        "right": {
+          "different": 42,
+          "exposure": 29898473934,
+          "minus": 13,
+          "plus": 75,
+          "rate": 2.94329404,
+          "reads": 88,
+          "sites": 327,
+          "supported": 2
+        }
+      },
+      "matched_control": {
+        "adjacent": {
+          "different": 962,
+          "exposure": 246294467730,
+          "minus": 2232,
+          "plus": 140,
+          "rate": 9.63074819,
+          "reads": 2372,
+          "sites": 327,
+          "supported": 20
+        },
+        "interior": {
+          "different": 5340,
+          "exposure": 660906758819,
+          "minus": 4746,
+          "plus": 3758,
+          "rate": 12.86717058,
+          "reads": 8504,
+          "sites": 327,
+          "supported": 21
+        },
+        "left": {
+          "different": 16,
+          "exposure": 28700643154,
+          "minus": 20,
+          "plus": 2,
+          "rate": 0.76653334,
+          "reads": 22,
+          "sites": 327,
+          "supported": 1
+        },
+        "right": {
+          "different": 78,
+          "exposure": 29851029727,
+          "minus": 167,
+          "plus": 2,
+          "rate": 5.66144624,
+          "reads": 169,
+          "sites": 327,
+          "supported": 5
+        }
+      }
+    },
+    "background": {
+      "family": {
+        "Athena": 194,
+        "Avmar1": 31
+      },
+      "no_unique_vote": {
+        "candidate": {
+          "multiple": 165
+        },
+        "control": {
+          "ambiguous": 10,
+          "multiple": 6012
+        },
+        "mobile": {
+          "ambiguous": 4,
+          "multiple": 172350
+        }
+      }
+    },
+    "counted": "acbd9ac6a7f6e39292b49ef3ce0672254bc59756a6cdd45ca4f4fe211fa15548",
+    "distinct": 50503,
+    "lock": "d111763b59672c3da09aeef7a906dc7abed5f0a499679efb0562e9421ab1e72a",
+    "placed": 107648,
+    "qc": {
+      "adapter": "AGATCGGAAGAG",
+      "file": {
+        "bytes": "312746697",
+        "experiment": "SRX1598501",
+        "md5": "27e9bd3e3d26421f9df07a9ff99a513e",
+        "reads": "8632279",
+        "run": "SRR3185495",
+        "sha256": "2c847b3717b90f9f46fa97b84a379fdf0bffb643d067d157b04e7b25121d51cc",
+        "stage": "c3-first",
+        "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3185495/SRR3185495.fastq.gz"
+      },
+      "inserts": "7e5c16a433f4de337f09c03416a60e8cf1f7b38940c44b189d8331ed53aa24f5",
+      "retained": {
+        "25": 334223,
+        "26": 362019,
+        "27": 474852,
+        "28": 844240,
+        "29": 1410887,
+        "30": 1169565,
+        "31": 533629,
+        "32": 126500
+      },
+      "status": {
+        "absent": 355034,
+        "kept": 5255915,
+        "length": 2838037,
+        "multiple": 18,
+        "quality": 183275
+      },
+      "trimmed_lengths": {
+        "16": 65687,
+        "17": 63667,
+        "18": 61276,
+        "19": 74987,
+        "20": 127863,
+        "21": 395694,
+        "22": 775688,
+        "23": 671952,
+        "24": 441421,
+        "25": 344861,
+        "26": 374175,
+        "27": 491018,
+        "28": 873244,
+        "29": 1459893,
+        "30": 1211267,
+        "31": 553680,
+        "32": 131052,
+        "33": 47332,
+        "34": 30881,
+        "35": 28430,
+        "36": 22956,
+        "37": 17862,
+        "38": 12341
+      }
+    },
+    "table": "defc38c964c25a4159d73ecdd086616454d59bf999df00ccc8d50e3409340532",
+    "tests": [
+      {
+        "adjusted": 1.0,
+        "against": "control",
+        "aggregate_above": true,
+        "higher": 7,
+        "lower": 7,
+        "p": 0.604736328125,
+        "passes": false,
+        "region": "left",
+        "ties": 313
+      },
+      {
+        "adjusted": 1.0,
+        "against": "adjacent",
+        "aggregate_above": true,
+        "higher": 6,
+        "lower": 20,
+        "p": 0.9987530410289764,
+        "passes": false,
+        "region": "left",
+        "ties": 301
+      },
+      {
+        "adjusted": 1.0,
+        "against": "control",
+        "aggregate_above": false,
+        "higher": 3,
+        "lower": 11,
+        "p": 0.9935302734375,
+        "passes": false,
+        "region": "right",
+        "ties": 313
+      },
+      {
+        "adjusted": 1.0,
+        "against": "adjacent",
+        "aggregate_above": true,
+        "higher": 4,
+        "lower": 21,
+        "p": 0.9999217391014099,
+        "passes": false,
+        "region": "right",
+        "ties": 302
+      },
+      {
+        "adjusted": 1.0,
+        "against": "control",
+        "aggregate_above": true,
+        "higher": 28,
+        "lower": 45,
+        "p": 0.9827920431659125,
+        "passes": false,
+        "region": "interior",
+        "ties": 254
+      },
+      {
+        "adjusted": 0.05639544914323835,
+        "against": "adjacent",
+        "aggregate_above": true,
+        "higher": 34,
+        "lower": 15,
+        "p": 0.004699620761936529,
+        "passes": false,
+        "region": "interior",
+        "ties": 278
+      }
+    ],
+    "verified": true
+  },
+  "independent_samples_verified": false,
+  "leads": [],
+  "second": {
+    "aggregates": {
+      "all_candidate": {
+        "adjacent": {
+          "different": 258,
+          "exposure": 680901404396,
+          "minus": 113,
+          "plus": 278,
+          "rate": 0.57423879,
+          "reads": 391,
+          "sites": 539,
+          "supported": 11
+        },
+        "interior": {
+          "different": 18625,
+          "exposure": 1900020947955,
+          "minus": 17566,
+          "plus": 19350,
+          "rate": 19.42925947,
+          "reads": 36916,
+          "sites": 539,
+          "supported": 29
+        },
+        "left": {
+          "different": 32,
+          "exposure": 81118385542,
+          "minus": 7,
+          "plus": 70,
+          "rate": 0.94922994,
+          "reads": 77,
+          "sites": 539,
+          "supported": 2
+        },
+        "right": {
+          "different": 47,
+          "exposure": 81189119935,
+          "minus": 15,
+          "plus": 122,
+          "rate": 1.68741822,
+          "reads": 137,
+          "sites": 539,
+          "supported": 3
+        }
+      },
+      "all_control": {
+        "adjacent": {
+          "different": 2258,
+          "exposure": 735135503782,
+          "minus": 4197,
+          "plus": 2217,
+          "rate": 8.7249221,
+          "reads": 6414,
+          "sites": 585,
+          "supported": 50
+        },
+        "interior": {
+          "different": 19403,
+          "exposure": 2029907446099,
+          "minus": 33829,
+          "plus": 19644,
+          "rate": 26.34258035,
+          "reads": 53473,
+          "sites": 585,
+          "supported": 59
+        },
+        "left": {
+          "different": 141,
+          "exposure": 84479595915,
+          "minus": 124,
+          "plus": 472,
+          "rate": 7.05495799,
+          "reads": 596,
+          "sites": 585,
+          "supported": 12
+        },
+        "right": {
+          "different": 239,
+          "exposure": 87753879329,
+          "minus": 444,
+          "plus": 378,
+          "rate": 9.36710726,
+          "reads": 822,
+          "sites": 585,
+          "supported": 13
+        }
+      },
+      "all_mobile": {
+        "body": {
+          "different": 18147,
+          "exposure": 628397989918,
+          "minus": 62470,
+          "plus": 7695,
+          "rate": 111.65694532,
+          "reads": 70165,
+          "sites": 88,
+          "supported": 44
+        }
+      },
+      "matched_candidate": {
+        "adjacent": {
+          "different": 244,
+          "exposure": 413994502076,
+          "minus": 109,
+          "plus": 268,
+          "rate": 0.91064011,
+          "reads": 377,
+          "sites": 327,
+          "supported": 11
+        },
+        "interior": {
+          "different": 11215,
+          "exposure": 1114536793227,
+          "minus": 10938,
+          "plus": 11502,
+          "rate": 20.13392482,
+          "reads": 22440,
+          "sites": 327,
+          "supported": 19
+        },
+        "left": {
+          "different": 30,
+          "exposure": 49224686680,
+          "minus": 6,
+          "plus": 69,
+          "rate": 1.52362575,
+          "reads": 75,
+          "sites": 327,
+          "supported": 2
+        },
+        "right": {
+          "different": 41,
+          "exposure": 49255736955,
+          "minus": 13,
+          "plus": 118,
+          "rate": 2.65958867,
+          "reads": 131,
+          "sites": 327,
+          "supported": 2
+        }
+      },
+      "matched_control": {
+        "adjacent": {
+          "different": 1109,
+          "exposure": 411262053878,
+          "minus": 3061,
+          "plus": 189,
+          "rate": 7.90250394,
+          "reads": 3250,
+          "sites": 327,
+          "supported": 26
+        },
+        "interior": {
+          "different": 5602,
+          "exposure": 1100913678955,
+          "minus": 6544,
+          "plus": 3509,
+          "rate": 9.13150612,
+          "reads": 10053,
+          "sites": 327,
+          "supported": 28
+        },
+        "left": {
+          "different": 34,
+          "exposure": 47250898697,
+          "minus": 30,
+          "plus": 9,
+          "rate": 0.82538113,
+          "reads": 39,
+          "sites": 327,
+          "supported": 2
+        },
+        "right": {
+          "different": 110,
+          "exposure": 49171873438,
+          "minus": 344,
+          "plus": 7,
+          "rate": 7.13822711,
+          "reads": 351,
+          "sites": 327,
+          "supported": 5
+        }
+      }
+    },
+    "background": {
+      "family": {
+        "Athena": 278,
+        "Avmar1": 53
+      },
+      "no_unique_vote": {
+        "candidate": {
+          "multiple": 194
+        },
+        "control": {
+          "ambiguous": 11,
+          "multiple": 9653
+        },
+        "mobile": {
+          "ambiguous": 5,
+          "multiple": 278193
+        }
+      }
+    },
+    "counted": "b4e0dedea46169376b8d7eef44150c3bc02ee7b8067f924748bcf883be6b4f69",
+    "distinct": 59150,
+    "lock": "d111763b59672c3da09aeef7a906dc7abed5f0a499679efb0562e9421ab1e72a",
+    "placed": 168991,
+    "qc": {
+      "adapter": "AGATCGGAAGAG",
+      "file": {
+        "bytes": "486426621",
+        "experiment": "SRX1600134",
+        "md5": "a520ed22c912b0915a22d7ecf4d16e88",
+        "reads": "13152441",
+        "run": "SRR3187155",
+        "sha256": "337058a22d774c7811c28db866e62e05828ee30fe088ae9217e6f6962e11bd5b",
+        "stage": "c3-second",
+        "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3187155/SRR3187155.fastq.gz"
+      },
+      "inserts": "3268ecc35786beaa916f62e3d09a0f970203c81982c0e38dbc9fae19f58e6d3b",
+      "retained": {
+        "25": 659731,
+        "26": 766521,
+        "27": 950052,
+        "28": 1524956,
+        "29": 2218779,
+        "30": 1662114,
+        "31": 773353,
+        "32": 195970
+      },
+      "status": {
+        "absent": 730807,
+        "kept": 8751476,
+        "length": 3343774,
+        "multiple": 26,
+        "quality": 326358
+      },
+      "trimmed_lengths": {
+        "16": 129948,
+        "17": 143958,
+        "18": 137917,
+        "19": 158990,
+        "20": 223069,
+        "21": 522643,
+        "22": 765190,
+        "23": 529127,
+        "24": 535675,
+        "25": 682733,
+        "26": 793849,
+        "27": 984519,
+        "28": 1581126,
+        "29": 2300380,
+        "30": 1726145,
+        "31": 805159,
+        "32": 203923,
+        "33": 72705,
+        "34": 36368,
+        "35": 24570,
+        "36": 24277,
+        "37": 21719,
+        "38": 17618
+      }
+    },
+    "table": "6e650869b7e3b641e1ef3925fe8c2deb8e527da1b6a133e9ff8262dafced0964",
+    "tests": [
+      {
+        "adjusted": 1.0,
+        "against": "control",
+        "aggregate_above": true,
+        "higher": 7,
+        "lower": 15,
+        "p": 0.9737606048583984,
+        "passes": false,
+        "region": "left",
+        "ties": 305
+      },
+      {
+        "adjusted": 1.0,
+        "against": "adjacent",
+        "aggregate_above": true,
+        "higher": 7,
+        "lower": 26,
+        "p": 0.9998379682656378,
+        "passes": false,
+        "region": "left",
+        "ties": 294
+      },
+      {
+        "adjusted": 1.0,
+        "against": "control",
+        "aggregate_above": false,
+        "higher": 3,
+        "lower": 13,
+        "p": 0.9979095458984375,
+        "passes": false,
+        "region": "right",
+        "ties": 311
+      },
+      {
+        "adjusted": 1.0,
+        "against": "adjacent",
+        "aggregate_above": true,
+        "higher": 3,
+        "lower": 27,
+        "p": 0.9999995660036802,
+        "passes": false,
+        "region": "right",
+        "ties": 297
+      },
+      {
+        "adjusted": 1.0,
+        "against": "control",
+        "aggregate_above": true,
+        "higher": 29,
+        "lower": 54,
+        "p": 0.9979803955566653,
+        "passes": false,
+        "region": "interior",
+        "ties": 244
+      },
+      {
+        "adjusted": 0.7135227153566177,
+        "against": "adjacent",
+        "aggregate_above": true,
+        "higher": 31,
+        "lower": 19,
+        "p": 0.05946022627971814,
+        "passes": false,
+        "region": "interior",
+        "ties": 277
+      }
+    ],
+    "verified": true
+  },
+  "verdict": "unresolved",
+  "verified": true
+}

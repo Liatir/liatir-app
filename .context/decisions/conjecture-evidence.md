@@ -410,3 +410,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. Treat SRR3185495 as the first observation only. Exclude all shared placements from support. [Evidence](../state/roadmap/claude-conjectures.md#first-small-rna-file).
 
 30 December 2026. Both file-level checks passed, permitting only the twelve published comparisons and the check at the same locations. [Evidence](../state/roadmap/claude-conjectures.md#second-small-rna-file).
+
+30 December 2026. Close this small RNA study as unresolved. No specific enrichment met the frozen criteria. Do not reinterpret a few active sites as evidence for cutting and do not assume two separate biological sources. No additional study is authorized. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-outcome).
