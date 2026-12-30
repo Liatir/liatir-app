@@ -409,3 +409,7 @@ Rental yohgysxho0znuy, EU-RO-1, Secure cpu5g 2 processors, 8 GB RAM and 30 GB te
 ## All control model groups copied
 
 [Invoice five](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/rental-5.json) includes the timeout, copy and offline regression test. The 46,303.751 seconds cost $1.23679. The combined amount through rental 5 is $13.46248. Group 060 returned 605 exact matches and ended at 05:00:48 UTC. On rental 6 every archive passed a second off-host digest check before the deletion at 05:01:23 UTC (204, fresh lookup 404). No persistent disk. The [ledger](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/transfer-groups.tsv) now covers all 61 groups, offsets 0 through 61,149 exclusive. This ends acquisition. Reconcile all entries and run the blinded comparison before interpreting any ranks.
+
+## Comparison server
+
+RunPod returned cvkfj33bygwaog, Secure EU-RO-1, cpu3g, 32 processors and 128 GB RAM. This class supplies the required width and memory in the data centre with a working transfer channel. Created at 05:02:12 UTC on 30 December with automatic stop at 08:32:06. Price $1.28/hour plus up to about $0.0445/hour for 320 GB temporary disk, estimated ceiling $4.64. No persistent disk. Use 687c4390 for the comparison, the same package lock as the transfer, and verify all [input groups](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/transfer-groups.tsv) before use.
