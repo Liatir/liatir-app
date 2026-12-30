@@ -374,3 +374,7 @@ The frozen test succeeded on all three ciliate cutters. All three rely on the sa
 Measure fresh downloads and local searches separately. Do not conflate an unavailable link with a retrieval failure, or treat a weak overall model as a missing protein. [Evidence](../state/roadmap/claude-conjectures.md#timing-protocol-after-passing-controls).
 
 The first fixed panel passes all checks. Individual downloads dominate this measurement. Do not remove any unlinked controls from the next denominator. [Evidence](../state/roadmap/claude-conjectures.md#timing-with-confident-models).
+
+Close B2. Retain all unlinked entries in the reported denominator. Neither of the two trials ranked bdelloids or made new structure predictions. [Evidence](../state/roadmap/claude-conjectures.md#timing-with-missing-and-weak-models).
+
+The experimental part of A and B ends with the independent checks and deletion of the last temporary server. Reconcile only the seven study identifiers and wait for complete billing data without polling. [Evidence](../state/roadmap/claude-conjectures.md#comparison-server-removed).

@@ -101,13 +101,15 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · Release the four controls | Passed | 30 December 2026 | [Cutter ranks 1, 1, 2 and repair rank 5](claude-conjectures.md#control-ranking-outcome) | Rental 7 |
 | B2 · Fix the measurement procedure | Published before measurement | 30 December 2026 | [Order, checks and boundaries](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#timing-after-the-cutter-pass) | Rental 7 |
 | B2 · Time 100 confident controls | Complete | 30 December 2026 | [100 exact files from 100 requests](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-existing.json), 107.70 s | Rental 7, about $0.040 equivalent |
+| B2 · Time missing and low confidence controls | Complete | 30 December 2026 | [50 unlinked, 50 exact low confidence files, no request failures](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-mixed.json). 55.03 s | Rental 7, about $0.020 equivalent |
+| Cleanup · Last copies and rental 7 | All seven absent, temporary keys removed | 30 December 2026 | [Receipts and checks](claude-conjectures.md#comparison-server-removed) | Last two bills pending |
 | B1 · Time the search in a few species | Complete at the fallback. No eligible pair, no price per pair | 29 December 2026 | [Timings and recovery](claude-conjectures.md#animal-timing-and-third-invoice) | $1.82703 standalone equivalent included above |
-| B2 · Time protein and structure searches on controls | Eligible after A2 | 30 December 2026 | [Preselected panels](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-controls.json) | Rental 7 |
+| B2 · Time protein and structure searches on controls | Complete, independent checks passed | 30 December 2026 | [Preselected panels](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-controls.json) | Rental 7 |
 | B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
 | Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
 | C1 · Owner approves species and price, rules published | Stopped. No eligible, adequately powered pair | | | |
 | C1 · Animals scored once and recounted | Planned | | | |
-| C2 · Owner approves protein sets and price, rules published | Waiting for B2 | | | |
+| C2 · Owner approves protein sets and price, rules published | Not authorized. Individual file retrieval sets the time scale | | | |
 | C2 · Candidates ranked once and checked | Planned | | | |
 | C3 · Owner approves RNA collections and price, rules published | Not authorized. Short RNA only for consideration | | | |
 | C3 · Both RNA questions scored once and recounted | Planned | | | |
