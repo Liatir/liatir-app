@@ -350,3 +350,5 @@ Only pairs that also retain the required domain order can support conservation. 
 30 December 2026. A network timeout with no server response can be resumed once from a verified contiguous prefix on the same instance. A service block cannot. The first unreturned file remains in the denominator. [Evidence](../state/roadmap/claude-conjectures.md#transport-interruption).
 
 30 December 2026. Repeated connection losses during ordinary off-host transfers supersede the same-host requirement for the network leg only. The original host independently checked the prefix before deletion. Require the exact archived bundle and both checks again after restoration. Never switch instances after a service refusal. [Evidence](../state/roadmap/claude-conjectures.md#verified-partial-group).
+
+30 December 2026. Preserve the interrupted and resumed receipts under different names. Require full membership and independent checks of the completed group. [Evidence](../state/roadmap/claude-conjectures.md#control-transfer-restored-in-romania).
