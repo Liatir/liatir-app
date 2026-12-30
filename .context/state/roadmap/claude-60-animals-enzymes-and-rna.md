@@ -102,21 +102,21 @@ Update this table, commit and push after each finished step. Give the public rev
 | B2 · Fix the measurement procedure | Published before measurement | 30 December 2026 | [Order, checks and boundaries](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#timing-after-the-cutter-pass) | Rental 7 |
 | B2 · Time 100 confident controls | Complete | 30 December 2026 | [100 exact files from 100 requests](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-existing.json), 107.70 s | Rental 7, about $0.040 equivalent |
 | B2 · Time missing and low confidence controls | Complete | 30 December 2026 | [50 unlinked, 50 exact low confidence files, no request failures](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-mixed.json). 55.03 s | Rental 7, about $0.020 equivalent |
-| Cleanup · Last copies and rental 7 | All seven absent, temporary keys removed | 30 December 2026 | [Receipts and checks](claude-conjectures.md#comparison-server-removed) | Last two bills pending |
+| Cleanup · Last copies and rental 7 | All seven absent, temporary keys removed | 30 December 2026 | [Receipts and checks](claude-conjectures.md#comparison-server-removed) | [Last two invoices](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/rentals-6-7.json) $0.446683 and $0.402763 |
 | A and B · Review sensitivity, timing and future ceilings | Complete | 30 December 2026 | [Recommendation](claude-conjectures.md#options-after-the-three-trials) | No C spending |
 | B1 · Time the search in a few species | Complete at the fallback. No eligible pair, no price per pair | 29 December 2026 | [Timings and recovery](claude-conjectures.md#animal-timing-and-third-invoice) | $1.82703 standalone equivalent included above |
 | B2 · Time protein and structure searches on controls | Complete, independent checks passed | 30 December 2026 | [Preselected panels](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-controls.json) | Rental 7 |
-| B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
-| Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
+| B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for masked processing, 33 and 49 s for simulated processing. Full Liatir runs took 322.53, 1,086.46, 35.20 and 50.53 s | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
+| Close A and B · Verified copies, servers removed, measured costs and recommendation | Closed with limitations documented. Stop before C | 30 December 2026 | [Final report](claude-conjectures.md#close-of-controls-and-timing) | $14.311930 total |
 | C1 · Owner approves species and price, rules published | Stopped. No eligible, adequately powered pair | | | |
 | C1 · Animals scored once and recounted | Closed before scoring | | | |
 | C2 · Owner approves protein sets and price, rules published | Not authorized. Individual file retrieval sets the time scale | | | |
 | C2 · Candidates ranked once and checked | Deferred | | | |
 | C3 · Owner approves RNA collections and price, rules published | Not authorized. Short RNA only for consideration | | | |
 | C3 · Both RNA questions scored once and recounted | Gene arm closed. Short-RNA decision pending | | | |
-| Reports, costs and verified removal of all study resources | Planned | | | |
+| Reports, costs and verified removal of all study resources | Done for A and B. C remains unauthorized | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
-**Next action.** Stop before C. The three A and B stages have concluded. The owner extended the initial $20 allowance to the prepaid RunPod balance for A and B on 29 December. No further spending is authorized.
+**Next action.** Stop before C. The [final A and B bill](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) was **$14.31**. The three A and B stages have concluded. The owner extended the initial $20 allowance to the prepaid RunPod balance for A and B on 29 December. No further spending is authorized.
 
 **Recommendation.** [Consider short RNA first](claude-conjectures.md#options-after-the-three-trials) under a separate $2 ceiling. Defer the enzyme search. No other species pair or gene contrast can answer its question with these data.
 

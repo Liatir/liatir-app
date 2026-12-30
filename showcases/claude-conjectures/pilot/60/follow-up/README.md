@@ -250,3 +250,23 @@ All three cutters used the same sequence family. None gained a point from struct
 Fifty mixed controls had no link. Missing files keep a zero structural contribution without excluding a gene. [Six catalogues](../candidate-enzymes/evidence/group-audit.json) have 13,153 missing links in 326,217 entries (4.032%). This is a first estimate of the prediction gap. Aliases may reduce it, poor local confidence and absent or changed files may increase it. Separately, [A. vaga](../candidate-enzymes/evidence/catalogue.json) has 32,378 translations for 31,582 genes in GCA_021613535.1. The older assembly has no gene models. Its missing-model count is unknown.
 
 At the tested pace the two panels independently project 91.319 hours for 313,064 individual requests and 92–100 GB of uncompressed downloads. This assumes one request per linked record before deduplication. No deciding model was opened. See [the decision and separate budgets](../../../../../.context/state/roadmap/claude-conjectures.md#options-after-the-three-trials) before any new work.
+
+## Final A and B bill
+
+RunPod billed **$14.311930** including the setup, failures, idle intervals, retests, transfer and teardown of all seven study rentals. This is the sum of charges by identifier, independent of other account activity. The 137,833.006 billed seconds include overlapping servers. Compute accounts for $13.700935, temporary disks $0.610995 and GPUs $0. Per-trial cost equivalents describe shared use and are already included. Prices below exclude disk in the hourly column and include it in the billed total. Amounts are rounded independently.
+
+| Rental | RunPod identifier | Processors | Compute per hour | Temporary GB | Billed seconds | Billed USD |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | `mnwm5tj8uixhf3` | 8 | $0.368 | 120 | 1855.341 | $0.197990 |
+| 2 | `aqw2oe0xd8j9yb` | 32 | $1.472 | 480 | 12632.786 | $5.393184 |
+| 3 | `p3kgke1rdygpoh` | 32 | $1.472 | 480 | 12609.548 | $5.389237 |
+| 4 | `4v0brir2psdz7k` | 2 | $0.092 | 30 | 46622.437 | $1.245282 |
+| 5 | `2gd2xrq8bb1kao` | 2 | $0.092 | 30 | 46303.751 | $1.236790 |
+| 6 | `yohgysxho0znuy` | 2 | $0.092 | 30 | 16718.038 | $0.446683 |
+| 7 | `cvkfj33bygwaog` | 32 | $1.280 | 320 | 1091.105 | $0.402763 |
+
+[Rentals 1 and 2](evidence/rentals-1-2.json) · [3](evidence/rental-3.json) · [4](evidence/rental-4.json) · [5](evidence/rental-5.json) · [6 and 7](evidence/rentals-6-7.json). The last two hourly statements were read at 06:25 UTC on 30 December after both deletions. The last billed durations agree with the recorded rental intervals to within one second. Each hourly component and total was reconciled against the corresponding per-server statement.
+
+Rental 2 stopped before some outputs could be collected. The lost outputs cannot serve as evidence. The needed checks were rerun, with off-server verification for the accepted outputs. The later transfer interruptions and their recoveries are preserved in the [progress ledger](../../../../../.context/state/roadmap/claude-60-animals-enzymes-and-rna.md#progress). Every study Pod was deleted and its absence verified. There were no persistent mounts to retain. The [last eleven archives and key cleanup](../../../../../.context/state/roadmap/claude-conjectures.md#comparison-server-removed) were checked. A final list including cluster members showed only the seven untouched, stopped CellGemma Pods.
+
+The three control and timing questions are closed. C has not started. The [proposed budgets](../../../../../.context/state/roadmap/claude-conjectures.md#options-after-the-three-trials) require a new decision.

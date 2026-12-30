@@ -380,3 +380,5 @@ Close B2. Retain all unlinked entries in the reported denominator. Neither of th
 The experimental part of A and B ends with the independent checks and deletion of the last temporary server. Reconcile only the seven study identifiers and wait for complete billing data without polling. [Evidence](../state/roadmap/claude-conjectures.md#comparison-server-removed).
 
 30 December 2026. Stop before C. Recommend only a separately approved short-RNA check first, at most $2. Defer the full enzyme list and new predictions. Decline an animal expansion on these data and a gene or treatment test on the current annotations and samples. [Evidence](../state/roadmap/claude-conjectures.md#options-after-the-three-trials).
+
+30 December 2026. Close all three controls and timing questions at the [verified combined charge](../state/roadmap/claude-conjectures.md#close-of-controls-and-timing) of $14.311930. The original $20 would have covered the final bill. No top-up was made. No permission carries forward to C. Preserve the technical failures and missing specimen identities alongside the successful controls.

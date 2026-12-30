@@ -1,0 +1,109 @@
+[
+  {
+    "id": "yohgysxho0znuy",
+    "records": [
+      {
+        "cpuAmount": 0.05605018208734691,
+        "diskAmount": 0.00277777761220932,
+        "diskSpaceBilledGb": 30,
+        "endTime": "2026-12-30T01:00:00Z",
+        "gpuAmount": 0,
+        "podId": "yohgysxho0znuy",
+        "startTime": "2026-12-30T00:00:00Z",
+        "timeBilledMs": 2193268,
+        "totalAmount": 0.05882795969955623
+      },
+      {
+        "cpuAmount": 0.09199279313907027,
+        "diskAmount": 0.00416666641831398,
+        "diskSpaceBilledGb": 30,
+        "endTime": "2026-12-30T02:00:00Z",
+        "gpuAmount": 0,
+        "podId": "yohgysxho0znuy",
+        "startTime": "2026-12-30T01:00:00Z",
+        "timeBilledMs": 3599718,
+        "totalAmount": 0.09615945955738425
+      },
+      {
+        "cpuAmount": 0.09206795273348689,
+        "diskAmount": 0.00416666641831398,
+        "diskSpaceBilledGb": 30,
+        "endTime": "2026-12-30T03:00:00Z",
+        "gpuAmount": 0,
+        "podId": "yohgysxho0znuy",
+        "startTime": "2026-12-30T02:00:00Z",
+        "timeBilledMs": 3602659,
+        "totalAmount": 0.09623461915180087
+      },
+      {
+        "cpuAmount": 0.09192974818870425,
+        "diskAmount": 0.00416666641831398,
+        "diskSpaceBilledGb": 30,
+        "endTime": "2026-12-30T04:00:00Z",
+        "gpuAmount": 0,
+        "podId": "yohgysxho0znuy",
+        "startTime": "2026-12-30T03:00:00Z",
+        "timeBilledMs": 3597251,
+        "totalAmount": 0.09609641460701823
+      },
+      {
+        "cpuAmount": 0.09215946681797504,
+        "diskAmount": 0.00416666641831398,
+        "diskSpaceBilledGb": 30,
+        "endTime": "2026-12-30T05:00:00Z",
+        "gpuAmount": 0,
+        "podId": "yohgysxho0znuy",
+        "startTime": "2026-12-30T04:00:00Z",
+        "timeBilledMs": 3606240,
+        "totalAmount": 0.09632613323628902
+      },
+      {
+        "cpuAmount": 0.003038606606423855,
+        "diskAmount": 0,
+        "diskSpaceBilledGb": 30,
+        "endTime": "2026-12-30T06:00:00Z",
+        "gpuAmount": 0,
+        "podId": "yohgysxho0znuy",
+        "startTime": "2026-12-30T05:00:00Z",
+        "timeBilledMs": 118902,
+        "totalAmount": 0.003038606606423855
+      }
+    ],
+    "totals": {
+      "cpuAmount": 0.4272387495730072,
+      "diskAmount": 0.01944444328546524,
+      "gpuAmount": 0,
+      "totalAmount": 0.44668319285847247
+    },
+    "createdAt": "2026-12-30T00:22:45.4Z",
+    "price": 0.092,
+    "vcpu": 2,
+    "disk": 30
+  },
+  {
+    "id": "cvkfj33bygwaog",
+    "records": [
+      {
+        "cpuAmount": 0.38794844411313534,
+        "diskAmount": 0.014814814552664757,
+        "diskSpaceBilledGb": 320,
+        "endTime": "2026-12-30T06:00:00Z",
+        "gpuAmount": 0,
+        "podId": "cvkfj33bygwaog",
+        "startTime": "2026-12-30T05:00:00Z",
+        "timeBilledMs": 1091105,
+        "totalAmount": 0.4027632586658001
+      }
+    ],
+    "totals": {
+      "cpuAmount": 0.38794844411313534,
+      "diskAmount": 0.014814814552664757,
+      "gpuAmount": 0,
+      "totalAmount": 0.4027632586658001
+    },
+    "createdAt": "2026-12-30T05:02:12.249Z",
+    "price": 1.28,
+    "vcpu": 32,
+    "disk": 320
+  }
+]
