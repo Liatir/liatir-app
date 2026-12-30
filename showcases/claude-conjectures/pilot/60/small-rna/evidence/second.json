@@ -1,0 +1,83 @@
+{
+  "background": {
+    "family": {
+      "Athena": 278,
+      "Avmar1": 53
+    },
+    "no_unique_vote": {
+      "candidate": {
+        "multiple": 194
+      },
+      "control": {
+        "ambiguous": 11,
+        "multiple": 9653
+      },
+      "mobile": {
+        "ambiguous": 5,
+        "multiple": 278193
+      }
+    }
+  },
+  "counted": "b4e0dedea46169376b8d7eef44150c3bc02ee7b8067f924748bcf883be6b4f69",
+  "distinct": 59150,
+  "lock": "d111763b59672c3da09aeef7a906dc7abed5f0a499679efb0562e9421ab1e72a",
+  "placed": 168991,
+  "qc": {
+    "adapter": "AGATCGGAAGAG",
+    "file": {
+      "bytes": "486426621",
+      "experiment": "SRX1600134",
+      "md5": "a520ed22c912b0915a22d7ecf4d16e88",
+      "reads": "13152441",
+      "run": "SRR3187155",
+      "sha256": "337058a22d774c7811c28db866e62e05828ee30fe088ae9217e6f6962e11bd5b",
+      "stage": "c3-second",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3187155/SRR3187155.fastq.gz"
+    },
+    "inserts": "3268ecc35786beaa916f62e3d09a0f970203c81982c0e38dbc9fae19f58e6d3b",
+    "retained": {
+      "25": 659731,
+      "26": 766521,
+      "27": 950052,
+      "28": 1524956,
+      "29": 2218779,
+      "30": 1662114,
+      "31": 773353,
+      "32": 195970
+    },
+    "status": {
+      "absent": 730807,
+      "kept": 8751476,
+      "length": 3343774,
+      "multiple": 26,
+      "quality": 326358
+    },
+    "trimmed_lengths": {
+      "16": 129948,
+      "17": 143958,
+      "18": 137917,
+      "19": 158990,
+      "20": 223069,
+      "21": 522643,
+      "22": 765190,
+      "23": 529127,
+      "24": 535675,
+      "25": 682733,
+      "26": 793849,
+      "27": 984519,
+      "28": 1581126,
+      "29": 2300380,
+      "30": 1726145,
+      "31": 805159,
+      "32": 203923,
+      "33": 72705,
+      "34": 36368,
+      "35": 24570,
+      "36": 24277,
+      "37": 21719,
+      "38": 17618
+    }
+  },
+  "table": "6e650869b7e3b641e1ef3925fe8c2deb8e527da1b6a133e9ff8262dafced0964",
+  "verified": true
+}
