@@ -538,3 +538,7 @@ On 30 December 2026 at 13:10:36.469 UTC `git ls-remote origin refs/heads/main` r
 ## Small RNA transport stop
 
 The package from b4566b7d passed its digest check. Liatir runs 072f4449-f5e2-4781-91f0-0ec944b6c2a6 and 49a63a54-f139-4c3c-b557-94704a15fdec failed on an unavailable HTTPS connection to ftp.sra.ebi.ac.uk. No file was created, verified or opened. The two failure archives were verified off-host (34f3415d65449a2787510d6c7ab54e3f99b9b7572e25b379b21f938a6b41152f and 9e8279b9a47f253429ea575e3f0ad9fe8d3538927ea224eb4286ce713c0ed54b). Use the allowed transport retry in a fresh directory. Reuse the archived ENA mirror connector, unchanged list and hashes, rerun both non-study controls and publish the new package digest before obtaining any RNA.
+
+## Small RNA transfer package
+
+The 5b67e595 bundle is `a159f2d52520b10a347ad17975cb6ad7aa4e3bc5671c8fed854efac6b7f94241`. The actual source difference on the server is the import, transfer call and its record. All subsequent digest guards, trimming, scoring, tests and input identities are unchanged. The run uses /data/mirror for fresh Liatir workspaces with the original normalized input table and retained reference archives.
