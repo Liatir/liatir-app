@@ -354,3 +354,5 @@ Only pairs that also retain the required domain order can support conservation. 
 30 December 2026. Preserve the interrupted and resumed receipts under different names. Require full membership and independent checks of the completed group. [Evidence](../state/roadmap/claude-conjectures.md#control-transfer-restored-in-romania).
 
 30 December 2026. Preserve both the failed run and the recovered run in the evidence. Use each recovered response once. [Evidence](../state/roadmap/claude-conjectures.md#restored-transfer-completed).
+
+30 December 2026. After checked transfer completion use the verified EU-RO-1 location for the full comparison. Restore group 045 from the fixed archive, retaining the failed attempt separately. [Evidence](../state/roadmap/claude-conjectures.md#all-control-model-groups-copied).

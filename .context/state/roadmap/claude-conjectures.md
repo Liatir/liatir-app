@@ -405,3 +405,7 @@ Rental yohgysxho0znuy, EU-RO-1, Secure cpu5g 2 processors, 8 GB RAM and 30 GB te
 ## Restored transfer completed
 
 [Group 045](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/group-045.json) preserved the 429 prior files, requested the remaining 595 in order and matched all 1,024. Run bde7ec81-b404-412b-9c11-3536c32f6251 (629.492 seconds). Verified archive 915df5c6390d5cb5e6e262e2f7db3bb69480a8a134e7e81401a6bad69dd82abc at 00:36:30 UTC. Resume at 046 automatically after both checks.
+
+## All control model groups copied
+
+[Invoice five](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/rental-5.json) includes the timeout, copy and offline regression test. The 46,303.751 seconds cost $1.23679. The combined amount through rental 5 is $13.46248. Group 060 returned 605 exact matches and ended at 05:00:48 UTC. On rental 6 every archive passed a second off-host digest check before the deletion at 05:01:23 UTC (204, fresh lookup 404). No persistent disk. The [ledger](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/transfer-groups.tsv) now covers all 61 groups, offsets 0 through 61,149 exclusive. This ends acquisition. Reconcile all entries and run the blinded comparison before interpreting any ranks.
