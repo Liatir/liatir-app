@@ -11,7 +11,8 @@ echo '374d4ba9f4b7af93b23a0152f47d15ac87cb78d0e4efa28c393753e9539b335b  annotati
 tar xzf annotation.tar.gz annotation
 tar xzf assay.tar.gz assay/index.json assay/genome.fa assay/design.json assay/families.fa
 tar -xOzf bundles.tar.gz dna/build/package-lock.json > "$base/package-lock.json"
-cp "$base/small-rna/inputs.tsv" .
+sed 's/\r$//' "$base/small-rna/inputs.tsv" > inputs.tsv
+echo 'bd96fc31a516ba78773444de4ff6b3511ea88758c4bdd2b8794462d9ac5e94d5  inputs.tsv' | sha256sum -c
 cd build
 apt-get update -qq
 apt-get install -qy curl ca-certificates xvfb psmisc xz-utils bzip2 python3 time python3-pysam \
