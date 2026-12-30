@@ -103,21 +103,22 @@ Update this table, commit and push after each finished step. Give the public rev
 | B2 · Time 100 confident controls | Complete | 30 December 2026 | [100 exact files from 100 requests](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-existing.json), 107.70 s | Rental 7, about $0.040 equivalent |
 | B2 · Time missing and low confidence controls | Complete | 30 December 2026 | [50 unlinked, 50 exact low confidence files, no request failures](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-mixed.json). 55.03 s | Rental 7, about $0.020 equivalent |
 | Cleanup · Last copies and rental 7 | All seven absent, temporary keys removed | 30 December 2026 | [Receipts and checks](claude-conjectures.md#comparison-server-removed) | Last two bills pending |
+| A and B · Review sensitivity, timing and future ceilings | Complete | 30 December 2026 | [Recommendation](claude-conjectures.md#options-after-the-three-trials) | No C spending |
 | B1 · Time the search in a few species | Complete at the fallback. No eligible pair, no price per pair | 29 December 2026 | [Timings and recovery](claude-conjectures.md#animal-timing-and-third-invoice) | $1.82703 standalone equivalent included above |
 | B2 · Time protein and structure searches on controls | Complete, independent checks passed | 30 December 2026 | [Preselected panels](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-controls.json) | Rental 7 |
 | B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
 | Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
 | C1 · Owner approves species and price, rules published | Stopped. No eligible, adequately powered pair | | | |
-| C1 · Animals scored once and recounted | Planned | | | |
+| C1 · Animals scored once and recounted | Closed before scoring | | | |
 | C2 · Owner approves protein sets and price, rules published | Not authorized. Individual file retrieval sets the time scale | | | |
-| C2 · Candidates ranked once and checked | Planned | | | |
+| C2 · Candidates ranked once and checked | Deferred | | | |
 | C3 · Owner approves RNA collections and price, rules published | Not authorized. Short RNA only for consideration | | | |
-| C3 · Both RNA questions scored once and recounted | Planned | | | |
+| C3 · Both RNA questions scored once and recounted | Gene arm closed. Short-RNA decision pending | | | |
 | Reports, costs and verified removal of all study resources | Planned | | | |
 
-**Next action.** Reconcile the 61 completed model groups and run the 32-processor comparison. As of 29 December the owner approved **A and B only, up to the available prepaid RunPod balance**. Warn the owner if more credit is needed. Stop before C. The $20 figure below is the original allowance.
+**Next action.** Stop before C. The three A and B stages have concluded. The owner extended the initial $20 allowance to the prepaid RunPod balance for A and B on 29 December. No further spending is authorized.
 
-**Recommendation.** Start with the controls for point 1. In parallel check whether we can recognize known cutters and whether the RNA can distinguish the rare pieces from the rest of the genome. Stop after the small trials. The best first expansion would be species with a second animal to check the first.
+**Recommendation.** [Consider short RNA first](claude-conjectures.md#options-after-the-three-trials) under a separate $2 ceiling. Defer the enzyme search. No other species pair or gene contrast can answer its question with these data.
 
 ## Start here
 
@@ -265,6 +266,8 @@ Publish the DNA list, gene boundaries, matched controls, samples by condition, u
 | Unresolved | Incomplete models, uncertain strain, low sensitivity, contamination or missing replication. | Too few unique matches, inadequate controls, disagreement or uncertain replication. |
 
 ## Time, price and the two approvals
+
+The estimates below record the original 27 December plan. Use [the revised projections after B](claude-conjectures.md#options-after-the-three-trials) for any further decision.
 
 **RunPod on 27 December.** The Pod catalogue (`list-cpu-types`, `list-gpu-types`) quoted Secure Cloud cpu5g at $0.046 per processor-hour, high stock in EUR-IS-1 for all three sizes. The optional NVIDIA A40 had low stock. [Temporary storage](https://docs.runpod.io/pods/pricing) costs $0.10 per GB per month. Estimates allow for the full disks below using a 720-hour month. No persistent or network disk is planned.
 
