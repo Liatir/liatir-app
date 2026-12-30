@@ -510,3 +510,7 @@ Two archive descriptions identify 8,632,279 and 13,152,441 reads of 50 letters. 
 ## Small RNA implementation
 
 The [Plugin](../../../showcases/claude-conjectures/pilot/60/small-rna/src/index.js) separates the DNA comparison, dry run, two independent library workspaces and agreement. The two paths count from windows and read patterns respectively. Local checks covered syntax only. Structural, numerical and synthetic checks run inside Liatir. Stop before archive access if the fixed DNA, eligibility, artificial checks or package receipts disagree.
+
+## Temporary small RNA server
+
+The live balance covered the approved $2. RunPod returned `w9lq76mqom85bg` in EUR-IS-1 at 13:04:13 UTC, secure cpu5g with 16 processors, 64 GB memory, 240 GB temporary disk only and automatic stop at 15:04:07 UTC. Hourly price $0.736 plus about $0.03334 for the disk, a two-hour allowance of about $1.54. The name, image, ports, launch command, rate and empty mount list were read back. The seven stopped CellGemma instances are outside this work.
