@@ -17,10 +17,11 @@ Update this table, commit and push after each finished step. Mark a step done on
 | Test 9: run, separate recount, shown to the owner, published | Done. Positive. The owner agreed on 30 December | 30 December 2026 | [Result](../../../showcases/claude-conjectures/pilot/60/species/README.md#result) and [log](../../../showcases/claude-conjectures/pilot/60/species/results/run.txt), in the commit that adds them. The full records stay in `E:/liatir-60/private/species` with checked hashes | |
 | Servers and temporary key deleted | Done. Only the seven stopped CellGemma Pods and no network disk are left | 26 December 2026 | Fresh lists from RunPod | $1.60 for tests 8 and 9 together |
 | Draft of the scientific article, for the owner to read | Done. Given to the owner on 26 December | 26 December 2026 | `E:/liatir-60/private/article/draft.pdf`, not public | |
+| Draft updated at the owner's request | Done. Small RNA test, identical shared segments, 2.2% instead of 2.5%, what the public egg data can and cannot tell, and the three trials that stopped at their controls | 30 December 2026 | Same file. The version of 26 December is kept beside it as `draft-2026-12-26.pdf` | $0 |
 
 - **Servers on now:** none. `liatir-60-hic` (`qsbm2ykwu1nl7r`, 16 processors, $0.736 an hour, from 14:23 UTC) and `liatir-60-parts` (`1obdaoob5zf9wc`, 4 processors, $0.184 an hour, for the side numbers of test 8) are deleted.
 - **Balance before the first server:** $26.84.
-- **Next action:** the owner decides about the article. Before it goes anywhere, update the draft: add the small RNA test, add the identical shared segments of test 9, and replace the 2.5% difference between the two species, which no saved record supports, with the 2.2% beside their places. The genomes, the letters of the segments and the places in the other genome stay private.
+- **Next action:** the owner reads the updated draft and decides about the article. It still lacks the author names. If the authors of the 2013 study say which files came from eggs, decide about that comparison first, because the draft names it as the main open question. The genomes, the letters of the segments and the places in the other genome stay private.
 
 ## Start here
 
