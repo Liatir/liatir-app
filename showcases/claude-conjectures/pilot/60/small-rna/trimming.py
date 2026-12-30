@@ -1,6 +1,5 @@
 """Blind adapter selection, two independent FASTQ paths and technical checks."""
 import gzip
-import subprocess as sp
 from collections import Counter,defaultdict
 import sys
 import os
@@ -130,8 +129,9 @@ if __name__=='__main__':
     [r]=[x for x in rows('../inputs.tsv') if x['stage']==stage]
     assert sha('../inputs.tsv')==read(lock/'index.json')['inputs']
     path=r['run']+'.fastq.gz'
-    sp.run(['curl','-fsSL','--retry','2','--max-time','600','--proto','=https','--proto-redir','=https',
-            '--output',path,r['url']],check=True)
+    from ranges import transfer
+    record=transfer(path,r['url'],r['md5'],r['bytes'],workers=4)
+    save('transfer.json',record)
     assert Path(path).stat().st_size==int(r['bytes']) and sha(path,'md5')==r['md5']
     r['sha256']=sha(path)
     save('download.json',r)

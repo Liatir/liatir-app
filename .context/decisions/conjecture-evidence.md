@@ -400,3 +400,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. The checks permit one use of each short RNA file with the exact published Plugin. The shared sample code limits the conclusion even if both files agree. [Evidence](../state/roadmap/claude-conjectures.md#artificial-small-rna-control).
 
 30 December 2026. Use the public version of 13:10:36 UTC for the deciding measurements. [Evidence](../state/roadmap/claude-conjectures.md#public-release-for-small-rna).
+
+30 December 2026. After two failed connections and no data, replace only the direct network call with the original masked-trial transfer helper. Require identical preflight evidence in a new directory. No retry of an interpreted RNA result is allowed. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-transport-stop).
