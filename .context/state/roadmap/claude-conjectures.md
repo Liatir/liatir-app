@@ -502,3 +502,7 @@ No animal pair passed the specimen and power checks. The original ten species ca
 ## Small RNA scope
 
 The owner authorized only the two previously reserved short-RNA files. The [original paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC4858778/) reports two indexed wild-type preparations. The public [sample register](../../../showcases/claude-conjectures/pilot/60/segment-rna/evidence/conditions.tsv) gives one submitted name and BioSample for both, with no strain field that connects the material to the founding animal. Treat them as two observations from one source. No independent replication or exact match to the DNA line can be claimed. The maximum possible conclusion is a descriptive lead. Keep gene activity, treatment comparisons, other species, enzyme ranking and predictions closed.
+
+## Small RNA comparison rules
+
+Two archive descriptions identify 8,632,279 and 13,152,441 reads of 50 letters. Their [ENA record](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/catalogue/sources.tsv) was retrieved on 27 December. The protocol checks both files against the genome, both forms, food and microbial controls and mobile DNA. It separates repeated matches, ordinary variation and adjacent DNA, sets thresholds before any measurements and requires independent verification. Publish the exact DNA lists and Plugin fingerprint before the deciding step.

@@ -115,6 +115,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Owner approves RNA collections and price, rules published | Short RNA approved, rules pending | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 ceiling |
 | C3 · Both RNA questions scored once and recounted | Gene arm closed. Small RNA pending | | | |
 | C3 · Small RNA only | Approved, descriptive comparison | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 maximum |
+| C3 · Small RNA design | Fixed before opening the files | 30 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md) and [inputs](../../../showcases/claude-conjectures/pilot/60/small-rna/inputs.tsv) | $0 |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
 **Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.

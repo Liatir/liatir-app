@@ -1,0 +1,3 @@
+stage	run	experiment	reads	bytes	md5	url
+c3-first	SRR3185495	SRX1598501	8632279	312746697	27e9bd3e3d26421f9df07a9ff99a513e	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3185495/SRR3185495.fastq.gz
+c3-second	SRR3187155	SRX1600134	13152441	486426621	a520ed22c912b0915a22d7ecf4d16e88	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR318/005/SRR3187155/SRR3187155.fastq.gz
