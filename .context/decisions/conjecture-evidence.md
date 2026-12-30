@@ -370,3 +370,5 @@ Keep the two rankings and family components sealed pending an exact independent 
 Both reconstructions agree exactly. Release the control identities once with the published rule and keep the verdict even if a required protein is missing from the first five. [Evidence](../state/roadmap/claude-conjectures.md#independent-scoring-check).
 
 The frozen test succeeded on all three ciliate cutters. All three rely on the same core family and none received shape points. This admits B2 only. Do not equate any high rank with evidence of a role in bdelloids. [Evidence](../state/roadmap/claude-conjectures.md#control-ranking-outcome).
+
+Measure fresh downloads and local searches separately. Do not conflate an unavailable link with a retrieval failure, or treat a weak overall model as a missing protein. [Evidence](../state/roadmap/claude-conjectures.md#timing-protocol-after-passing-controls).
