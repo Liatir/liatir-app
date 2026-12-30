@@ -413,3 +413,7 @@ Rental yohgysxho0znuy, EU-RO-1, Secure cpu5g 2 processors, 8 GB RAM and 30 GB te
 ## Comparison server
 
 RunPod returned cvkfj33bygwaog, Secure EU-RO-1, cpu3g, 32 processors and 128 GB RAM. This class supplies the required width and memory in the data centre with a working transfer channel. Created at 05:02:12 UTC on 30 December with automatic stop at 08:32:06. Price $1.28/hour plus up to about $0.0445/hour for 320 GB temporary disk, estimated ceiling $4.64. No persistent disk. Use 687c4390 for the comparison, the same package lock as the transfer, and verify all [input groups](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/transfer-groups.tsv) before use.
+
+## Restored comparison build
+
+Verified Liatir 1.2.0, Node 22.14.0, HMMER 3.4, Python 3.12.3 and Biopython 1.83 with the original package lock. The execution build of 687c4390 is ccfdd8a0304cac8c68b8e4064252314700003f3d10b06ff9637c44375f45c294. The earlier preparation build was separate. Use the same execution bundle across anonymous stages and retain it off-host (archive fc132024c8a64a093e624e44988dfc1612df71109925ee7fe1b893b9b89dc64f). Independently [compare restored files](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/audit-ledger.py) to the published run ledger, model choices and six catalogue totals before the family comparison.

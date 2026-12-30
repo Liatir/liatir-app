@@ -358,3 +358,5 @@ Only pairs that also retain the required domain order can support conservation. 
 30 December 2026. After checked transfer completion use the verified EU-RO-1 location for the full comparison. Restore group 045 from the fixed archive, retaining the failed attempt separately. [Evidence](../state/roadmap/claude-conjectures.md#all-control-model-groups-copied).
 
 30 December 2026. Use cpu3g in EU-RO-1 for the comparison. The cpu5g 32-processor offering was only available in the location with the interrupted connection. Keep identical inputs, software and validation. [Evidence](../state/roadmap/claude-conjectures.md#comparison-server).
+
+30 December 2026. A control gene with no usable model stays in the denominator. Match both the published transfer ledger and the source sequence digest before accepting a model link. [Evidence](../state/roadmap/claude-conjectures.md#restored-comparison-build).
