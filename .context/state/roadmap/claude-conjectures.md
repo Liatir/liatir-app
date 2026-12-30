@@ -401,3 +401,7 @@ The original instance could no longer support reliable external copies. After th
 ## Control transfer restored in Romania
 
 Rental yohgysxho0znuy, EU-RO-1, Secure cpu5g 2 processors, 8 GB RAM and 30 GB temporary disk only. Created at 00:22:45 UTC with automatic stop at 09:12:40 UTC. Price $0.092/hour plus disk, maximum estimated $0.85. The original Liatir 1.2.0 binary, 044 checkpoint, interrupted 045 archive, regression archive and accession file passed checksums on restoration. The [continuation](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/serial.sh) started at 00:25:51 UTC in a separate directory, using the regression-tested package from 83ba85b2. The failed archive retains its original name. Use fixed-045 for the recovered group and preserve the original ordinal and offset.
+
+## Restored transfer completed
+
+[Group 045](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/group-045.json) preserved the 429 prior files, requested the remaining 595 in order and matched all 1,024. Run bde7ec81-b404-412b-9c11-3536c32f6251 (629.492 seconds). Verified archive 915df5c6390d5cb5e6e262e2f7db3bb69480a8a134e7e81401a6bad69dd82abc at 00:36:30 UTC. Resume at 046 automatically after both checks.

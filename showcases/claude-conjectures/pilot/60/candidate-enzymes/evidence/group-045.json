@@ -1,0 +1,14 @@
+{
+  "replayed": 429,
+  "batch": 45,
+  "start": 45184,
+  "end": 46208,
+  "states": {
+    "matched": 1024
+  },
+  "seconds": 626.88,
+  "stop": null,
+  "complete": true,
+  "receipt": "4a5a310a38204f38e1040c2a42873d2f35ae6733be5546b49cadea1969b3fdde",
+  "independent": true
+}

@@ -352,3 +352,5 @@ Only pairs that also retain the required domain order can support conservation. 
 30 December 2026. Repeated connection losses during ordinary off-host transfers supersede the same-host requirement for the network leg only. The original host independently checked the prefix before deletion. Require the exact archived bundle and both checks again after restoration. Never switch instances after a service refusal. [Evidence](../state/roadmap/claude-conjectures.md#verified-partial-group).
 
 30 December 2026. Preserve the interrupted and resumed receipts under different names. Require full membership and independent checks of the completed group. [Evidence](../state/roadmap/claude-conjectures.md#control-transfer-restored-in-romania).
+
+30 December 2026. Preserve both the failed run and the recovered run in the evidence. Use each recovered response once. [Evidence](../state/roadmap/claude-conjectures.md#restored-transfer-completed).
