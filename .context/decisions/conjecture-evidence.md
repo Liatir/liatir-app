@@ -390,3 +390,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. Require a successful dry run using the actual small RNA software and independent counters before opening either file. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-implementation).
 
 30 December 2026. Use one temporary server with no persistent disk and a dedicated key for the $2 small RNA scope. Remove it as soon as the records are secure. [Evidence](../state/roadmap/claude-conjectures.md#temporary-small-rna-server).
+
+30 December 2026. Check the exact Plugin digest before each separate Liatir run. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-package).

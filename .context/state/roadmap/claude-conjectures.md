@@ -514,3 +514,7 @@ The [Plugin](../../../showcases/claude-conjectures/pilot/60/small-rna/src/index.
 ## Temporary small RNA server
 
 The live balance covered the approved $2. RunPod returned `w9lq76mqom85bg` in EUR-IS-1 at 13:04:13 UTC, secure cpu5g with 16 processors, 64 GB memory, 240 GB temporary disk only and automatic stop at 15:04:07 UTC. Hourly price $0.736 plus about $0.03334 for the disk, a two-hour allowance of about $1.54. The name, image, ports, launch command, rate and empty mount list were read back. The seven stopped CellGemma instances are outside this work.
+
+## Small RNA package
+
+The 60 Small RNA Plugin built at b4566b7d with SHA-256 `508eb19694f76b4e13deb3a2eb333e63fef4c1c0427b6c4349b00a6ac80e567a` on Ubuntu 24.04.5. Restored the verified package lock and the exact annotation and artificial control archives. Build, package versions and logs copied off-host and verified at 13:06:47 UTC as 81d50998e66288abbabe246a85c7ae26e1b1f578346831544a772b951520cca3. Liatir 1.2.0, Node 22.14.0, Python 3.12.3, Biopython 1.83, pysam 0.22.0, pyahocorasick 1.4.1 and SciPy 1.11.4. All seven repository verification suites passed, run 2026-12-30T13-04-19-166Z.

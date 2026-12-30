@@ -118,6 +118,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Small RNA design | Fixed before opening the files | 30 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md) and [inputs](../../../showcases/claude-conjectures/pilot/60/small-rna/inputs.tsv) | $0 |
 | C3 · Small RNA software | Sources and checks published before rental | 30 December 2026 | [Plugin](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#reproduce-the-checks) | $0 |
 | C3 · One temporary rental | Verified w9lq76mqom85bg | 30 December 2026 | [Rental](claude-conjectures.md#temporary-small-rna-server) | $0.736/hour plus disk |
+| C3 · Build and recovery | Three archives verified and package built | 30 December 2026 | [Package and checks](claude-conjectures.md#small-rna-package) | One shared rental |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
 **Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.
