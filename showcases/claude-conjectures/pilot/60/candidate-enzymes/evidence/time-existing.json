@@ -1,0 +1,115 @@
+{
+  "panel": "existing",
+  "proteins": 100,
+  "classes": {
+    "confident": 100
+  },
+  "coverage": {
+    "confident": 100
+  },
+  "requests": 100,
+  "failed_requests": 0,
+  "retrieval_seconds": 105.01010463666171,
+  "profile_seconds": 0.018788442946970463,
+  "shape_seconds": 0.4077103193849325,
+  "bytes_before_comparison": 46134459,
+  "bytes_at_finish": 46632691,
+  "requested_bytes": 29345876,
+  "seconds": 106.29396444931626,
+  "max_child_kib": 141116,
+  "python_kib": 141116,
+  "shape": {
+    "binary": "02838cb23c28ba740dcc613e364410092921e6f31135095f0c40050cd6c27fe4",
+    "version": "b853a934220a12e4a1815dbc7640b88dc9f17c75",
+    "steps": [
+      {
+        "step": "q",
+        "cmd": [
+          "../foldseek/bin/foldseek",
+          "createdb",
+          "query",
+          "q",
+          "--write-lookup",
+          "1",
+          "--threads",
+          "24"
+        ],
+        "seconds": 0.109,
+        "peak_child_kib": 141116
+      },
+      {
+        "step": "t",
+        "cmd": [
+          "../foldseek/bin/foldseek",
+          "createdb",
+          "reference",
+          "t",
+          "--write-lookup",
+          "1",
+          "--threads",
+          "24"
+        ],
+        "seconds": 0.068,
+        "peak_child_kib": 141116
+      },
+      {
+        "step": "alignment",
+        "cmd": [
+          "../foldseek/bin/foldseek",
+          "search",
+          "q",
+          "t",
+          "align",
+          "tmp",
+          "--exhaustive-search",
+          "1",
+          "-e",
+          "0.001",
+          "-a",
+          "1",
+          "--threads",
+          "24"
+        ],
+        "seconds": 0.118,
+        "peak_child_kib": 141116
+      },
+      {
+        "step": "export",
+        "cmd": [
+          "../foldseek/bin/foldseek",
+          "convertalis",
+          "q",
+          "t",
+          "align",
+          "raw.tsv",
+          "--format-output",
+          "query,target,evalue,qstart,qend,tstart,tend,qlen,tlen,bits",
+          "--threads",
+          "24"
+        ],
+        "seconds": 0.052,
+        "peak_child_kib": 141116
+      }
+    ],
+    "raw_hits": 15,
+    "files": {
+      "q.lookup": "932fa095de3a7ce8eeb972162c152f1d76ea8bd75b4ec8ead9c2a8bb3a31af7d",
+      "t.lookup": "85b5920e7d188536fa5c3cf3c1f774b95d10dbc0f33abf46c6008cb3f9a74130",
+      "q.index": "1ea2bef4f553d7a67e927b66fdf6f1836f0ec85632eda868e16bc3ad3bc48ee8",
+      "t.index": "56259035316b9725a3d389617992d527f55c678ff5a69ee34f27d141ea823b27",
+      "matches.tsv": "41f039668982d0b4fe9626b53cd7d994839207e923bb14751730247fbdd637e0",
+      "raw.tsv": "164f284d61c9df0a10fd6e19b534cb2b5ea2b344e4024d1284f057198fec508a"
+    }
+  },
+  "queries": 100,
+  "projection": {
+    "proteins": 326217,
+    "linked": 313064,
+    "noLink": 13153,
+    "unlinked_percent": 4.032,
+    "hours_at_min_interval": 91.31,
+    "hours_at_trial_rate": 91.319,
+    "download_gb_at_trial_mean": 91.871
+  },
+  "checked": true
+}

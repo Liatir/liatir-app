@@ -454,3 +454,7 @@ All three cutters passed on their PF13843 sequence features, with conservation i
 ## Timing protocol after passing controls
 
 Use the identical 100 plus 100 accessions published before anonymous scoring. No control is selected by rank. Time one stream at a time to respect the source limit, verify every linked response and independently reconstruct coverage. Exclude these panels from any future inference.
+
+## Timing with confident models
+
+Published 2866498c at 05:16:14 UTC before starting Liatir run `ca0add5f-f47a-41bd-bf1b-7eea17313fd4` at 05:16:54 UTC. The bundle hash is `e8dab6ab8dd6974dbad104f9f45c09e24b021707e9898f0ebcaf170747b1bb7a`. [Result](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-existing.json) and [request evidence](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-existing-requests.json) show 100 of 100 exact models, no exclusions or failures and 29,345,876 bytes downloaded. Retrieval took 105.010 s, profile search 0.019 s and structure comparison including database creation 0.408 s. The peak reported process size was 141,116 KiB. Final stage footprint 46,638,262 bytes. The entire Liatir run with independent recount took 107.70 s, around $0.040 at the reserved hourly rate with disk. The server bill also includes setup, transfer and cleanup. The signed-off copy is stored outside RunPod.
