@@ -1,0 +1,19 @@
+{
+  "genes": 66638,
+  "manifests": {
+    "domains": "7cd3f5f086f2eee95a4fd6aaf75fdf40df8fac456ba97fb9f85972912383e0b0",
+    "mobile-map": "fd08c63e89a41870ebba0b8abc27061293747e63fea7898bedf84bff9f46610f",
+    "relative-0": "9bcaa1b4ca372ad77de58a5715572639a250c496e0da32cba482d0ac2cc55d8c",
+    "relative-1": "6713f42cb0c08086cdd2968c5daa2083187e4bbad46e2ff95279b2d7617177bb",
+    "relative-2": "b85c08497ad4b2a62997ae696711840b723f830e72aee6b1608841fd50fc19fe",
+    "relative-3": "896fc10cb3064fe303367ec829238e54107c998bc3e6e794e0ef5a105f80dbfe",
+    "external-map": "05d9e7036c55c86ade7dc68333fdc712c154fe27f12cffd7d3e9eac653c6df57",
+    "forming": "4b12ac55ce1d062a44066c9d75b2e44362b3bc1e6bf6a9cacf027297abf81ede",
+    "shapes": "471f744a34c8ad4338cdfcf4ab65203c83f02b5bcbda0100efb270e52bb86e06"
+  },
+  "outputs": {
+    "anonymous.tsv": "5b40d10196f9d427b1d3d52da5689781cdcdaf5c7bdda4a62e8d0a0dede3be20",
+    "components.tsv": "07280947646081a23763b362cacbdc71bcc58274aea923826fb8bd560d3cd210",
+    "outgroups.json": "54f58d502ecc06b6b3ea3b668de5821ece1ab74c0abb3097d00ebcd97dc8dac5"
+  }
+}

@@ -427,3 +427,7 @@ The [two timing panels](../../../showcases/claude-conjectures/pilot/60/candidate
 ## Whole control structure search
 
 After publication of 2f7d75f1, Liatir run `0957b73b-c434-4576-a453-16f29239a10d` checked the Foldseek indices and searched 61,460 anonymous structures against 21 references. The 1,719 raw alignments in [the export](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/shapes-raw.tsv) precede the frozen score filters. [Normalized alignments](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/matches.tsv) are also preserved. Indexing and comparison took 31.18 s through Liatir including startup, with 6.871 s for search, 390,144 KiB peak child memory and 212,744,520 bytes on disk for this stage. The archive was verified outside RunPod.
+
+## Anonymous control scores
+
+Liatir run `dd0ef825-aaa2-4507-9543-53f7dc8990b4` completed in 31.13 s with 9,891,570 bytes in the scoring directory. [Input and output digests](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/grading.json) bind both rankings, the family components and outgroup checks to the saved inputs. All 66,638 genes entered the anonymous lists. The archive was copied and verified before the independent reconstruction.
