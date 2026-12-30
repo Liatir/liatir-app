@@ -1,0 +1,90 @@
+{
+  "queries": 61460,
+  "references": {
+    "PF07592": 6,
+    "PF13843": 6,
+    "PF18758": 3,
+    "PF02735": 6
+  },
+  "binary": "02838cb23c28ba740dcc613e364410092921e6f31135095f0c40050cd6c27fe4",
+  "version": "b853a934220a12e4a1815dbc7640b88dc9f17c75",
+  "steps": [
+    {
+      "step": "q",
+      "cmd": [
+        "../foldseek/bin/foldseek",
+        "createdb",
+        "../forming/query",
+        "q",
+        "--write-lookup",
+        "1",
+        "--threads",
+        "24"
+      ],
+      "seconds": 12.129,
+      "peak_child_kib": 273300
+    },
+    {
+      "step": "t",
+      "cmd": [
+        "../foldseek/bin/foldseek",
+        "createdb",
+        "../forming/reference",
+        "t",
+        "--write-lookup",
+        "1",
+        "--threads",
+        "24"
+      ],
+      "seconds": 0.09,
+      "peak_child_kib": 273300
+    },
+    {
+      "step": "alignment",
+      "cmd": [
+        "../foldseek/bin/foldseek",
+        "search",
+        "q",
+        "t",
+        "align",
+        "tmp",
+        "--exhaustive-search",
+        "1",
+        "-e",
+        "0.001",
+        "-a",
+        "1",
+        "--threads",
+        "24"
+      ],
+      "seconds": 6.871,
+      "peak_child_kib": 390144
+    },
+    {
+      "step": "export",
+      "cmd": [
+        "../foldseek/bin/foldseek",
+        "convertalis",
+        "q",
+        "t",
+        "align",
+        "raw.tsv",
+        "--format-output",
+        "query,target,evalue,qstart,qend,tstart,tend,qlen,tlen,bits",
+        "--threads",
+        "24"
+      ],
+      "seconds": 0.29,
+      "peak_child_kib": 390144
+    }
+  ],
+  "raw_hits": 1719,
+  "files": {
+    "q.lookup": "b44bd0e6993e43cba1a61a4be3e8ac5472a450e132ea12e0fbf2d3a992edc459",
+    "t.lookup": "85b5920e7d188536fa5c3cf3c1f774b95d10dbc0f33abf46c6008cb3f9a74130",
+    "q.index": "aa951a49f1977d9330a07460f22f6e00f15781a728e94d9d7f71f10f29f47766",
+    "t.index": "56259035316b9725a3d389617992d527f55c678ff5a69ee34f27d141ea823b27",
+    "matches.tsv": "42f6c70ed24e0fb5cc87c3dc53fc380e12c4d6bf2b80ea5f303d4f36f7752977",
+    "raw.tsv": "4c6c3c9144bb58e8eceb0fb393e52cfc0f16e3abbc9f3f228d9f2af32288fd9c"
+  }
+}

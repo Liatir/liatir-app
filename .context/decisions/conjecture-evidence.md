@@ -362,3 +362,5 @@ Only pairs that also retain the required domain order can support conservation. 
 30 December 2026. A control gene with no usable model stays in the denominator. Match both the published transfer ledger and the source sequence digest before accepting a model link. [Evidence](../state/roadmap/claude-conjectures.md#restored-comparison-build).
 
 30 December 2026. Preserve both preselected panels even if A2 stops the timings. Search 61,460 linked genes against all 21 references and retain 66,638 in the score table. [Evidence](../state/roadmap/claude-conjectures.md#control-coordinates-verified).
+
+The anonymous structural comparison is complete. Keep all 5,178 genes without a structure in the denominator. No ranking follows from a raw alignment alone. [Evidence](../state/roadmap/claude-conjectures.md#whole-control-structure-search).
