@@ -431,3 +431,7 @@ After publication of 2f7d75f1, Liatir run `0957b73b-c434-4576-a453-16f29239a10d`
 ## Anonymous control scores
 
 Liatir run `dd0ef825-aaa2-4507-9543-53f7dc8990b4` completed in 31.13 s with 9,891,570 bytes in the scoring directory. [Input and output digests](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/grading.json) bind both rankings, the family components and outgroup checks to the saved inputs. All 66,638 genes entered the anonymous lists. The archive was copied and verified before the independent reconstruction.
+
+## Independent scoring check
+
+Liatir run `6ef92c63-4b2e-4c4d-9a4e-a36f62908d66` took 31.19 s. The [independent reconstruction](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/verify-grades.json) agrees on all 266,552 family records, 133,276 scores and their positions, including all 61,460 available models, 1,719 reported alignments and the external checks. Its source hash matches the original sealed receipt. A verified archive is off the server.

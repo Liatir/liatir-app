@@ -366,3 +366,5 @@ Only pairs that also retain the required domain order can support conservation. 
 The anonymous structural comparison is complete. Keep all 5,178 genes without a structure in the denominator. No ranking follows from a raw alignment alone. [Evidence](../state/roadmap/claude-conjectures.md#whole-control-structure-search).
 
 Keep the two rankings and family components sealed pending an exact independent match on every gene and both external comparisons. [Evidence](../state/roadmap/claude-conjectures.md#anonymous-control-scores).
+
+Both reconstructions agree exactly. Release the control identities once with the published rule and keep the verdict even if a required protein is missing from the first five. [Evidence](../state/roadmap/claude-conjectures.md#independent-scoring-check).
