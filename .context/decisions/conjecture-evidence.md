@@ -386,3 +386,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. The owner approved $2 total for short RNA only. Treat the two files as one source, compare mobile elements explicitly and report the uncertainty of the simulated detection limit. Present conclusions in everyday language ahead of technical evidence. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-scope).
 
 30 December 2026. Only the [fixed short RNA comparison](../../showcases/claude-conjectures/pilot/60/small-rna/README.md) is authorized. The maximum possible conclusion is a descriptive lead. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-comparison-rules).
+
+30 December 2026. Require a successful dry run using the actual small RNA software and independent counters before opening either file. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-implementation).

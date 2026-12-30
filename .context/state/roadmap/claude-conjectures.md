@@ -506,3 +506,7 @@ The owner authorized only the two previously reserved short-RNA files. The [orig
 ## Small RNA comparison rules
 
 Two archive descriptions identify 8,632,279 and 13,152,441 reads of 50 letters. Their [ENA record](../../../showcases/claude-conjectures/pilot/60/follow-up/evidence/catalogue/sources.tsv) was retrieved on 27 December. The protocol checks both files against the genome, both forms, food and microbial controls and mobile DNA. It separates repeated matches, ordinary variation and adjacent DNA, sets thresholds before any measurements and requires independent verification. Publish the exact DNA lists and Plugin fingerprint before the deciding step.
+
+## Small RNA implementation
+
+The [Plugin](../../../showcases/claude-conjectures/pilot/60/small-rna/src/index.js) separates the DNA comparison, dry run, two independent library workspaces and agreement. The two paths count from windows and read patterns respectively. Local checks covered syntax only. Structural, numerical and synthetic checks run inside Liatir. Stop before archive access if the fixed DNA, eligibility, artificial checks or package receipts disagree.

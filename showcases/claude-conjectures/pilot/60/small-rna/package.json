@@ -1,0 +1,9 @@
+{
+  "name": "liatir-60-small-rna",
+  "description": "Check for short RNA at the boundaries of fixed DNA segments.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@liatir/api": "2.0.1" },
+  "liatir": { "displayName": "60 Small RNA", "category": "Alignment" }
+}

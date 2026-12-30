@@ -3,7 +3,7 @@
 set -euo pipefail
 plugin=$1
 case "$plugin" in
-  candidate-enzymes|other-animals|segment-rna) ;;
+  candidate-enzymes|other-animals|segment-rna|small-rna) ;;
   *) exit 2 ;;
 esac
 cd "$plugin"
