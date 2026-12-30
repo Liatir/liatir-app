@@ -122,6 +122,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · Input file integrity | Stopped before analysis, restored original bytes | 30 December 2026 | [Record](claude-conjectures.md#input-line-endings) | One shared rental |
 | C3 · Small RNA DNA list | Both methods agree on 539 candidate sites, 585 ordinary sites and 327 pairs | 30 December 2026 | [DNA records](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/lock.json) | One shared rental |
 | C3 · Artificial RNA control and final rules | Passed before release | 30 December 2026 | [Public lists and fingerprints](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#frozen-before-the-two-libraries) | One shared rental |
+| C3 · Verify public rules | Verified at 13:10:36 UTC before either request | 30 December 2026 | 64305fe97c5e1322812bf054245884363aa66c85 | One shared rental |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
 **Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.

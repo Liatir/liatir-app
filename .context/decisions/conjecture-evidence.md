@@ -398,3 +398,5 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. Freeze the 327 matched pairs for all tests. Report all eligible sites separately. [Evidence](../state/roadmap/claude-conjectures.md#dna-lists-before-small-rna).
 
 30 December 2026. The checks permit one use of each short RNA file with the exact published Plugin. The shared sample code limits the conclusion even if both files agree. [Evidence](../state/roadmap/claude-conjectures.md#artificial-small-rna-control).
+
+30 December 2026. Use the public version of 13:10:36 UTC for the deciding measurements. [Evidence](../state/roadmap/claude-conjectures.md#public-release-for-small-rna).

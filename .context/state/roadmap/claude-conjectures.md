@@ -530,3 +530,7 @@ The DNA-only run 13739ebe-2816-434d-9a6e-6195cdbca2b8 took 73.48 s and its [mani
 ## Artificial small RNA control
 
 Liatir ff329b1d-ab7e-4ff3-9606-23f4ccbaeb84 took 31.04 s with the frozen package. The [dry run](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/dry.json) recovered the expected signals at both ends, inside and next to the piece. Verified archive a596b7bae70c99d9289e07744033887560a94546d2d8f874eefd20380febcc8a. Publish the exact [rules, inputs, list and checks](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#frozen-before-the-two-libraries). Only then run the two approved libraries.
+
+## Public release for small RNA
+
+On 30 December 2026 at 13:10:36.469 UTC `git ls-remote origin refs/heads/main` returned `64305fe97c5e1322812bf054245884363aa66c85`. The archived inputs and [predeclared controls](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#frozen-before-the-two-libraries) were still separate from the two reserved sequencing files at that point.
