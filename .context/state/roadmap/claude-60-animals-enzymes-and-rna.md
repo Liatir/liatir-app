@@ -129,6 +129,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · First small RNA file | Two counters agree on SRR3185495 | 30 December 2026 | [First file](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/first.json) | One shared rental |
 | C3 · Second small RNA file | Two counters agree on SRR3187155 | 30 December 2026 | [Second file](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/second.json) | One shared rental |
 | C3 · Small RNA answer | Unresolved. No comparison passed | 30 December 2026 | [Counts and interpretation](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) | One shared rental |
+| C3 · Verify removal | Eleven archives verified, server and keys absent | 30 December 2026 | [Checks](claude-conjectures.md#small-rna-server-removal) | One shared rental |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
 **Next action.** The small RNA study has ended. The [result](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#result-on-30-december-2026) is unresolved. No further work or spending is approved.
