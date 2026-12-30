@@ -1,0 +1,41 @@
+{
+  "adapter": "TGGAATTCTCGG",
+  "checked": true,
+  "counts": {
+    "adjacent": {
+      "different": 2,
+      "exposure": 29002572,
+      "minus": 2,
+      "plus": 2,
+      "rate": 137.91880251,
+      "reads": 4
+    },
+    "interior": {
+      "different": 2,
+      "exposure": 49704630,
+      "minus": 2,
+      "plus": 2,
+      "rate": 80.47540038,
+      "reads": 4
+    },
+    "left": {
+      "different": 2,
+      "exposure": 3351020,
+      "minus": 2,
+      "plus": 2,
+      "rate": 1193.66640605,
+      "reads": 4
+    },
+    "right": {
+      "different": 2,
+      "exposure": 3351020,
+      "minus": 2,
+      "plus": 2,
+      "rate": 1193.66640605,
+      "reads": 4
+    }
+  },
+  "lock": "d111763b59672c3da09aeef7a906dc7abed5f0a499679efb0562e9421ab1e72a",
+  "negative_controls": true,
+  "planted": "candidate-0000"
+}

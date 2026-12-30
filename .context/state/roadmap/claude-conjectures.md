@@ -522,3 +522,11 @@ The 60 Small RNA Plugin built at b4566b7d with SHA-256 `508eb19694f76b4e13deb3a2
 ## Input line endings
 
 Run 96c79d64-829b-469c-b98f-ecb893e91984 stopped on the checksum for the two-row input manifest before any RNA request. A Windows export added a carriage return to each of three lines. The 368-byte file and failed run were copied and verified as f35b6fbf221804353281eafafaa4b526e9ef1c96babe07e46db127180ca5955a. Removing exactly these three bytes restored the committed 365-byte file, SHA-256 bd96fc31a516ba78773444de4ff6b3511ea88758c4bdd2b8794462d9ac5e94d5. Keep the failed directory. Use a fresh scratch root at /data/lf and the exact same Plugin for the DNA run. The setup script now explicitly checks the normalized bytes.
+
+## DNA lists before small RNA
+
+The DNA-only run 13739ebe-2816-434d-9a6e-6195cdbca2b8 took 73.48 s and its [manifest](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/lock.json) was independently checked. Verified archive c4e7ca8e1edc8a69d4e11b488fabc5a858c70ee43a706bd1113a7a5961805383. Both pairs and exclusions are fixed before access to either sample.
+
+## Artificial small RNA control
+
+Liatir ff329b1d-ab7e-4ff3-9606-23f4ccbaeb84 took 31.04 s with the frozen package. The [dry run](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/dry.json) recovered the expected signals at both ends, inside and next to the piece. Verified archive a596b7bae70c99d9289e07744033887560a94546d2d8f874eefd20380febcc8a. Publish the exact [rules, inputs, list and checks](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#frozen-before-the-two-libraries). Only then run the two approved libraries.

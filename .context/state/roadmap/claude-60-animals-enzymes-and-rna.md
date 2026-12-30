@@ -112,7 +112,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | C1 · Animals scored once and recounted | Closed before scoring | | | |
 | C2 · Owner approves protein sets and price, rules published | Not authorized. Individual file retrieval sets the time scale | | | |
 | C2 · Candidates ranked once and checked | Deferred | | | |
-| C3 · Owner approves RNA collections and price, rules published | Short RNA approved, rules pending | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 ceiling |
+| C3 · Owner approves RNA collections and price, rules published | Short RNA approved, rules and lists published | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 ceiling |
 | C3 · Both RNA questions scored once and recounted | Gene arm closed. Small RNA pending | | | |
 | C3 · Small RNA only | Approved, descriptive comparison | 30 December 2026 | [Scope](claude-conjectures.md#small-rna-scope) | $2 maximum |
 | C3 · Small RNA design | Fixed before opening the files | 30 December 2026 | [Rules](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md) and [inputs](../../../showcases/claude-conjectures/pilot/60/small-rna/inputs.tsv) | $0 |
@@ -120,6 +120,8 @@ Update this table, commit and push after each finished step. Give the public rev
 | C3 · One temporary rental | Verified w9lq76mqom85bg | 30 December 2026 | [Rental](claude-conjectures.md#temporary-small-rna-server) | $0.736/hour plus disk |
 | C3 · Build and recovery | Three archives verified and package built | 30 December 2026 | [Package and checks](claude-conjectures.md#small-rna-package) | One shared rental |
 | C3 · Input file integrity | Stopped before analysis, restored original bytes | 30 December 2026 | [Record](claude-conjectures.md#input-line-endings) | One shared rental |
+| C3 · Small RNA DNA list | Both methods agree on 539 candidate sites, 585 ordinary sites and 327 pairs | 30 December 2026 | [DNA records](../../../showcases/claude-conjectures/pilot/60/small-rna/evidence/lock.json) | One shared rental |
+| C3 · Artificial RNA control and final rules | Passed before release | 30 December 2026 | [Public lists and fingerprints](../../../showcases/claude-conjectures/pilot/60/small-rna/README.md#frozen-before-the-two-libraries) | One shared rental |
 | Reports, costs and verified removal of all study resources | Done for A and B. Small RNA billed separately | 30 December 2026 | [Seven itemized rentals](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) | Included above |
 
 **Next action.** Only the two small RNA files are approved, up to $2 including removal. [Earlier controls and timing](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#final-a-and-b-bill) cost $14.31.

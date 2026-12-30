@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "mobile.tsv": "272bda13da727f3ce5831007d5a0ab2d8972da20428df266ab981c004f643bf4",
+    "pairs.tsv": "1e29209610f2358f465c0f64b40998b1cab7111ffb62ef7f546e08055d359262",
+    "sequences.json": "86892354bd27cbaa794d7754fcacd8d348280e94caa8e7dc132f714b2609217b",
+    "sites.tsv": "33a66d53c2c7f6049f61d67512a1d4d38389aa0e540f484590101114a3ff51e9",
+    "starts.tsv": "6ea733dc9425e3b0a2374172507d99669a967dae1a958cf99f5c866f8c41d1c7",
+    "unique.txt": "62f8d816f4f73f998481f3236fb3eb8b404fcc826c7f67908aa2380dea49e9f9",
+    "windows.json": "b0e1e539ce9b0c3b2f3b4f2be0e7fcf602104b5a3b1f05e78c3d8a9389ca0351"
+  },
+  "checked": true,
+  "eligible": {
+    "candidate": 539,
+    "control": 585
+  },
+  "independent_starts": true,
+  "inputs": "bd96fc31a516ba78773444de4ff6b3511ea88758c4bdd2b8794462d9ac5e94d5",
+  "paired": 327,
+  "sources": {
+    "../annotation/forms.fa.gz": "88692521fc7e7a94839cd905401714ade53a025175b77c067597f7edbc21fa70",
+    "../annotation/genes.bed": "fcb6210bf77085be5ecdc768ce5ed046517d815744158955c84a39d5547d730b",
+    "../annotation/index.json": "d79ac4d46cb1ad9be2dc94bcf6306f39f8ee68f51b4e65d3707cdec9a27dfb37",
+    "../annotation/inventory.tsv": "f4b5ea302138c93202a4616af148d3b8e05569d36dfb76f251ddae415f2f5bd0",
+    "../assay/design.json": "05f08a50c28a224d69ebeaa2fcc3d3f23e4ad7b224d4130b0f3394d6a5c64041",
+    "../assay/families.fa": "5808561d6fc490badb45af271c5e13bbb0b4a809e1c88b8824096d3a70dbe4fa",
+    "../assay/genome.fa": "3be2d643d647252fad78303460232bd2deccae8de28c1f379a5eaa4d4be61de0",
+    "../assay/index.json": "08796f9d9cd35a6880e71ca9dfe7f56af9efc60351804dea3bc8a46088a1dfa4"
+  },
+  "states": {
+    "candidate": {
+      "ambiguous anchors": 2,
+      "eligible unpaired": 212,
+      "paired": 327,
+      "short region": 2
+    },
+    "control": {
+      "ambiguous anchors": 8,
+      "eligible unpaired": 258,
+      "insufficient readable starts": 2,
+      "paired": 327,
+      "short region": 5
+    }
+  },
+  "unique_words": 745255
+}

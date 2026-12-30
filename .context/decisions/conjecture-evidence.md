@@ -394,3 +394,7 @@ The experimental part of A and B ends with the independent checks and deletion o
 30 December 2026. Check the exact Plugin digest before each separate Liatir run. [Evidence](../state/roadmap/claude-conjectures.md#small-rna-package).
 
 30 December 2026. Retry the DNA preparation once with the exact published input bytes. Keep the checksum guard and all scientific thresholds unchanged. [Evidence](../state/roadmap/claude-conjectures.md#input-line-endings).
+
+30 December 2026. Freeze the 327 matched pairs for all tests. Report all eligible sites separately. [Evidence](../state/roadmap/claude-conjectures.md#dna-lists-before-small-rna).
+
+30 December 2026. The checks permit one use of each short RNA file with the exact published Plugin. The shared sample code limits the conclusion even if both files agree. [Evidence](../state/roadmap/claude-conjectures.md#artificial-small-rna-control).
