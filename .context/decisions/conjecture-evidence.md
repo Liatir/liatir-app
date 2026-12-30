@@ -368,3 +368,5 @@ The anonymous structural comparison is complete. Keep all 5,178 genes without a 
 Keep the two rankings and family components sealed pending an exact independent match on every gene and both external comparisons. [Evidence](../state/roadmap/claude-conjectures.md#anonymous-control-scores).
 
 Both reconstructions agree exactly. Release the control identities once with the published rule and keep the verdict even if a required protein is missing from the first five. [Evidence](../state/roadmap/claude-conjectures.md#independent-scoring-check).
+
+The frozen test succeeded on all three ciliate cutters. All three rely on the same core family and none received shape points. This admits B2 only. Do not equate any high rank with evidence of a role in bdelloids. [Evidence](../state/roadmap/claude-conjectures.md#control-ranking-outcome).

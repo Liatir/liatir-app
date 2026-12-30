@@ -435,3 +435,18 @@ Liatir run `dd0ef825-aaa2-4507-9543-53f7dc8990b4` completed in 31.13 s with 9,89
 ## Independent scoring check
 
 Liatir run `6ef92c63-4b2e-4c4d-9a4e-a36f62908d66` took 31.19 s. The [independent reconstruction](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/verify-grades.json) agrees on all 266,552 family records, 133,276 scores and their positions, including all 61,460 available models, 1,719 reported alignments and the external checks. Its source hash matches the original sealed receipt. A verified archive is off the server.
+
+## Control ranking outcome
+
+The [release](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/reveal.json) in Liatir run `4113f14a-b549-4dfb-b840-8cca04c2eefd` after 21fa8636 took 31.12 s. Both independent comparisons and the final count of equal or better scores agree. No weights or thresholds changed.
+
+| Held out | Released sequence | List | Score | Worst rank / genes | Tied including control | Model |
+| --- | --- | --- | ---: | --- | ---: | --- |
+| PiggyMac | XP_001449211.1 | cutter | 7 | 1 / 39,642 | 1 | missing |
+| Tpb1 | XP_012654321.1 | cutter | 7 | 1 / 26,996 | 1 | low |
+| Tpb2 | XP_001030237.2 | cutter | 5 | 2 / 26,996 | 1 | low |
+| Ku80c | XP_001426860.1 | repair | 6 | 5 / 39,642 | 4 | confident |
+
+All three cutters passed on their PF13843 sequence features, with conservation in both relatives adding two points for PiggyMac and Tpb1. The released Tpb1 is shorter than the reported protein. No shape point contributed to any of these three. Ku80c earned shape points in the separate list. [All 61 positive entries](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/positive.tsv) include one other top-five cutter, XP_012653408.1 at rank 3 on shape alone (PF07592), and seven other top-five repair entries. These are competing leads of unknown relevance. None of the [matched, partial or mobile secondary controls](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/checks.tsv) scored as cutters. One designated ordinary repair control entered the repair top five.
+
+[External comparisons](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/outgroup-checks.json) show why this is a limited test. The complete mobile element control matched PF13843, its truncated copy did not. Seven PF13843 and two PF02735 matches occurred among 17,419 author translations in Brachionus. Both separately translated assemblies returned zero at the fixed contig cutoffs. The searches differ in sensitivity and inputs. A family match alone cannot distinguish a mobile element from a host enzyme. Validation on these two ciliates says little about distant families or the value of shapes alone. Proceed to both fixed timing panels. No bdelloid was ranked.

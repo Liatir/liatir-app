@@ -21,7 +21,7 @@ Update this table, commit and push after each finished step. Give the public rev
 | A1 and A3 · Recovery procedure | External copy required before processing, no new inputs | 28 December 2026 | [Procedure](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#copy-gate) | $0 |
 | A1 · Prior work, specimens and known joins | Fresh register checked, original ten unresolved | 27 December 2026 | [Controls](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#other-animals) | $0 |
 | A1 · Recount the earlier comparison | Pilatobius 0/212, methods project 245 contact records only | 28 December 2026 | [Recount](../../../showcases/claude-conjectures/pilot/60/other-animals/evidence/project-recount.json), 913a5acd | Shared rental |
-| A2 · Publish the ranking and test it on known enzymes | All control genes identified, Tpb1 model shorter, no ranking yet | 27 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
+| A2 · Publish the ranking and test it on known enzymes | Passed with the released Tpb1 version | 30 December 2026 | [Score](../../../showcases/claude-conjectures/pilot/60/follow-up/README.md#candidate-enzymes) | $0 |
 | A2 · Complete RefSeq releases | Identity and counts independently checked, no ranks | 28 December 2026 | [Records](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/refseq.json), 843d3653 | Shared rental |
 | A2 · Locate Tpb1 and Ku80c | Independent mapping agrees, check panel availability | 28 December 2026 | ba36b6eb and [independent check](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/locus-recount.json) 4c961559 | Shared rental |
 | A2 · Reference releases and linked structures | Two counts agree, 37,543 and 23,606 identifiers with links | 28 December 2026 | [Catalogue](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/catalogue.json), f7ccca99 | Shared rental |
@@ -98,8 +98,9 @@ Update this table, commit and push after each finished step. Give the public rev
 | A2 · Compare anonymous structures | Finished | 30 December 2026 | [61,460 queries and all 21 references](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/shapes.json), 31.18 s | Rental 7 |
 | A2 · Score both lists before seeing identities | Finished | 30 December 2026 | [Sealed output hashes](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/grading.json) for all 66,638 genes | Rental 7 |
 | A2 · Independently rebuild the two lists | Exact agreement | 30 December 2026 | [133,276 scores and 266,552 family records](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/verify-grades.json) | Rental 7 |
+| A2 · Release the four controls | Passed | 30 December 2026 | [Cutter ranks 1, 1, 2 and repair rank 5](claude-conjectures.md#control-ranking-outcome) | Rental 7 |
 | B1 · Time the search in a few species | Complete at the fallback. No eligible pair, no price per pair | 29 December 2026 | [Timings and recovery](claude-conjectures.md#animal-timing-and-third-invoice) | $1.82703 standalone equivalent included above |
-| B2 · Time protein and structure searches on controls | Planned | | | |
+| B2 · Time protein and structure searches on controls | Eligible after A2 | 30 December 2026 | [Preselected panels](../../../showcases/claude-conjectures/pilot/60/candidate-enzymes/evidence/time-controls.json) | Rental 7 |
 | B3 · Time ordinary and small RNA processing with targets hidden | Complete. 322 and 1,086 s for the two masked trials, 33 and 49 s for short simulations | 29 December 2026 | [Timing](claude-conjectures.md#blind-timing-and-protein-control-lock) | Shared rental |
 | Close A and B · Verified copies, servers removed, measured costs and recommendation | Planned | | | |
 | C1 · Owner approves species and price, rules published | Stopped. No eligible, adequately powered pair | | | |

@@ -1,0 +1,282 @@
+{
+  "recount": true,
+  "heldout": {
+    "PiggyMac": {
+      "role": "cutter",
+      "in_first_five": true,
+      "organism": "Paramecium",
+      "protein": "XP_001449211.1",
+      "control": "PiggyMac",
+      "length": "1065",
+      "partial": "0",
+      "accession": "",
+      "id": "S1G26383",
+      "model": "missing",
+      "cutter": "7",
+      "cutter_rank": "1",
+      "repair": "0",
+      "repair_rank": "39642",
+      "PF13843": "3/2/0/2/0",
+      "PF18758": "0/0/0/0/0",
+      "PF07592": "0/0/0/0/0",
+      "PF02735": "0/0/0/0/0",
+      "reciprocal": "UP000683925_21159,UP000688137_15297",
+      "inside": "0",
+      "cds": "3198",
+      "denominator": 39642,
+      "tied": 1
+    },
+    "Tpb1": {
+      "role": "cutter",
+      "in_first_five": true,
+      "organism": "Tetrahymena",
+      "protein": "XP_012654321.1",
+      "control": "Tpb1",
+      "length": "1199",
+      "partial": "0",
+      "accession": "W7XIA7",
+      "id": "S2G01578",
+      "model": "low",
+      "cutter": "7",
+      "cutter_rank": "1",
+      "repair": "3",
+      "repair_rank": "31",
+      "PF13843": "3/2/0/2/0",
+      "PF18758": "0/0/0/0/0",
+      "PF07592": "0/0/0/0/0",
+      "PF02735": "3/0/0/0/0",
+      "reciprocal": "UP001701489_2626,UP001701514_1966",
+      "inside": "0",
+      "cds": "3600",
+      "denominator": 26996,
+      "tied": 1
+    },
+    "Tpb2": {
+      "role": "cutter",
+      "in_first_five": true,
+      "organism": "Tetrahymena",
+      "protein": "XP_001030237.2",
+      "control": "Tpb2",
+      "length": "1220",
+      "partial": "0",
+      "accession": "Q22BD4",
+      "id": "S2G26710",
+      "model": "low",
+      "cutter": "5",
+      "cutter_rank": "2",
+      "repair": "0",
+      "repair_rank": "26996",
+      "PF13843": "3/2/0/0/0",
+      "PF18758": "0/0/0/0/0",
+      "PF07592": "0/0/0/0/0",
+      "PF02735": "0/0/0/0/0",
+      "reciprocal": "UP001701489_5059",
+      "inside": "0",
+      "cds": "3663",
+      "denominator": 26996,
+      "tied": 1
+    },
+    "Ku80c": {
+      "role": "repair",
+      "in_first_five": true,
+      "organism": "Paramecium",
+      "protein": "XP_001426860.1",
+      "control": "Ku80c",
+      "length": "737",
+      "partial": "0",
+      "accession": "A0BLP5",
+      "id": "S1G04064",
+      "model": "confident",
+      "cutter": "0",
+      "cutter_rank": "39642",
+      "repair": "6",
+      "repair_rank": "5",
+      "PF13843": "0/0/0/0/0",
+      "PF18758": "0/0/0/0/0",
+      "PF07592": "0/0/0/0/0",
+      "PF02735": "3/0/3/0/0",
+      "reciprocal": "UP000683925_3263,UP000688137_5244",
+      "inside": "0",
+      "cds": "2214",
+      "denominator": 39642,
+      "tied": 4
+    }
+  },
+  "cutters_pass": true,
+  "other_first_five": {
+    "S1-repair": [
+      "XP_001432583.1",
+      "XP_001433343.1",
+      "XP_001433714.1",
+      "XP_001440829.1"
+    ],
+    "S2-cutter": [
+      "XP_012653408.1"
+    ],
+    "S2-repair": [
+      "XP_001470738.1",
+      "XP_001025145.2",
+      "XP_001023138.1"
+    ]
+  },
+  "distribution": {
+    "S1-cutter": {
+      "0": 39641,
+      "7": 1
+    },
+    "S1-repair": {
+      "0": 39615,
+      "3": 22,
+      "6": 4,
+      "8": 1
+    },
+    "1-partial": {
+      "total": 20,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "Ku80c-supplement": {
+      "total": 10,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "PiggyMac-supplement": {
+      "total": 10,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "S2-cutter": {
+      "0": 26993,
+      "7": 1,
+      "3": 1,
+      "5": 1
+    },
+    "S2-repair": {
+      "0": 26965,
+      "3": 28,
+      "10": 1,
+      "6": 2
+    },
+    "2-mobile": {
+      "total": 7,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "Tpb2-length": {
+      "total": 10,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "Tpb1-length": {
+      "total": 10,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "2-partial": {
+      "total": 20,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 0,
+      "repair_first_five": 0
+    },
+    "2-repair": {
+      "total": 20,
+      "cutter_positive": 0,
+      "cutter_first_five": 0,
+      "repair_positive": 1,
+      "repair_first_five": 1
+    }
+  },
+  "positive_rows": 61,
+  "auxiliary": {
+    "profiles": {
+      "authors": [
+        [
+          "BASP_T001404-R1",
+          "PF13843"
+        ],
+        [
+          "BASP_T001823-R1",
+          "PF02735"
+        ],
+        [
+          "BASP_T006232-R1",
+          "PF13843"
+        ],
+        [
+          "BASP_T007423-R1",
+          "PF02735"
+        ],
+        [
+          "BASP_T008463-R1",
+          "PF13843"
+        ],
+        [
+          "BASP_T010981-R1",
+          "PF13843"
+        ],
+        [
+          "BASP_T011724-R1",
+          "PF13843"
+        ],
+        [
+          "BASP_T012866-R1",
+          "PF13843"
+        ],
+        [
+          "BASP_T013690-R1",
+          "PF13843"
+        ]
+      ],
+      "external": [
+        [
+          "MOBILE",
+          "PF13843"
+        ],
+        [
+          "TRUNCATED",
+          null
+        ]
+      ]
+    },
+    "contigs": {
+      "0.tsv": {
+        "PF02735": 0,
+        "PF07592": 0,
+        "PF13843": 0,
+        "PF18758": 0
+      },
+      "1.tsv": {
+        "PF02735": 0,
+        "PF07592": 0,
+        "PF13843": 0,
+        "PF18758": 0
+      }
+    }
+  },
+  "model_coverage": {
+    "S2-low": 13510,
+    "S2-confident": 10115,
+    "S2-missing": 3371,
+    "S1-confident": 17898,
+    "S1-low": 19937,
+    "S1-missing": 1807
+  },
+  "checked": "937e29d0270dbf2ce9f510304381a2bad69d213d90d22051ee5da70e9d551a57",
+  "outputs": {
+    "checks.tsv": "343ebb0af3503ea34fd584a871a8bbc950a4b60a47c717e3d8ba7f256bbec421",
+    "positive.tsv": "d88fbdb8e6de294c188454f2a88b30f6b12e9d32c6b1aedf461557870be9df27"
+  }
+}
